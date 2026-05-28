@@ -1,0 +1,125 @@
+{
+    "base_path": ".",
+    "results_dir": "results",
+    "raw_response_dir": "results/raw_responses",
+    "api": {
+        "ensembl_rest_base_url": "https://rest.ensembl.org",
+        "request_timeout": 60,
+        "request_delay_seconds": 0.5,
+        "retry_total": 5,
+        "retry_backoff_factor": 1
+    },
+    "filtering": {
+        "enabled": true,
+        "filters": [
+            {
+                "name": "padj_threshold",
+                "description": "Filter genes by adjusted p-value (padj < threshold)",
+                "type": "numeric",
+                "value": 0.05,
+                "column": "p_val_adj",
+                "operator": "<"
+            },
+            {
+                "name": "lfc_abs_threshold",
+                "description": "Filter genes by absolute log fold change (|lfc| > threshold)",
+                "type": "numeric",
+                "value": 0.5,
+                "column": "avg_log2FC",
+                "operator": "abs>"
+            }
+        ]
+    },
+    "target_species_info": {
+        "human": {
+            "name": "Homo sapiens",
+            "ensembl_name": "homo_sapiens",
+            "taxid": "9606",
+            "gene_sets": {
+                "deg": {
+                    "path": "data/human/human_deg.csv",
+                    "id_column": "Gene name",
+                    "has_header": true
+                },
+                "oligo_tf": {
+                    "path": "data/human/oligo_tf.csv",
+                    "id_column": "0",
+                    "has_header": false
+                }
+            },
+            "default_gene_set": "deg"
+        },
+        "mouse": {
+            "name": "Mus musculus",
+            "ensembl_name": "mus_musculus",
+            "taxid": "10090",
+            "gene_sets": {
+                "deg": {
+                    "path": "data/mouse/mouse_deg.csv",
+                    "id_column": "Gene name",
+                    "has_header": true
+                }
+            },
+            "default_gene_set": "deg"
+        }
+    },
+    "evolutionary_species_map": {
+        "Escherichia coli": "562",
+        "Giardia lamblia": "5741",
+        "Monosiga brevicollis": "81824",
+        "Amphimedon queenslandica": "400682",
+        "Nematostella vectensis": "45351",
+        "Schmidtea mediterranea": "79327",
+        "Strongylocentrotus purpuratus": "7668",
+        "Branchiostoma floridae": "7739",
+        "Eptatretus burgeri": "7764",
+        "Petromyzon marinus": "7757",
+        "Callorhinchus milii": "7868",
+        "Carcharodon carcharias": "13397",
+        "Lepisosteus oculatus": "7918",
+        "Danio rerio": "7955",
+        "Oryzias latipes": "8090",
+        "Latimeria chalumnae": "7897",
+        "Xenopus tropicalis": "8364",
+        "Anolis carolinensis": "28377",
+        "Ornithorhynchus anatinus": "9258",
+        "Monodelphis domestica": "13616",
+        "Loxodonta africana": "9785",
+        "Eptesicus fuscus": "29078",
+        "Mesocricetus auratus": "10036",
+        "Rattus norvegicus": "10116",
+        "Mus musculus": "10090",
+        "Pan troglodytes": "9598",
+        "Homo sapiens": "9606"
+    },
+    "ancestor_taxonomy_order": [
+        "LUCA",
+        "Eukaryota",
+        "Opisthokonta",
+        "Metazoa",
+        "Eumetazoa",
+        "Bilateria",
+        "Deuterostomia",
+        "Chordata",
+        "Vertebrata",
+        "Gnathostomata",
+        "Chondrichthyes",
+        "Osteichthyes",
+        "Euteleostomi",
+        "Sarcopterygii",
+        "Tetrapoda",
+        "Amniota",
+        "Mammalia",
+        "Theria",
+        "Eutheria",
+        "Boreoeutheria",
+        "Euarchontoglires",
+        "Glires",
+        "Rodentia",
+        "Myomorpha",
+        "Muroidea",
+        "Murinae",
+        "Mus",
+        "Homo sapiens"
+    ]
+}
