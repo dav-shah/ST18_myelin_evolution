@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0323</confidence>
       <taxonomy>
@@ -1909,19 +1909,6 @@
                                             <common_name>Cattle</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSBIXG00005004287</name>
-                                            <taxonomy>
-                                              <id>30522</id>
-                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                              <common_name>Hybrid - Bos Indicus</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSBIXP00005022297</accession>
-                                              <location>7:96241799-96248277</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSBTAG00000072031</name>
                                             <taxonomy>
                                               <id>9913</id>
@@ -1933,6 +1920,19 @@
                                               <location>7:14278364-14307300</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSBIXG00005004287</name>
+                                            <taxonomy>
+                                              <id>30522</id>
+                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                              <common_name>Hybrid - Bos Indicus</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSBIXP00005022297</accession>
+                                              <location>7:96241799-96248277</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.008599">
@@ -4377,6 +4377,63 @@
                                                           <duplications>1</duplications>
                                                         </events>
                                                         <clade branch_length="0">
+                                                          <confidence type="bootstrap">3</confidence>
+                                                          <taxonomy>
+                                                            <id>10088</id>
+                                                            <scientific_name>Mus</scientific_name>
+                                                            <common_name>Mice</common_name>
+                                                          </taxonomy>
+                                                          <clade branch_length="0.007795">
+                                                            <confidence type="bootstrap">100</confidence>
+                                                            <taxonomy>
+                                                              <id>862507</id>
+                                                              <scientific_name>Mus</scientific_name>
+                                                            </taxonomy>
+                                                            <clade branch_length="0.002468">
+                                                              <name>ENSMSPG00010027315</name>
+                                                              <taxonomy>
+                                                                <id>10096</id>
+                                                                <scientific_name>Mus spretus reference strain</scientific_name>
+                                                                <common_name>Western wild mouse</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSMSPP00010031785</accession>
+                                                                <name>Zfp273-202</name>
+                                                                <location>13:63460381-63475857</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                                            </clade>
+                                                            <clade branch_length="0.004088">
+                                                              <name>ENSMUSG00000030446</name>
+                                                              <taxonomy>
+                                                                <id>10090</id>
+                                                                <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                                <common_name>Mouse</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSMUSP00000137903</accession>
+                                                                <name>Zfp273-203</name>
+                                                                <location>13:67961859-67975121</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                                                            </clade>
+                                                          </clade>
+                                                          <clade branch_length="0.0122">
+                                                            <name>MGP_PahariEiJ_G0015763</name>
+                                                            <taxonomy>
+                                                              <id>10093</id>
+                                                              <scientific_name>Mus pahari strain PAHARI_EIJ</scientific_name>
+                                                              <common_name>Shrew mouse</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">MGP_PahariEiJ_P0026480</accession>
+                                                              <name>Zfp273-201</name>
+                                                              <location>11:567252-578340</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_pahari</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
                                                           <confidence type="bootstrap">2</confidence>
                                                           <taxonomy>
                                                             <id>10088</id>
@@ -4449,63 +4506,6 @@
                                                             <sequence>
                                                               <accession source="Ensembl">MGP_PahariEiJ_P0026481</accession>
                                                               <location>11:567253-578337</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_pahari</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <confidence type="bootstrap">3</confidence>
-                                                          <taxonomy>
-                                                            <id>10088</id>
-                                                            <scientific_name>Mus</scientific_name>
-                                                            <common_name>Mice</common_name>
-                                                          </taxonomy>
-                                                          <clade branch_length="0.007795">
-                                                            <confidence type="bootstrap">100</confidence>
-                                                            <taxonomy>
-                                                              <id>862507</id>
-                                                              <scientific_name>Mus</scientific_name>
-                                                            </taxonomy>
-                                                            <clade branch_length="0.002468">
-                                                              <name>ENSMSPG00010027315</name>
-                                                              <taxonomy>
-                                                                <id>10096</id>
-                                                                <scientific_name>Mus spretus reference strain</scientific_name>
-                                                                <common_name>Western wild mouse</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSMSPP00010031785</accession>
-                                                                <name>Zfp273-202</name>
-                                                                <location>13:63460381-63475857</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
-                                                            </clade>
-                                                            <clade branch_length="0.004088">
-                                                              <name>ENSMUSG00000030446</name>
-                                                              <taxonomy>
-                                                                <id>10090</id>
-                                                                <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                                <common_name>Mouse</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSMUSP00000137903</accession>
-                                                                <name>Zfp273-203</name>
-                                                                <location>13:67961859-67975121</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                                            </clade>
-                                                          </clade>
-                                                          <clade branch_length="0.0122">
-                                                            <name>MGP_PahariEiJ_G0015763</name>
-                                                            <taxonomy>
-                                                              <id>10093</id>
-                                                              <scientific_name>Mus pahari strain PAHARI_EIJ</scientific_name>
-                                                              <common_name>Shrew mouse</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">MGP_PahariEiJ_P0026480</accession>
-                                                              <name>Zfp273-201</name>
-                                                              <location>11:567252-578340</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_pahari</property>
                                                           </clade>
@@ -5097,19 +5097,6 @@
                                                       <common_name>Macaques</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMFAG00000003501</name>
-                                                      <taxonomy>
-                                                        <id>9541</id>
-                                                        <scientific_name>Macaca fascicularis</scientific_name>
-                                                        <common_name>Crab-eating macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMFAP00000034002</accession>
-                                                        <location>1:2017142-2060173</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMNEG00000045492</name>
                                                       <taxonomy>
                                                         <id>9545</id>
@@ -5121,6 +5108,19 @@
                                                         <location>KQ009027.1:12877516-12970141</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMFAG00000003501</name>
+                                                      <taxonomy>
+                                                        <id>9541</id>
+                                                        <scientific_name>Macaca fascicularis</scientific_name>
+                                                        <common_name>Crab-eating macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMFAP00000034002</accession>
+                                                        <location>1:2017142-2060173</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">
@@ -6013,19 +6013,6 @@
                                               <scientific_name>Panthera</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPTIG00000009662</name>
-                                              <taxonomy>
-                                                <id>74533</id>
-                                                <scientific_name>Panthera tigris altaica</scientific_name>
-                                                <common_name>Tiger</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPTIP00000008252</accession>
-                                                <location>KE721571.1:361972-362981</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPLOG00000018111</name>
                                               <taxonomy>
                                                 <id>9689</id>
@@ -6037,6 +6024,19 @@
                                                 <location>VOCV01008029.1:9492-10851</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPTIG00000009662</name>
+                                              <taxonomy>
+                                                <id>74533</id>
+                                                <scientific_name>Panthera tigris altaica</scientific_name>
+                                                <common_name>Tiger</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPTIP00000008252</accession>
+                                                <location>KE721571.1:361972-362981</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -6347,19 +6347,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSPPRG00000010782</name>
-                                            <taxonomy>
-                                              <id>9691</id>
-                                              <scientific_name>Panthera pardus</scientific_name>
-                                              <common_name>Leopard</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPRP00000019427</accession>
-                                              <location>KV860471.1:1202825-1203910</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPPRG00000010789</name>
                                             <taxonomy>
                                               <id>9691</id>
@@ -6369,6 +6356,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSPPRP00000019432</accession>
                                               <location>KV860471.1:1187185-1187911</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPPRG00000010782</name>
+                                            <taxonomy>
+                                              <id>9691</id>
+                                              <scientific_name>Panthera pardus</scientific_name>
+                                              <common_name>Leopard</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPRP00000019427</accession>
+                                              <location>KV860471.1:1202825-1203910</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                           </clade>
@@ -7047,19 +7047,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSVVUG00000001868</name>
-                                                        <taxonomy>
-                                                          <id>9627</id>
-                                                          <scientific_name>Vulpes vulpes</scientific_name>
-                                                          <common_name>Red fox</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSVVUP00000002392</accession>
-                                                          <location>NBDQ01000529.1:21094-29274</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSVVUG00000001905</name>
                                                         <taxonomy>
                                                           <id>9627</id>
@@ -7069,6 +7056,19 @@
                                                         <sequence>
                                                           <accession source="Ensembl">ENSVVUP00000002399</accession>
                                                           <location>NBDQ01000529.1:33387-35135</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSVVUG00000001868</name>
+                                                        <taxonomy>
+                                                          <id>9627</id>
+                                                          <scientific_name>Vulpes vulpes</scientific_name>
+                                                          <common_name>Red fox</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSVVUP00000002392</accession>
+                                                          <location>NBDQ01000529.1:21094-29274</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
                                                       </clade>
@@ -9288,19 +9288,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSPTXG00000013109</name>
-                              <taxonomy>
-                                <id>8673</id>
-                                <scientific_name>Pseudonaja textilis</scientific_name>
-                                <common_name>Eastern brown snake</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPTXP00000018991</accession>
-                                <location>ULFR01000743.1:12194-13825</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSPTXG00000013103</name>
                               <taxonomy>
                                 <id>8673</id>
@@ -9310,6 +9297,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSPTXP00000018985</accession>
                                 <location>ULFR01000742.1:12194-13825</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSPTXG00000013109</name>
+                              <taxonomy>
+                                <id>8673</id>
+                                <scientific_name>Pseudonaja textilis</scientific_name>
+                                <common_name>Eastern brown snake</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPTXP00000018991</accession>
+                                <location>ULFR01000743.1:12194-13825</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                             </clade>

@@ -27,12 +27,12 @@ from pipeline_utils import (
 )
 
 
-def fetch_gene_tree_xml(session, config: dict, species_key: str, gene_symbol: str) -> str:
+def fetch_gene_tree_xml_by_id(session, config: dict, species_key: str, ensembl_id: str) -> str:
     species_info = get_species_config(config, species_key)
     base_url = config["api"]["ensembl_rest_base_url"].rstrip("/")
     timeout = int(config["api"].get("request_timeout", 60))
     ensembl_species_name = species_info["ensembl_name"]
-    tree_url = f"{base_url}/genetree/member/symbol/{ensembl_species_name}/{gene_symbol}"
+    tree_url = f"{base_url}/genetree/member/id/{ensembl_species_name}/{ensembl_id}"
     params = {
         "content-type": "text/x-phyloxml+xml",
         "sequence": "none",
@@ -130,10 +130,11 @@ def main() -> None:
     print(f"Querying gene trees for {len(found_df)} genes from {args.species} ({resolved_gene_set})")
     for _, row in found_df.iterrows():
         gene_symbol = row["original_symbol"]
+        ensembl_id = str(row["ensembl_id"]).strip()
         response_path = os.path.join(raw_response_dir, f"{args.species}_{resolved_gene_set}_{gene_symbol}.xml")
         result_row = row.to_dict()
         try:
-            xml_text = fetch_gene_tree_xml(session, config, args.species, gene_symbol)
+            xml_text = fetch_gene_tree_xml_by_id(session, config, args.species, ensembl_id)
             with open(response_path, "w", encoding="utf-8") as handle:
                 handle.write(xml_text)
             tree_summary = summarize_gene_tree(xml_text, ancestor_order)
@@ -143,7 +144,7 @@ def main() -> None:
             tree_summary["ancestor_species_count"] = len(matched_species_names)
             result_row.update(tree_summary)
             result_row["tree_status"] = "found"
-            print(f"  {gene_symbol}: {result_row.get('ancestor_taxonomy')}")
+            print(f"  {gene_symbol} ({ensembl_id}): {result_row.get('ancestor_taxonomy')}")
         except Exception as exc:
             result_row.update({
                 "gene_tree_stable_id": None,
@@ -161,7 +162,7 @@ def main() -> None:
                 "ancestor_species_count": 0,
                 "tree_status": f"error: {exc}",
             })
-            print(f"  {gene_symbol}: error")
+            print(f"  {gene_symbol} ({ensembl_id}): error")
         output_rows.append(result_row)
 
     output_df = pd.DataFrame(output_rows)

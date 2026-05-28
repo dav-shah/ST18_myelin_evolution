@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.8802</confidence>
       <taxonomy>
@@ -425,20 +425,6 @@
                                           <scientific_name>Panthera</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPPRG00000010551</name>
-                                          <taxonomy>
-                                            <id>9691</id>
-                                            <scientific_name>Panthera pardus</scientific_name>
-                                            <common_name>Leopard</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPPRP00000019086</accession>
-                                            <name>RAD51AP1-202</name>
-                                            <location>KV860317.1:4204536-4227643</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPLOG00000013739</name>
                                           <taxonomy>
                                             <id>9689</id>
@@ -451,6 +437,20 @@
                                             <location>C1:38901242-38922479</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPPRG00000010551</name>
+                                          <taxonomy>
+                                            <id>9691</id>
+                                            <scientific_name>Panthera pardus</scientific_name>
+                                            <common_name>Leopard</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPPRP00000019086</accession>
+                                            <name>RAD51AP1-202</name>
+                                            <location>KV860317.1:4204536-4227643</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.005866">
@@ -897,6 +897,41 @@
                                                 <common_name>Cattle</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <taxonomy>
+                                                  <id>9903</id>
+                                                  <scientific_name>Bos</scientific_name>
+                                                  <common_name>Cattle</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.001498">
+                                                  <name>ENSBMUG00000025952</name>
+                                                  <taxonomy>
+                                                    <id>72004</id>
+                                                    <scientific_name>Bos mutus</scientific_name>
+                                                    <common_name>Wild yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBMUP00000034863</accession>
+                                                    <name>RAD51AP1-202</name>
+                                                    <location>JH881353.1:1142445-1161711</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                </clade>
+                                                <clade branch_length="0.053087">
+                                                  <name>ENSBGRG00000011786</name>
+                                                  <taxonomy>
+                                                    <id>30521</id>
+                                                    <scientific_name>Bos grunniens</scientific_name>
+                                                    <common_name>Domestic yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBGRP00000018701</accession>
+                                                    <name>RAD51AP1-202</name>
+                                                    <location>5:112894961-112912635</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">43</confidence>
                                                 <taxonomy>
                                                   <id>9903</id>
@@ -930,41 +965,6 @@
                                                     <location>5:14466138-14483982</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <taxonomy>
-                                                  <id>9903</id>
-                                                  <scientific_name>Bos</scientific_name>
-                                                  <common_name>Cattle</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.001498">
-                                                  <name>ENSBMUG00000025952</name>
-                                                  <taxonomy>
-                                                    <id>72004</id>
-                                                    <scientific_name>Bos mutus</scientific_name>
-                                                    <common_name>Wild yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBMUP00000034863</accession>
-                                                    <name>RAD51AP1-202</name>
-                                                    <location>JH881353.1:1142445-1161711</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                </clade>
-                                                <clade branch_length="0.053087">
-                                                  <name>ENSBGRG00000011786</name>
-                                                  <taxonomy>
-                                                    <id>30521</id>
-                                                    <scientific_name>Bos grunniens</scientific_name>
-                                                    <common_name>Domestic yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBGRP00000018701</accession>
-                                                    <name>RAD51AP1-202</name>
-                                                    <location>5:112894961-112912635</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -3577,20 +3577,6 @@
                                                 <scientific_name>Poecilia</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPLAG00000019007</name>
-                                                <taxonomy>
-                                                  <id>48699</id>
-                                                  <scientific_name>Poecilia latipinna</scientific_name>
-                                                  <common_name>Sailfin molly</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPLAP00000029088</accession>
-                                                  <name>rad51ap1-201</name>
-                                                  <location>KQ546109.1:245047-247993</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPFOG00000024717</name>
                                                 <taxonomy>
                                                   <id>48698</id>
@@ -3603,6 +3589,20 @@
                                                   <location>KI520152.1:259024-262172</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPLAG00000019007</name>
+                                                <taxonomy>
+                                                  <id>48699</id>
+                                                  <scientific_name>Poecilia latipinna</scientific_name>
+                                                  <common_name>Sailfin molly</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPLAP00000029088</accession>
+                                                  <name>rad51ap1-201</name>
+                                                  <location>KQ546109.1:245047-247993</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.010259">
@@ -3690,20 +3690,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSOSIG00000020890</name>
-                                            <taxonomy>
-                                              <id>183150</id>
-                                              <scientific_name>Oryzias sinensis</scientific_name>
-                                              <common_name>Chinese medaka</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSOSIP00000043539</accession>
-                                              <name>rad51ap1-201</name>
-                                              <location>VHIC01000377.1:3392949-3395971</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSOSIG00000001165</name>
                                             <taxonomy>
                                               <id>183150</id>
@@ -3714,6 +3700,20 @@
                                               <accession source="Ensembl">ENSOSIP00000002119</accession>
                                               <name>rad51ap1-201</name>
                                               <location>VHIC01000376.1:3383672-3386779</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSOSIG00000020890</name>
+                                            <taxonomy>
+                                              <id>183150</id>
+                                              <scientific_name>Oryzias sinensis</scientific_name>
+                                              <common_name>Chinese medaka</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSOSIP00000043539</accession>
+                                              <name>rad51ap1-201</name>
+                                              <location>VHIC01000377.1:3392949-3395971</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
                                           </clade>
@@ -3808,20 +3808,6 @@
                                               <scientific_name>Haplochromini</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSHBUG00000010387</name>
-                                              <taxonomy>
-                                                <id>8153</id>
-                                                <scientific_name>Haplochromis burtoni</scientific_name>
-                                                <common_name>Burton's mouthbrooder</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSHBUP00000008879</accession>
-                                                <name>rad51ap1-201</name>
-                                                <location>JH425378.1:2215380-2222255</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMZEG00005003373</name>
                                               <taxonomy>
                                                 <id>106582</id>
@@ -3834,6 +3820,20 @@
                                                 <location>LG17:21588585-21596018</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSHBUG00000010387</name>
+                                              <taxonomy>
+                                                <id>8153</id>
+                                                <scientific_name>Haplochromis burtoni</scientific_name>
+                                                <common_name>Burton's mouthbrooder</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSHBUP00000008879</accession>
+                                                <name>rad51ap1-201</name>
+                                                <location>JH425378.1:2215380-2222255</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.040275">
@@ -4749,20 +4749,6 @@
                                                 <scientific_name>Ursus</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSUAMG00000022802</name>
-                                                <taxonomy>
-                                                  <id>9643</id>
-                                                  <scientific_name>Ursus americanus</scientific_name>
-                                                  <common_name>American black bear</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSUAMP00000029614</accession>
-                                                  <name>NUCKS1-201</name>
-                                                  <location>LZNR01000268.1:14959-24397</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSUMAG00000003894</name>
                                                 <taxonomy>
                                                   <id>29073</id>
@@ -4775,6 +4761,20 @@
                                                   <location>KK498650.1:1226782-1236178</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSUAMG00000022802</name>
+                                                <taxonomy>
+                                                  <id>9643</id>
+                                                  <scientific_name>Ursus americanus</scientific_name>
+                                                  <common_name>American black bear</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSUAMP00000029614</accession>
+                                                  <name>NUCKS1-201</name>
+                                                  <location>LZNR01000268.1:14959-24397</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.005016">
@@ -5277,63 +5277,6 @@
                                           <common_name>Tooth whales</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <confidence type="bootstrap">38</confidence>
-                                          <taxonomy>
-                                            <id>9722</id>
-                                            <scientific_name>Odontoceti</scientific_name>
-                                            <common_name>Tooth whales</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.002888">
-                                            <confidence type="bootstrap">97</confidence>
-                                            <taxonomy>
-                                              <id>9747</id>
-                                              <scientific_name>Monodontidae</scientific_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <name>ENSDLEG00000004154</name>
-                                              <taxonomy>
-                                                <id>9749</id>
-                                                <scientific_name>Delphinapterus leucas</scientific_name>
-                                                <common_name>Beluga whale</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSDLEP00000005546</accession>
-                                                <name>NUCKS1-201</name>
-                                                <location>ML702037.1:20780123-20806092</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSMMNG00015015567</name>
-                                              <taxonomy>
-                                                <id>40151</id>
-                                                <scientific_name>Monodon monoceros</scientific_name>
-                                                <common_name>Narwhal</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMMNP00015021198</accession>
-                                                <name>NUCKS1-201</name>
-                                                <location>SIHG01006960.1:33089937-33115672</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.007241">
-                                            <name>ENSPCTG00005015680</name>
-                                            <taxonomy>
-                                              <id>9755</id>
-                                              <scientific_name>Physeter macrocephalus</scientific_name>
-                                              <common_name>Sperm whale</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPCTP00005021936</accession>
-                                              <name>NUCKS1-201</name>
-                                              <location>4:39290093-39313866</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <confidence type="bootstrap">2</confidence>
                                           <taxonomy>
                                             <id>9722</id>
@@ -5367,6 +5310,63 @@
                                               <location>1:151836517-151863404</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <confidence type="bootstrap">38</confidence>
+                                          <taxonomy>
+                                            <id>9722</id>
+                                            <scientific_name>Odontoceti</scientific_name>
+                                            <common_name>Tooth whales</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.002888">
+                                            <confidence type="bootstrap">97</confidence>
+                                            <taxonomy>
+                                              <id>9747</id>
+                                              <scientific_name>Monodontidae</scientific_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <name>ENSMMNG00015015567</name>
+                                              <taxonomy>
+                                                <id>40151</id>
+                                                <scientific_name>Monodon monoceros</scientific_name>
+                                                <common_name>Narwhal</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMMNP00015021198</accession>
+                                                <name>NUCKS1-201</name>
+                                                <location>SIHG01006960.1:33089937-33115672</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSDLEG00000004154</name>
+                                              <taxonomy>
+                                                <id>9749</id>
+                                                <scientific_name>Delphinapterus leucas</scientific_name>
+                                                <common_name>Beluga whale</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSDLEP00000005546</accession>
+                                                <name>NUCKS1-201</name>
+                                                <location>ML702037.1:20780123-20806092</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.007241">
+                                            <name>ENSPCTG00005015680</name>
+                                            <taxonomy>
+                                              <id>9755</id>
+                                              <scientific_name>Physeter macrocephalus</scientific_name>
+                                              <common_name>Sperm whale</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPCTP00005021936</accession>
+                                              <name>NUCKS1-201</name>
+                                              <location>4:39290093-39313866</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
                                           </clade>
                                         </clade>
                                       </clade>

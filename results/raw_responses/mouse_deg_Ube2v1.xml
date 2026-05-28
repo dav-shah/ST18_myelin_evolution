@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0122</confidence>
       <taxonomy>
@@ -388,6 +388,40 @@
                       <scientific_name>Mus</scientific_name>
                     </taxonomy>
                     <clade branch_length="0">
+                      <confidence type="bootstrap">64</confidence>
+                      <taxonomy>
+                        <id>862507</id>
+                        <scientific_name>Mus</scientific_name>
+                      </taxonomy>
+                      <clade branch_length="0">
+                        <name>ENSMUSG00000078923</name>
+                        <taxonomy>
+                          <id>10090</id>
+                          <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                          <common_name>Mouse</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSMUSP00000104830</accession>
+                          <name>Ube2v1-202</name>
+                          <location>2:167449558-167474015</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSMSPG00010018521</name>
+                        <taxonomy>
+                          <id>10096</id>
+                          <scientific_name>Mus spretus reference strain</scientific_name>
+                          <common_name>Western wild mouse</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSMSPP00010020588</accession>
+                          <location>11:20986587-20988041</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                      </clade>
+                    </clade>
+                    <clade branch_length="0">
                       <confidence type="duplication_confidence_score">1</confidence>
                       <taxonomy>
                         <id>10103</id>
@@ -449,40 +483,6 @@
                           <location>QGOO01000322.1:1978542-1978961</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0">
-                      <confidence type="bootstrap">64</confidence>
-                      <taxonomy>
-                        <id>862507</id>
-                        <scientific_name>Mus</scientific_name>
-                      </taxonomy>
-                      <clade branch_length="0">
-                        <name>ENSMUSG00000078923</name>
-                        <taxonomy>
-                          <id>10090</id>
-                          <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                          <common_name>Mouse</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSMUSP00000104830</accession>
-                          <name>Ube2v1-202</name>
-                          <location>2:167449558-167474015</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                      </clade>
-                      <clade branch_length="0">
-                        <name>ENSMSPG00010018521</name>
-                        <taxonomy>
-                          <id>10096</id>
-                          <scientific_name>Mus spretus reference strain</scientific_name>
-                          <common_name>Western wild mouse</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSMSPP00010020588</accession>
-                          <location>11:20986587-20988041</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
                       </clade>
                     </clade>
                   </clade>
@@ -1064,109 +1064,6 @@
                               <common_name>Placental mammals</common_name>
                             </taxonomy>
                             <clade branch_length="0">
-                              <confidence type="duplication_confidence_score">0</confidence>
-                              <taxonomy>
-                                <id>314145</id>
-                                <scientific_name>Laurasiatheria</scientific_name>
-                                <common_name>Laurasiatherian mammals</common_name>
-                              </taxonomy>
-                              <events>
-                                <type>speciation_or_duplication</type>
-                                <duplications>1</duplications>
-                              </events>
-                              <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                              <clade branch_length="0">
-                                <taxonomy>
-                                  <id>314145</id>
-                                  <scientific_name>Laurasiatheria</scientific_name>
-                                  <common_name>Laurasiatherian mammals</common_name>
-                                </taxonomy>
-                                <clade branch_length="0">
-                                  <confidence type="bootstrap">1</confidence>
-                                  <taxonomy>
-                                    <id>91561</id>
-                                    <scientific_name>Artiodactyla</scientific_name>
-                                    <common_name>Cetaceans and Even-toed ungulates</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0">
-                                    <name>ENSBIXG00005003288</name>
-                                    <taxonomy>
-                                      <id>30522</id>
-                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSBIXP00005016345</accession>
-                                      <name>UBE2V1-202</name>
-                                      <location>13:5328115-5358056</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                  </clade>
-                                  <clade branch_length="0.00982">
-                                    <name>ENSCWAG00000005538</name>
-                                    <taxonomy>
-                                      <id>51154</id>
-                                      <scientific_name>Catagonus wagneri</scientific_name>
-                                      <common_name>Chacoan peccary</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCWAP00000007138</accession>
-                                      <name>UBE2V1-201</name>
-                                      <location>PVHT021183543.1:6914483-6945502</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.073164">
-                                  <name>ENSRFEG00010011909</name>
-                                  <taxonomy>
-                                    <id>59479</id>
-                                    <scientific_name>Rhinolophus ferrumequinum</scientific_name>
-                                    <common_name>Greater horseshoe bat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSRFEP00010017567</accession>
-                                    <location>14:35798598-35799041</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="bootstrap">1</confidence>
-                                <taxonomy>
-                                  <id>314145</id>
-                                  <scientific_name>Laurasiatheria</scientific_name>
-                                  <common_name>Laurasiatherian mammals</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.0719">
-                                  <name>ENSCHYG00000011212</name>
-                                  <taxonomy>
-                                    <id>84702</id>
-                                    <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                    <common_name>Yarkand deer</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCHYP00000016808</accession>
-                                    <location>18:9403679-9404038</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
-                                </clade>
-                                <clade branch_length="0.125229">
-                                  <name>ENSMLUG00000029582</name>
-                                  <taxonomy>
-                                    <id>59463</id>
-                                    <scientific_name>Myotis lucifugus</scientific_name>
-                                    <common_name>Microbat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMLUP00000019693</accession>
-                                    <location>GL429990:630276-630716</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                                </clade>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
                               <confidence type="duplication_confidence_score">0.0833</confidence>
                               <taxonomy>
                                 <id>9443</id>
@@ -1189,62 +1086,6 @@
                                     <scientific_name>Catarrhini</scientific_name>
                                     <common_name>Apes and Old World monkeys</common_name>
                                   </taxonomy>
-                                  <clade branch_length="0">
-                                    <confidence type="bootstrap">4</confidence>
-                                    <taxonomy>
-                                      <id>207598</id>
-                                      <scientific_name>Homininae</scientific_name>
-                                      <common_name>Hominines</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.007333">
-                                      <confidence type="bootstrap">80</confidence>
-                                      <taxonomy>
-                                        <id>9596</id>
-                                        <scientific_name>Pan</scientific_name>
-                                        <common_name>Chimpanzees</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.002466">
-                                        <name>ENSPPAG00000024602</name>
-                                        <taxonomy>
-                                          <id>9597</id>
-                                          <scientific_name>Pan paniscus</scientific_name>
-                                          <common_name>Bonobo</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPPAP00000006204</accession>
-                                          <location>3:180949037-180949480</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                      </clade>
-                                      <clade branch_length="0.014966">
-                                        <name>ENSPTRG00000034248</name>
-                                        <taxonomy>
-                                          <id>9598</id>
-                                          <scientific_name>Pan troglodytes</scientific_name>
-                                          <common_name>Chimpanzee</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPTRP00000059656</accession>
-                                          <location>3:179535062-179535955</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <name>ENSG00000244687</name>
-                                      <taxonomy>
-                                        <id>9606</id>
-                                        <scientific_name>Homo sapiens</scientific_name>
-                                        <common_name>Human</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSP00000360739</accession>
-                                        <name>UBE2V1-203</name>
-                                        <location>20:50081122-50115959</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                    </clade>
-                                  </clade>
                                   <clade branch_length="0">
                                     <confidence type="duplication_confidence_score">0.4</confidence>
                                     <taxonomy>
@@ -1431,6 +1272,62 @@
                                       </clade>
                                     </clade>
                                   </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">4</confidence>
+                                    <taxonomy>
+                                      <id>207598</id>
+                                      <scientific_name>Homininae</scientific_name>
+                                      <common_name>Hominines</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.007333">
+                                      <confidence type="bootstrap">80</confidence>
+                                      <taxonomy>
+                                        <id>9596</id>
+                                        <scientific_name>Pan</scientific_name>
+                                        <common_name>Chimpanzees</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.002466">
+                                        <name>ENSPPAG00000024602</name>
+                                        <taxonomy>
+                                          <id>9597</id>
+                                          <scientific_name>Pan paniscus</scientific_name>
+                                          <common_name>Bonobo</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPPAP00000006204</accession>
+                                          <location>3:180949037-180949480</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                      </clade>
+                                      <clade branch_length="0.014966">
+                                        <name>ENSPTRG00000034248</name>
+                                        <taxonomy>
+                                          <id>9598</id>
+                                          <scientific_name>Pan troglodytes</scientific_name>
+                                          <common_name>Chimpanzee</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPTRP00000059656</accession>
+                                          <location>3:179535062-179535955</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSG00000244687</name>
+                                      <taxonomy>
+                                        <id>9606</id>
+                                        <scientific_name>Homo sapiens</scientific_name>
+                                        <common_name>Human</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSP00000360739</accession>
+                                        <name>UBE2V1-203</name>
+                                        <location>20:50081122-50115959</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                    </clade>
+                                  </clade>
                                 </clade>
                                 <clade branch_length="0.002439">
                                   <name>ENSANAG00000031204</name>
@@ -1591,6 +1488,109 @@
                                 </clade>
                               </clade>
                             </clade>
+                            <clade branch_length="0">
+                              <confidence type="duplication_confidence_score">0</confidence>
+                              <taxonomy>
+                                <id>314145</id>
+                                <scientific_name>Laurasiatheria</scientific_name>
+                                <common_name>Laurasiatherian mammals</common_name>
+                              </taxonomy>
+                              <events>
+                                <type>speciation_or_duplication</type>
+                                <duplications>1</duplications>
+                              </events>
+                              <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                              <clade branch_length="0">
+                                <confidence type="bootstrap">1</confidence>
+                                <taxonomy>
+                                  <id>314145</id>
+                                  <scientific_name>Laurasiatheria</scientific_name>
+                                  <common_name>Laurasiatherian mammals</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.0719">
+                                  <name>ENSCHYG00000011212</name>
+                                  <taxonomy>
+                                    <id>84702</id>
+                                    <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                    <common_name>Yarkand deer</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCHYP00000016808</accession>
+                                    <location>18:9403679-9404038</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                </clade>
+                                <clade branch_length="0.125229">
+                                  <name>ENSMLUG00000029582</name>
+                                  <taxonomy>
+                                    <id>59463</id>
+                                    <scientific_name>Myotis lucifugus</scientific_name>
+                                    <common_name>Microbat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMLUP00000019693</accession>
+                                    <location>GL429990:630276-630716</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <taxonomy>
+                                  <id>314145</id>
+                                  <scientific_name>Laurasiatheria</scientific_name>
+                                  <common_name>Laurasiatherian mammals</common_name>
+                                </taxonomy>
+                                <clade branch_length="0">
+                                  <confidence type="bootstrap">1</confidence>
+                                  <taxonomy>
+                                    <id>91561</id>
+                                    <scientific_name>Artiodactyla</scientific_name>
+                                    <common_name>Cetaceans and Even-toed ungulates</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0">
+                                    <name>ENSBIXG00005003288</name>
+                                    <taxonomy>
+                                      <id>30522</id>
+                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSBIXP00005016345</accession>
+                                      <name>UBE2V1-202</name>
+                                      <location>13:5328115-5358056</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                  </clade>
+                                  <clade branch_length="0.00982">
+                                    <name>ENSCWAG00000005538</name>
+                                    <taxonomy>
+                                      <id>51154</id>
+                                      <scientific_name>Catagonus wagneri</scientific_name>
+                                      <common_name>Chacoan peccary</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCWAP00000007138</accession>
+                                      <name>UBE2V1-201</name>
+                                      <location>PVHT021183543.1:6914483-6945502</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.073164">
+                                  <name>ENSRFEG00010011909</name>
+                                  <taxonomy>
+                                    <id>59479</id>
+                                    <scientific_name>Rhinolophus ferrumequinum</scientific_name>
+                                    <common_name>Greater horseshoe bat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSRFEP00010017567</accession>
+                                    <location>14:35798598-35799041</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
+                                </clade>
+                              </clade>
+                            </clade>
                           </clade>
                           <clade branch_length="0.00244">
                             <confidence type="duplication_confidence_score">0.1</confidence>
@@ -1721,61 +1721,6 @@
                                   <common_name>Placental mammals</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <confidence type="bootstrap">2</confidence>
-                                  <taxonomy>
-                                    <id>314145</id>
-                                    <scientific_name>Laurasiatheria</scientific_name>
-                                    <common_name>Laurasiatherian mammals</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0">
-                                    <confidence type="bootstrap">6</confidence>
-                                    <taxonomy>
-                                      <id>91561</id>
-                                      <scientific_name>Artiodactyla</scientific_name>
-                                      <common_name>Cetaceans and Even-toed ungulates</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.050717">
-                                      <name>ENSCHYG00000024739</name>
-                                      <taxonomy>
-                                        <id>84702</id>
-                                        <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                        <common_name>Yarkand deer</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCHYP00000037098</accession>
-                                        <location>23:71690907-71691188</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
-                                    </clade>
-                                    <clade branch_length="0.051052">
-                                      <name>ENSCDRG00005003369</name>
-                                      <taxonomy>
-                                        <id>9838</id>
-                                        <scientific_name>Camelus dromedarius</scientific_name>
-                                        <common_name>Arabian camel</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCDRP00005004784</accession>
-                                        <location>3:29547917-29548343</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.005">
-                                    <name>ENSRFEG00010011706</name>
-                                    <taxonomy>
-                                      <id>59479</id>
-                                      <scientific_name>Rhinolophus ferrumequinum</scientific_name>
-                                      <common_name>Greater horseshoe bat</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSRFEP00010017265</accession>
-                                      <location>25:20621226-20621542</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
                                   <taxonomy>
                                     <id>9443</id>
                                     <scientific_name>Primates</scientific_name>
@@ -1876,6 +1821,61 @@
                                     </clade>
                                   </clade>
                                 </clade>
+                                <clade branch_length="0">
+                                  <confidence type="bootstrap">2</confidence>
+                                  <taxonomy>
+                                    <id>314145</id>
+                                    <scientific_name>Laurasiatheria</scientific_name>
+                                    <common_name>Laurasiatherian mammals</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">6</confidence>
+                                    <taxonomy>
+                                      <id>91561</id>
+                                      <scientific_name>Artiodactyla</scientific_name>
+                                      <common_name>Cetaceans and Even-toed ungulates</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.050717">
+                                      <name>ENSCHYG00000024739</name>
+                                      <taxonomy>
+                                        <id>84702</id>
+                                        <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                        <common_name>Yarkand deer</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCHYP00000037098</accession>
+                                        <location>23:71690907-71691188</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                    </clade>
+                                    <clade branch_length="0.051052">
+                                      <name>ENSCDRG00005003369</name>
+                                      <taxonomy>
+                                        <id>9838</id>
+                                        <scientific_name>Camelus dromedarius</scientific_name>
+                                        <common_name>Arabian camel</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCDRP00005004784</accession>
+                                        <location>3:29547917-29548343</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.005">
+                                    <name>ENSRFEG00010011706</name>
+                                    <taxonomy>
+                                      <id>59479</id>
+                                      <scientific_name>Rhinolophus ferrumequinum</scientific_name>
+                                      <common_name>Greater horseshoe bat</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSRFEP00010017265</accession>
+                                      <location>25:20621226-20621542</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
+                                  </clade>
+                                </clade>
                               </clade>
                             </clade>
                             <clade branch_length="0.014813">
@@ -1906,6 +1906,86 @@
                               <scientific_name>Carnivora</scientific_name>
                               <common_name>Carnivores</common_name>
                             </taxonomy>
+                            <clade branch_length="0">
+                              <confidence type="bootstrap">11</confidence>
+                              <taxonomy>
+                                <id>379584</id>
+                                <scientific_name>Caniformia</scientific_name>
+                                <common_name>Caniforms</common_name>
+                              </taxonomy>
+                              <clade branch_length="0">
+                                <confidence type="bootstrap">53</confidence>
+                                <taxonomy>
+                                  <id>379584</id>
+                                  <scientific_name>Caniformia</scientific_name>
+                                  <common_name>Caniforms</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.004881">
+                                  <confidence type="bootstrap">90</confidence>
+                                  <taxonomy>
+                                    <id>9632</id>
+                                    <scientific_name>Ursidae</scientific_name>
+                                    <common_name>Bears</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0">
+                                    <name>ENSUMAG00000024454</name>
+                                    <taxonomy>
+                                      <id>29073</id>
+                                      <scientific_name>Ursus maritimus</scientific_name>
+                                      <common_name>Polar bear</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSUMAP00000033934</accession>
+                                      <name>UBE2V1-201</name>
+                                      <location>KK498640.1:3520737-3550552</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                  </clade>
+                                  <clade branch_length="0.002435">
+                                    <name>ENSAMEG00000030870</name>
+                                    <taxonomy>
+                                      <id>9646</id>
+                                      <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
+                                      <common_name>Giant panda</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSAMEP00000024370</accession>
+                                      <name>UBE2V1-201</name>
+                                      <location>13:56437113-56467633</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.004894">
+                                  <name>ENSCAFG00845025977</name>
+                                  <taxonomy>
+                                    <id>9615</id>
+                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                    <common_name>Dog</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCAFP00845036105</accession>
+                                    <name>UBE2V1-203</name>
+                                    <location>24:37276345-37309420</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.002436">
+                                <name>ENSMPUG00000017557</name>
+                                <taxonomy>
+                                  <id>9669</id>
+                                  <scientific_name>Mustela putorius furo</scientific_name>
+                                  <common_name>Ferret</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSMPUP00000017445</accession>
+                                  <name>UBE2V1-201</name>
+                                  <location>GL896916.1:2019130-2049465</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
+                              </clade>
+                            </clade>
                             <clade branch_length="0">
                               <confidence type="bootstrap">7</confidence>
                               <taxonomy>
@@ -2067,86 +2147,6 @@
                                   <location>C2:35316754-35317198</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="bootstrap">11</confidence>
-                              <taxonomy>
-                                <id>379584</id>
-                                <scientific_name>Caniformia</scientific_name>
-                                <common_name>Caniforms</common_name>
-                              </taxonomy>
-                              <clade branch_length="0">
-                                <confidence type="bootstrap">53</confidence>
-                                <taxonomy>
-                                  <id>379584</id>
-                                  <scientific_name>Caniformia</scientific_name>
-                                  <common_name>Caniforms</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.004881">
-                                  <confidence type="bootstrap">90</confidence>
-                                  <taxonomy>
-                                    <id>9632</id>
-                                    <scientific_name>Ursidae</scientific_name>
-                                    <common_name>Bears</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0">
-                                    <name>ENSUMAG00000024454</name>
-                                    <taxonomy>
-                                      <id>29073</id>
-                                      <scientific_name>Ursus maritimus</scientific_name>
-                                      <common_name>Polar bear</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSUMAP00000033934</accession>
-                                      <name>UBE2V1-201</name>
-                                      <location>KK498640.1:3520737-3550552</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                  </clade>
-                                  <clade branch_length="0.002435">
-                                    <name>ENSAMEG00000030870</name>
-                                    <taxonomy>
-                                      <id>9646</id>
-                                      <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
-                                      <common_name>Giant panda</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSAMEP00000024370</accession>
-                                      <name>UBE2V1-201</name>
-                                      <location>13:56437113-56467633</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.004894">
-                                  <name>ENSCAFG00845025977</name>
-                                  <taxonomy>
-                                    <id>9615</id>
-                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                    <common_name>Dog</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCAFP00845036105</accession>
-                                    <name>UBE2V1-203</name>
-                                    <location>24:37276345-37309420</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.002436">
-                                <name>ENSMPUG00000017557</name>
-                                <taxonomy>
-                                  <id>9669</id>
-                                  <scientific_name>Mustela putorius furo</scientific_name>
-                                  <common_name>Ferret</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSMPUP00000017445</accession>
-                                  <name>UBE2V1-201</name>
-                                  <location>GL896916.1:2019130-2049465</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
                               </clade>
                             </clade>
                           </clade>
@@ -2658,6 +2658,40 @@
                                 </taxonomy>
                                 <clade branch_length="0">
                                   <taxonomy>
+                                    <id>8476</id>
+                                    <scientific_name>Emydidae</scientific_name>
+                                    <common_name>Terrapins</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0">
+                                    <name>ENSTMTG00000002048</name>
+                                    <taxonomy>
+                                      <id>2587831</id>
+                                      <scientific_name>Terrapene triunguis</scientific_name>
+                                      <common_name>Three-toed box turtle</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSTMTP00000002634</accession>
+                                      <location>PRFB02000131.1:16120503-16140257</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
+                                  </clade>
+                                  <clade branch_length="0.004907">
+                                    <name>ENSCPBG00000015599</name>
+                                    <taxonomy>
+                                      <id>8478</id>
+                                      <scientific_name>Chrysemys picta bellii</scientific_name>
+                                      <common_name>Painted turtle</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCPBP00000021729</accession>
+                                      <name>UBE2V1-201</name>
+                                      <location>KK082935.1:4914563-4933232</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
+                                  <taxonomy>
                                     <id>8487</id>
                                     <scientific_name>Testudinidae</scientific_name>
                                     <common_name>Tortoises</common_name>
@@ -2689,40 +2723,6 @@
                                       <location>PKMU01005667.1:488908-517622</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>8476</id>
-                                    <scientific_name>Emydidae</scientific_name>
-                                    <common_name>Terrapins</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0">
-                                    <name>ENSTMTG00000002048</name>
-                                    <taxonomy>
-                                      <id>2587831</id>
-                                      <scientific_name>Terrapene triunguis</scientific_name>
-                                      <common_name>Three-toed box turtle</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSTMTP00000002634</accession>
-                                      <location>PRFB02000131.1:16120503-16140257</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
-                                  </clade>
-                                  <clade branch_length="0.004907">
-                                    <name>ENSCPBG00000015599</name>
-                                    <taxonomy>
-                                      <id>8478</id>
-                                      <scientific_name>Chrysemys picta bellii</scientific_name>
-                                      <common_name>Painted turtle</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCPBP00000021729</accession>
-                                      <name>UBE2V1-201</name>
-                                      <location>KK082935.1:4914563-4933232</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
                                   </clade>
                                 </clade>
                               </clade>

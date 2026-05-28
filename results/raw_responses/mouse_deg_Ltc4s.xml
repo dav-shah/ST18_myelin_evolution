@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -416,6 +416,39 @@
                                   <common_name>Perching birds</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <taxonomy>
+                                    <id>9126</id>
+                                    <scientific_name>Passeriformes</scientific_name>
+                                    <common_name>Perching birds</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.020507">
+                                    <name>ENSPMJG00000008192</name>
+                                    <taxonomy>
+                                      <id>9157</id>
+                                      <scientific_name>Parus major</scientific_name>
+                                      <common_name>Great Tit</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPMJP00000010389</accession>
+                                      <location>13:6885940-6892728</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">parus_major</property>
+                                  </clade>
+                                  <clade branch_length="0.144366">
+                                    <name>ENSFALG00000007777</name>
+                                    <taxonomy>
+                                      <id>59894</id>
+                                      <scientific_name>Ficedula albicollis</scientific_name>
+                                      <common_name>Collared flycatcher</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSFALP00000008113</accession>
+                                      <location>13:7024107-7030216</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ficedula_albicollis</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="bootstrap">31</confidence>
                                   <taxonomy>
                                     <id>175121</id>
@@ -448,39 +481,6 @@
                                       <location>HG009225.1:9739042-9746178</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>9126</id>
-                                    <scientific_name>Passeriformes</scientific_name>
-                                    <common_name>Perching birds</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.020507">
-                                    <name>ENSPMJG00000008192</name>
-                                    <taxonomy>
-                                      <id>9157</id>
-                                      <scientific_name>Parus major</scientific_name>
-                                      <common_name>Great Tit</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPMJP00000010389</accession>
-                                      <location>13:6885940-6892728</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">parus_major</property>
-                                  </clade>
-                                  <clade branch_length="0.144366">
-                                    <name>ENSFALG00000007777</name>
-                                    <taxonomy>
-                                      <id>59894</id>
-                                      <scientific_name>Ficedula albicollis</scientific_name>
-                                      <common_name>Collared flycatcher</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSFALP00000008113</accession>
-                                      <location>13:7024107-7030216</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ficedula_albicollis</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -1460,20 +1460,6 @@
                                           <scientific_name>Rhinopithecus</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSRROG00000033957</name>
-                                          <taxonomy>
-                                            <id>61622</id>
-                                            <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                            <common_name>Golden snub-nosed monkey</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSRROP00000019990</accession>
-                                            <name>LTC4S-201</name>
-                                            <location>KN298263.1:499774-502264</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSRBIG00000043907</name>
                                           <taxonomy>
                                             <id>61621</id>
@@ -1486,6 +1472,20 @@
                                             <location>MCGX01024734.1:406786-409605</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSRROG00000033957</name>
+                                          <taxonomy>
+                                            <id>61622</id>
+                                            <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                            <common_name>Golden snub-nosed monkey</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSRROP00000019990</accession>
+                                            <name>LTC4S-201</name>
+                                            <location>KN298263.1:499774-502264</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -2036,20 +2036,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00845007863</name>
-                                                <taxonomy>
-                                                  <id>9615</id>
-                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                  <common_name>Dog</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00845010740</accession>
-                                                  <name>LTC4S-201</name>
-                                                  <location>11:1867307-1871411</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00020002654</name>
                                                 <taxonomy>
                                                   <id>286419</id>
@@ -2062,6 +2048,20 @@
                                                   <location>QKWQ01001458.1:1938547-1941223</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00845007863</name>
+                                                <taxonomy>
+                                                  <id>9615</id>
+                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                  <common_name>Dog</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00845010740</accession>
+                                                  <name>LTC4S-201</name>
+                                                  <location>11:1867307-1871411</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.007356">
@@ -2100,20 +2100,6 @@
                                                 <scientific_name>Panthera</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPPRG00000007076</name>
-                                                <taxonomy>
-                                                  <id>9691</id>
-                                                  <scientific_name>Panthera pardus</scientific_name>
-                                                  <common_name>Leopard</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPPRP00000014060</accession>
-                                                  <name>LTC4S-201</name>
-                                                  <location>KV860328.1:14311980-14315256</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPLOG00000001837</name>
                                                 <taxonomy>
                                                   <id>9689</id>
@@ -2126,6 +2112,20 @@
                                                   <location>A1:129246701-129249418</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPPRG00000007076</name>
+                                                <taxonomy>
+                                                  <id>9691</id>
+                                                  <scientific_name>Panthera pardus</scientific_name>
+                                                  <common_name>Leopard</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPPRP00000014060</accession>
+                                                  <name>LTC4S-201</name>
+                                                  <location>KV860328.1:14311980-14315256</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.085698">

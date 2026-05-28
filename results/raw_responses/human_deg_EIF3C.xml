@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -1323,6 +1323,69 @@
                                                 </events>
                                                 <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                                 <clade branch_length="0">
+                                                  <confidence type="bootstrap">50</confidence>
+                                                  <taxonomy>
+                                                    <id>9604</id>
+                                                    <scientific_name>Hominidae</scientific_name>
+                                                    <common_name>Great apes</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0.002666">
+                                                    <confidence type="bootstrap">99</confidence>
+                                                    <confidence type="duplication_confidence_score">1</confidence>
+                                                    <taxonomy>
+                                                      <id>9606</id>
+                                                      <scientific_name>Homo sapiens</scientific_name>
+                                                      <common_name>Human</common_name>
+                                                    </taxonomy>
+                                                    <events>
+                                                      <type>speciation_or_duplication</type>
+                                                      <duplications>1</duplications>
+                                                    </events>
+                                                    <clade branch_length="0">
+                                                      <name>ENSG00000205609</name>
+                                                      <taxonomy>
+                                                        <id>9606</id>
+                                                        <scientific_name>Homo sapiens</scientific_name>
+                                                        <common_name>Human</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSP00000370258</accession>
+                                                        <name>EIF3CL-201</name>
+                                                        <location>16:28379397-28403846</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSG00000184110</name>
+                                                      <taxonomy>
+                                                        <id>9606</id>
+                                                        <scientific_name>Homo sapiens</scientific_name>
+                                                        <common_name>Human</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSP00000332604</accession>
+                                                        <name>EIF3C-201</name>
+                                                        <location>16:28688558-28735730</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0.006445">
+                                                    <name>ENSPPYG00000007227</name>
+                                                    <taxonomy>
+                                                      <id>9601</id>
+                                                      <scientific_name>Pongo abelii</scientific_name>
+                                                      <common_name>Sumatran orangutan</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPPYP00000008171</accession>
+                                                      <name>EIF3C-201</name>
+                                                      <location>16:19301069-19324365</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pongo_abelii</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
                                                   <confidence type="bootstrap">21</confidence>
                                                   <taxonomy>
                                                     <id>207598</id>
@@ -1381,69 +1444,6 @@
                                                       <location>KV422332.1:2336-11920</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <confidence type="bootstrap">50</confidence>
-                                                  <taxonomy>
-                                                    <id>9604</id>
-                                                    <scientific_name>Hominidae</scientific_name>
-                                                    <common_name>Great apes</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0.002666">
-                                                    <confidence type="bootstrap">99</confidence>
-                                                    <confidence type="duplication_confidence_score">1</confidence>
-                                                    <taxonomy>
-                                                      <id>9606</id>
-                                                      <scientific_name>Homo sapiens</scientific_name>
-                                                      <common_name>Human</common_name>
-                                                    </taxonomy>
-                                                    <events>
-                                                      <type>speciation_or_duplication</type>
-                                                      <duplications>1</duplications>
-                                                    </events>
-                                                    <clade branch_length="0">
-                                                      <name>ENSG00000184110</name>
-                                                      <taxonomy>
-                                                        <id>9606</id>
-                                                        <scientific_name>Homo sapiens</scientific_name>
-                                                        <common_name>Human</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSP00000332604</accession>
-                                                        <name>EIF3C-201</name>
-                                                        <location>16:28688558-28735730</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <name>ENSG00000205609</name>
-                                                      <taxonomy>
-                                                        <id>9606</id>
-                                                        <scientific_name>Homo sapiens</scientific_name>
-                                                        <common_name>Human</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSP00000370258</accession>
-                                                        <name>EIF3CL-201</name>
-                                                        <location>16:28379397-28403846</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0.006445">
-                                                    <name>ENSPPYG00000007227</name>
-                                                    <taxonomy>
-                                                      <id>9601</id>
-                                                      <scientific_name>Pongo abelii</scientific_name>
-                                                      <common_name>Sumatran orangutan</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPPYP00000008171</accession>
-                                                      <name>EIF3C-201</name>
-                                                      <location>16:19301069-19324365</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pongo_abelii</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -1540,20 +1540,6 @@
                                                         <common_name>Macaques</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0.000906">
-                                                        <name>ENSMMUG00000011798</name>
-                                                        <taxonomy>
-                                                          <id>9544</id>
-                                                          <scientific_name>Macaca mulatta</scientific_name>
-                                                          <common_name>Macaque</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMMUP00000071321</accession>
-                                                          <name>EIF3C-201</name>
-                                                          <location>20:26950901-26976799</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                      </clade>
-                                                      <clade branch_length="0.000906">
                                                         <name>ENSMNEG00000023915</name>
                                                         <taxonomy>
                                                           <id>9545</id>
@@ -1566,6 +1552,20 @@
                                                           <location>KQ009403.1:617431-647121</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                      </clade>
+                                                      <clade branch_length="0.000906">
+                                                        <name>ENSMMUG00000011798</name>
+                                                        <taxonomy>
+                                                          <id>9544</id>
+                                                          <scientific_name>Macaca mulatta</scientific_name>
+                                                          <common_name>Macaque</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMMUP00000071321</accession>
+                                                          <name>EIF3C-201</name>
+                                                          <location>20:26950901-26976799</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.02535">
@@ -2571,20 +2571,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSVURG00010008418</name>
-                                        <taxonomy>
-                                          <id>29139</id>
-                                          <scientific_name>Vombatus ursinus</scientific_name>
-                                          <common_name>Common wombat</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSVURP00010010886</accession>
-                                          <name>EIF3C-201</name>
-                                          <location>UNPS02014770.1:32326076-32343589</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSVURG00010008518</name>
                                         <taxonomy>
                                           <id>29139</id>
@@ -2595,6 +2581,20 @@
                                           <accession source="Ensembl">ENSVURP00010011017</accession>
                                           <name>EIF3S8-201</name>
                                           <location>UNPS02011468.1:2844-19329</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSVURG00010008418</name>
+                                        <taxonomy>
+                                          <id>29139</id>
+                                          <scientific_name>Vombatus ursinus</scientific_name>
+                                          <common_name>Common wombat</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSVURP00010010886</accession>
+                                          <name>EIF3C-201</name>
+                                          <location>UNPS02014770.1:32326076-32343589</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                                       </clade>

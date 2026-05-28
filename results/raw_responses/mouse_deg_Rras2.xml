@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1195,20 +1195,6 @@
                                                     <common_name>Macaques</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSMMUG00000056680</name>
-                                                    <taxonomy>
-                                                      <id>9544</id>
-                                                      <scientific_name>Macaca mulatta</scientific_name>
-                                                      <common_name>Macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMMUP00000068950</accession>
-                                                      <name>RRAS2-202</name>
-                                                      <location>14:51230310-51346584</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSMNEG00000040502</name>
                                                     <taxonomy>
                                                       <id>9545</id>
@@ -1221,6 +1207,20 @@
                                                       <location>KQ004973.1:2929944-3024131</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSMMUG00000056680</name>
+                                                    <taxonomy>
+                                                      <id>9544</id>
+                                                      <scientific_name>Macaca mulatta</scientific_name>
+                                                      <common_name>Macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMMUP00000068950</accession>
+                                                      <name>RRAS2-202</name>
+                                                      <location>14:51230310-51346584</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0">
@@ -1690,6 +1690,40 @@
                                     <scientific_name>Boreoeutheria</scientific_name>
                                     <common_name>Placental mammals</common_name>
                                   </taxonomy>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">7</confidence>
+                                    <taxonomy>
+                                      <id>314145</id>
+                                      <scientific_name>Laurasiatheria</scientific_name>
+                                      <common_name>Laurasiatherian mammals</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.141782">
+                                      <name>ENSEEUG00000000240</name>
+                                      <taxonomy>
+                                        <id>9365</id>
+                                        <scientific_name>Erinaceus europaeus</scientific_name>
+                                        <common_name>Hedgehog</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSEEUP00000000210</accession>
+                                        <location>GeneScaffold_3729:4455-102102</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+                                    </clade>
+                                    <clade branch_length="0.212462">
+                                      <name>ENSMMNG00015021861</name>
+                                      <taxonomy>
+                                        <id>40151</id>
+                                        <scientific_name>Monodon monoceros</scientific_name>
+                                        <common_name>Narwhal</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMMNP00015030033</accession>
+                                        <location>SIHG01006967.1:54538438-54539839</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                    </clade>
+                                  </clade>
                                   <clade branch_length="0">
                                     <taxonomy>
                                       <id>314146</id>
@@ -2313,40 +2347,6 @@
                                         <location>KZ203289.1:3179-5228</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <confidence type="bootstrap">7</confidence>
-                                    <taxonomy>
-                                      <id>314145</id>
-                                      <scientific_name>Laurasiatheria</scientific_name>
-                                      <common_name>Laurasiatherian mammals</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.141782">
-                                      <name>ENSEEUG00000000240</name>
-                                      <taxonomy>
-                                        <id>9365</id>
-                                        <scientific_name>Erinaceus europaeus</scientific_name>
-                                        <common_name>Hedgehog</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSEEUP00000000210</accession>
-                                        <location>GeneScaffold_3729:4455-102102</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-                                    </clade>
-                                    <clade branch_length="0.212462">
-                                      <name>ENSMMNG00015021861</name>
-                                      <taxonomy>
-                                        <id>40151</id>
-                                        <scientific_name>Monodon monoceros</scientific_name>
-                                        <common_name>Narwhal</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMMNP00015030033</accession>
-                                        <location>SIHG01006967.1:54538438-54539839</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                     </clade>
                                   </clade>
                                 </clade>

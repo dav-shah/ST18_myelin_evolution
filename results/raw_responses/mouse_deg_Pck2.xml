@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0</confidence>
       <taxonomy>
@@ -859,20 +859,6 @@
                                                               <common_name>Cattle</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSBGRG00000014685</name>
-                                                              <taxonomy>
-                                                                <id>30521</id>
-                                                                <scientific_name>Bos grunniens</scientific_name>
-                                                                <common_name>Domestic yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBGRP00000023571</accession>
-                                                                <name>PCK2-201</name>
-                                                                <location>11:2362294-2370272</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSBMUG00000024753</name>
                                                               <taxonomy>
                                                                 <id>72004</id>
@@ -885,6 +871,20 @@
                                                                 <location>JH882390.1:309172-317637</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSBGRG00000014685</name>
+                                                              <taxonomy>
+                                                                <id>30521</id>
+                                                                <scientific_name>Bos grunniens</scientific_name>
+                                                                <common_name>Domestic yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBGRP00000023571</accession>
+                                                                <name>PCK2-201</name>
+                                                                <location>11:2362294-2370272</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                             </clade>
                                                           </clade>
                                                         </clade>
@@ -3817,45 +3817,6 @@
                                 <common_name>Trouts, salmons &amp; chars</common_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <confidence type="duplication_confidence_score">1</confidence>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <events>
-                                  <type>speciation_or_duplication</type>
-                                  <duplications>1</duplications>
-                                </events>
-                                <clade branch_length="0.092997">
-                                  <name>ENSHHUG00000036692</name>
-                                  <taxonomy>
-                                    <id>62062</id>
-                                    <scientific_name>Hucho hucho</scientific_name>
-                                    <common_name>Huchen</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSHHUP00000062014</accession>
-                                    <name>PCK2-201</name>
-                                    <location>QNTS01003698.1:74638-79021</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                </clade>
-                                <clade branch_length="0.164828">
-                                  <name>ENSHHUG00000014249</name>
-                                  <taxonomy>
-                                    <id>62062</id>
-                                    <scientific_name>Hucho hucho</scientific_name>
-                                    <common_name>Huchen</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSHHUP00000022737</accession>
-                                    <location>QNTS01002198.1:21-6621</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
                                 <confidence type="bootstrap">42</confidence>
                                 <taxonomy>
                                   <id>504568</id>
@@ -3952,6 +3913,45 @@
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                   </clade>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <confidence type="duplication_confidence_score">1</confidence>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <events>
+                                  <type>speciation_or_duplication</type>
+                                  <duplications>1</duplications>
+                                </events>
+                                <clade branch_length="0.092997">
+                                  <name>ENSHHUG00000036692</name>
+                                  <taxonomy>
+                                    <id>62062</id>
+                                    <scientific_name>Hucho hucho</scientific_name>
+                                    <common_name>Huchen</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSHHUP00000062014</accession>
+                                    <name>PCK2-201</name>
+                                    <location>QNTS01003698.1:74638-79021</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                </clade>
+                                <clade branch_length="0.164828">
+                                  <name>ENSHHUG00000014249</name>
+                                  <taxonomy>
+                                    <id>62062</id>
+                                    <scientific_name>Hucho hucho</scientific_name>
+                                    <common_name>Huchen</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSHHUP00000022737</accession>
+                                    <location>QNTS01002198.1:21-6621</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -8065,20 +8065,6 @@
                                                             <common_name>Cattle</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSBMUG00000016967</name>
-                                                            <taxonomy>
-                                                              <id>72004</id>
-                                                              <scientific_name>Bos mutus</scientific_name>
-                                                              <common_name>Wild yak</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBMUP00000022536</accession>
-                                                              <name>PCK1-201</name>
-                                                              <location>JH880381.1:1214865-1221113</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSBGRG00000009353</name>
                                                             <taxonomy>
                                                               <id>30521</id>
@@ -8091,6 +8077,20 @@
                                                               <location>12:52191711-52239125</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSBMUG00000016967</name>
+                                                            <taxonomy>
+                                                              <id>72004</id>
+                                                              <scientific_name>Bos mutus</scientific_name>
+                                                              <common_name>Wild yak</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBMUP00000022536</accession>
+                                                              <name>PCK1-201</name>
+                                                              <location>JH880381.1:1214865-1221113</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.001911">

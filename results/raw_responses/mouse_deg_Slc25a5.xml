@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0336</confidence>
       <taxonomy>
@@ -281,6 +281,19 @@
                             <scientific_name>Poecilia</scientific_name>
                           </taxonomy>
                           <clade branch_length="0">
+                            <name>ENSPLAG00000002213</name>
+                            <taxonomy>
+                              <id>48699</id>
+                              <scientific_name>Poecilia latipinna</scientific_name>
+                              <common_name>Sailfin molly</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPLAP00000019793</accession>
+                              <location>KQ546450.1:128339-132285</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                          </clade>
+                          <clade branch_length="0">
                             <name>ENSPFOG00000019373</name>
                             <taxonomy>
                               <id>48698</id>
@@ -293,19 +306,6 @@
                               <location>KI519613.1:6390409-6394749</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSPLAG00000002213</name>
-                            <taxonomy>
-                              <id>48699</id>
-                              <scientific_name>Poecilia latipinna</scientific_name>
-                              <common_name>Sailfin molly</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPLAP00000019793</accession>
-                              <location>KQ546450.1:128339-132285</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                           </clade>
                         </clade>
                         <clade branch_length="0.020296">
@@ -1652,6 +1652,38 @@
                                                                 <id>862507</id>
                                                                 <scientific_name>Mus</scientific_name>
                                                               </taxonomy>
+                                                              <clade branch_length="0.002752">
+                                                                <name>ENSMSIG00000003860</name>
+                                                                <taxonomy>
+                                                                  <id>10103</id>
+                                                                  <scientific_name>Mus spicilegus</scientific_name>
+                                                                  <common_name>Steppe mouse</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMSIP00000004192</accession>
+                                                                  <location>QGOO01036970.1:412825-414121</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                              </clade>
+                                                              <clade branch_length="0.004126">
+                                                                <name>ENSMSPG00010022188</name>
+                                                                <taxonomy>
+                                                                  <id>10096</id>
+                                                                  <scientific_name>Mus spretus reference strain</scientific_name>
+                                                                  <common_name>Western wild mouse</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMSPP00010024970</accession>
+                                                                  <location>13:25296290-25297514</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                                              </clade>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <taxonomy>
+                                                                <id>862507</id>
+                                                                <scientific_name>Mus</scientific_name>
+                                                              </taxonomy>
                                                               <clade branch_length="0">
                                                                 <confidence type="duplication_confidence_score">1</confidence>
                                                                 <taxonomy>
@@ -1805,38 +1837,6 @@
                                                                   </sequence>
                                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                                                 </clade>
-                                                              </clade>
-                                                            </clade>
-                                                            <clade branch_length="0">
-                                                              <taxonomy>
-                                                                <id>862507</id>
-                                                                <scientific_name>Mus</scientific_name>
-                                                              </taxonomy>
-                                                              <clade branch_length="0.002752">
-                                                                <name>ENSMSIG00000003860</name>
-                                                                <taxonomy>
-                                                                  <id>10103</id>
-                                                                  <scientific_name>Mus spicilegus</scientific_name>
-                                                                  <common_name>Steppe mouse</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMSIP00000004192</accession>
-                                                                  <location>QGOO01036970.1:412825-414121</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                                              </clade>
-                                                              <clade branch_length="0.004126">
-                                                                <name>ENSMSPG00010022188</name>
-                                                                <taxonomy>
-                                                                  <id>10096</id>
-                                                                  <scientific_name>Mus spretus reference strain</scientific_name>
-                                                                  <common_name>Western wild mouse</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMSPP00010024970</accession>
-                                                                  <location>13:25296290-25297514</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
                                                               </clade>
                                                             </clade>
                                                           </clade>
@@ -2521,20 +2521,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00845020441</name>
-                                                <taxonomy>
-                                                  <id>9615</id>
-                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                  <common_name>Dog</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00845028173</accession>
-                                                  <name>SLC25A5-201</name>
-                                                  <location>X:93261924-93266493</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00020004236</name>
                                                 <taxonomy>
                                                   <id>286419</id>
@@ -2547,6 +2533,20 @@
                                                   <location>QKWQ01002069.1:14786247-14789101</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00845020441</name>
+                                                <taxonomy>
+                                                  <id>9615</id>
+                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                  <common_name>Dog</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00845028173</accession>
+                                                  <name>SLC25A5-201</name>
+                                                  <location>X:93261924-93266493</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.066912">
@@ -3237,20 +3237,6 @@
                                                                 <common_name>Chimpanzees</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSPTRG00000041698</name>
-                                                                <taxonomy>
-                                                                  <id>9598</id>
-                                                                  <scientific_name>Pan troglodytes</scientific_name>
-                                                                  <common_name>Chimpanzee</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSPTRP00000060483</accession>
-                                                                  <name>SLC25A5-201</name>
-                                                                  <location>X:119070552-119073641</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSPPAG00000037111</name>
                                                                 <taxonomy>
                                                                   <id>9597</id>
@@ -3263,6 +3249,20 @@
                                                                   <location>X:118926743-118929624</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSPTRG00000041698</name>
+                                                                <taxonomy>
+                                                                  <id>9598</id>
+                                                                  <scientific_name>Pan troglodytes</scientific_name>
+                                                                  <common_name>Chimpanzee</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSPTRP00000060483</accession>
+                                                                  <name>SLC25A5-201</name>
+                                                                  <location>X:119070552-119073641</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0.004146">
@@ -3358,42 +3358,6 @@
                                                               <common_name>Old World monkeys</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <confidence type="bootstrap">1</confidence>
-                                                              <taxonomy>
-                                                                <id>9528</id>
-                                                                <scientific_name>Cercopithecinae</scientific_name>
-                                                                <common_name>Old World monkeys</common_name>
-                                                              </taxonomy>
-                                                              <clade branch_length="0.001373">
-                                                                <name>ENSCATG00000030763</name>
-                                                                <taxonomy>
-                                                                  <id>9531</id>
-                                                                  <scientific_name>Cercocebus atys</scientific_name>
-                                                                  <common_name>Sooty mangabey</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSCATP00000013269</accession>
-                                                                  <name>SLC25A5-202</name>
-                                                                  <location>KQ011029.1:2621486-2628417</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                              </clade>
-                                                              <clade branch_length="0.001373">
-                                                                <name>ENSMLEG00000031806</name>
-                                                                <taxonomy>
-                                                                  <id>9568</id>
-                                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                                  <common_name>Drill</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMLEP00000015308</accession>
-                                                                  <name>SLC25A5-201</name>
-                                                                  <location>KN973807.1:3409248-3412727</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                              </clade>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <confidence type="bootstrap">53</confidence>
                                                               <confidence type="duplication_confidence_score">1</confidence>
                                                               <taxonomy>
@@ -3430,6 +3394,42 @@
                                                                   <location>2:71335403-71336410</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                              </clade>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <confidence type="bootstrap">1</confidence>
+                                                              <taxonomy>
+                                                                <id>9528</id>
+                                                                <scientific_name>Cercopithecinae</scientific_name>
+                                                                <common_name>Old World monkeys</common_name>
+                                                              </taxonomy>
+                                                              <clade branch_length="0.001373">
+                                                                <name>ENSCATG00000030763</name>
+                                                                <taxonomy>
+                                                                  <id>9531</id>
+                                                                  <scientific_name>Cercocebus atys</scientific_name>
+                                                                  <common_name>Sooty mangabey</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSCATP00000013269</accession>
+                                                                  <name>SLC25A5-202</name>
+                                                                  <location>KQ011029.1:2621486-2628417</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                              </clade>
+                                                              <clade branch_length="0.001373">
+                                                                <name>ENSMLEG00000031806</name>
+                                                                <taxonomy>
+                                                                  <id>9568</id>
+                                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                                  <common_name>Drill</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMLEP00000015308</accession>
+                                                                  <name>SLC25A5-201</name>
+                                                                  <location>KN973807.1:3409248-3412727</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                                               </clade>
                                                             </clade>
                                                           </clade>

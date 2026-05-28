@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -367,20 +367,6 @@
                                         <scientific_name>Panthera</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPPRG00000015329</name>
-                                        <taxonomy>
-                                          <id>9691</id>
-                                          <scientific_name>Panthera pardus</scientific_name>
-                                          <common_name>Leopard</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPPRP00000025110</accession>
-                                          <name>RPP38-201</name>
-                                          <location>KV860308.1:8149896-8150741</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPLOG00000012699</name>
                                         <taxonomy>
                                           <id>9689</id>
@@ -393,6 +379,20 @@
                                           <location>C1:13766826-13767671</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPPRG00000015329</name>
+                                        <taxonomy>
+                                          <id>9691</id>
+                                          <scientific_name>Panthera pardus</scientific_name>
+                                          <common_name>Leopard</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPPRP00000025110</accession>
+                                          <name>RPP38-201</name>
+                                          <location>KV860308.1:8149896-8150741</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.002459">
@@ -1215,19 +1215,6 @@
                                         <scientific_name>Rhinopithecus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSRBIG00000038243</name>
-                                        <taxonomy>
-                                          <id>61621</id>
-                                          <scientific_name>Rhinopithecus bieti</scientific_name>
-                                          <common_name>Black snub-nosed monkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSRBIP00000028716</accession>
-                                          <location>MCGX01000489.1:919130-921853</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSRROG00000030876</name>
                                         <taxonomy>
                                           <id>61622</id>
@@ -1239,6 +1226,19 @@
                                           <location>KN295995.1:1982723-1985443</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSRBIG00000038243</name>
+                                        <taxonomy>
+                                          <id>61621</id>
+                                          <scientific_name>Rhinopithecus bieti</scientific_name>
+                                          <common_name>Black snub-nosed monkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSRBIP00000028716</accession>
+                                          <location>MCGX01000489.1:919130-921853</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.006792">
@@ -2918,6 +2918,40 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <taxonomy>
+                              <id>8028</id>
+                              <scientific_name>Salmo</scientific_name>
+                            </taxonomy>
+                            <clade branch_length="0.007506">
+                              <name>ENSSTUG00000039365</name>
+                              <taxonomy>
+                                <id>8032</id>
+                                <scientific_name>Salmo trutta</scientific_name>
+                                <common_name>Brown trout</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSTUP00000089633</accession>
+                                <name>rpp38-201</name>
+                                <location>37:81351-82220</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                            </clade>
+                            <clade branch_length="0.008725">
+                              <name>ENSSSAG00000056987</name>
+                              <taxonomy>
+                                <id>8030</id>
+                                <scientific_name>Salmo salar</scientific_name>
+                                <common_name>Atlantic salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSSAP00000163789</accession>
+                                <name>rpp38-202</name>
+                                <location>5:77569350-77599008</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <confidence type="bootstrap">4</confidence>
                             <taxonomy>
                               <id>8028</id>
@@ -2948,40 +2982,6 @@
                                 <accession source="Ensembl">ENSSSAP00000023356</accession>
                                 <name>rpp38-202</name>
                                 <location>2:16002020-16044290</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>8028</id>
-                              <scientific_name>Salmo</scientific_name>
-                            </taxonomy>
-                            <clade branch_length="0.007506">
-                              <name>ENSSTUG00000039365</name>
-                              <taxonomy>
-                                <id>8032</id>
-                                <scientific_name>Salmo trutta</scientific_name>
-                                <common_name>Brown trout</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSTUP00000089633</accession>
-                                <name>rpp38-201</name>
-                                <location>37:81351-82220</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                            </clade>
-                            <clade branch_length="0.008725">
-                              <name>ENSSSAG00000056987</name>
-                              <taxonomy>
-                                <id>8030</id>
-                                <scientific_name>Salmo salar</scientific_name>
-                                <common_name>Atlantic salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSSAP00000163789</accession>
-                                <name>rpp38-202</name>
-                                <location>5:77569350-77599008</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                             </clade>
@@ -3579,20 +3579,6 @@
                                         <scientific_name>Haplochromini</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSACLG00000031236</name>
-                                        <taxonomy>
-                                          <id>8154</id>
-                                          <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                          <common_name>Eastern happy</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSACLP00000066216</accession>
-                                          <name>RPP38-201</name>
-                                          <location>11:19761123-19762618</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSMZEG00005003200</name>
                                         <taxonomy>
                                           <id>106582</id>
@@ -3605,6 +3591,20 @@
                                           <location>AGTA05000027.1:590083-590877</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSACLG00000031236</name>
+                                        <taxonomy>
+                                          <id>8154</id>
+                                          <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                          <common_name>Eastern happy</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSACLP00000066216</accession>
+                                          <name>RPP38-201</name>
+                                          <location>11:19761123-19762618</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                       </clade>
                                     </clade>
                                   </clade>

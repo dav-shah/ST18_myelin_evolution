@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -624,20 +624,6 @@
                                                                 <common_name>Chimpanzees</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSPPAG00000037561</name>
-                                                                <taxonomy>
-                                                                  <id>9597</id>
-                                                                  <scientific_name>Pan paniscus</scientific_name>
-                                                                  <common_name>Bonobo</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSPPAP00000029131</accession>
-                                                                  <name>LUC7L2-201</name>
-                                                                  <location>7:143774046-143855477</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSPTRG00000019755</name>
                                                                 <taxonomy>
                                                                   <id>9598</id>
@@ -650,6 +636,20 @@
                                                                   <location>7:143955470-144037886</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSPPAG00000037561</name>
+                                                                <taxonomy>
+                                                                  <id>9597</id>
+                                                                  <scientific_name>Pan paniscus</scientific_name>
+                                                                  <common_name>Bonobo</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSPPAP00000029131</accession>
+                                                                  <name>LUC7L2-201</name>
+                                                                  <location>7:143774046-143855477</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0.003283">
@@ -1551,41 +1551,6 @@
                                                           <duplications>1</duplications>
                                                         </events>
                                                         <clade branch_length="0">
-                                                          <confidence type="bootstrap">44</confidence>
-                                                          <taxonomy>
-                                                            <id>9721</id>
-                                                            <scientific_name>Cetacea</scientific_name>
-                                                            <common_name>Whales &amp; dolphins</common_name>
-                                                          </taxonomy>
-                                                          <clade branch_length="0.002154">
-                                                            <name>ENSPCTG00005002322</name>
-                                                            <taxonomy>
-                                                              <id>9755</id>
-                                                              <scientific_name>Physeter macrocephalus</scientific_name>
-                                                              <common_name>Sperm whale</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSPCTP00005003253</accession>
-                                                              <name>LUC7L2-201</name>
-                                                              <location>5:14760001-14817965</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                                          </clade>
-                                                          <clade branch_length="0.008727">
-                                                            <name>ENSBMSG00010002100</name>
-                                                            <taxonomy>
-                                                              <id>9771</id>
-                                                              <scientific_name>Balaenoptera musculus</scientific_name>
-                                                              <common_name>Blue whale</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBMSP00010002793</accession>
-                                                              <location>4:87288472-87289897</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <taxonomy>
                                                             <id>9721</id>
                                                             <scientific_name>Cetacea</scientific_name>
@@ -1705,6 +1670,41 @@
                                                             <sequence>
                                                               <accession source="Ensembl">ENSBMSP00010022184</accession>
                                                               <location>9:15136387-15192197</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <confidence type="bootstrap">44</confidence>
+                                                          <taxonomy>
+                                                            <id>9721</id>
+                                                            <scientific_name>Cetacea</scientific_name>
+                                                            <common_name>Whales &amp; dolphins</common_name>
+                                                          </taxonomy>
+                                                          <clade branch_length="0.002154">
+                                                            <name>ENSPCTG00005002322</name>
+                                                            <taxonomy>
+                                                              <id>9755</id>
+                                                              <scientific_name>Physeter macrocephalus</scientific_name>
+                                                              <common_name>Sperm whale</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSPCTP00005003253</accession>
+                                                              <name>LUC7L2-201</name>
+                                                              <location>5:14760001-14817965</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                                                          </clade>
+                                                          <clade branch_length="0.008727">
+                                                            <name>ENSBMSG00010002100</name>
+                                                            <taxonomy>
+                                                              <id>9771</id>
+                                                              <scientific_name>Balaenoptera musculus</scientific_name>
+                                                              <common_name>Blue whale</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBMSP00010002793</accession>
+                                                              <location>4:87288472-87289897</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
                                                           </clade>
@@ -5490,20 +5490,6 @@
                                                             <scientific_name>Panthera</scientific_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSPPRG00000023174</name>
-                                                            <taxonomy>
-                                                              <id>9691</id>
-                                                              <scientific_name>Panthera pardus</scientific_name>
-                                                              <common_name>Leopard</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSPPRP00000002824</accession>
-                                                              <name>LUC7L-201</name>
-                                                              <location>KV860482.1:1056125-1106481</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSPTIG00000016131</name>
                                                             <taxonomy>
                                                               <id>74533</id>
@@ -5516,6 +5502,20 @@
                                                               <location>KE722056.1:15795-52041</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSPPRG00000023174</name>
+                                                            <taxonomy>
+                                                              <id>9691</id>
+                                                              <scientific_name>Panthera pardus</scientific_name>
+                                                              <common_name>Leopard</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSPPRP00000002824</accession>
+                                                              <name>LUC7L-201</name>
+                                                              <location>KV860482.1:1056125-1106481</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.001087">
@@ -6325,20 +6325,6 @@
                                                               <scientific_name>Rhinopithecus</scientific_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSRBIG00000033552</name>
-                                                              <taxonomy>
-                                                                <id>61621</id>
-                                                                <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                                <common_name>Black snub-nosed monkey</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSRBIP00000019148</accession>
-                                                                <name>LUC7L-202</name>
-                                                                <location>MCGX01019211.1:346001-391913</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSRROG00000041858</name>
                                                               <taxonomy>
                                                                 <id>61622</id>
@@ -6351,6 +6337,20 @@
                                                                 <location>KN298408.1:538630-580427</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSRBIG00000033552</name>
+                                                              <taxonomy>
+                                                                <id>61621</id>
+                                                                <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                                <common_name>Black snub-nosed monkey</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSRBIP00000019148</accession>
+                                                                <name>LUC7L-202</name>
+                                                                <location>MCGX01019211.1:346001-391913</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                                             </clade>
                                                           </clade>
                                                         </clade>
@@ -7758,191 +7758,6 @@
                                                 </events>
                                                 <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                                 <clade branch_length="0">
-                                                  <confidence type="bootstrap">14</confidence>
-                                                  <taxonomy>
-                                                    <id>1489872</id>
-                                                    <scientific_name>Percomorphaceae</scientific_name>
-                                                    <common_name>Teleost fishes</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0.025467">
-                                                    <confidence type="bootstrap">38</confidence>
-                                                    <taxonomy>
-                                                      <id>1489872</id>
-                                                      <scientific_name>Percomorphaceae</scientific_name>
-                                                      <common_name>Teleost fishes</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0.043414">
-                                                      <name>ENSSLUG00000016844</name>
-                                                      <taxonomy>
-                                                        <id>283035</id>
-                                                        <scientific_name>Sander lucioperca</scientific_name>
-                                                        <common_name>Pike-perch</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSSLUP00000037817</accession>
-                                                        <name>luc7l-201</name>
-                                                        <location>VTTG01000089.1:753910-759515</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
-                                                    </clade>
-                                                    <clade branch_length="0.146588">
-                                                      <name>ENSLCAG00010010032</name>
-                                                      <taxonomy>
-                                                        <id>8187</id>
-                                                        <scientific_name>Lates calcarifer</scientific_name>
-                                                        <common_name>Barramundi perch</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSLCAP00010021289</accession>
-                                                        <name>luc7l-203</name>
-                                                        <location>CYIF01000039.1:114064-120358</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0.0483">
-                                                    <confidence type="bootstrap">81</confidence>
-                                                    <taxonomy>
-                                                      <id>8113</id>
-                                                      <scientific_name>Cichlidae</scientific_name>
-                                                      <common_name>Cichlids</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0.011578">
-                                                      <confidence type="bootstrap">35</confidence>
-                                                      <taxonomy>
-                                                        <id>318546</id>
-                                                        <scientific_name>Pseudocrenilabrinae</scientific_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0.009374">
-                                                        <confidence type="bootstrap">20</confidence>
-                                                        <taxonomy>
-                                                          <id>318546</id>
-                                                          <scientific_name>Pseudocrenilabrinae</scientific_name>
-                                                        </taxonomy>
-                                                        <clade branch_length="0">
-                                                          <confidence type="bootstrap">31</confidence>
-                                                          <taxonomy>
-                                                            <id>319058</id>
-                                                            <scientific_name>Haplochromini</scientific_name>
-                                                          </taxonomy>
-                                                          <clade branch_length="0">
-                                                            <confidence type="bootstrap">100</confidence>
-                                                            <taxonomy>
-                                                              <id>319058</id>
-                                                              <scientific_name>Haplochromini</scientific_name>
-                                                            </taxonomy>
-                                                            <clade branch_length="0">
-                                                              <confidence type="bootstrap">100</confidence>
-                                                              <taxonomy>
-                                                                <id>319058</id>
-                                                                <scientific_name>Haplochromini</scientific_name>
-                                                              </taxonomy>
-                                                              <clade branch_length="0">
-                                                                <name>ENSMZEG00005011133</name>
-                                                                <taxonomy>
-                                                                  <id>106582</id>
-                                                                  <scientific_name>Maylandia zebra</scientific_name>
-                                                                  <common_name>Zebra mbuna</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMZEP00005014789</accession>
-                                                                  <name>luc7l-201</name>
-                                                                  <location>LG8:8310934-8318718</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
-                                                                <name>ENSACLG00000012920</name>
-                                                                <taxonomy>
-                                                                  <id>8154</id>
-                                                                  <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                                  <common_name>Eastern happy</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSACLP00000085679</accession>
-                                                                  <name>LUC7L-202</name>
-                                                                  <location>8:14736374-14743130</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                              </clade>
-                                                            </clade>
-                                                            <clade branch_length="0.001119">
-                                                              <name>ENSHBUG00000004615</name>
-                                                              <taxonomy>
-                                                                <id>8153</id>
-                                                                <scientific_name>Haplochromis burtoni</scientific_name>
-                                                                <common_name>Burton's mouthbrooder</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSHBUP00000003348</accession>
-                                                                <name>luc7l-201</name>
-                                                                <location>JH425590.1:576796-587991</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                                            </clade>
-                                                          </clade>
-                                                          <clade branch_length="0.094468">
-                                                            <name>ENSPNYG00000017930</name>
-                                                            <taxonomy>
-                                                              <id>303518</id>
-                                                              <scientific_name>Pundamilia nyererei</scientific_name>
-                                                              <common_name>Makobe Island cichlid</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSPNYP00000023738</accession>
-                                                              <name>luc7l-201</name>
-                                                              <location>JH419210.1:406654-408666</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0.108021">
-                                                          <name>ENSNBRG00000022409</name>
-                                                          <taxonomy>
-                                                            <id>32507</id>
-                                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                                            <common_name>Lyretail cichlid</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSNBRP00000029419</accession>
-                                                            <name>luc7l-201</name>
-                                                            <location>JH422349.1:2179499-2184209</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0.011231">
-                                                        <name>ENSONIG00000019938</name>
-                                                        <taxonomy>
-                                                          <id>8128</id>
-                                                          <scientific_name>Oreochromis niloticus</scientific_name>
-                                                          <common_name>Nile tilapia</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSONIP00000034495</accession>
-                                                          <name>luc7l-201</name>
-                                                          <location>LG8:19597548-19604103</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oreochromis_niloticus</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0.115722">
-                                                      <name>ENSACIG00000000501</name>
-                                                      <taxonomy>
-                                                        <id>61819</id>
-                                                        <scientific_name>Amphilophus citrinellus</scientific_name>
-                                                        <common_name>Midas cichlid</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSACIP00000000628</accession>
-                                                        <name>luc7l-202</name>
-                                                        <location>CCOE01000244.1:3813481-3819053</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                                    </clade>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <confidence type="bootstrap">4</confidence>
                                                   <taxonomy>
                                                     <id>1489872</id>
@@ -8192,6 +8007,191 @@
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
                                                       </clade>
+                                                    </clade>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <confidence type="bootstrap">14</confidence>
+                                                  <taxonomy>
+                                                    <id>1489872</id>
+                                                    <scientific_name>Percomorphaceae</scientific_name>
+                                                    <common_name>Teleost fishes</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0.025467">
+                                                    <confidence type="bootstrap">38</confidence>
+                                                    <taxonomy>
+                                                      <id>1489872</id>
+                                                      <scientific_name>Percomorphaceae</scientific_name>
+                                                      <common_name>Teleost fishes</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0.043414">
+                                                      <name>ENSSLUG00000016844</name>
+                                                      <taxonomy>
+                                                        <id>283035</id>
+                                                        <scientific_name>Sander lucioperca</scientific_name>
+                                                        <common_name>Pike-perch</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSSLUP00000037817</accession>
+                                                        <name>luc7l-201</name>
+                                                        <location>VTTG01000089.1:753910-759515</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
+                                                    </clade>
+                                                    <clade branch_length="0.146588">
+                                                      <name>ENSLCAG00010010032</name>
+                                                      <taxonomy>
+                                                        <id>8187</id>
+                                                        <scientific_name>Lates calcarifer</scientific_name>
+                                                        <common_name>Barramundi perch</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSLCAP00010021289</accession>
+                                                        <name>luc7l-203</name>
+                                                        <location>CYIF01000039.1:114064-120358</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0.0483">
+                                                    <confidence type="bootstrap">81</confidence>
+                                                    <taxonomy>
+                                                      <id>8113</id>
+                                                      <scientific_name>Cichlidae</scientific_name>
+                                                      <common_name>Cichlids</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0.011578">
+                                                      <confidence type="bootstrap">35</confidence>
+                                                      <taxonomy>
+                                                        <id>318546</id>
+                                                        <scientific_name>Pseudocrenilabrinae</scientific_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0.009374">
+                                                        <confidence type="bootstrap">20</confidence>
+                                                        <taxonomy>
+                                                          <id>318546</id>
+                                                          <scientific_name>Pseudocrenilabrinae</scientific_name>
+                                                        </taxonomy>
+                                                        <clade branch_length="0">
+                                                          <confidence type="bootstrap">31</confidence>
+                                                          <taxonomy>
+                                                            <id>319058</id>
+                                                            <scientific_name>Haplochromini</scientific_name>
+                                                          </taxonomy>
+                                                          <clade branch_length="0">
+                                                            <confidence type="bootstrap">100</confidence>
+                                                            <taxonomy>
+                                                              <id>319058</id>
+                                                              <scientific_name>Haplochromini</scientific_name>
+                                                            </taxonomy>
+                                                            <clade branch_length="0">
+                                                              <confidence type="bootstrap">100</confidence>
+                                                              <taxonomy>
+                                                                <id>319058</id>
+                                                                <scientific_name>Haplochromini</scientific_name>
+                                                              </taxonomy>
+                                                              <clade branch_length="0">
+                                                                <name>ENSMZEG00005011133</name>
+                                                                <taxonomy>
+                                                                  <id>106582</id>
+                                                                  <scientific_name>Maylandia zebra</scientific_name>
+                                                                  <common_name>Zebra mbuna</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMZEP00005014789</accession>
+                                                                  <name>luc7l-201</name>
+                                                                  <location>LG8:8310934-8318718</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSACLG00000012920</name>
+                                                                <taxonomy>
+                                                                  <id>8154</id>
+                                                                  <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                                  <common_name>Eastern happy</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSACLP00000085679</accession>
+                                                                  <name>LUC7L-202</name>
+                                                                  <location>8:14736374-14743130</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                              </clade>
+                                                            </clade>
+                                                            <clade branch_length="0.001119">
+                                                              <name>ENSHBUG00000004615</name>
+                                                              <taxonomy>
+                                                                <id>8153</id>
+                                                                <scientific_name>Haplochromis burtoni</scientific_name>
+                                                                <common_name>Burton's mouthbrooder</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSHBUP00000003348</accession>
+                                                                <name>luc7l-201</name>
+                                                                <location>JH425590.1:576796-587991</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
+                                                            </clade>
+                                                          </clade>
+                                                          <clade branch_length="0.094468">
+                                                            <name>ENSPNYG00000017930</name>
+                                                            <taxonomy>
+                                                              <id>303518</id>
+                                                              <scientific_name>Pundamilia nyererei</scientific_name>
+                                                              <common_name>Makobe Island cichlid</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSPNYP00000023738</accession>
+                                                              <name>luc7l-201</name>
+                                                              <location>JH419210.1:406654-408666</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0.108021">
+                                                          <name>ENSNBRG00000022409</name>
+                                                          <taxonomy>
+                                                            <id>32507</id>
+                                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                                            <common_name>Lyretail cichlid</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSNBRP00000029419</accession>
+                                                            <name>luc7l-201</name>
+                                                            <location>JH422349.1:2179499-2184209</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0.011231">
+                                                        <name>ENSONIG00000019938</name>
+                                                        <taxonomy>
+                                                          <id>8128</id>
+                                                          <scientific_name>Oreochromis niloticus</scientific_name>
+                                                          <common_name>Nile tilapia</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSONIP00000034495</accession>
+                                                          <name>luc7l-201</name>
+                                                          <location>LG8:19597548-19604103</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oreochromis_niloticus</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0.115722">
+                                                      <name>ENSACIG00000000501</name>
+                                                      <taxonomy>
+                                                        <id>61819</id>
+                                                        <scientific_name>Amphilophus citrinellus</scientific_name>
+                                                        <common_name>Midas cichlid</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSACIP00000000628</accession>
+                                                        <name>luc7l-202</name>
+                                                        <location>CCOE01000244.1:3813481-3819053</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>
@@ -10308,20 +10308,6 @@
                                                       <scientific_name>Rhinopithecus</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSRBIG00000032055</name>
-                                                      <taxonomy>
-                                                        <id>61621</id>
-                                                        <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                        <common_name>Black snub-nosed monkey</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSRBIP00000015959</accession>
-                                                        <name>LUC7L3-202</name>
-                                                        <location>MCGX01012997.1:523801-551879</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSRROG00000039925</name>
                                                       <taxonomy>
                                                         <id>61622</id>
@@ -10334,6 +10320,20 @@
                                                         <location>KN298917.1:760904-796361</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSRBIG00000032055</name>
+                                                      <taxonomy>
+                                                        <id>61621</id>
+                                                        <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                        <common_name>Black snub-nosed monkey</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSRBIP00000015959</accession>
+                                                        <name>LUC7L3-202</name>
+                                                        <location>MCGX01012997.1:523801-551879</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>
@@ -11066,20 +11066,6 @@
                                                     <common_name>Gray wolf</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSCAFG00020024223</name>
-                                                    <taxonomy>
-                                                      <id>286419</id>
-                                                      <scientific_name>Canis lupus dingo</scientific_name>
-                                                      <common_name>Dingo</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCAFP00020031020</accession>
-                                                      <name>LUC7L3-201</name>
-                                                      <location>QKWQ01000972.1:8498929-8524845</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSCAFG00845014680</name>
                                                     <taxonomy>
                                                       <id>9615</id>
@@ -11092,6 +11078,20 @@
                                                       <location>9:27415187-27608904</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSCAFG00020024223</name>
+                                                    <taxonomy>
+                                                      <id>286419</id>
+                                                      <scientific_name>Canis lupus dingo</scientific_name>
+                                                      <common_name>Dingo</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCAFP00020031020</accession>
+                                                      <name>LUC7L3-201</name>
+                                                      <location>QKWQ01000972.1:8498929-8524845</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.001034">
@@ -11422,20 +11422,6 @@
                                                               <common_name>Cattle</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSBGRG00000008710</name>
-                                                              <taxonomy>
-                                                                <id>30521</id>
-                                                                <scientific_name>Bos grunniens</scientific_name>
-                                                                <common_name>Domestic yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBGRP00000014113</accession>
-                                                                <name>LUC7L3-203</name>
-                                                                <location>19:30956223-30983684</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSBMUG00000019358</name>
                                                               <taxonomy>
                                                                 <id>72004</id>
@@ -11448,6 +11434,20 @@
                                                                 <location>JH880613.1:625478-648599</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSBGRG00000008710</name>
+                                                              <taxonomy>
+                                                                <id>30521</id>
+                                                                <scientific_name>Bos grunniens</scientific_name>
+                                                                <common_name>Domestic yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBGRP00000014113</accession>
+                                                                <name>LUC7L3-203</name>
+                                                                <location>19:30956223-30983684</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.001084">

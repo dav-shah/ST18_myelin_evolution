@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -823,20 +823,6 @@
                                               <common_name>Cattle</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSBMUG00000012701</name>
-                                              <taxonomy>
-                                                <id>72004</id>
-                                                <scientific_name>Bos mutus</scientific_name>
-                                                <common_name>Wild yak</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSBMUP00000016750</accession>
-                                                <name>MTHFD2-201</name>
-                                                <location>JH881316.1:474094-495814</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSBGRG00000010160</name>
                                               <taxonomy>
                                                 <id>30521</id>
@@ -849,6 +835,20 @@
                                                 <location>9:28844450-28868793</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSBMUG00000012701</name>
+                                              <taxonomy>
+                                                <id>72004</id>
+                                                <scientific_name>Bos mutus</scientific_name>
+                                                <common_name>Wild yak</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSBMUP00000016750</accession>
+                                                <name>MTHFD2-201</name>
+                                                <location>JH881316.1:474094-495814</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -982,6 +982,66 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
+                                <confidence type="bootstrap">23</confidence>
+                                <taxonomy>
+                                  <id>9722</id>
+                                  <scientific_name>Odontoceti</scientific_name>
+                                  <common_name>Tooth whales</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.061929">
+                                  <confidence type="bootstrap">100</confidence>
+                                  <confidence type="duplication_confidence_score">1</confidence>
+                                  <taxonomy>
+                                    <id>9755</id>
+                                    <scientific_name>Physeter macrocephalus</scientific_name>
+                                    <common_name>Sperm whale</common_name>
+                                  </taxonomy>
+                                  <events>
+                                    <type>speciation_or_duplication</type>
+                                    <duplications>1</duplications>
+                                  </events>
+                                  <clade branch_length="0.035969">
+                                    <name>ENSPCTG00005005788</name>
+                                    <taxonomy>
+                                      <id>9755</id>
+                                      <scientific_name>Physeter macrocephalus</scientific_name>
+                                      <common_name>Sperm whale</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPCTP00005008204</accession>
+                                      <location>12:76360707-76361760</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                                  </clade>
+                                  <clade branch_length="0.094036">
+                                    <name>ENSPCTG00005000688</name>
+                                    <taxonomy>
+                                      <id>9755</id>
+                                      <scientific_name>Physeter macrocephalus</scientific_name>
+                                      <common_name>Sperm whale</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPCTP00005000874</accession>
+                                      <location>3:21089887-21090831</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.113674">
+                                  <name>ENSDLEG00000014754</name>
+                                  <taxonomy>
+                                    <id>9749</id>
+                                    <scientific_name>Delphinapterus leucas</scientific_name>
+                                    <common_name>Beluga whale</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSDLEP00000020261</accession>
+                                    <location>ML702087.1:23639351-23640994</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
                                 <confidence type="bootstrap">26</confidence>
                                 <taxonomy>
                                   <id>9721</id>
@@ -1100,66 +1160,6 @@
                                     <location>13:26010370-26033397</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="bootstrap">23</confidence>
-                                <taxonomy>
-                                  <id>9722</id>
-                                  <scientific_name>Odontoceti</scientific_name>
-                                  <common_name>Tooth whales</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.061929">
-                                  <confidence type="bootstrap">100</confidence>
-                                  <confidence type="duplication_confidence_score">1</confidence>
-                                  <taxonomy>
-                                    <id>9755</id>
-                                    <scientific_name>Physeter macrocephalus</scientific_name>
-                                    <common_name>Sperm whale</common_name>
-                                  </taxonomy>
-                                  <events>
-                                    <type>speciation_or_duplication</type>
-                                    <duplications>1</duplications>
-                                  </events>
-                                  <clade branch_length="0.035969">
-                                    <name>ENSPCTG00005005788</name>
-                                    <taxonomy>
-                                      <id>9755</id>
-                                      <scientific_name>Physeter macrocephalus</scientific_name>
-                                      <common_name>Sperm whale</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPCTP00005008204</accession>
-                                      <location>12:76360707-76361760</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                  </clade>
-                                  <clade branch_length="0.094036">
-                                    <name>ENSPCTG00005000688</name>
-                                    <taxonomy>
-                                      <id>9755</id>
-                                      <scientific_name>Physeter macrocephalus</scientific_name>
-                                      <common_name>Sperm whale</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPCTP00005000874</accession>
-                                      <location>3:21089887-21090831</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.113674">
-                                  <name>ENSDLEG00000014754</name>
-                                  <taxonomy>
-                                    <id>9749</id>
-                                    <scientific_name>Delphinapterus leucas</scientific_name>
-                                    <common_name>Beluga whale</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSDLEP00000020261</accession>
-                                    <location>ML702087.1:23639351-23640994</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                 </clade>
                               </clade>
                             </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -78,19 +78,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSSPUG00000000157</name>
-                          <taxonomy>
-                            <id>8508</id>
-                            <scientific_name>Sphenodon punctatus</scientific_name>
-                            <common_name>Tuatara</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSSPUP00000000159</accession>
-                            <location>QEPC01004077.1:996407-1050128</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSSPUG00000000112</name>
                           <taxonomy>
                             <id>8508</id>
@@ -100,6 +87,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSSPUP00000000118</accession>
                             <location>QEPC01004077.1:924651-980082</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSSPUG00000000157</name>
+                          <taxonomy>
+                            <id>8508</id>
+                            <scientific_name>Sphenodon punctatus</scientific_name>
+                            <common_name>Tuatara</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSSPUP00000000159</accession>
+                            <location>QEPC01004077.1:996407-1050128</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                         </clade>
@@ -590,44 +590,6 @@
                             <clade branch_length="0">
                               <confidence type="duplication_confidence_score">1</confidence>
                               <taxonomy>
-                                <id>1825980</id>
-                                <scientific_name>Gopherus evgoodei</scientific_name>
-                                <common_name>Goodes thornscrub tortoise</common_name>
-                              </taxonomy>
-                              <events>
-                                <type>speciation_or_duplication</type>
-                                <duplications>1</duplications>
-                              </events>
-                              <clade branch_length="0">
-                                <name>ENSGEVG00005002370</name>
-                                <taxonomy>
-                                  <id>1825980</id>
-                                  <scientific_name>Gopherus evgoodei</scientific_name>
-                                  <common_name>Goodes thornscrub tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSGEVP00005003254</accession>
-                                  <location>6:87600610-87642054</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSGEVG00005002401</name>
-                                <taxonomy>
-                                  <id>1825980</id>
-                                  <scientific_name>Gopherus evgoodei</scientific_name>
-                                  <common_name>Goodes thornscrub tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSGEVP00005003290</accession>
-                                  <location>6:87649052-87674988</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="duplication_confidence_score">1</confidence>
-                              <taxonomy>
                                 <id>106734</id>
                                 <scientific_name>Chelonoidis abingdonii</scientific_name>
                                 <common_name>Abingdon island giant tortoise</common_name>
@@ -661,6 +623,44 @@
                                   <location>PKMU01007022.1:700317-761431</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <confidence type="duplication_confidence_score">1</confidence>
+                              <taxonomy>
+                                <id>1825980</id>
+                                <scientific_name>Gopherus evgoodei</scientific_name>
+                                <common_name>Goodes thornscrub tortoise</common_name>
+                              </taxonomy>
+                              <events>
+                                <type>speciation_or_duplication</type>
+                                <duplications>1</duplications>
+                              </events>
+                              <clade branch_length="0">
+                                <name>ENSGEVG00005002401</name>
+                                <taxonomy>
+                                  <id>1825980</id>
+                                  <scientific_name>Gopherus evgoodei</scientific_name>
+                                  <common_name>Goodes thornscrub tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSGEVP00005003290</accession>
+                                  <location>6:87649052-87674988</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSGEVG00005002370</name>
+                                <taxonomy>
+                                  <id>1825980</id>
+                                  <scientific_name>Gopherus evgoodei</scientific_name>
+                                  <common_name>Goodes thornscrub tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSGEVP00005003254</accession>
+                                  <location>6:87600610-87642054</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
                               </clade>
                             </clade>
                           </clade>
@@ -1267,19 +1267,6 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
-                                                <name>ENSVPAG00000009617</name>
-                                                <taxonomy>
-                                                  <id>30538</id>
-                                                  <scientific_name>Vicugna pacos</scientific_name>
-                                                  <common_name>Alpaca</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSVPAP00000008952</accession>
-                                                  <location>GeneScaffold_1332:1922670-1979560</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vicugna_pacos</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSVPAG00000009613</name>
                                                 <taxonomy>
                                                   <id>30538</id>
@@ -1289,6 +1276,19 @@
                                                 <sequence>
                                                   <accession source="Ensembl">ENSVPAP00000008948</accession>
                                                   <location>GeneScaffold_1332:1714131-1911109</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vicugna_pacos</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSVPAG00000009617</name>
+                                                <taxonomy>
+                                                  <id>30538</id>
+                                                  <scientific_name>Vicugna pacos</scientific_name>
+                                                  <common_name>Alpaca</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSVPAP00000008952</accession>
+                                                  <location>GeneScaffold_1332:1922670-1979560</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vicugna_pacos</property>
                                               </clade>
@@ -1647,19 +1647,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSPVAG00000007167</name>
-                                            <taxonomy>
-                                              <id>132908</id>
-                                              <scientific_name>Pteropus vampyrus</scientific_name>
-                                              <common_name>Megabat</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPVAP00000006765</accession>
-                                              <location>GeneScaffold_2039:269933-322151</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPVAG00000007164</name>
                                             <taxonomy>
                                               <id>132908</id>
@@ -1669,6 +1656,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSPVAP00000006762</accession>
                                               <location>GeneScaffold_2039:140499-259950</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPVAG00000007167</name>
+                                            <taxonomy>
+                                              <id>132908</id>
+                                              <scientific_name>Pteropus vampyrus</scientific_name>
+                                              <common_name>Megabat</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPVAP00000006765</accession>
+                                              <location>GeneScaffold_2039:269933-322151</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
                                           </clade>
@@ -3858,19 +3858,6 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
-                                                    <name>ENSPREG00000020919</name>
-                                                    <taxonomy>
-                                                      <id>8081</id>
-                                                      <scientific_name>Poecilia reticulata</scientific_name>
-                                                      <common_name>Guppy</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPREP00000030900</accession>
-                                                      <location>LG12:6437887-6439047</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPREG00000020933</name>
                                                     <taxonomy>
                                                       <id>8081</id>
@@ -3880,6 +3867,19 @@
                                                     <sequence>
                                                       <accession source="Ensembl">ENSPREP00000030922</accession>
                                                       <location>LG12:6442259-6452988</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPREG00000020919</name>
+                                                    <taxonomy>
+                                                      <id>8081</id>
+                                                      <scientific_name>Poecilia reticulata</scientific_name>
+                                                      <common_name>Guppy</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPREP00000030900</accession>
+                                                      <location>LG12:6437887-6439047</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
                                                   </clade>
@@ -4743,19 +4743,6 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
-                                                <name>ENSORLG00000022899</name>
-                                                <taxonomy>
-                                                  <id>8090</id>
-                                                  <scientific_name>Oryzias latipes</scientific_name>
-                                                  <common_name>Japanese medaka HdrR</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSORLP00000038022</accession>
-                                                  <location>9:5909407-5924294</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSORLG00000026612</name>
                                                 <taxonomy>
                                                   <id>8090</id>
@@ -4765,6 +4752,19 @@
                                                 <sequence>
                                                   <accession source="Ensembl">ENSORLP00000045283</accession>
                                                   <location>9:5901332-5906618</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSORLG00000022899</name>
+                                                <taxonomy>
+                                                  <id>8090</id>
+                                                  <scientific_name>Oryzias latipes</scientific_name>
+                                                  <common_name>Japanese medaka HdrR</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSORLP00000038022</accession>
+                                                  <location>9:5909407-5924294</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
                                               </clade>
@@ -4820,19 +4820,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSONIG00000040471</name>
-                                              <taxonomy>
-                                                <id>8128</id>
-                                                <scientific_name>Oreochromis niloticus</scientific_name>
-                                                <common_name>Nile tilapia</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSONIP00000064226</accession>
-                                                <location>LG12:26230651-26243790</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oreochromis_niloticus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSONIG00000038906</name>
                                               <taxonomy>
                                                 <id>8128</id>
@@ -4842,6 +4829,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSONIP00000052549</accession>
                                                 <location>LG12:26250501-26252405</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oreochromis_niloticus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSONIG00000040471</name>
+                                              <taxonomy>
+                                                <id>8128</id>
+                                                <scientific_name>Oreochromis niloticus</scientific_name>
+                                                <common_name>Nile tilapia</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSONIP00000064226</accession>
+                                                <location>LG12:26230651-26243790</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oreochromis_niloticus</property>
                                             </clade>
@@ -5422,6 +5422,44 @@
                                           <clade branch_length="0">
                                             <confidence type="duplication_confidence_score">1</confidence>
                                             <taxonomy>
+                                              <id>56723</id>
+                                              <scientific_name>Labrus bergylta</scientific_name>
+                                              <common_name>Ballan wrasse</common_name>
+                                            </taxonomy>
+                                            <events>
+                                              <type>speciation_or_duplication</type>
+                                              <duplications>1</duplications>
+                                            </events>
+                                            <clade branch_length="0">
+                                              <name>ENSLBEG00000024112</name>
+                                              <taxonomy>
+                                                <id>56723</id>
+                                                <scientific_name>Labrus bergylta</scientific_name>
+                                                <common_name>Ballan wrasse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSLBEP00000031957</accession>
+                                                <location>FKLU01000208.1:516059-518695</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSLBEG00000024135</name>
+                                              <taxonomy>
+                                                <id>56723</id>
+                                                <scientific_name>Labrus bergylta</scientific_name>
+                                                <common_name>Ballan wrasse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSLBEP00000031995</accession>
+                                                <location>FKLU01000208.1:522799-535231</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <confidence type="duplication_confidence_score">1</confidence>
+                                            <taxonomy>
                                               <id>215358</id>
                                               <scientific_name>Larimichthys crocea</scientific_name>
                                               <common_name>Large yellow croaker</common_name>
@@ -5457,44 +5495,6 @@
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
                                             </clade>
                                           </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="duplication_confidence_score">1</confidence>
-                                            <taxonomy>
-                                              <id>56723</id>
-                                              <scientific_name>Labrus bergylta</scientific_name>
-                                              <common_name>Ballan wrasse</common_name>
-                                            </taxonomy>
-                                            <events>
-                                              <type>speciation_or_duplication</type>
-                                              <duplications>1</duplications>
-                                            </events>
-                                            <clade branch_length="0">
-                                              <name>ENSLBEG00000024135</name>
-                                              <taxonomy>
-                                                <id>56723</id>
-                                                <scientific_name>Labrus bergylta</scientific_name>
-                                                <common_name>Ballan wrasse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSLBEP00000031995</accession>
-                                                <location>FKLU01000208.1:522799-535231</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSLBEG00000024112</name>
-                                              <taxonomy>
-                                                <id>56723</id>
-                                                <scientific_name>Labrus bergylta</scientific_name>
-                                                <common_name>Ballan wrasse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSLBEP00000031957</accession>
-                                                <location>FKLU01000208.1:516059-518695</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                                            </clade>
-                                          </clade>
                                         </clade>
                                         <clade branch_length="0.024952">
                                           <confidence type="bootstrap">1</confidence>
@@ -5515,19 +5515,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSNFUG00015017100</name>
-                                              <taxonomy>
-                                                <id>105023</id>
-                                                <scientific_name>Nothobranchius furzeri</scientific_name>
-                                                <common_name>Turquoise killifish</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSNFUP00015035180</accession>
-                                                <location>sgr18:34414981-34435723</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nothobranchius_furzeri</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSNFUG00015017115</name>
                                               <taxonomy>
                                                 <id>105023</id>
@@ -5537,6 +5524,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSNFUP00015035209</accession>
                                                 <location>sgr18:34447013-34457357</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nothobranchius_furzeri</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSNFUG00015017100</name>
+                                              <taxonomy>
+                                                <id>105023</id>
+                                                <scientific_name>Nothobranchius furzeri</scientific_name>
+                                                <common_name>Turquoise killifish</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSNFUP00015035180</accession>
+                                                <location>sgr18:34414981-34435723</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nothobranchius_furzeri</property>
                                             </clade>

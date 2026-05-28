@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1146,20 +1146,6 @@
                                             <common_name>Chimpanzees</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPPAG00000029002</name>
-                                            <taxonomy>
-                                              <id>9597</id>
-                                              <scientific_name>Pan paniscus</scientific_name>
-                                              <common_name>Bonobo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPAP00000011607</accession>
-                                              <name>PEA15-202</name>
-                                              <location>1:139480394-139490503</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPTRG00000001545</name>
                                             <taxonomy>
                                               <id>9598</id>
@@ -1172,6 +1158,20 @@
                                               <location>1:138348594-138358695</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPPAG00000029002</name>
+                                            <taxonomy>
+                                              <id>9597</id>
+                                              <scientific_name>Pan paniscus</scientific_name>
+                                              <common_name>Bonobo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPAP00000011607</accession>
+                                              <name>PEA15-202</name>
+                                              <location>1:139480394-139490503</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.003168">
@@ -1705,6 +1705,42 @@
                                       <common_name>Tooth whales</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
+                                      <confidence type="bootstrap">34</confidence>
+                                      <taxonomy>
+                                        <id>9722</id>
+                                        <scientific_name>Odontoceti</scientific_name>
+                                        <common_name>Tooth whales</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0">
+                                        <name>ENSPSNG00000006605</name>
+                                        <taxonomy>
+                                          <id>42100</id>
+                                          <scientific_name>Phocoena sinus</scientific_name>
+                                          <common_name>Vaquita</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPSNP00000008951</accession>
+                                          <name>PEA15-201</name>
+                                          <location>1:117501707-117511862</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSTTRG00000001834</name>
+                                        <taxonomy>
+                                          <id>9739</id>
+                                          <scientific_name>Tursiops truncatus</scientific_name>
+                                          <common_name>Dolphin</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSTTRP00000001725</accession>
+                                          <name>PEA15-201</name>
+                                          <location>GeneScaffold_2156:459330-465111</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <taxonomy>
                                         <id>9722</id>
                                         <scientific_name>Odontoceti</scientific_name>
@@ -1758,42 +1794,6 @@
                                           <location>4:69050507-69059486</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <confidence type="bootstrap">34</confidence>
-                                      <taxonomy>
-                                        <id>9722</id>
-                                        <scientific_name>Odontoceti</scientific_name>
-                                        <common_name>Tooth whales</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0">
-                                        <name>ENSTTRG00000001834</name>
-                                        <taxonomy>
-                                          <id>9739</id>
-                                          <scientific_name>Tursiops truncatus</scientific_name>
-                                          <common_name>Dolphin</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSTTRP00000001725</accession>
-                                          <name>PEA15-201</name>
-                                          <location>GeneScaffold_2156:459330-465111</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSPSNG00000006605</name>
-                                        <taxonomy>
-                                          <id>42100</id>
-                                          <scientific_name>Phocoena sinus</scientific_name>
-                                          <common_name>Vaquita</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPSNP00000008951</accession>
-                                          <name>PEA15-201</name>
-                                          <location>1:117501707-117511862</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -1866,41 +1866,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <confidence type="bootstrap">70</confidence>
-                                        <taxonomy>
-                                          <id>9895</id>
-                                          <scientific_name>Bovidae</scientific_name>
-                                          <common_name>Bovids</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.007629">
-                                          <name>ENSBIXG00005017709</name>
-                                          <taxonomy>
-                                            <id>30522</id>
-                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                            <common_name>Hybrid - Bos Indicus</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBIXP00005036228</accession>
-                                            <name>PEA15-201</name>
-                                            <location>3:9470529-9481487</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                        </clade>
-                                        <clade branch_length="0.030805">
-                                          <name>ENSCHIG00000026689</name>
-                                          <taxonomy>
-                                            <id>9925</id>
-                                            <scientific_name>Capra hircus reference breed</scientific_name>
-                                            <common_name>Goat</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCHIP00000032907</accession>
-                                            <location>1:105817314-105821704</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <taxonomy>
                                           <id>9895</id>
                                           <scientific_name>Bovidae</scientific_name>
@@ -1972,6 +1937,41 @@
                                             <accession source="Ensembl">ENSCHIP00000028744</accession>
                                             <name>PEA15-201</name>
                                             <location>3:110460350-110462198</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <confidence type="bootstrap">70</confidence>
+                                        <taxonomy>
+                                          <id>9895</id>
+                                          <scientific_name>Bovidae</scientific_name>
+                                          <common_name>Bovids</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.007629">
+                                          <name>ENSBIXG00005017709</name>
+                                          <taxonomy>
+                                            <id>30522</id>
+                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                            <common_name>Hybrid - Bos Indicus</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBIXP00005036228</accession>
+                                            <name>PEA15-201</name>
+                                            <location>3:9470529-9481487</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                        </clade>
+                                        <clade branch_length="0.030805">
+                                          <name>ENSCHIG00000026689</name>
+                                          <taxonomy>
+                                            <id>9925</id>
+                                            <scientific_name>Capra hircus reference breed</scientific_name>
+                                            <common_name>Goat</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCHIP00000032907</accession>
+                                            <location>1:105817314-105821704</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
                                         </clade>
@@ -2091,20 +2091,6 @@
                                       <scientific_name>Ursus</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSUAMG00000019919</name>
-                                      <taxonomy>
-                                        <id>9643</id>
-                                        <scientific_name>Ursus americanus</scientific_name>
-                                        <common_name>American black bear</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSUAMP00000025620</accession>
-                                        <name>PEA15-201</name>
-                                        <location>LZNR01005688.1:100902-104797</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSUMAG00000000717</name>
                                       <taxonomy>
                                         <id>29073</id>
@@ -2117,6 +2103,20 @@
                                         <location>KK498656.1:891919-893618</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSUAMG00000019919</name>
+                                      <taxonomy>
+                                        <id>9643</id>
+                                        <scientific_name>Ursus americanus</scientific_name>
+                                        <common_name>American black bear</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSUAMP00000025620</accession>
+                                        <name>PEA15-201</name>
+                                        <location>LZNR01005688.1:100902-104797</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.0032">
@@ -2234,20 +2234,6 @@
                                       <scientific_name>Panthera</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPPRG00000007830</name>
-                                      <taxonomy>
-                                        <id>9691</id>
-                                        <scientific_name>Panthera pardus</scientific_name>
-                                        <common_name>Leopard</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPPRP00000015156</accession>
-                                        <name>PEA15-201</name>
-                                        <location>KV860423.1:1664434-1667536</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPTIG00000010354</name>
                                       <taxonomy>
                                         <id>74533</id>
@@ -2260,6 +2246,20 @@
                                         <location>KE721995.1:24556-31458</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPPRG00000007830</name>
+                                      <taxonomy>
+                                        <id>9691</id>
+                                        <scientific_name>Panthera pardus</scientific_name>
+                                        <common_name>Leopard</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPPRP00000015156</accession>
+                                        <name>PEA15-201</name>
+                                        <location>KV860423.1:1664434-1667536</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0">
@@ -2790,20 +2790,6 @@
                                               <scientific_name>Amphiprion</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSAPEG00000000320</name>
-                                              <taxonomy>
-                                                <id>161767</id>
-                                                <scientific_name>Amphiprion percula</scientific_name>
-                                                <common_name>Orange clownfish</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSAPEP00000000402</accession>
-                                                <name>PEA15-201</name>
-                                                <location>23:13256546-13309889</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSAOCG00000025361</name>
                                               <taxonomy>
                                                 <id>80972</id>
@@ -2816,6 +2802,20 @@
                                                 <location>23:12704861-12758428</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_ocellaris</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSAPEG00000000320</name>
+                                              <taxonomy>
+                                                <id>161767</id>
+                                                <scientific_name>Amphiprion percula</scientific_name>
+                                                <common_name>Orange clownfish</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSAPEP00000000402</accession>
+                                                <name>PEA15-201</name>
+                                                <location>23:13256546-13309889</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0">
@@ -3092,42 +3092,6 @@
                                     <common_name>Teleost fishes</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <confidence type="bootstrap">1</confidence>
-                                    <taxonomy>
-                                      <id>8111</id>
-                                      <scientific_name>Perciformes</scientific_name>
-                                      <common_name>Perches and others</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.023116">
-                                      <name>ENSCGOG00000012082</name>
-                                      <taxonomy>
-                                        <id>56716</id>
-                                        <scientific_name>Cottoperca gobio</scientific_name>
-                                        <common_name>Channel bull blenny</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCGOP00000025587</accession>
-                                        <name>pea15-201</name>
-                                        <location>18:12608383-12637183</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
-                                    </clade>
-                                    <clade branch_length="0.025997">
-                                      <name>ENSSLUG00000001548</name>
-                                      <taxonomy>
-                                        <id>283035</id>
-                                        <scientific_name>Sander lucioperca</scientific_name>
-                                        <common_name>Pike-perch</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSLUP00000003543</accession>
-                                        <name>PEA15-201</name>
-                                        <location>VTTG01000019.1:3917411-3966424</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <confidence type="duplication_confidence_score">0</confidence>
                                     <taxonomy>
                                       <id>1489922</id>
@@ -3209,6 +3173,42 @@
                                         <location>CAJNNU010000005.1:3913517-3970874</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">1</confidence>
+                                    <taxonomy>
+                                      <id>8111</id>
+                                      <scientific_name>Perciformes</scientific_name>
+                                      <common_name>Perches and others</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.023116">
+                                      <name>ENSCGOG00000012082</name>
+                                      <taxonomy>
+                                        <id>56716</id>
+                                        <scientific_name>Cottoperca gobio</scientific_name>
+                                        <common_name>Channel bull blenny</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCGOP00000025587</accession>
+                                        <name>pea15-201</name>
+                                        <location>18:12608383-12637183</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
+                                    </clade>
+                                    <clade branch_length="0.025997">
+                                      <name>ENSSLUG00000001548</name>
+                                      <taxonomy>
+                                        <id>283035</id>
+                                        <scientific_name>Sander lucioperca</scientific_name>
+                                        <common_name>Pike-perch</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSLUP00000003543</accession>
+                                        <name>PEA15-201</name>
+                                        <location>VTTG01000019.1:3917411-3966424</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
                                     </clade>
                                   </clade>
                                 </clade>
@@ -3745,19 +3745,6 @@
                                 <scientific_name>Oncorhynchus</scientific_name>
                               </taxonomy>
                               <clade branch_length="0.003212">
-                                <name>ENSOMYG00000017562</name>
-                                <taxonomy>
-                                  <id>8022</id>
-                                  <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                  <common_name>Rainbow trout</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOMYP00000037775</accession>
-                                  <location>21:40229017-40285462</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                              </clade>
-                              <clade branch_length="0.003212">
                                 <name>ENSOTSG00005062726</name>
                                 <taxonomy>
                                   <id>74940</id>
@@ -3770,6 +3757,19 @@
                                   <location>LG15:18914485-18928801</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                              </clade>
+                              <clade branch_length="0.003212">
+                                <name>ENSOMYG00000017562</name>
+                                <taxonomy>
+                                  <id>8022</id>
+                                  <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                  <common_name>Rainbow trout</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOMYP00000037775</accession>
+                                  <location>21:40229017-40285462</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
                               </clade>
                             </clade>
                           </clade>

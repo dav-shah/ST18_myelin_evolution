@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -331,6 +331,40 @@
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <confidence type="bootstrap">81</confidence>
+                                                <taxonomy>
+                                                  <id>9528</id>
+                                                  <scientific_name>Cercopithecinae</scientific_name>
+                                                  <common_name>Old World monkeys</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0">
+                                                  <name>ENSCATG00000042140</name>
+                                                  <taxonomy>
+                                                    <id>9531</id>
+                                                    <scientific_name>Cercocebus atys</scientific_name>
+                                                    <common_name>Sooty mangabey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCATP00000038957</accession>
+                                                    <location>KQ012541.1:1000380-1053287</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPANG00000022823</name>
+                                                  <taxonomy>
+                                                    <id>9555</id>
+                                                    <scientific_name>Papio anubis</scientific_name>
+                                                    <common_name>Olive baboon</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPANP00000049294</accession>
+                                                    <location>17:43010908-43063066</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <taxonomy>
                                                   <id>9539</id>
                                                   <scientific_name>Macaca</scientific_name>
@@ -384,40 +418,6 @@
                                                     <location>KQ008639.1:7843819-7897949</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <confidence type="bootstrap">81</confidence>
-                                                <taxonomy>
-                                                  <id>9528</id>
-                                                  <scientific_name>Cercopithecinae</scientific_name>
-                                                  <common_name>Old World monkeys</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0">
-                                                  <name>ENSCATG00000042140</name>
-                                                  <taxonomy>
-                                                    <id>9531</id>
-                                                    <scientific_name>Cercocebus atys</scientific_name>
-                                                    <common_name>Sooty mangabey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCATP00000038957</accession>
-                                                    <location>KQ012541.1:1000380-1053287</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <name>ENSPANG00000022823</name>
-                                                  <taxonomy>
-                                                    <id>9555</id>
-                                                    <scientific_name>Papio anubis</scientific_name>
-                                                    <common_name>Olive baboon</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPANP00000049294</accession>
-                                                    <location>17:43010908-43063066</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -570,20 +570,6 @@
                                               <common_name>Chimpanzees</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPPAG00000032931</name>
-                                              <taxonomy>
-                                                <id>9597</id>
-                                                <scientific_name>Pan paniscus</scientific_name>
-                                                <common_name>Bonobo</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPPAP00000019464</accession>
-                                                <name>FAM117A-201</name>
-                                                <location>17:48528161-48580886</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPTRG00000009382</name>
                                               <taxonomy>
                                                 <id>9598</id>
@@ -596,6 +582,20 @@
                                                 <location>17:48825052-48879090</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPPAG00000032931</name>
+                                              <taxonomy>
+                                                <id>9597</id>
+                                                <scientific_name>Pan paniscus</scientific_name>
+                                                <common_name>Bonobo</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPPAP00000019464</accession>
+                                                <name>FAM117A-201</name>
+                                                <location>17:48528161-48580886</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0">
@@ -2044,20 +2044,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSBGRG00000023813</name>
-                                                  <taxonomy>
-                                                    <id>30521</id>
-                                                    <scientific_name>Bos grunniens</scientific_name>
-                                                    <common_name>Domestic yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBGRP00000038064</accession>
-                                                    <name>FAM117A-201</name>
-                                                    <location>19:29939056-29984872</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSBMUG00000022672</name>
                                                   <taxonomy>
                                                     <id>72004</id>
@@ -2070,6 +2056,20 @@
                                                     <location>JH880613.1:1522066-1551787</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBGRG00000023813</name>
+                                                  <taxonomy>
+                                                    <id>30521</id>
+                                                    <scientific_name>Bos grunniens</scientific_name>
+                                                    <common_name>Domestic yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBGRP00000038064</accession>
+                                                    <name>FAM117A-201</name>
+                                                    <location>19:29939056-29984872</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.001727">
@@ -7820,20 +7820,6 @@
                                               <scientific_name>Poecilia</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPLAG00000016015</name>
-                                              <taxonomy>
-                                                <id>48699</id>
-                                                <scientific_name>Poecilia latipinna</scientific_name>
-                                                <common_name>Sailfin molly</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPLAP00000027425</accession>
-                                                <name>glcci1a-201</name>
-                                                <location>KQ547891.1:54776-61839</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPFOG00000008874</name>
                                               <taxonomy>
                                                 <id>48698</id>
@@ -7846,6 +7832,20 @@
                                                 <location>KI519706.1:2135953-2140857</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPLAG00000016015</name>
+                                              <taxonomy>
+                                                <id>48699</id>
+                                                <scientific_name>Poecilia latipinna</scientific_name>
+                                                <common_name>Sailfin molly</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPLAP00000027425</accession>
+                                                <name>glcci1a-201</name>
+                                                <location>KQ547891.1:54776-61839</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.057617">
@@ -8844,19 +8844,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSACAG00000039302</name>
-                                      <taxonomy>
-                                        <id>28377</id>
-                                        <scientific_name>Anolis carolinensis reference strain</scientific_name>
-                                        <common_name>Green anole</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSACAP00000036846</accession>
-                                        <location>6:23758148-23780798</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anolis_carolinensis</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSACAG00000013179</name>
                                       <taxonomy>
                                         <id>28377</id>
@@ -8866,6 +8853,19 @@
                                       <sequence>
                                         <accession source="Ensembl">ENSACAP00000012957</accession>
                                         <location>6:23791499-23791798</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anolis_carolinensis</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSACAG00000039302</name>
+                                      <taxonomy>
+                                        <id>28377</id>
+                                        <scientific_name>Anolis carolinensis reference strain</scientific_name>
+                                        <common_name>Green anole</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSACAP00000036846</accession>
+                                        <location>6:23758148-23780798</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anolis_carolinensis</property>
                                     </clade>
@@ -9283,19 +9283,6 @@
                                                               <common_name>Hominines</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSGGOG00000011819</name>
-                                                              <taxonomy>
-                                                                <id>9595</id>
-                                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                                <common_name>Gorilla</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSGGOP00000039557</accession>
-                                                                <location>7:7845626-7934428</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSPTRG00000018929</name>
                                                               <taxonomy>
                                                                 <id>9598</id>
@@ -9308,6 +9295,19 @@
                                                                 <location>7:6995885-7116242</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSGGOG00000011819</name>
+                                                              <taxonomy>
+                                                                <id>9595</id>
+                                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                                <common_name>Gorilla</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSGGOP00000039557</accession>
+                                                                <location>7:7845626-7934428</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.001893">
@@ -14259,20 +14259,6 @@
                                                             <common_name>Macaques</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSMMUG00000021152</name>
-                                                            <taxonomy>
-                                                              <id>9544</id>
-                                                              <scientific_name>Macaca mulatta</scientific_name>
-                                                              <common_name>Macaque</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMMUP00000027846</accession>
-                                                              <name>FAM117B-201</name>
-                                                              <location>12:89995486-90129517</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSMFAG00000045349</name>
                                                             <taxonomy>
                                                               <id>9541</id>
@@ -14285,6 +14271,20 @@
                                                               <location>12:90367427-90501638</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSMMUG00000021152</name>
+                                                            <taxonomy>
+                                                              <id>9544</id>
+                                                              <scientific_name>Macaca mulatta</scientific_name>
+                                                              <common_name>Macaque</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMMUP00000027846</accession>
+                                                              <name>FAM117B-201</name>
+                                                              <location>12:89995486-90129517</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.001647">
@@ -14755,19 +14755,6 @@
                                                       <duplications>1</duplications>
                                                     </events>
                                                     <clade branch_length="0">
-                                                      <name>ENSCDRG00005019283</name>
-                                                      <taxonomy>
-                                                        <id>9838</id>
-                                                        <scientific_name>Camelus dromedarius</scientific_name>
-                                                        <common_name>Arabian camel</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSCDRP00005028034</accession>
-                                                        <location>5:68837833-68838159</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSCDRG00005019289</name>
                                                       <taxonomy>
                                                         <id>9838</id>
@@ -14777,6 +14764,19 @@
                                                       <sequence>
                                                         <accession source="Ensembl">ENSCDRP00005028055</accession>
                                                         <location>5:68843133-68859851</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSCDRG00005019283</name>
+                                                      <taxonomy>
+                                                        <id>9838</id>
+                                                        <scientific_name>Camelus dromedarius</scientific_name>
+                                                        <common_name>Arabian camel</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSCDRP00005028034</accession>
+                                                        <location>5:68837833-68838159</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
                                                     </clade>
@@ -15253,19 +15253,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSUMAG00000021898</name>
-                                                        <taxonomy>
-                                                          <id>29073</id>
-                                                          <scientific_name>Ursus maritimus</scientific_name>
-                                                          <common_name>Polar bear</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSUMAP00000030226</accession>
-                                                          <location>KK498562.1:46399832-46400351</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSUMAG00000021893</name>
                                                         <taxonomy>
                                                           <id>29073</id>
@@ -15275,6 +15262,19 @@
                                                         <sequence>
                                                           <accession source="Ensembl">ENSUMAP00000030222</accession>
                                                           <location>KK498562.1:46372512-46392404</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSUMAG00000021898</name>
+                                                        <taxonomy>
+                                                          <id>29073</id>
+                                                          <scientific_name>Ursus maritimus</scientific_name>
+                                                          <common_name>Polar bear</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSUMAP00000030226</accession>
+                                                          <location>KK498562.1:46399832-46400351</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                       </clade>
@@ -15755,6 +15755,19 @@
                                 <common_name>Terrapins</common_name>
                               </taxonomy>
                               <clade branch_length="0">
+                                <name>ENSCPBG00000011285</name>
+                                <taxonomy>
+                                  <id>8478</id>
+                                  <scientific_name>Chrysemys picta bellii</scientific_name>
+                                  <common_name>Painted turtle</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCPBP00000015230</accession>
+                                  <location>11:2807297-2874569</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
+                              </clade>
+                              <clade branch_length="0">
                                 <name>ENSTMTG00000011056</name>
                                 <taxonomy>
                                   <id>2587831</id>
@@ -15767,19 +15780,6 @@
                                   <location>PRFB02000063.1:57171839-57250022</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSCPBG00000011285</name>
-                                <taxonomy>
-                                  <id>8478</id>
-                                  <scientific_name>Chrysemys picta bellii</scientific_name>
-                                  <common_name>Painted turtle</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCPBP00000015230</accession>
-                                  <location>11:2807297-2874569</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
                               </clade>
                             </clade>
                             <clade branch_length="0.011125">
@@ -15926,19 +15926,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSLLTG00000013814</name>
-                                    <taxonomy>
-                                      <id>8630</id>
-                                      <scientific_name>Laticauda laticaudata</scientific_name>
-                                      <common_name>Blue-ringed sea krait</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSLLTP00000018230</accession>
-                                      <location>BHFT01049336.1:6759-11949</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSLLTG00000013817</name>
                                     <taxonomy>
                                       <id>8630</id>
@@ -15948,6 +15935,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSLLTP00000018234</accession>
                                       <location>BHFT01049336.1:13595-13921</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSLLTG00000013814</name>
+                                    <taxonomy>
+                                      <id>8630</id>
+                                      <scientific_name>Laticauda laticaudata</scientific_name>
+                                      <common_name>Blue-ringed sea krait</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSLLTP00000018230</accession>
+                                      <location>BHFT01049336.1:6759-11949</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
                                   </clade>
@@ -16137,6 +16137,44 @@
                                 <common_name>Core landbirds</common_name>
                               </taxonomy>
                               <clade branch_length="0">
+                                <confidence type="duplication_confidence_score">1</confidence>
+                                <taxonomy>
+                                  <id>223781</id>
+                                  <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                                  <common_name>Golden eagle</common_name>
+                                </taxonomy>
+                                <events>
+                                  <type>speciation_or_duplication</type>
+                                  <duplications>1</duplications>
+                                </events>
+                                <clade branch_length="0">
+                                  <name>ENSACCG00020003192</name>
+                                  <taxonomy>
+                                    <id>223781</id>
+                                    <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                                    <common_name>Golden eagle</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSACCP00020004637</accession>
+                                    <location>6:23775287-23775622</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSACCG00020003182</name>
+                                  <taxonomy>
+                                    <id>223781</id>
+                                    <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                                    <common_name>Golden eagle</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSACCP00020004627</accession>
+                                    <location>6:23762441-23772945</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
                                 <taxonomy>
                                   <id>3073809</id>
                                   <scientific_name>Australaves</scientific_name>
@@ -16187,19 +16225,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSSCAG00000002518</name>
-                                            <taxonomy>
-                                              <id>9135</id>
-                                              <scientific_name>Serinus canaria</scientific_name>
-                                              <common_name>Common canary</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSSCAP00000002907</accession>
-                                              <location>HG009217.1:25664357-25664683</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSSCAG00000002521</name>
                                             <taxonomy>
                                               <id>9135</id>
@@ -16210,6 +16235,19 @@
                                               <accession source="Ensembl">ENSSCAP00000002915</accession>
                                               <name>FAM117B-201</name>
                                               <location>HG009217.1:25666874-25675347</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSSCAG00000002518</name>
+                                            <taxonomy>
+                                              <id>9135</id>
+                                              <scientific_name>Serinus canaria</scientific_name>
+                                              <common_name>Common canary</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSSCAP00000002907</accession>
+                                              <location>HG009217.1:25664357-25664683</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                                           </clade>
@@ -16287,44 +16325,6 @@
                                     <location>6:13126400-13156191</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="duplication_confidence_score">1</confidence>
-                                <taxonomy>
-                                  <id>223781</id>
-                                  <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                                  <common_name>Golden eagle</common_name>
-                                </taxonomy>
-                                <events>
-                                  <type>speciation_or_duplication</type>
-                                  <duplications>1</duplications>
-                                </events>
-                                <clade branch_length="0">
-                                  <name>ENSACCG00020003182</name>
-                                  <taxonomy>
-                                    <id>223781</id>
-                                    <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                                    <common_name>Golden eagle</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSACCP00020004627</accession>
-                                    <location>6:23762441-23772945</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
-                                </clade>
-                                <clade branch_length="0">
-                                  <name>ENSACCG00020003192</name>
-                                  <taxonomy>
-                                    <id>223781</id>
-                                    <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                                    <common_name>Golden eagle</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSACCP00020004637</accession>
-                                    <location>6:23775287-23775622</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
                                 </clade>
                               </clade>
                             </clade>

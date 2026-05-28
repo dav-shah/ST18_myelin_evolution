@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -409,20 +409,6 @@
                                                       <scientific_name>Mus</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMUSG00000039208</name>
-                                                      <taxonomy>
-                                                        <id>10090</id>
-                                                        <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                        <common_name>Mouse</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMUSP00000038126</accession>
-                                                        <name>Metrnl-201</name>
-                                                        <location>11:121592370-121607132</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMSIG00000011174</name>
                                                       <taxonomy>
                                                         <id>10103</id>
@@ -435,6 +421,20 @@
                                                         <location>QGOO01036728.1:40592-54573</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMUSG00000039208</name>
+                                                      <taxonomy>
+                                                        <id>10090</id>
+                                                        <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                        <common_name>Mouse</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMUSP00000038126</accession>
+                                                        <name>Metrnl-201</name>
+                                                        <location>11:121592370-121607132</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.004151">
@@ -6530,6 +6530,39 @@
                               <scientific_name>Salmoninae</scientific_name>
                               <common_name>Trouts, salmons &amp; chars</common_name>
                             </taxonomy>
+                            <clade branch_length="0.00358">
+                              <name>ENSOMYG00000066756</name>
+                              <taxonomy>
+                                <id>8022</id>
+                                <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                <common_name>Rainbow trout</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOMYP00000039955</accession>
+                                <location>JAAXML020000651.1:31380-36833</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                            </clade>
+                            <clade branch_length="0.014586">
+                              <name>ENSSTUG00000044102</name>
+                              <taxonomy>
+                                <id>8032</id>
+                                <scientific_name>Salmo trutta</scientific_name>
+                                <common_name>Brown trout</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSTUP00000098157</accession>
+                                <location>32:30083844-30095288</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
+                            <taxonomy>
+                              <id>504568</id>
+                              <scientific_name>Salmoninae</scientific_name>
+                              <common_name>Trouts, salmons &amp; chars</common_name>
+                            </taxonomy>
                             <clade branch_length="0.001678">
                               <taxonomy>
                                 <id>8016</id>
@@ -6640,39 +6673,6 @@
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>504568</id>
-                              <scientific_name>Salmoninae</scientific_name>
-                              <common_name>Trouts, salmons &amp; chars</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.00358">
-                              <name>ENSOMYG00000066756</name>
-                              <taxonomy>
-                                <id>8022</id>
-                                <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                <common_name>Rainbow trout</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOMYP00000039955</accession>
-                                <location>JAAXML020000651.1:31380-36833</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                            </clade>
-                            <clade branch_length="0.014586">
-                              <name>ENSSTUG00000044102</name>
-                              <taxonomy>
-                                <id>8032</id>
-                                <scientific_name>Salmo trutta</scientific_name>
-                                <common_name>Brown trout</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSTUP00000098157</accession>
-                                <location>32:30083844-30095288</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
                             </clade>
                           </clade>
                         </clade>

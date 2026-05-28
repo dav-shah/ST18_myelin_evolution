@@ -1,13 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
         <scientific_name>Vertebrata</scientific_name>
         <common_name>Vertebrates</common_name>
       </taxonomy>
+      <clade branch_length="0">
+        <confidence type="bootstrap">2</confidence>
+        <taxonomy>
+          <id>1476529</id>
+          <scientific_name>Cyclostomata</scientific_name>
+          <common_name>Jawless vertebrates</common_name>
+        </taxonomy>
+        <clade branch_length="1.18536">
+          <name>ENSPMAG00000003561</name>
+          <taxonomy>
+            <id>7757</id>
+            <scientific_name>Petromyzon marinus</scientific_name>
+            <common_name>Lamprey</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSPMAP00000003874</accession>
+            <location>GL476335:232975-245120</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
+        </clade>
+        <clade branch_length="1.7075">
+          <name>ENSEBUG00000009758</name>
+          <taxonomy>
+            <id>7764</id>
+            <scientific_name>Eptatretus burgeri</scientific_name>
+            <common_name>Hagfish</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSEBUP00000015478</accession>
+            <location>FYBX02000016.1:163570-230194</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+        </clade>
+      </clade>
       <clade branch_length="0">
         <confidence type="bootstrap">1</confidence>
         <confidence type="duplication_confidence_score">0.8226</confidence>
@@ -465,20 +499,6 @@
                                                     <common_name>Cattle</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSBTAG00000002561</name>
-                                                    <taxonomy>
-                                                      <id>9913</id>
-                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBTAP00000003317</accession>
-                                                      <name>CCDC120-202</name>
-                                                      <location>X:87136490-87152934</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSBIXG00005010246</name>
                                                     <taxonomy>
                                                       <id>30522</id>
@@ -492,6 +512,20 @@
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                   </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBTAG00000002561</name>
+                                                    <taxonomy>
+                                                      <id>9913</id>
+                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBTAP00000003317</accession>
+                                                      <name>CCDC120-202</name>
+                                                      <location>X:87136490-87152934</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                  </clade>
                                                 </clade>
                                                 <clade branch_length="0.001137">
                                                   <confidence type="bootstrap">60</confidence>
@@ -500,20 +534,6 @@
                                                     <scientific_name>Bos</scientific_name>
                                                     <common_name>Cattle</common_name>
                                                   </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBGRG00000020146</name>
-                                                    <taxonomy>
-                                                      <id>30521</id>
-                                                      <scientific_name>Bos grunniens</scientific_name>
-                                                      <common_name>Domestic yak</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBGRP00000032305</accession>
-                                                      <name>CCDC120-204</name>
-                                                      <location>X:94847674-94859781</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                  </clade>
                                                   <clade branch_length="0">
                                                     <name>ENSBMUG00000004689</name>
                                                     <taxonomy>
@@ -527,6 +547,20 @@
                                                       <location>JH880360.1:943964-960497</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBGRG00000020146</name>
+                                                    <taxonomy>
+                                                      <id>30521</id>
+                                                      <scientific_name>Bos grunniens</scientific_name>
+                                                      <common_name>Domestic yak</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBGRP00000032305</accession>
+                                                      <name>CCDC120-204</name>
+                                                      <location>X:94847674-94859781</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -858,20 +892,6 @@
                                           <common_name>Gray wolf</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSCAFG00845031030</name>
-                                          <taxonomy>
-                                            <id>9615</id>
-                                            <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                            <common_name>Dog</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCAFP00845043379</accession>
-                                            <name>CCDC120-201</name>
-                                            <location>X:42338081-42353858</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCAFG00020020270</name>
                                           <taxonomy>
                                             <id>286419</id>
@@ -884,6 +904,20 @@
                                             <location>QKWQ01001491.1:6363031-6371805</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCAFG00845031030</name>
+                                          <taxonomy>
+                                            <id>9615</id>
+                                            <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                            <common_name>Dog</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCAFP00845043379</accession>
+                                            <name>CCDC120-201</name>
+                                            <location>X:42338081-42353858</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.007672">
@@ -1875,20 +1909,6 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPANG00000003148</name>
-                                              <taxonomy>
-                                                <id>9555</id>
-                                                <scientific_name>Papio anubis</scientific_name>
-                                                <common_name>Olive baboon</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPANP00000007288</accession>
-                                                <name>CCDC120-201</name>
-                                                <location>X:96333377-96340206</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMLEG00000035115</name>
                                               <taxonomy>
                                                 <id>9568</id>
@@ -1901,6 +1921,20 @@
                                                 <location>KN976210.1:2020372-2030807</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPANG00000003148</name>
+                                              <taxonomy>
+                                                <id>9555</id>
+                                                <scientific_name>Papio anubis</scientific_name>
+                                                <common_name>Olive baboon</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPANP00000007288</accession>
+                                                <name>CCDC120-201</name>
+                                                <location>X:96333377-96340206</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.001142">
@@ -6736,20 +6770,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSECAG00000022618</name>
-                                  <taxonomy>
-                                    <id>9796</id>
-                                    <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                    <common_name>Horse</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSECAP00000020056</accession>
-                                    <name>INAVA-201</name>
-                                    <location>30:29357114-29374849</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSECAG00000029206</name>
                                   <taxonomy>
                                     <id>9796</id>
@@ -6760,6 +6780,20 @@
                                     <accession source="Ensembl">ENSECAP00000044467</accession>
                                     <name>INAVA-201</name>
                                     <location>PJAA01004526.1:14879-36061</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSECAG00000022618</name>
+                                  <taxonomy>
+                                    <id>9796</id>
+                                    <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                    <common_name>Horse</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSECAP00000020056</accession>
+                                    <name>INAVA-201</name>
+                                    <location>30:29357114-29374849</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                                 </clade>
@@ -10278,40 +10312,6 @@
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
           </clade>
-        </clade>
-      </clade>
-      <clade branch_length="0">
-        <confidence type="bootstrap">2</confidence>
-        <taxonomy>
-          <id>1476529</id>
-          <scientific_name>Cyclostomata</scientific_name>
-          <common_name>Jawless vertebrates</common_name>
-        </taxonomy>
-        <clade branch_length="1.18536">
-          <name>ENSPMAG00000003561</name>
-          <taxonomy>
-            <id>7757</id>
-            <scientific_name>Petromyzon marinus</scientific_name>
-            <common_name>Lamprey</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSPMAP00000003874</accession>
-            <location>GL476335:232975-245120</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
-        </clade>
-        <clade branch_length="1.7075">
-          <name>ENSEBUG00000009758</name>
-          <taxonomy>
-            <id>7764</id>
-            <scientific_name>Eptatretus burgeri</scientific_name>
-            <common_name>Hagfish</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSEBUP00000015478</accession>
-            <location>FYBX02000016.1:163570-230194</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
         </clade>
       </clade>
     </clade>

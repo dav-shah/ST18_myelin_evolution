@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1229,20 +1229,6 @@
                                                     <common_name>Cattle</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0.000679">
-                                                    <name>ENSBMUG00000011403</name>
-                                                    <taxonomy>
-                                                      <id>72004</id>
-                                                      <scientific_name>Bos mutus</scientific_name>
-                                                      <common_name>Wild yak</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBMUP00000015009</accession>
-                                                      <name>GAS8-202</name>
-                                                      <location>JH880804.1:437532-458332</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                  </clade>
-                                                  <clade branch_length="0.000679">
                                                     <name>ENSBIXG00005012546</name>
                                                     <taxonomy>
                                                       <id>30522</id>
@@ -1255,6 +1241,20 @@
                                                       <location>18:51006962-51024176</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                  </clade>
+                                                  <clade branch_length="0.000679">
+                                                    <name>ENSBMUG00000011403</name>
+                                                    <taxonomy>
+                                                      <id>72004</id>
+                                                      <scientific_name>Bos mutus</scientific_name>
+                                                      <common_name>Wild yak</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBMUP00000015009</accession>
+                                                      <name>GAS8-202</name>
+                                                      <location>JH880804.1:437532-458332</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.000679">
@@ -3484,6 +3484,63 @@
                                 </events>
                                 <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                 <clade branch_length="0">
+                                  <confidence type="bootstrap">45</confidence>
+                                  <taxonomy>
+                                    <id>504568</id>
+                                    <scientific_name>Salmoninae</scientific_name>
+                                    <common_name>Trouts, salmons &amp; chars</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.02555">
+                                    <confidence type="bootstrap">53</confidence>
+                                    <taxonomy>
+                                      <id>8016</id>
+                                      <scientific_name>Oncorhynchus</scientific_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.039016">
+                                      <name>ENSOTSG00005019667</name>
+                                      <taxonomy>
+                                        <id>74940</id>
+                                        <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                        <common_name>Chinook salmon</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSOTSP00005041084</accession>
+                                        <name>GAS8-202</name>
+                                        <location>JAEPEU010000659.1:1294520-1300397</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                                    </clade>
+                                    <clade branch_length="0.164607">
+                                      <name>ENSOKIG00005005277</name>
+                                      <taxonomy>
+                                        <id>8019</id>
+                                        <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                        <common_name>Coho salmon</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSOKIP00005011580</accession>
+                                        <name>GAS8-201</name>
+                                        <location>LG8:68578517-68590751</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.172315">
+                                    <name>ENSSSAG00000049758</name>
+                                    <taxonomy>
+                                      <id>8030</id>
+                                      <scientific_name>Salmo salar</scientific_name>
+                                      <common_name>Atlantic salmon</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSSAP00000049798</accession>
+                                      <name>GAS8-202</name>
+                                      <location>11:21932904-21938005</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="bootstrap">34</confidence>
                                   <taxonomy>
                                     <id>504568</id>
@@ -3566,63 +3623,6 @@
                                       <location>26:29710694-29717811</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="bootstrap">45</confidence>
-                                  <taxonomy>
-                                    <id>504568</id>
-                                    <scientific_name>Salmoninae</scientific_name>
-                                    <common_name>Trouts, salmons &amp; chars</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.02555">
-                                    <confidence type="bootstrap">53</confidence>
-                                    <taxonomy>
-                                      <id>8016</id>
-                                      <scientific_name>Oncorhynchus</scientific_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.039016">
-                                      <name>ENSOTSG00005019667</name>
-                                      <taxonomy>
-                                        <id>74940</id>
-                                        <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                        <common_name>Chinook salmon</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSOTSP00005041084</accession>
-                                        <name>GAS8-202</name>
-                                        <location>JAEPEU010000659.1:1294520-1300397</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                    </clade>
-                                    <clade branch_length="0.164607">
-                                      <name>ENSOKIG00005005277</name>
-                                      <taxonomy>
-                                        <id>8019</id>
-                                        <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                        <common_name>Coho salmon</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSOKIP00005011580</accession>
-                                        <name>GAS8-201</name>
-                                        <location>LG8:68578517-68590751</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.172315">
-                                    <name>ENSSSAG00000049758</name>
-                                    <taxonomy>
-                                      <id>8030</id>
-                                      <scientific_name>Salmo salar</scientific_name>
-                                      <common_name>Atlantic salmon</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSSAP00000049798</accession>
-                                      <name>GAS8-202</name>
-                                      <location>11:21932904-21938005</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                   </clade>
                                 </clade>
                               </clade>

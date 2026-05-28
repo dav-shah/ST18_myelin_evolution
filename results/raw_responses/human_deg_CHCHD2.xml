@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1565,20 +1565,6 @@
                                                           <common_name>Chimpanzees</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSPTRG00000019209</name>
-                                                          <taxonomy>
-                                                            <id>9598</id>
-                                                            <scientific_name>Pan troglodytes</scientific_name>
-                                                            <common_name>Chimpanzee</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPTRP00000032826</accession>
-                                                            <name>CHCHD2-201</name>
-                                                            <location>7:55543347-55548388</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSPPAG00000042688</name>
                                                           <taxonomy>
                                                             <id>9597</id>
@@ -1591,6 +1577,20 @@
                                                             <location>7:57134303-57141765</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSPTRG00000019209</name>
+                                                          <taxonomy>
+                                                            <id>9598</id>
+                                                            <scientific_name>Pan troglodytes</scientific_name>
+                                                            <common_name>Chimpanzee</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPTRP00000032826</accession>
+                                                            <name>CHCHD2-201</name>
+                                                            <location>7:55543347-55548388</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.002303">
@@ -2160,6 +2160,65 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>9479</id>
+                                              <scientific_name>Platyrrhini</scientific_name>
+                                              <common_name>New World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.003437">
+                                              <confidence type="bootstrap">21</confidence>
+                                              <confidence type="duplication_confidence_score">1</confidence>
+                                              <taxonomy>
+                                                <id>37293</id>
+                                                <scientific_name>Aotus nancymaae</scientific_name>
+                                                <common_name>Ma's night monkey</common_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0.034792">
+                                                <name>ENSANAG00000022187</name>
+                                                <taxonomy>
+                                                  <id>37293</id>
+                                                  <scientific_name>Aotus nancymaae</scientific_name>
+                                                  <common_name>Ma's night monkey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSANAP00000008303</accession>
+                                                  <location>KZ201208.1:10204543-10204997</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                              </clade>
+                                              <clade branch_length="0.042955">
+                                                <name>ENSANAG00000028685</name>
+                                                <taxonomy>
+                                                  <id>37293</id>
+                                                  <scientific_name>Aotus nancymaae</scientific_name>
+                                                  <common_name>Ma's night monkey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSANAP00000021784</accession>
+                                                  <location>KZ201139.1:11746522-11746976</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.068582">
+                                              <name>ENSSBOG00000031295</name>
+                                              <taxonomy>
+                                                <id>39432</id>
+                                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                                <common_name>Bolivian squirrel monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSSBOP00000029991</accession>
+                                                <location>JH378111.1:16006292-16006753</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">21</confidence>
                                             <taxonomy>
                                               <id>9479</id>
@@ -2312,65 +2371,6 @@
                                               </clade>
                                             </clade>
                                           </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>9479</id>
-                                              <scientific_name>Platyrrhini</scientific_name>
-                                              <common_name>New World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.003437">
-                                              <confidence type="bootstrap">21</confidence>
-                                              <confidence type="duplication_confidence_score">1</confidence>
-                                              <taxonomy>
-                                                <id>37293</id>
-                                                <scientific_name>Aotus nancymaae</scientific_name>
-                                                <common_name>Ma's night monkey</common_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0.034792">
-                                                <name>ENSANAG00000022187</name>
-                                                <taxonomy>
-                                                  <id>37293</id>
-                                                  <scientific_name>Aotus nancymaae</scientific_name>
-                                                  <common_name>Ma's night monkey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSANAP00000008303</accession>
-                                                  <location>KZ201208.1:10204543-10204997</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                              </clade>
-                                              <clade branch_length="0.042955">
-                                                <name>ENSANAG00000028685</name>
-                                                <taxonomy>
-                                                  <id>37293</id>
-                                                  <scientific_name>Aotus nancymaae</scientific_name>
-                                                  <common_name>Ma's night monkey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSANAP00000021784</accession>
-                                                  <location>KZ201139.1:11746522-11746976</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.068582">
-                                              <name>ENSSBOG00000031295</name>
-                                              <taxonomy>
-                                                <id>39432</id>
-                                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                                <common_name>Bolivian squirrel monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSSBOP00000029991</accession>
-                                                <location>JH378111.1:16006292-16006753</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                                            </clade>
-                                          </clade>
                                         </clade>
                                         <clade branch_length="0.054227">
                                           <name>ENSANAG00000033903</name>
@@ -2406,6 +2406,59 @@
                                       <type>speciation_or_duplication</type>
                                       <duplications>1</duplications>
                                     </events>
+                                    <clade branch_length="0">
+                                      <taxonomy>
+                                        <id>376915</id>
+                                        <scientific_name>Lemuriformes</scientific_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.004789">
+                                        <confidence type="bootstrap">10</confidence>
+                                        <taxonomy>
+                                          <id>376915</id>
+                                          <scientific_name>Lemuriformes</scientific_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.009271">
+                                          <name>ENSPCOG00000024678</name>
+                                          <taxonomy>
+                                            <id>379532</id>
+                                            <scientific_name>Propithecus coquereli</scientific_name>
+                                            <common_name>Coquerel's sifaka</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPCOP00000024918</accession>
+                                            <location>KQ018510.1:7312411-7315906</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
+                                        </clade>
+                                        <clade branch_length="0.030011">
+                                          <name>ENSMICG00000042713</name>
+                                          <taxonomy>
+                                            <id>30608</id>
+                                            <scientific_name>Microcebus murinus</scientific_name>
+                                            <common_name>Mouse Lemur</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMICP00000021610</accession>
+                                            <name>CHCHD2-201</name>
+                                            <location>17:57560716-57567603</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.049301">
+                                        <name>ENSPSMG00000010300</name>
+                                        <taxonomy>
+                                          <id>1328070</id>
+                                          <scientific_name>Prolemur simus</scientific_name>
+                                          <common_name>Greater bamboo lemur</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPSMP00000014359</accession>
+                                          <location>MPIZ01000761.1:629921-630382</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
+                                      </clade>
+                                    </clade>
                                     <clade branch_length="0">
                                       <confidence type="duplication_confidence_score">1</confidence>
                                       <taxonomy>
@@ -2480,59 +2533,6 @@
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
                                         </clade>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <taxonomy>
-                                        <id>376915</id>
-                                        <scientific_name>Lemuriformes</scientific_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.004789">
-                                        <confidence type="bootstrap">10</confidence>
-                                        <taxonomy>
-                                          <id>376915</id>
-                                          <scientific_name>Lemuriformes</scientific_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.009271">
-                                          <name>ENSPCOG00000024678</name>
-                                          <taxonomy>
-                                            <id>379532</id>
-                                            <scientific_name>Propithecus coquereli</scientific_name>
-                                            <common_name>Coquerel's sifaka</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPCOP00000024918</accession>
-                                            <location>KQ018510.1:7312411-7315906</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
-                                        </clade>
-                                        <clade branch_length="0.030011">
-                                          <name>ENSMICG00000042713</name>
-                                          <taxonomy>
-                                            <id>30608</id>
-                                            <scientific_name>Microcebus murinus</scientific_name>
-                                            <common_name>Mouse Lemur</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMICP00000021610</accession>
-                                            <name>CHCHD2-201</name>
-                                            <location>17:57560716-57567603</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.049301">
-                                        <name>ENSPSMG00000010300</name>
-                                        <taxonomy>
-                                          <id>1328070</id>
-                                          <scientific_name>Prolemur simus</scientific_name>
-                                          <common_name>Greater bamboo lemur</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPSMP00000014359</accession>
-                                          <location>MPIZ01000761.1:629921-630382</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -3956,19 +3956,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSRFEG00010016823</name>
-                                          <taxonomy>
-                                            <id>59479</id>
-                                            <scientific_name>Rhinolophus ferrumequinum</scientific_name>
-                                            <common_name>Greater horseshoe bat</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSRFEP00010025257</accession>
-                                            <location>7:99828794-99833694</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSRFEG00010009493</name>
                                           <taxonomy>
                                             <id>59479</id>
@@ -3978,6 +3965,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSRFEP00010013981</accession>
                                             <location>25:7123982-7124452</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSRFEG00010016823</name>
+                                          <taxonomy>
+                                            <id>59479</id>
+                                            <scientific_name>Rhinolophus ferrumequinum</scientific_name>
+                                            <common_name>Greater horseshoe bat</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSRFEP00010025257</accession>
+                                            <location>7:99828794-99833694</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
                                         </clade>

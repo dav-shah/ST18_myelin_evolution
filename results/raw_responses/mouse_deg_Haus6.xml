@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1084,6 +1084,19 @@
                                                     <scientific_name>Haplochromini</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
+                                                    <name>ENSMZEG00005002374</name>
+                                                    <taxonomy>
+                                                      <id>106582</id>
+                                                      <scientific_name>Maylandia zebra</scientific_name>
+                                                      <common_name>Zebra mbuna</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMZEP00005003046</accession>
+                                                      <location>LG3:27191144-27199717</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
                                                     <name>ENSACLG00000022725</name>
                                                     <taxonomy>
                                                       <id>8154</id>
@@ -1096,19 +1109,6 @@
                                                       <location>3:11606759-11615315</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSMZEG00005002374</name>
-                                                    <taxonomy>
-                                                      <id>106582</id>
-                                                      <scientific_name>Maylandia zebra</scientific_name>
-                                                      <common_name>Zebra mbuna</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMZEP00005003046</accession>
-                                                      <location>LG3:27191144-27199717</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.011538">
@@ -1638,19 +1638,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSSPUG00000017908</name>
-                            <taxonomy>
-                              <id>8508</id>
-                              <scientific_name>Sphenodon punctatus</scientific_name>
-                              <common_name>Tuatara</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSSPUP00000023342</accession>
-                              <location>QEPC01002450.1:3864472-3882646</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSSPUG00000017918</name>
                             <taxonomy>
                               <id>8508</id>
@@ -1660,6 +1647,19 @@
                             <sequence>
                               <accession source="Ensembl">ENSSPUP00000023348</accession>
                               <location>QEPC01002450.1:3886091-3893316</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSSPUG00000017908</name>
+                            <taxonomy>
+                              <id>8508</id>
+                              <scientific_name>Sphenodon punctatus</scientific_name>
+                              <common_name>Tuatara</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSSPUP00000023342</accession>
+                              <location>QEPC01002450.1:3864472-3882646</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                           </clade>
@@ -3646,20 +3646,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBIXG00005024512</name>
-                                                      <taxonomy>
-                                                        <id>30522</id>
-                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                        <common_name>Hybrid - Bos Indicus</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBIXP00005041463</accession>
-                                                        <name>HAUS6-201</name>
-                                                        <location>8:24886913-24931390</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBTAG00000019843</name>
                                                       <taxonomy>
                                                         <id>9913</id>
@@ -3672,6 +3658,20 @@
                                                         <location>8:25137973-25182437</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBIXG00005024512</name>
+                                                      <taxonomy>
+                                                        <id>30522</id>
+                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                        <common_name>Hybrid - Bos Indicus</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBIXP00005041463</accession>
+                                                        <name>HAUS6-201</name>
+                                                        <location>8:24886913-24931390</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>

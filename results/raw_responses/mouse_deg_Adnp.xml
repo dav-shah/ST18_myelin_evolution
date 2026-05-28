@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -407,20 +407,6 @@
                                                         <common_name>Cattle</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0.001053">
-                                                        <name>ENSBTAG00000005916</name>
-                                                        <taxonomy>
-                                                          <id>9913</id>
-                                                          <scientific_name>Bos taurus reference breed</scientific_name>
-                                                          <common_name>Cattle</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBTAP00000074632</accession>
-                                                          <name>ADNP2-203</name>
-                                                          <location>24:438848-471130</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                      </clade>
-                                                      <clade branch_length="0.001053">
                                                         <name>ENSBIXG00005004059</name>
                                                         <taxonomy>
                                                           <id>30522</id>
@@ -433,6 +419,20 @@
                                                           <location>24:642669-673553</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                      <clade branch_length="0.001053">
+                                                        <name>ENSBTAG00000005916</name>
+                                                        <taxonomy>
+                                                          <id>9913</id>
+                                                          <scientific_name>Bos taurus reference breed</scientific_name>
+                                                          <common_name>Cattle</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBTAP00000074632</accession>
+                                                          <name>ADNP2-203</name>
+                                                          <location>24:438848-471130</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.001168">
@@ -4602,40 +4602,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <taxonomy>
-                                  <id>8028</id>
-                                  <scientific_name>Salmo</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0.003491">
-                                  <name>ENSSTUG00000034691</name>
-                                  <taxonomy>
-                                    <id>8032</id>
-                                    <scientific_name>Salmo trutta</scientific_name>
-                                    <common_name>Brown trout</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSTUP00000078570</accession>
-                                    <name>adnp2a-201</name>
-                                    <location>CAAJIE010000833.1:57268-61896</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                                </clade>
-                                <clade branch_length="0.156671">
-                                  <name>ENSSSAG00000085226</name>
-                                  <taxonomy>
-                                    <id>8030</id>
-                                    <scientific_name>Salmo salar</scientific_name>
-                                    <common_name>Atlantic salmon</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSSAP00000138674</accession>
-                                    <name>adnp2a-202</name>
-                                    <location>2:6631332-6634744</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
                                 <confidence type="bootstrap">11</confidence>
                                 <taxonomy>
                                   <id>8028</id>
@@ -4666,6 +4632,40 @@
                                     <accession source="Ensembl">ENSSSAP00000067114</accession>
                                     <name>adnp2a-201</name>
                                     <location>5:86188409-86192447</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <taxonomy>
+                                  <id>8028</id>
+                                  <scientific_name>Salmo</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0.003491">
+                                  <name>ENSSTUG00000034691</name>
+                                  <taxonomy>
+                                    <id>8032</id>
+                                    <scientific_name>Salmo trutta</scientific_name>
+                                    <common_name>Brown trout</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSTUP00000078570</accession>
+                                    <name>adnp2a-201</name>
+                                    <location>CAAJIE010000833.1:57268-61896</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                </clade>
+                                <clade branch_length="0.156671">
+                                  <name>ENSSSAG00000085226</name>
+                                  <taxonomy>
+                                    <id>8030</id>
+                                    <scientific_name>Salmo salar</scientific_name>
+                                    <common_name>Atlantic salmon</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSSAP00000138674</accession>
+                                    <name>adnp2a-202</name>
+                                    <location>2:6631332-6634744</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                 </clade>
@@ -5123,20 +5123,6 @@
                                                 <scientific_name>Haplochromini</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0.000533">
-                                                <name>ENSACLG00000007395</name>
-                                                <taxonomy>
-                                                  <id>8154</id>
-                                                  <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                  <common_name>Eastern happy</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSACLP00000010813</accession>
-                                                  <name>adnpb-201</name>
-                                                  <location>20:16407138-16416043</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                              </clade>
-                                              <clade branch_length="0.000533">
                                                 <name>ENSHBUG00000021161</name>
                                                 <taxonomy>
                                                   <id>8153</id>
@@ -5149,6 +5135,20 @@
                                                   <location>JH425561.1:556733-571516</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
+                                              </clade>
+                                              <clade branch_length="0.000533">
+                                                <name>ENSACLG00000007395</name>
+                                                <taxonomy>
+                                                  <id>8154</id>
+                                                  <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                  <common_name>Eastern happy</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSACLP00000010813</accession>
+                                                  <name>adnpb-201</name>
+                                                  <location>20:16407138-16416043</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0">
@@ -5630,6 +5630,106 @@
                                 <scientific_name>Percomorphaceae</scientific_name>
                                 <common_name>Teleost fishes</common_name>
                               </taxonomy>
+                              <clade branch_length="0.001687">
+                                <confidence type="bootstrap">4</confidence>
+                                <taxonomy>
+                                  <id>1489872</id>
+                                  <scientific_name>Percomorphaceae</scientific_name>
+                                  <common_name>Teleost fishes</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.009895">
+                                  <confidence type="bootstrap">61</confidence>
+                                  <taxonomy>
+                                    <id>1489922</id>
+                                    <scientific_name>Eupercaria</scientific_name>
+                                    <common_name>Teleost fishes</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.030541">
+                                    <name>ENSDLAG00005018641</name>
+                                    <taxonomy>
+                                      <id>13489</id>
+                                      <scientific_name>Dicentrarchus labrax</scientific_name>
+                                      <common_name>European seabass</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSDLAP00005041734</accession>
+                                      <name>adnpb-201</name>
+                                      <location>CAJNNU010000015.1:26039876-26048335</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
+                                  </clade>
+                                  <clade branch_length="0.046305">
+                                    <name>ENSSAUG00010017391</name>
+                                    <taxonomy>
+                                      <id>8175</id>
+                                      <scientific_name>Sparus aurata</scientific_name>
+                                      <common_name>Gilthead seabream</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSAUP00010041399</accession>
+                                      <name>adnpb-201</name>
+                                      <location>7:29946632-29961777</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sparus_aurata</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.045431">
+                                  <confidence type="bootstrap">100</confidence>
+                                  <taxonomy>
+                                    <id>8160</id>
+                                    <scientific_name>Seriola</scientific_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.002619">
+                                    <name>ENSSDUG00000018248</name>
+                                    <taxonomy>
+                                      <id>41447</id>
+                                      <scientific_name>Seriola dumerili</scientific_name>
+                                      <common_name>Greater amberjack</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSDUP00000025124</accession>
+                                      <name>adnpb-201</name>
+                                      <location>BDQW01000454.1:473066-484100</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
+                                  </clade>
+                                  <clade branch_length="0.003262">
+                                    <name>ENSSLDG00000015942</name>
+                                    <taxonomy>
+                                      <id>1841481</id>
+                                      <scientific_name>Seriola lalandi dorsalis</scientific_name>
+                                      <common_name>Yellowtail amberjack</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSLDP00000020366</accession>
+                                      <name>adnpb-201</name>
+                                      <location>PEQF01099033.1:2123268-2134090</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                  </clade>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.070078">
+                                <name>ENSATEG00000000895</name>
+                                <taxonomy>
+                                  <id>64144</id>
+                                  <scientific_name>Anabas testudineus reference strain</scientific_name>
+                                  <common_name>Climbing perch</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSATEP00000001236</accession>
+                                  <name>adnpb-201</name>
+                                  <location>7:4319962-4328226</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>1489872</id>
+                                <scientific_name>Percomorphaceae</scientific_name>
+                                <common_name>Teleost fishes</common_name>
+                              </taxonomy>
                               <clade branch_length="0.001072">
                                 <taxonomy>
                                   <id>1489872</id>
@@ -5765,106 +5865,6 @@
                                   <location>7:20604649-20613248</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <taxonomy>
-                                <id>1489872</id>
-                                <scientific_name>Percomorphaceae</scientific_name>
-                                <common_name>Teleost fishes</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.001687">
-                                <confidence type="bootstrap">4</confidence>
-                                <taxonomy>
-                                  <id>1489872</id>
-                                  <scientific_name>Percomorphaceae</scientific_name>
-                                  <common_name>Teleost fishes</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.009895">
-                                  <confidence type="bootstrap">61</confidence>
-                                  <taxonomy>
-                                    <id>1489922</id>
-                                    <scientific_name>Eupercaria</scientific_name>
-                                    <common_name>Teleost fishes</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.030541">
-                                    <name>ENSDLAG00005018641</name>
-                                    <taxonomy>
-                                      <id>13489</id>
-                                      <scientific_name>Dicentrarchus labrax</scientific_name>
-                                      <common_name>European seabass</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSDLAP00005041734</accession>
-                                      <name>adnpb-201</name>
-                                      <location>CAJNNU010000015.1:26039876-26048335</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
-                                  </clade>
-                                  <clade branch_length="0.046305">
-                                    <name>ENSSAUG00010017391</name>
-                                    <taxonomy>
-                                      <id>8175</id>
-                                      <scientific_name>Sparus aurata</scientific_name>
-                                      <common_name>Gilthead seabream</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSAUP00010041399</accession>
-                                      <name>adnpb-201</name>
-                                      <location>7:29946632-29961777</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sparus_aurata</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.045431">
-                                  <confidence type="bootstrap">100</confidence>
-                                  <taxonomy>
-                                    <id>8160</id>
-                                    <scientific_name>Seriola</scientific_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.002619">
-                                    <name>ENSSDUG00000018248</name>
-                                    <taxonomy>
-                                      <id>41447</id>
-                                      <scientific_name>Seriola dumerili</scientific_name>
-                                      <common_name>Greater amberjack</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSDUP00000025124</accession>
-                                      <name>adnpb-201</name>
-                                      <location>BDQW01000454.1:473066-484100</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
-                                  </clade>
-                                  <clade branch_length="0.003262">
-                                    <name>ENSSLDG00000015942</name>
-                                    <taxonomy>
-                                      <id>1841481</id>
-                                      <scientific_name>Seriola lalandi dorsalis</scientific_name>
-                                      <common_name>Yellowtail amberjack</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSLDP00000020366</accession>
-                                      <name>adnpb-201</name>
-                                      <location>PEQF01099033.1:2123268-2134090</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
-                                  </clade>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.070078">
-                                <name>ENSATEG00000000895</name>
-                                <taxonomy>
-                                  <id>64144</id>
-                                  <scientific_name>Anabas testudineus reference strain</scientific_name>
-                                  <common_name>Climbing perch</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSATEP00000001236</accession>
-                                  <name>adnpb-201</name>
-                                  <location>7:4319962-4328226</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
                               </clade>
                             </clade>
                           </clade>
@@ -7895,20 +7895,6 @@
                                                         <common_name>Chimpanzees</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSPTRG00000013623</name>
-                                                        <taxonomy>
-                                                          <id>9598</id>
-                                                          <scientific_name>Pan troglodytes</scientific_name>
-                                                          <common_name>Chimpanzee</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTRP00000023435</accession>
-                                                          <name>ADNP-201</name>
-                                                          <location>20:52664545-52704306</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPPAG00000035684</name>
                                                         <taxonomy>
                                                           <id>9597</id>
@@ -7921,6 +7907,20 @@
                                                           <location>20:48361043-48400387</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPTRG00000013623</name>
+                                                        <taxonomy>
+                                                          <id>9598</id>
+                                                          <scientific_name>Pan troglodytes</scientific_name>
+                                                          <common_name>Chimpanzee</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTRP00000023435</accession>
+                                                          <name>ADNP-201</name>
+                                                          <location>20:52664545-52704306</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.001605">
@@ -8030,20 +8030,6 @@
                                                           <common_name>Macaques</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSMNEG00000042761</name>
-                                                          <taxonomy>
-                                                            <id>9545</id>
-                                                            <scientific_name>Macaca nemestrina</scientific_name>
-                                                            <common_name>Pig-tailed macaque</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMNEP00000039624</accession>
-                                                            <name>ADNP-201</name>
-                                                            <location>KQ008039.1:13745305-13787527</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSMFAG00000042512</name>
                                                           <taxonomy>
                                                             <id>9541</id>
@@ -8056,6 +8042,20 @@
                                                             <location>10:83422547-83461928</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSMNEG00000042761</name>
+                                                          <taxonomy>
+                                                            <id>9545</id>
+                                                            <scientific_name>Macaca nemestrina</scientific_name>
+                                                            <common_name>Pig-tailed macaque</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMNEP00000039624</accession>
+                                                            <name>ADNP-201</name>
+                                                            <location>KQ008039.1:13745305-13787527</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.026204">
@@ -8588,20 +8588,6 @@
                                                               <common_name>Cattle</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSBGRG00000005009</name>
-                                                              <taxonomy>
-                                                                <id>30521</id>
-                                                                <scientific_name>Bos grunniens</scientific_name>
-                                                                <common_name>Domestic yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBGRP00000008003</accession>
-                                                                <name>ADNP-201</name>
-                                                                <location>12:75054536-75111650</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSBIXG00005020336</name>
                                                               <taxonomy>
                                                                 <id>30522</id>
@@ -8614,6 +8600,20 @@
                                                                 <location>13:4613848-4641437</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSBGRG00000005009</name>
+                                                              <taxonomy>
+                                                                <id>30521</id>
+                                                                <scientific_name>Bos grunniens</scientific_name>
+                                                                <common_name>Domestic yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBGRP00000008003</accession>
+                                                                <name>ADNP-201</name>
+                                                                <location>12:75054536-75111650</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.049709">

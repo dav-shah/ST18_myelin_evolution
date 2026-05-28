@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>40674</id>
@@ -494,19 +494,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSCGRG00015011539</name>
-                                          <taxonomy>
-                                            <id>10029</id>
-                                            <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
-                                            <common_name>Chinese hamster PICR</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCGRP00015048738</accession>
-                                            <location>RAZU02000001.1:14230368-14286925</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCGRG00015011501</name>
                                           <taxonomy>
                                             <id>10029</id>
@@ -516,6 +503,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSCGRP00015055421</accession>
                                             <location>RAZU02000001.1:14230607-14287823</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCGRG00015011539</name>
+                                          <taxonomy>
+                                            <id>10029</id>
+                                            <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
+                                            <common_name>Chinese hamster PICR</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCGRP00015048738</accession>
+                                            <location>RAZU02000001.1:14230368-14286925</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
                                         </clade>
@@ -2018,6 +2018,44 @@
                           <common_name>Whales &amp; dolphins</common_name>
                         </taxonomy>
                         <clade branch_length="0">
+                          <confidence type="duplication_confidence_score">1</confidence>
+                          <taxonomy>
+                            <id>9771</id>
+                            <scientific_name>Balaenoptera musculus</scientific_name>
+                            <common_name>Blue whale</common_name>
+                          </taxonomy>
+                          <events>
+                            <type>speciation_or_duplication</type>
+                            <duplications>1</duplications>
+                          </events>
+                          <clade branch_length="0">
+                            <name>ENSBMSG00010011631</name>
+                            <taxonomy>
+                              <id>9771</id>
+                              <scientific_name>Balaenoptera musculus</scientific_name>
+                              <common_name>Blue whale</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSBMSP00010015965</accession>
+                              <location>1:76156118-76157955</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSBMSG00010011641</name>
+                            <taxonomy>
+                              <id>9771</id>
+                              <scientific_name>Balaenoptera musculus</scientific_name>
+                              <common_name>Blue whale</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSBMSP00010015975</accession>
+                              <location>1:76172201-76184532</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
                           <taxonomy>
                             <id>9722</id>
                             <scientific_name>Odontoceti</scientific_name>
@@ -2042,19 +2080,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSPCTG00005009991</name>
-                                <taxonomy>
-                                  <id>9755</id>
-                                  <scientific_name>Physeter macrocephalus</scientific_name>
-                                  <common_name>Sperm whale</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPCTP00005014045</accession>
-                                  <location>4:108018494-108023450</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSPCTG00005009928</name>
                                 <taxonomy>
                                   <id>9755</id>
@@ -2064,6 +2089,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSPCTP00005013905</accession>
                                   <location>4:107997195-108008263</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSPCTG00005009991</name>
+                                <taxonomy>
+                                  <id>9755</id>
+                                  <scientific_name>Physeter macrocephalus</scientific_name>
+                                  <common_name>Sperm whale</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPCTP00005014045</accession>
+                                  <location>4:108018494-108023450</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
                               </clade>
@@ -2135,44 +2173,6 @@
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
                             </clade>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
-                          <confidence type="duplication_confidence_score">1</confidence>
-                          <taxonomy>
-                            <id>9771</id>
-                            <scientific_name>Balaenoptera musculus</scientific_name>
-                            <common_name>Blue whale</common_name>
-                          </taxonomy>
-                          <events>
-                            <type>speciation_or_duplication</type>
-                            <duplications>1</duplications>
-                          </events>
-                          <clade branch_length="0">
-                            <name>ENSBMSG00010011641</name>
-                            <taxonomy>
-                              <id>9771</id>
-                              <scientific_name>Balaenoptera musculus</scientific_name>
-                              <common_name>Blue whale</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSBMSP00010015975</accession>
-                              <location>1:76172201-76184532</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSBMSG00010011631</name>
-                            <taxonomy>
-                              <id>9771</id>
-                              <scientific_name>Balaenoptera musculus</scientific_name>
-                              <common_name>Blue whale</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSBMSP00010015965</accession>
-                              <location>1:76156118-76157955</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
                           </clade>
                         </clade>
                       </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -59,6 +59,40 @@
                       <common_name>Placental mammals</common_name>
                     </taxonomy>
                     <clade branch_length="0">
+                      <confidence type="bootstrap">49</confidence>
+                      <taxonomy>
+                        <id>379584</id>
+                        <scientific_name>Caniformia</scientific_name>
+                        <common_name>Caniforms</common_name>
+                      </taxonomy>
+                      <clade branch_length="0.004723">
+                        <name>ENSVVUG00000004184</name>
+                        <taxonomy>
+                          <id>9627</id>
+                          <scientific_name>Vulpes vulpes</scientific_name>
+                          <common_name>Red fox</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSVVUP00000005339</accession>
+                          <location>NBDQ01030683.1:3-227</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
+                      </clade>
+                      <clade branch_length="0.008803">
+                        <name>ENSUAMG00000023001</name>
+                        <taxonomy>
+                          <id>9643</id>
+                          <scientific_name>Ursus americanus</scientific_name>
+                          <common_name>American black bear</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSUAMP00000029911</accession>
+                          <location>LZNR01009094.1:54434-56327</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                      </clade>
+                    </clade>
+                    <clade branch_length="0">
                       <taxonomy>
                         <id>314146</id>
                         <scientific_name>Euarchontoglires</scientific_name>
@@ -112,40 +146,6 @@
                           <location>MPIZ01000224.1:31917-33727</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0">
-                      <confidence type="bootstrap">49</confidence>
-                      <taxonomy>
-                        <id>379584</id>
-                        <scientific_name>Caniformia</scientific_name>
-                        <common_name>Caniforms</common_name>
-                      </taxonomy>
-                      <clade branch_length="0.004723">
-                        <name>ENSVVUG00000004184</name>
-                        <taxonomy>
-                          <id>9627</id>
-                          <scientific_name>Vulpes vulpes</scientific_name>
-                          <common_name>Red fox</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSVVUP00000005339</accession>
-                          <location>NBDQ01030683.1:3-227</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
-                      </clade>
-                      <clade branch_length="0.008803">
-                        <name>ENSUAMG00000023001</name>
-                        <taxonomy>
-                          <id>9643</id>
-                          <scientific_name>Ursus americanus</scientific_name>
-                          <common_name>American black bear</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSUAMP00000029911</accession>
-                          <location>LZNR01009094.1:54434-56327</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                       </clade>
                     </clade>
                   </clade>
@@ -376,63 +376,6 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <taxonomy>
-                                                <id>9539</id>
-                                                <scientific_name>Macaca</scientific_name>
-                                                <common_name>Macaques</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <confidence type="bootstrap">2</confidence>
-                                                <taxonomy>
-                                                  <id>9539</id>
-                                                  <scientific_name>Macaca</scientific_name>
-                                                  <common_name>Macaques</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.000682">
-                                                  <name>ENSMMUG00000023416</name>
-                                                  <taxonomy>
-                                                    <id>9544</id>
-                                                    <scientific_name>Macaca mulatta</scientific_name>
-                                                    <common_name>Macaque</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMMUP00000030830</accession>
-                                                    <name>IGF2BP2-201</name>
-                                                    <location>2:90962522-91152294</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                </clade>
-                                                <clade branch_length="0.001266">
-                                                  <name>ENSMFAG00000039540</name>
-                                                  <taxonomy>
-                                                    <id>9541</id>
-                                                    <scientific_name>Macaca fascicularis</scientific_name>
-                                                    <common_name>Crab-eating macaque</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMFAP00000044567</accession>
-                                                    <name>IGF2BP2-202</name>
-                                                    <location>2:89429393-89617802</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.000632">
-                                                <name>ENSMNEG00000042466</name>
-                                                <taxonomy>
-                                                  <id>9545</id>
-                                                  <scientific_name>Macaca nemestrina</scientific_name>
-                                                  <common_name>Pig-tailed macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMNEP00000039096</accession>
-                                                  <name>IGF2BP2-203</name>
-                                                  <location>KQ009282.1:5555917-5750813</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <confidence type="bootstrap">1</confidence>
                                               <taxonomy>
                                                 <id>9528</id>
@@ -488,6 +431,63 @@
                                                   <location>2:104983750-105178457</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <taxonomy>
+                                                <id>9539</id>
+                                                <scientific_name>Macaca</scientific_name>
+                                                <common_name>Macaques</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <confidence type="bootstrap">2</confidence>
+                                                <taxonomy>
+                                                  <id>9539</id>
+                                                  <scientific_name>Macaca</scientific_name>
+                                                  <common_name>Macaques</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.000682">
+                                                  <name>ENSMMUG00000023416</name>
+                                                  <taxonomy>
+                                                    <id>9544</id>
+                                                    <scientific_name>Macaca mulatta</scientific_name>
+                                                    <common_name>Macaque</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMMUP00000030830</accession>
+                                                    <name>IGF2BP2-201</name>
+                                                    <location>2:90962522-91152294</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                </clade>
+                                                <clade branch_length="0.001266">
+                                                  <name>ENSMFAG00000039540</name>
+                                                  <taxonomy>
+                                                    <id>9541</id>
+                                                    <scientific_name>Macaca fascicularis</scientific_name>
+                                                    <common_name>Crab-eating macaque</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMFAP00000044567</accession>
+                                                    <name>IGF2BP2-202</name>
+                                                    <location>2:89429393-89617802</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.000632">
+                                                <name>ENSMNEG00000042466</name>
+                                                <taxonomy>
+                                                  <id>9545</id>
+                                                  <scientific_name>Macaca nemestrina</scientific_name>
+                                                  <common_name>Pig-tailed macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMNEP00000039096</accession>
+                                                  <name>IGF2BP2-203</name>
+                                                  <location>KQ009282.1:5555917-5750813</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -2384,20 +2384,6 @@
                                 <scientific_name>Equus</scientific_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <name>ENSECAG00000020685</name>
-                                <taxonomy>
-                                  <id>9796</id>
-                                  <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                  <common_name>Horse</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSECAP00000064216</accession>
-                                  <name>IGF2BP2-203</name>
-                                  <location>19:26218643-26365620</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSEASG00005013866</name>
                                 <taxonomy>
                                   <id>9793</id>
@@ -2410,6 +2396,20 @@
                                   <location>5:75970700-76117852</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSECAG00000020685</name>
+                                <taxonomy>
+                                  <id>9796</id>
+                                  <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                  <common_name>Horse</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSECAP00000064216</accession>
+                                  <name>IGF2BP2-203</name>
+                                  <location>19:26218643-26365620</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                               </clade>
                             </clade>
                           </clade>

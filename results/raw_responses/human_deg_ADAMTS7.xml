@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -2200,20 +2200,6 @@
                                               <common_name>Gray wolf</common_name>
                                             </taxonomy>
                                             <clade branch_length="0.000529">
-                                              <name>ENSCAFG00845005528</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845008929</accession>
-                                                <name>ADAMTS7-205</name>
-                                                <location>3:58625942-58661115</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                            <clade branch_length="0.000529">
                                               <name>ENSCAFG00020015489</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -2226,6 +2212,20 @@
                                                 <location>QKWQ01000898.1:33867072-33906150</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0.000529">
+                                              <name>ENSCAFG00845005528</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845008929</accession>
+                                                <name>ADAMTS7-205</name>
+                                                <location>3:58625942-58661115</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.007577">
@@ -3910,39 +3910,6 @@
                             </taxonomy>
                             <clade branch_length="0">
                               <taxonomy>
-                                <id>8028</id>
-                                <scientific_name>Salmo</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0.005822">
-                                <name>ENSSTUG00000005866</name>
-                                <taxonomy>
-                                  <id>8032</id>
-                                  <scientific_name>Salmo trutta</scientific_name>
-                                  <common_name>Brown trout</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSTUP00000017906</accession>
-                                  <name>adamts7-201</name>
-                                  <location>12:38738031-38909957</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                              </clade>
-                              <clade branch_length="0.011382">
-                                <name>ENSSSAG00000063246</name>
-                                <taxonomy>
-                                  <id>8030</id>
-                                  <scientific_name>Salmo salar</scientific_name>
-                                  <common_name>Atlantic salmon</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSSAP00000070903</accession>
-                                  <location>26:41447264-41611446</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <taxonomy>
                                 <id>504568</id>
                                 <scientific_name>Salmoninae</scientific_name>
                                 <common_name>Trouts, salmons &amp; chars</common_name>
@@ -4040,6 +4007,39 @@
                                   <location>QNTS01004685.1:57763-64780</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>8028</id>
+                                <scientific_name>Salmo</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.005822">
+                                <name>ENSSTUG00000005866</name>
+                                <taxonomy>
+                                  <id>8032</id>
+                                  <scientific_name>Salmo trutta</scientific_name>
+                                  <common_name>Brown trout</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSTUP00000017906</accession>
+                                  <name>adamts7-201</name>
+                                  <location>12:38738031-38909957</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                              </clade>
+                              <clade branch_length="0.011382">
+                                <name>ENSSSAG00000063246</name>
+                                <taxonomy>
+                                  <id>8030</id>
+                                  <scientific_name>Salmo salar</scientific_name>
+                                  <common_name>Atlantic salmon</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSSAP00000070903</accession>
+                                  <location>26:41447264-41611446</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                               </clade>
                             </clade>
                           </clade>

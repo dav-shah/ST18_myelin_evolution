@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.4359</confidence>
       <taxonomy>
@@ -48,19 +48,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <name>ENSLACG00000014756</name>
-                <taxonomy>
-                  <id>7897</id>
-                  <scientific_name>Latimeria chalumnae</scientific_name>
-                  <common_name>Coelacanth</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSLACP00000016750</accession>
-                  <location>JH127102.1:1092822-1093136</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-              </clade>
-              <clade branch_length="0">
                 <name>ENSLACG00000006628</name>
                 <taxonomy>
                   <id>7897</id>
@@ -70,6 +57,19 @@
                 <sequence>
                   <accession source="Ensembl">ENSLACP00000007478</accession>
                   <location>JH127102.1:227772-262922</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+              </clade>
+              <clade branch_length="0">
+                <name>ENSLACG00000014756</name>
+                <taxonomy>
+                  <id>7897</id>
+                  <scientific_name>Latimeria chalumnae</scientific_name>
+                  <common_name>Coelacanth</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSLACP00000016750</accession>
+                  <location>JH127102.1:1092822-1093136</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
               </clade>
@@ -1326,6 +1326,64 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
+                          <confidence type="bootstrap">1</confidence>
+                          <taxonomy>
+                            <id>504568</id>
+                            <scientific_name>Salmoninae</scientific_name>
+                            <common_name>Trouts, salmons &amp; chars</common_name>
+                          </taxonomy>
+                          <clade branch_length="0.002584">
+                            <confidence type="bootstrap">9</confidence>
+                            <taxonomy>
+                              <id>504568</id>
+                              <scientific_name>Salmoninae</scientific_name>
+                              <common_name>Trouts, salmons &amp; chars</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.010667">
+                              <name>ENSOKIG00005037128</name>
+                              <taxonomy>
+                                <id>8019</id>
+                                <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                <common_name>Coho salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOKIP00005085322</accession>
+                                <name>magi2a-201</name>
+                                <location>LG19:4165600-4221537</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                            </clade>
+                            <clade branch_length="0.012063">
+                              <name>ENSHHUG00000042075</name>
+                              <taxonomy>
+                                <id>62062</id>
+                                <scientific_name>Hucho hucho</scientific_name>
+                                <common_name>Huchen</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSHHUP00000071677</accession>
+                                <name>magi2a-201</name>
+                                <location>QNTS01001626.1:184877-256122</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.027849">
+                            <name>ENSSTUG00000036130</name>
+                            <taxonomy>
+                              <id>8032</id>
+                              <scientific_name>Salmo trutta</scientific_name>
+                              <common_name>Brown trout</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSSTUP00000082304</accession>
+                              <name>magi2a-201</name>
+                              <location>8:42462613-42697138</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
                           <taxonomy>
                             <id>504568</id>
                             <scientific_name>Salmoninae</scientific_name>
@@ -1443,64 +1501,6 @@
                               <location>QNTS01002442.1:28516-111997</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
-                          <confidence type="bootstrap">1</confidence>
-                          <taxonomy>
-                            <id>504568</id>
-                            <scientific_name>Salmoninae</scientific_name>
-                            <common_name>Trouts, salmons &amp; chars</common_name>
-                          </taxonomy>
-                          <clade branch_length="0.002584">
-                            <confidence type="bootstrap">9</confidence>
-                            <taxonomy>
-                              <id>504568</id>
-                              <scientific_name>Salmoninae</scientific_name>
-                              <common_name>Trouts, salmons &amp; chars</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.010667">
-                              <name>ENSOKIG00005037128</name>
-                              <taxonomy>
-                                <id>8019</id>
-                                <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                <common_name>Coho salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOKIP00005085322</accession>
-                                <name>magi2a-201</name>
-                                <location>LG19:4165600-4221537</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                            </clade>
-                            <clade branch_length="0.012063">
-                              <name>ENSHHUG00000042075</name>
-                              <taxonomy>
-                                <id>62062</id>
-                                <scientific_name>Hucho hucho</scientific_name>
-                                <common_name>Huchen</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSHHUP00000071677</accession>
-                                <name>magi2a-201</name>
-                                <location>QNTS01001626.1:184877-256122</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.027849">
-                            <name>ENSSTUG00000036130</name>
-                            <taxonomy>
-                              <id>8032</id>
-                              <scientific_name>Salmo trutta</scientific_name>
-                              <common_name>Brown trout</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSSTUP00000082304</accession>
-                              <name>magi2a-201</name>
-                              <location>8:42462613-42697138</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
                           </clade>
                         </clade>
                       </clade>
@@ -5851,19 +5851,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSEEEG00000021977</name>
-                        <taxonomy>
-                          <id>8005</id>
-                          <scientific_name>Electrophorus electricus reference strain</scientific_name>
-                          <common_name>Electric eel</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSEEEP00000046664</accession>
-                          <location>12:8341571-8356556</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">electrophorus_electricus</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSEEEG00000021972</name>
                         <taxonomy>
                           <id>8005</id>
@@ -5874,6 +5861,19 @@
                           <accession source="Ensembl">ENSEEEP00000046661</accession>
                           <name>magi2b-201</name>
                           <location>12:8289763-8324387</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">electrophorus_electricus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSEEEG00000021977</name>
+                        <taxonomy>
+                          <id>8005</id>
+                          <scientific_name>Electrophorus electricus reference strain</scientific_name>
+                          <common_name>Electric eel</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSEEEP00000046664</accession>
+                          <location>12:8341571-8356556</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">electrophorus_electricus</property>
                       </clade>
@@ -6436,6 +6436,19 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
+                                <name>ENSATEG00000033258</name>
+                                <taxonomy>
+                                  <id>64144</id>
+                                  <scientific_name>Anabas testudineus reference strain</scientific_name>
+                                  <common_name>Climbing perch</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSATEP00000060538</accession>
+                                  <location>6:10643994-10661775</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
+                              </clade>
+                              <clade branch_length="0">
                                 <name>ENSATEG00000022014</name>
                                 <taxonomy>
                                   <id>64144</id>
@@ -6446,19 +6459,6 @@
                                   <accession source="Ensembl">ENSATEP00000032007</accession>
                                   <name>magi2b-201</name>
                                   <location>6:10671846-10703870</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSATEG00000033258</name>
-                                <taxonomy>
-                                  <id>64144</id>
-                                  <scientific_name>Anabas testudineus reference strain</scientific_name>
-                                  <common_name>Climbing perch</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSATEP00000060538</accession>
-                                  <location>6:10643994-10661775</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
                               </clade>

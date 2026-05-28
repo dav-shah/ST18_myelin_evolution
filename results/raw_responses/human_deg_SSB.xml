@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -1063,20 +1063,6 @@
                                                   <scientific_name>Haplochromini</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSACLG00000010798</name>
-                                                  <taxonomy>
-                                                    <id>8154</id>
-                                                    <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                    <common_name>Eastern happy</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSACLP00000015872</accession>
-                                                    <name>SSB-201</name>
-                                                    <location>16:19787065-19797093</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSMZEG00005005749</name>
                                                   <taxonomy>
                                                     <id>106582</id>
@@ -1089,6 +1075,20 @@
                                                     <location>LG16:18234027-18241937</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSACLG00000010798</name>
+                                                  <taxonomy>
+                                                    <id>8154</id>
+                                                    <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                    <common_name>Eastern happy</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSACLP00000015872</accession>
+                                                    <name>SSB-201</name>
+                                                    <location>16:19787065-19797093</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.001919">
@@ -3996,42 +3996,6 @@
                                                       <common_name>Old World monkeys</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <confidence type="bootstrap">62</confidence>
-                                                      <taxonomy>
-                                                        <id>9528</id>
-                                                        <scientific_name>Cercopithecinae</scientific_name>
-                                                        <common_name>Old World monkeys</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0.010813">
-                                                        <name>ENSPANG00000007440</name>
-                                                        <taxonomy>
-                                                          <id>9555</id>
-                                                          <scientific_name>Papio anubis</scientific_name>
-                                                          <common_name>Olive baboon</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPANP00000018463</accession>
-                                                          <name>SSB-202</name>
-                                                          <location>10:53520313-53537274</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                      </clade>
-                                                      <clade branch_length="0.08321">
-                                                        <name>ENSCATG00000036701</name>
-                                                        <taxonomy>
-                                                          <id>9531</id>
-                                                          <scientific_name>Cercocebus atys</scientific_name>
-                                                          <common_name>Sooty mangabey</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSCATP00000026615</accession>
-                                                          <name>SSB-201</name>
-                                                          <location>KQ012552.1:1180003-1190911</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <confidence type="duplication_confidence_score">1</confidence>
                                                       <taxonomy>
                                                         <id>9568</id>
@@ -4068,6 +4032,42 @@
                                                           <location>KN977000.1:909740-910961</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <confidence type="bootstrap">62</confidence>
+                                                      <taxonomy>
+                                                        <id>9528</id>
+                                                        <scientific_name>Cercopithecinae</scientific_name>
+                                                        <common_name>Old World monkeys</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0.010813">
+                                                        <name>ENSPANG00000007440</name>
+                                                        <taxonomy>
+                                                          <id>9555</id>
+                                                          <scientific_name>Papio anubis</scientific_name>
+                                                          <common_name>Olive baboon</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPANP00000018463</accession>
+                                                          <name>SSB-202</name>
+                                                          <location>10:53520313-53537274</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                      </clade>
+                                                      <clade branch_length="0.08321">
+                                                        <name>ENSCATG00000036701</name>
+                                                        <taxonomy>
+                                                          <id>9531</id>
+                                                          <scientific_name>Cercocebus atys</scientific_name>
+                                                          <common_name>Sooty mangabey</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSCATP00000026615</accession>
+                                                          <name>SSB-201</name>
+                                                          <location>KQ012552.1:1180003-1190911</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -4317,385 +4317,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                                  <clade branch_length="0">
-                                    <taxonomy>
-                                      <id>1437010</id>
-                                      <scientific_name>Boreoeutheria</scientific_name>
-                                      <common_name>Placental mammals</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.003275">
-                                      <taxonomy>
-                                        <id>314146</id>
-                                        <scientific_name>Euarchontoglires</scientific_name>
-                                        <common_name>Primates and Rodents</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.016222">
-                                        <confidence type="bootstrap">4</confidence>
-                                        <taxonomy>
-                                          <id>376911</id>
-                                          <scientific_name>Strepsirrhini</scientific_name>
-                                          <common_name>Wet nose lemurs</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.009013">
-                                          <confidence type="bootstrap">5</confidence>
-                                          <taxonomy>
-                                            <id>376915</id>
-                                            <scientific_name>Lemuriformes</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <confidence type="bootstrap">4</confidence>
-                                            <taxonomy>
-                                              <id>376915</id>
-                                              <scientific_name>Lemuriformes</scientific_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.004989">
-                                              <confidence type="bootstrap">75</confidence>
-                                              <confidence type="duplication_confidence_score">1</confidence>
-                                              <taxonomy>
-                                                <id>379532</id>
-                                                <scientific_name>Propithecus coquereli</scientific_name>
-                                                <common_name>Coquerel's sifaka</common_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0.017518">
-                                                <name>ENSPCOG00000015741</name>
-                                                <taxonomy>
-                                                  <id>379532</id>
-                                                  <scientific_name>Propithecus coquereli</scientific_name>
-                                                  <common_name>Coquerel's sifaka</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPCOP00000008852</accession>
-                                                  <location>KQ024846.1:5782475-5787167</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
-                                              </clade>
-                                              <clade branch_length="0.040729">
-                                                <name>ENSPCOG00000023189</name>
-                                                <taxonomy>
-                                                  <id>379532</id>
-                                                  <scientific_name>Propithecus coquereli</scientific_name>
-                                                  <common_name>Coquerel's sifaka</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPCOP00000022214</accession>
-                                                  <location>KQ023069.1:3112305-3143766</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.007739">
-                                              <name>ENSMICG00000028252</name>
-                                              <taxonomy>
-                                                <id>30608</id>
-                                                <scientific_name>Microcebus murinus</scientific_name>
-                                                <common_name>Mouse Lemur</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMICP00000036779</accession>
-                                                <name>SSB-201</name>
-                                                <location>8:62239772-62249531</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.009825">
-                                            <name>ENSPSMG00000022931</name>
-                                            <taxonomy>
-                                              <id>1328070</id>
-                                              <scientific_name>Prolemur simus</scientific_name>
-                                              <common_name>Greater bamboo lemur</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPSMP00000033224</accession>
-                                              <location>MPIZ01000274.1:1909409-1918852</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.043948">
-                                          <name>ENSOGAG00000029768</name>
-                                          <taxonomy>
-                                            <id>30611</id>
-                                            <scientific_name>Otolemur garnettii</scientific_name>
-                                            <common_name>Bushbaby</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSOGAP00000015795</accession>
-                                            <name>SSB-201</name>
-                                            <location>GL873706.1:321811-332787</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.030984">
-                                        <taxonomy>
-                                          <id>33550</id>
-                                          <scientific_name>Hystricomorpha</scientific_name>
-                                          <common_name>Guinea pigs and others</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <confidence type="duplication_confidence_score">0.6667</confidence>
-                                          <taxonomy>
-                                            <id>33550</id>
-                                            <scientific_name>Hystricomorpha</scientific_name>
-                                            <common_name>Guinea pigs and others</common_name>
-                                          </taxonomy>
-                                          <events>
-                                            <type>speciation_or_duplication</type>
-                                            <duplications>1</duplications>
-                                          </events>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>33550</id>
-                                              <scientific_name>Hystricomorpha</scientific_name>
-                                              <common_name>Guinea pigs and others</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.024762">
-                                              <confidence type="bootstrap">42</confidence>
-                                              <confidence type="duplication_confidence_score">1</confidence>
-                                              <taxonomy>
-                                                <id>10181</id>
-                                                <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                <common_name>Naked mole-rat female</common_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0.002914">
-                                                <confidence type="bootstrap">51</confidence>
-                                                <confidence type="duplication_confidence_score">1</confidence>
-                                                <taxonomy>
-                                                  <id>10181</id>
-                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                  <common_name>Naked mole-rat female</common_name>
-                                                </taxonomy>
-                                                <events>
-                                                  <type>speciation_or_duplication</type>
-                                                  <duplications>1</duplications>
-                                                </events>
-                                                <clade branch_length="0.022802">
-                                                  <name>ENSHGLG00000001810</name>
-                                                  <taxonomy>
-                                                    <id>10181</id>
-                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                    <common_name>Naked mole-rat female</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSHGLP00000002391</accession>
-                                                    <location>3:95607659-95608240</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                                </clade>
-                                                <clade branch_length="0.034328">
-                                                  <name>ENSHGLG00000005832</name>
-                                                  <taxonomy>
-                                                    <id>10181</id>
-                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                    <common_name>Naked mole-rat female</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSHGLP00000008052</accession>
-                                                    <location>21:7162783-7163793</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.024272">
-                                                <name>ENSHGLG00000049155</name>
-                                                <taxonomy>
-                                                  <id>10181</id>
-                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                  <common_name>Naked mole-rat female</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSHGLP00000040231</accession>
-                                                  <location>4:20297023-20297634</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.035101">
-                                              <name>ENSCLAG00000004563</name>
-                                              <taxonomy>
-                                                <id>34839</id>
-                                                <scientific_name>Chinchilla lanigera</scientific_name>
-                                                <common_name>Long-tailed chinchilla</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCLAP00000006462</accession>
-                                                <location>JH721909.1:4809425-4813566</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>33550</id>
-                                              <scientific_name>Hystricomorpha</scientific_name>
-                                              <common_name>Guinea pigs and others</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.003377">
-                                              <confidence type="bootstrap">9</confidence>
-                                              <taxonomy>
-                                                <id>33550</id>
-                                                <scientific_name>Hystricomorpha</scientific_name>
-                                                <common_name>Guinea pigs and others</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.018754">
-                                                <name>ENSCLAG00000015617</name>
-                                                <taxonomy>
-                                                  <id>34839</id>
-                                                  <scientific_name>Chinchilla lanigera</scientific_name>
-                                                  <common_name>Long-tailed chinchilla</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCLAP00000022776</accession>
-                                                  <location>JH721872.1:27605634-27607256</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
-                                              </clade>
-                                              <clade branch_length="0.026646">
-                                                <name>ENSCPOG00000003338</name>
-                                                <taxonomy>
-                                                  <id>10141</id>
-                                                  <scientific_name>Cavia porcellus</scientific_name>
-                                                  <common_name>Guinea Pig</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCPOP00000027268</accession>
-                                                  <name>SSB-201</name>
-                                                  <location>DS562858.1:19666572-19674696</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cavia_porcellus</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.010646">
-                                              <confidence type="duplication_confidence_score">1</confidence>
-                                              <taxonomy>
-                                                <id>10181</id>
-                                                <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                <common_name>Naked mole-rat female</common_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0.002861">
-                                                <confidence type="duplication_confidence_score">1</confidence>
-                                                <taxonomy>
-                                                  <id>10181</id>
-                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                  <common_name>Naked mole-rat female</common_name>
-                                                </taxonomy>
-                                                <events>
-                                                  <type>speciation_or_duplication</type>
-                                                  <duplications>1</duplications>
-                                                </events>
-                                                <clade branch_length="0.005135">
-                                                  <confidence type="bootstrap">3</confidence>
-                                                  <confidence type="duplication_confidence_score">1</confidence>
-                                                  <taxonomy>
-                                                    <id>10181</id>
-                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                    <common_name>Naked mole-rat female</common_name>
-                                                  </taxonomy>
-                                                  <events>
-                                                    <type>speciation_or_duplication</type>
-                                                    <duplications>1</duplications>
-                                                  </events>
-                                                  <clade branch_length="0.019023">
-                                                    <name>ENSHGLG00000020485</name>
-                                                    <taxonomy>
-                                                      <id>10181</id>
-                                                      <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                      <common_name>Naked mole-rat female</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSHGLP00000045554</accession>
-                                                      <location>11:23908803-23909711</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                                  </clade>
-                                                  <clade branch_length="0.037185">
-                                                    <name>ENSHGLG00000045793</name>
-                                                    <taxonomy>
-                                                      <id>10181</id>
-                                                      <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                      <common_name>Naked mole-rat female</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSHGLP00000057711</accession>
-                                                      <location>7:67090172-67091463</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0.001955">
-                                                  <name>ENSHGLG00000017580</name>
-                                                  <taxonomy>
-                                                    <id>10181</id>
-                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                    <common_name>Naked mole-rat female</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSHGLP00000024656</accession>
-                                                    <name>SSB-201</name>
-                                                    <location>3:91927176-91936266</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.03776">
-                                                <name>ENSHGLG00000004478</name>
-                                                <taxonomy>
-                                                  <id>10181</id>
-                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                  <common_name>Naked mole-rat female</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSHGLP00000006129</accession>
-                                                  <location>6:53639192-53641981</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                              </clade>
-                                            </clade>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.023882">
-                                          <name>ENSODEG00000010185</name>
-                                          <taxonomy>
-                                            <id>10160</id>
-                                            <scientific_name>Octodon degus</scientific_name>
-                                            <common_name>Degu</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSODEP00000013782</accession>
-                                            <location>JH651580.1:10515507-10520635</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
-                                        </clade>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.048628">
-                                      <name>ENSMLUG00000016316</name>
-                                      <taxonomy>
-                                        <id>59463</id>
-                                        <scientific_name>Myotis lucifugus</scientific_name>
-                                        <common_name>Microbat</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMLUP00000014870</accession>
-                                        <name>SSB-201</name>
-                                        <location>GL429772:11705093-11713537</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                                    </clade>
-                                  </clade>
                                   <clade branch_length="0">
                                     <taxonomy>
                                       <id>1437010</id>
@@ -5132,20 +4753,6 @@
                                                     <common_name>Gray wolf</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSCAFG00020002900</name>
-                                                    <taxonomy>
-                                                      <id>286419</id>
-                                                      <scientific_name>Canis lupus dingo</scientific_name>
-                                                      <common_name>Dingo</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCAFP00020003429</accession>
-                                                      <name>SSB-201</name>
-                                                      <location>QKWQ01002038.1:3565620-3577075</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSCAFG00845024004</name>
                                                     <taxonomy>
                                                       <id>9615</id>
@@ -5158,6 +4765,20 @@
                                                       <location>36:14584083-14597032</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSCAFG00020002900</name>
+                                                    <taxonomy>
+                                                      <id>286419</id>
+                                                      <scientific_name>Canis lupus dingo</scientific_name>
+                                                      <common_name>Dingo</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCAFP00020003429</accession>
+                                                      <name>SSB-201</name>
+                                                      <location>QKWQ01002038.1:3565620-3577075</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0">
@@ -5254,20 +4875,6 @@
                                                   <scientific_name>Panthera</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPLOG00000022680</name>
-                                                  <taxonomy>
-                                                    <id>9689</id>
-                                                    <scientific_name>Panthera leo</scientific_name>
-                                                    <common_name>Lion</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPLOP00000031092</accession>
-                                                    <name>SSB-201</name>
-                                                    <location>C2:62543528-62552518</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPPRG00000006599</name>
                                                   <taxonomy>
                                                     <id>9691</id>
@@ -5280,6 +4887,20 @@
                                                     <location>KV860273.1:36980854-36990043</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPLOG00000022680</name>
+                                                  <taxonomy>
+                                                    <id>9689</id>
+                                                    <scientific_name>Panthera leo</scientific_name>
+                                                    <common_name>Lion</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPLOP00000031092</accession>
+                                                    <name>SSB-201</name>
+                                                    <location>C2:62543528-62552518</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.000989">
@@ -5383,20 +5004,6 @@
                                             <scientific_name>Equus</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSEASG00005022835</name>
-                                            <taxonomy>
-                                              <id>9793</id>
-                                              <scientific_name>Equus asinus reference breed</scientific_name>
-                                              <common_name>Donkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSEASP00005037838</accession>
-                                              <name>SSB-203</name>
-                                              <location>4:42661476-42672285</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSECAG00000018495</name>
                                             <taxonomy>
                                               <id>9796</id>
@@ -5409,6 +5016,20 @@
                                               <location>18:49356689-49368047</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSEASG00005022835</name>
+                                            <taxonomy>
+                                              <id>9793</id>
+                                              <scientific_name>Equus asinus reference breed</scientific_name>
+                                              <common_name>Donkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSEASP00005037838</accession>
+                                              <name>SSB-203</name>
+                                              <location>4:42661476-42672285</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -5514,6 +5135,385 @@
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
                                         </clade>
                                       </clade>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <taxonomy>
+                                      <id>1437010</id>
+                                      <scientific_name>Boreoeutheria</scientific_name>
+                                      <common_name>Placental mammals</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.003275">
+                                      <taxonomy>
+                                        <id>314146</id>
+                                        <scientific_name>Euarchontoglires</scientific_name>
+                                        <common_name>Primates and Rodents</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.016222">
+                                        <confidence type="bootstrap">4</confidence>
+                                        <taxonomy>
+                                          <id>376911</id>
+                                          <scientific_name>Strepsirrhini</scientific_name>
+                                          <common_name>Wet nose lemurs</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.009013">
+                                          <confidence type="bootstrap">5</confidence>
+                                          <taxonomy>
+                                            <id>376915</id>
+                                            <scientific_name>Lemuriformes</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <confidence type="bootstrap">4</confidence>
+                                            <taxonomy>
+                                              <id>376915</id>
+                                              <scientific_name>Lemuriformes</scientific_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.004989">
+                                              <confidence type="bootstrap">75</confidence>
+                                              <confidence type="duplication_confidence_score">1</confidence>
+                                              <taxonomy>
+                                                <id>379532</id>
+                                                <scientific_name>Propithecus coquereli</scientific_name>
+                                                <common_name>Coquerel's sifaka</common_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0.017518">
+                                                <name>ENSPCOG00000015741</name>
+                                                <taxonomy>
+                                                  <id>379532</id>
+                                                  <scientific_name>Propithecus coquereli</scientific_name>
+                                                  <common_name>Coquerel's sifaka</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPCOP00000008852</accession>
+                                                  <location>KQ024846.1:5782475-5787167</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
+                                              </clade>
+                                              <clade branch_length="0.040729">
+                                                <name>ENSPCOG00000023189</name>
+                                                <taxonomy>
+                                                  <id>379532</id>
+                                                  <scientific_name>Propithecus coquereli</scientific_name>
+                                                  <common_name>Coquerel's sifaka</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPCOP00000022214</accession>
+                                                  <location>KQ023069.1:3112305-3143766</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.007739">
+                                              <name>ENSMICG00000028252</name>
+                                              <taxonomy>
+                                                <id>30608</id>
+                                                <scientific_name>Microcebus murinus</scientific_name>
+                                                <common_name>Mouse Lemur</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMICP00000036779</accession>
+                                                <name>SSB-201</name>
+                                                <location>8:62239772-62249531</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.009825">
+                                            <name>ENSPSMG00000022931</name>
+                                            <taxonomy>
+                                              <id>1328070</id>
+                                              <scientific_name>Prolemur simus</scientific_name>
+                                              <common_name>Greater bamboo lemur</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPSMP00000033224</accession>
+                                              <location>MPIZ01000274.1:1909409-1918852</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.043948">
+                                          <name>ENSOGAG00000029768</name>
+                                          <taxonomy>
+                                            <id>30611</id>
+                                            <scientific_name>Otolemur garnettii</scientific_name>
+                                            <common_name>Bushbaby</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSOGAP00000015795</accession>
+                                            <name>SSB-201</name>
+                                            <location>GL873706.1:321811-332787</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.030984">
+                                        <taxonomy>
+                                          <id>33550</id>
+                                          <scientific_name>Hystricomorpha</scientific_name>
+                                          <common_name>Guinea pigs and others</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <confidence type="duplication_confidence_score">0.6667</confidence>
+                                          <taxonomy>
+                                            <id>33550</id>
+                                            <scientific_name>Hystricomorpha</scientific_name>
+                                            <common_name>Guinea pigs and others</common_name>
+                                          </taxonomy>
+                                          <events>
+                                            <type>speciation_or_duplication</type>
+                                            <duplications>1</duplications>
+                                          </events>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>33550</id>
+                                              <scientific_name>Hystricomorpha</scientific_name>
+                                              <common_name>Guinea pigs and others</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.024762">
+                                              <confidence type="bootstrap">42</confidence>
+                                              <confidence type="duplication_confidence_score">1</confidence>
+                                              <taxonomy>
+                                                <id>10181</id>
+                                                <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                <common_name>Naked mole-rat female</common_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0.002914">
+                                                <confidence type="bootstrap">51</confidence>
+                                                <confidence type="duplication_confidence_score">1</confidence>
+                                                <taxonomy>
+                                                  <id>10181</id>
+                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                  <common_name>Naked mole-rat female</common_name>
+                                                </taxonomy>
+                                                <events>
+                                                  <type>speciation_or_duplication</type>
+                                                  <duplications>1</duplications>
+                                                </events>
+                                                <clade branch_length="0.022802">
+                                                  <name>ENSHGLG00000001810</name>
+                                                  <taxonomy>
+                                                    <id>10181</id>
+                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                    <common_name>Naked mole-rat female</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSHGLP00000002391</accession>
+                                                    <location>3:95607659-95608240</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                                </clade>
+                                                <clade branch_length="0.034328">
+                                                  <name>ENSHGLG00000005832</name>
+                                                  <taxonomy>
+                                                    <id>10181</id>
+                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                    <common_name>Naked mole-rat female</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSHGLP00000008052</accession>
+                                                    <location>21:7162783-7163793</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.024272">
+                                                <name>ENSHGLG00000049155</name>
+                                                <taxonomy>
+                                                  <id>10181</id>
+                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                  <common_name>Naked mole-rat female</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSHGLP00000040231</accession>
+                                                  <location>4:20297023-20297634</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.035101">
+                                              <name>ENSCLAG00000004563</name>
+                                              <taxonomy>
+                                                <id>34839</id>
+                                                <scientific_name>Chinchilla lanigera</scientific_name>
+                                                <common_name>Long-tailed chinchilla</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCLAP00000006462</accession>
+                                                <location>JH721909.1:4809425-4813566</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>33550</id>
+                                              <scientific_name>Hystricomorpha</scientific_name>
+                                              <common_name>Guinea pigs and others</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.003377">
+                                              <confidence type="bootstrap">9</confidence>
+                                              <taxonomy>
+                                                <id>33550</id>
+                                                <scientific_name>Hystricomorpha</scientific_name>
+                                                <common_name>Guinea pigs and others</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.018754">
+                                                <name>ENSCLAG00000015617</name>
+                                                <taxonomy>
+                                                  <id>34839</id>
+                                                  <scientific_name>Chinchilla lanigera</scientific_name>
+                                                  <common_name>Long-tailed chinchilla</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCLAP00000022776</accession>
+                                                  <location>JH721872.1:27605634-27607256</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
+                                              </clade>
+                                              <clade branch_length="0.026646">
+                                                <name>ENSCPOG00000003338</name>
+                                                <taxonomy>
+                                                  <id>10141</id>
+                                                  <scientific_name>Cavia porcellus</scientific_name>
+                                                  <common_name>Guinea Pig</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCPOP00000027268</accession>
+                                                  <name>SSB-201</name>
+                                                  <location>DS562858.1:19666572-19674696</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cavia_porcellus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.010646">
+                                              <confidence type="duplication_confidence_score">1</confidence>
+                                              <taxonomy>
+                                                <id>10181</id>
+                                                <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                <common_name>Naked mole-rat female</common_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0.002861">
+                                                <confidence type="duplication_confidence_score">1</confidence>
+                                                <taxonomy>
+                                                  <id>10181</id>
+                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                  <common_name>Naked mole-rat female</common_name>
+                                                </taxonomy>
+                                                <events>
+                                                  <type>speciation_or_duplication</type>
+                                                  <duplications>1</duplications>
+                                                </events>
+                                                <clade branch_length="0.005135">
+                                                  <confidence type="bootstrap">3</confidence>
+                                                  <confidence type="duplication_confidence_score">1</confidence>
+                                                  <taxonomy>
+                                                    <id>10181</id>
+                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                    <common_name>Naked mole-rat female</common_name>
+                                                  </taxonomy>
+                                                  <events>
+                                                    <type>speciation_or_duplication</type>
+                                                    <duplications>1</duplications>
+                                                  </events>
+                                                  <clade branch_length="0.019023">
+                                                    <name>ENSHGLG00000020485</name>
+                                                    <taxonomy>
+                                                      <id>10181</id>
+                                                      <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                      <common_name>Naked mole-rat female</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSHGLP00000045554</accession>
+                                                      <location>11:23908803-23909711</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                                  </clade>
+                                                  <clade branch_length="0.037185">
+                                                    <name>ENSHGLG00000045793</name>
+                                                    <taxonomy>
+                                                      <id>10181</id>
+                                                      <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                      <common_name>Naked mole-rat female</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSHGLP00000057711</accession>
+                                                      <location>7:67090172-67091463</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0.001955">
+                                                  <name>ENSHGLG00000017580</name>
+                                                  <taxonomy>
+                                                    <id>10181</id>
+                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                    <common_name>Naked mole-rat female</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSHGLP00000024656</accession>
+                                                    <name>SSB-201</name>
+                                                    <location>3:91927176-91936266</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.03776">
+                                                <name>ENSHGLG00000004478</name>
+                                                <taxonomy>
+                                                  <id>10181</id>
+                                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                  <common_name>Naked mole-rat female</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSHGLP00000006129</accession>
+                                                  <location>6:53639192-53641981</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                              </clade>
+                                            </clade>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.023882">
+                                          <name>ENSODEG00000010185</name>
+                                          <taxonomy>
+                                            <id>10160</id>
+                                            <scientific_name>Octodon degus</scientific_name>
+                                            <common_name>Degu</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSODEP00000013782</accession>
+                                            <location>JH651580.1:10515507-10520635</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
+                                        </clade>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.048628">
+                                      <name>ENSMLUG00000016316</name>
+                                      <taxonomy>
+                                        <id>59463</id>
+                                        <scientific_name>Myotis lucifugus</scientific_name>
+                                        <common_name>Microbat</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMLUP00000014870</accession>
+                                        <name>SSB-201</name>
+                                        <location>GL429772:11705093-11713537</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
                                     </clade>
                                   </clade>
                                 </clade>

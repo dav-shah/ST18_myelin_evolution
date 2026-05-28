@@ -1,13 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
         <scientific_name>Bilateria</scientific_name>
         <common_name>Bilateral animals</common_name>
       </taxonomy>
+      <clade branch_length="0">
+        <confidence type="bootstrap">54</confidence>
+        <taxonomy>
+          <id>1206794</id>
+          <scientific_name>Ecdysozoa</scientific_name>
+          <common_name>Arthropods and nematodes</common_name>
+        </taxonomy>
+        <clade branch_length="1.10532">
+          <name>FBgn0010825</name>
+          <taxonomy>
+            <id>7227</id>
+            <scientific_name>Drosophila melanogaster</scientific_name>
+            <common_name>Drosophila melanogaster - (Fruit fly)</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">FBpp0305263</accession>
+            <name>Gug-RJ</name>
+            <location>3L:8449922-8472669</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">drosophila_melanogaster</property>
+        </clade>
+        <clade branch_length="2.14164">
+          <name>WBGene00001194</name>
+          <taxonomy>
+            <id>6239</id>
+            <scientific_name>Caenorhabditis elegans strain N2</scientific_name>
+            <common_name>Caenorhabditis elegans (Nematode, N2)</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">C04A2.3a.1</accession>
+            <name>egl-27-203</name>
+            <location>II:6835008-6847908</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">caenorhabditis_elegans</property>
+        </clade>
+      </clade>
       <clade branch_length="0">
         <confidence type="bootstrap">23</confidence>
         <confidence type="duplication_confidence_score">0.0051</confidence>
@@ -5275,19 +5311,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSSPUG00000018988</name>
-                                <taxonomy>
-                                  <id>8508</id>
-                                  <scientific_name>Sphenodon punctatus</scientific_name>
-                                  <common_name>Tuatara</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSPUP00000024774</accession>
-                                  <location>QEPC01009251.1:3824570-3891674</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSSPUG00000018982</name>
                                 <taxonomy>
                                   <id>8508</id>
@@ -5297,6 +5320,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSSPUP00000024771</accession>
                                   <location>QEPC01009251.1:3611108-3643650</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSSPUG00000018988</name>
+                                <taxonomy>
+                                  <id>8508</id>
+                                  <scientific_name>Sphenodon punctatus</scientific_name>
+                                  <common_name>Tuatara</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSPUP00000024774</accession>
+                                  <location>QEPC01009251.1:3824570-3891674</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                               </clade>
@@ -7173,20 +7209,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>MGP_CAROLIEiJ_G0028849</name>
-                                                        <taxonomy>
-                                                          <id>10089</id>
-                                                          <scientific_name>Mus caroli strain CAROLI_EIJ</scientific_name>
-                                                          <common_name>Ryukyu mouse</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">MGP_CAROLIEiJ_P0075985</accession>
-                                                          <name>Atn1-201</name>
-                                                          <location>6:120420447-120427676</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>MGP_CAROLIEiJ_G0028848</name>
                                                         <taxonomy>
                                                           <id>10089</id>
@@ -7197,6 +7219,20 @@
                                                           <accession source="Ensembl">MGP_CAROLIEiJ_P0075984</accession>
                                                           <name>Atn1-201</name>
                                                           <location>6:120416848-120449872</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>MGP_CAROLIEiJ_G0028849</name>
+                                                        <taxonomy>
+                                                          <id>10089</id>
+                                                          <scientific_name>Mus caroli strain CAROLI_EIJ</scientific_name>
+                                                          <common_name>Ryukyu mouse</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">MGP_CAROLIEiJ_P0075985</accession>
+                                                          <name>Atn1-201</name>
+                                                          <location>6:120420447-120427676</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
                                                       </clade>
@@ -9797,20 +9833,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSOKIG00005035549</name>
-                                      <taxonomy>
-                                        <id>8019</id>
-                                        <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                        <common_name>Coho salmon</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSOKIP00005081976</accession>
-                                        <name>atn1-201</name>
-                                        <location>LG13:72291058-72304786</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSOKIG00005035543</name>
                                       <taxonomy>
                                         <id>8019</id>
@@ -9821,6 +9843,20 @@
                                         <accession source="Ensembl">ENSOKIP00005081958</accession>
                                         <name>atn1-201</name>
                                         <location>LG13:72286609-72291057</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSOKIG00005035549</name>
+                                      <taxonomy>
+                                        <id>8019</id>
+                                        <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                        <common_name>Coho salmon</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSOKIP00005081976</accession>
+                                        <name>atn1-201</name>
+                                        <location>LG13:72291058-72304786</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                                     </clade>
@@ -9989,6 +10025,19 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
+                                  <name>ENSHHUG00000045054</name>
+                                  <taxonomy>
+                                    <id>62062</id>
+                                    <scientific_name>Hucho hucho</scientific_name>
+                                    <common_name>Huchen</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSHHUP00000077097</accession>
+                                    <location>QNTS01002563.1:90114-93729</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                </clade>
+                                <clade branch_length="0">
                                   <name>ENSHHUG00000045055</name>
                                   <taxonomy>
                                     <id>62062</id>
@@ -9999,19 +10048,6 @@
                                     <accession source="Ensembl">ENSHHUP00000077100</accession>
                                     <name>atn1-201</name>
                                     <location>QNTS01002563.1:93479-97966</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                </clade>
-                                <clade branch_length="0">
-                                  <name>ENSHHUG00000045054</name>
-                                  <taxonomy>
-                                    <id>62062</id>
-                                    <scientific_name>Hucho hucho</scientific_name>
-                                    <common_name>Huchen</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSHHUP00000077097</accession>
-                                    <location>QNTS01002563.1:90114-93729</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                 </clade>
@@ -10144,42 +10180,6 @@
             <location>QNTS01002324.1:208539-210446</location>
           </sequence>
           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-        </clade>
-      </clade>
-      <clade branch_length="0">
-        <confidence type="bootstrap">54</confidence>
-        <taxonomy>
-          <id>1206794</id>
-          <scientific_name>Ecdysozoa</scientific_name>
-          <common_name>Arthropods and nematodes</common_name>
-        </taxonomy>
-        <clade branch_length="1.10532">
-          <name>FBgn0010825</name>
-          <taxonomy>
-            <id>7227</id>
-            <scientific_name>Drosophila melanogaster</scientific_name>
-            <common_name>Drosophila melanogaster - (Fruit fly)</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">FBpp0305263</accession>
-            <name>Gug-RJ</name>
-            <location>3L:8449922-8472669</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">drosophila_melanogaster</property>
-        </clade>
-        <clade branch_length="2.14164">
-          <name>WBGene00001194</name>
-          <taxonomy>
-            <id>6239</id>
-            <scientific_name>Caenorhabditis elegans strain N2</scientific_name>
-            <common_name>Caenorhabditis elegans (Nematode, N2)</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">C04A2.3a.1</accession>
-            <name>egl-27-203</name>
-            <location>II:6835008-6847908</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">caenorhabditis_elegans</property>
         </clade>
       </clade>
     </clade>

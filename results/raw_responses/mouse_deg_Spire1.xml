@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -71,6 +71,79 @@
                       <type>speciation_or_duplication</type>
                       <duplications>1</duplications>
                     </events>
+                    <clade branch_length="0">
+                      <taxonomy>
+                        <id>1489388</id>
+                        <scientific_name>Euteleosteomorpha</scientific_name>
+                      </taxonomy>
+                      <clade branch_length="0.297147">
+                        <taxonomy>
+                          <id>1489872</id>
+                          <scientific_name>Percomorphaceae</scientific_name>
+                          <common_name>Teleost fishes</common_name>
+                        </taxonomy>
+                        <clade branch_length="0.28544">
+                          <confidence type="bootstrap">48</confidence>
+                          <taxonomy>
+                            <id>1489913</id>
+                            <scientific_name>Atherinomorphae</scientific_name>
+                            <common_name>Silverside fishes</common_name>
+                          </taxonomy>
+                          <clade branch_length="0">
+                            <name>ENSPLAG00000004912</name>
+                            <taxonomy>
+                              <id>48699</id>
+                              <scientific_name>Poecilia latipinna</scientific_name>
+                              <common_name>Sailfin molly</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPLAP00000021293</accession>
+                              <location>KQ548425.1:13186-16054</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                          </clade>
+                          <clade branch_length="0.181927">
+                            <name>ENSOSIG00000013214</name>
+                            <taxonomy>
+                              <id>183150</id>
+                              <scientific_name>Oryzias sinensis</scientific_name>
+                              <common_name>Chinese medaka</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSOSIP00000025207</accession>
+                              <location>VHIC01035727.1:28-909</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0.894168">
+                          <name>ENSCSEG00000018243</name>
+                          <taxonomy>
+                            <id>244447</id>
+                            <scientific_name>Cynoglossus semilaevis</scientific_name>
+                            <common_name>Tongue sole</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSCSEP00000028517</accession>
+                            <location>18:11130110-11138983</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0.518548">
+                        <name>ENSHHUG00000044148</name>
+                        <taxonomy>
+                          <id>62062</id>
+                          <scientific_name>Hucho hucho</scientific_name>
+                          <common_name>Huchen</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSHHUP00000075339</accession>
+                          <location>QNTS01002280.1:202953-213700</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                      </clade>
+                    </clade>
                     <clade branch_length="0">
                       <confidence type="duplication_confidence_score">0.0625</confidence>
                       <taxonomy>
@@ -371,19 +444,6 @@
                                     <scientific_name>Acanthophiinae</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSNSUG00000009305</name>
-                                    <taxonomy>
-                                      <id>8663</id>
-                                      <scientific_name>Notechis scutatus</scientific_name>
-                                      <common_name>Mainland tiger snake</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSNSUP00000012411</accession>
-                                      <location>ULFQ01000041.1:3346103-3346616</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSPTXG00000017083</name>
                                     <taxonomy>
                                       <id>8673</id>
@@ -395,6 +455,19 @@
                                       <location>ULFR01000012.1:12175727-12176240</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSNSUG00000009305</name>
+                                    <taxonomy>
+                                      <id>8663</id>
+                                      <scientific_name>Notechis scutatus</scientific_name>
+                                      <common_name>Mainland tiger snake</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSNSUP00000012411</accession>
+                                      <location>ULFQ01000041.1:3346103-3346616</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.072561">
@@ -427,79 +500,6 @@
                             </clade>
                           </clade>
                         </clade>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0">
-                      <taxonomy>
-                        <id>1489388</id>
-                        <scientific_name>Euteleosteomorpha</scientific_name>
-                      </taxonomy>
-                      <clade branch_length="0.297147">
-                        <taxonomy>
-                          <id>1489872</id>
-                          <scientific_name>Percomorphaceae</scientific_name>
-                          <common_name>Teleost fishes</common_name>
-                        </taxonomy>
-                        <clade branch_length="0.28544">
-                          <confidence type="bootstrap">48</confidence>
-                          <taxonomy>
-                            <id>1489913</id>
-                            <scientific_name>Atherinomorphae</scientific_name>
-                            <common_name>Silverside fishes</common_name>
-                          </taxonomy>
-                          <clade branch_length="0">
-                            <name>ENSPLAG00000004912</name>
-                            <taxonomy>
-                              <id>48699</id>
-                              <scientific_name>Poecilia latipinna</scientific_name>
-                              <common_name>Sailfin molly</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPLAP00000021293</accession>
-                              <location>KQ548425.1:13186-16054</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                          </clade>
-                          <clade branch_length="0.181927">
-                            <name>ENSOSIG00000013214</name>
-                            <taxonomy>
-                              <id>183150</id>
-                              <scientific_name>Oryzias sinensis</scientific_name>
-                              <common_name>Chinese medaka</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSOSIP00000025207</accession>
-                              <location>VHIC01035727.1:28-909</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0.894168">
-                          <name>ENSCSEG00000018243</name>
-                          <taxonomy>
-                            <id>244447</id>
-                            <scientific_name>Cynoglossus semilaevis</scientific_name>
-                            <common_name>Tongue sole</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSCSEP00000028517</accession>
-                            <location>18:11130110-11138983</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0.518548">
-                        <name>ENSHHUG00000044148</name>
-                        <taxonomy>
-                          <id>62062</id>
-                          <scientific_name>Hucho hucho</scientific_name>
-                          <common_name>Huchen</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSHHUP00000075339</accession>
-                          <location>QNTS01002280.1:202953-213700</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                       </clade>
                     </clade>
                   </clade>
@@ -6836,20 +6836,6 @@
                                                         <scientific_name>Haplochromini</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSMZEG00005012525</name>
-                                                        <taxonomy>
-                                                          <id>106582</id>
-                                                          <scientific_name>Maylandia zebra</scientific_name>
-                                                          <common_name>Zebra mbuna</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMZEP00005016707</accession>
-                                                          <name>spire1b-201</name>
-                                                          <location>LG11:14291439-14328646</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSACLG00000025616</name>
                                                         <taxonomy>
                                                           <id>8154</id>
@@ -6862,6 +6848,20 @@
                                                           <location>11:16206183-16241611</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSMZEG00005012525</name>
+                                                        <taxonomy>
+                                                          <id>106582</id>
+                                                          <scientific_name>Maylandia zebra</scientific_name>
+                                                          <common_name>Zebra mbuna</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMZEP00005016707</accession>
+                                                          <name>spire1b-201</name>
+                                                          <location>LG11:14291439-14328646</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.0034">
@@ -7996,19 +7996,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSLCAG00010010468</name>
-                              <taxonomy>
-                                <id>8187</id>
-                                <scientific_name>Lates calcarifer</scientific_name>
-                                <common_name>Barramundi perch</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSLCAP00010022267</accession>
-                                <location>CYIF01003617.1:7256-7795</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSLCAG00010018573</name>
                               <taxonomy>
                                 <id>8187</id>
@@ -8018,6 +8005,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSLCAP00010039762</accession>
                                 <location>CYIF01001495.1:18560-19099</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSLCAG00010010468</name>
+                              <taxonomy>
+                                <id>8187</id>
+                                <scientific_name>Lates calcarifer</scientific_name>
+                                <common_name>Barramundi perch</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSLCAP00010022267</accession>
+                                <location>CYIF01003617.1:7256-7795</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
                             </clade>
@@ -9201,20 +9201,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBIXG00005010149</name>
-                                                      <taxonomy>
-                                                        <id>30522</id>
-                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                        <common_name>Hybrid - Bos Indicus</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBIXP00005004089</accession>
-                                                        <name>SPIRE1-201</name>
-                                                        <location>24:43040444-43208789</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBTAG00000010542</name>
                                                       <taxonomy>
                                                         <id>9913</id>
@@ -9227,6 +9213,20 @@
                                                         <location>24:42880072-43046684</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBIXG00005010149</name>
+                                                      <taxonomy>
+                                                        <id>30522</id>
+                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                        <common_name>Hybrid - Bos Indicus</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBIXP00005004089</accession>
+                                                        <name>SPIRE1-201</name>
+                                                        <location>24:43040444-43208789</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>

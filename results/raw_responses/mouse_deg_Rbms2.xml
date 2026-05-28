@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -3542,6 +3542,44 @@
                                             <scientific_name>Mus</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
+                                            <confidence type="duplication_confidence_score">1</confidence>
+                                            <taxonomy>
+                                              <id>10103</id>
+                                              <scientific_name>Mus spicilegus</scientific_name>
+                                              <common_name>Steppe mouse</common_name>
+                                            </taxonomy>
+                                            <events>
+                                              <type>speciation_or_duplication</type>
+                                              <duplications>1</duplications>
+                                            </events>
+                                            <clade branch_length="0.010897">
+                                              <name>ENSMSIG00000007270</name>
+                                              <taxonomy>
+                                                <id>10103</id>
+                                                <scientific_name>Mus spicilegus</scientific_name>
+                                                <common_name>Steppe mouse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMSIP00000008318</accession>
+                                                <location>QGOO01036763.1:234346-282378</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                            </clade>
+                                            <clade branch_length="0.095588">
+                                              <name>ENSMSIG00000031531</name>
+                                              <taxonomy>
+                                                <id>10103</id>
+                                                <scientific_name>Mus spicilegus</scientific_name>
+                                                <common_name>Steppe mouse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMSIP00000037857</accession>
+                                                <location>QGOO01037069.1:929626-932016</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">1</confidence>
                                             <taxonomy>
                                               <id>862507</id>
@@ -3595,44 +3633,6 @@
                                                 <location>10:120496640-120543566</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="duplication_confidence_score">1</confidence>
-                                            <taxonomy>
-                                              <id>10103</id>
-                                              <scientific_name>Mus spicilegus</scientific_name>
-                                              <common_name>Steppe mouse</common_name>
-                                            </taxonomy>
-                                            <events>
-                                              <type>speciation_or_duplication</type>
-                                              <duplications>1</duplications>
-                                            </events>
-                                            <clade branch_length="0.010897">
-                                              <name>ENSMSIG00000007270</name>
-                                              <taxonomy>
-                                                <id>10103</id>
-                                                <scientific_name>Mus spicilegus</scientific_name>
-                                                <common_name>Steppe mouse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMSIP00000008318</accession>
-                                                <location>QGOO01036763.1:234346-282378</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                            </clade>
-                                            <clade branch_length="0.095588">
-                                              <name>ENSMSIG00000031531</name>
-                                              <taxonomy>
-                                                <id>10103</id>
-                                                <scientific_name>Mus spicilegus</scientific_name>
-                                                <common_name>Steppe mouse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMSIP00000037857</accession>
-                                                <location>QGOO01037069.1:929626-932016</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -3981,19 +3981,6 @@
                                                             <duplications>1</duplications>
                                                           </events>
                                                           <clade branch_length="0">
-                                                            <name>ENSGGOG00000037931</name>
-                                                            <taxonomy>
-                                                              <id>9595</id>
-                                                              <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                              <common_name>Gorilla</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSGGOP00000040665</accession>
-                                                              <location>12:29575040-29602469</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSGGOG00000011570</name>
                                                             <taxonomy>
                                                               <id>9595</id>
@@ -4003,6 +3990,19 @@
                                                             <sequence>
                                                               <accession source="Ensembl">ENSGGOP00000011289</accession>
                                                               <location>12:29556524-29574978</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSGGOG00000037931</name>
+                                                            <taxonomy>
+                                                              <id>9595</id>
+                                                              <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                              <common_name>Gorilla</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSGGOP00000040665</accession>
+                                                              <location>12:29575040-29602469</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                                           </clade>
@@ -4990,20 +4990,6 @@
                                                         <common_name>Cattle</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSBMUG00000018323</name>
-                                                        <taxonomy>
-                                                          <id>72004</id>
-                                                          <scientific_name>Bos mutus</scientific_name>
-                                                          <common_name>Wild yak</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBMUP00000024405</accession>
-                                                          <name>RBMS2-201</name>
-                                                          <location>JH882116.1:344261-397500</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSBGRG00000003102</name>
                                                         <taxonomy>
                                                           <id>30521</id>
@@ -5017,6 +5003,20 @@
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                       </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBMUG00000018323</name>
+                                                        <taxonomy>
+                                                          <id>72004</id>
+                                                          <scientific_name>Bos mutus</scientific_name>
+                                                          <common_name>Wild yak</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBMUP00000024405</accession>
+                                                          <name>RBMS2-201</name>
+                                                          <location>JH882116.1:344261-397500</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                      </clade>
                                                     </clade>
                                                     <clade branch_length="0.002913">
                                                       <confidence type="bootstrap">94</confidence>
@@ -5025,20 +5025,6 @@
                                                         <scientific_name>Bos</scientific_name>
                                                         <common_name>Cattle</common_name>
                                                       </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBIXG00005000251</name>
-                                                        <taxonomy>
-                                                          <id>30522</id>
-                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                          <common_name>Hybrid - Bos Indicus</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBIXP00005033470</accession>
-                                                          <name>RBMS2-201</name>
-                                                          <location>5:63417026-63470110</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                      </clade>
                                                       <clade branch_length="0">
                                                         <name>ENSBTAG00000017830</name>
                                                         <taxonomy>
@@ -5052,6 +5038,20 @@
                                                           <location>5:56836859-56889692</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBIXG00005000251</name>
+                                                        <taxonomy>
+                                                          <id>30522</id>
+                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                          <common_name>Hybrid - Bos Indicus</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBIXP00005033470</accession>
+                                                          <name>RBMS2-201</name>
+                                                          <location>5:63417026-63470110</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -5279,20 +5279,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00020024460</name>
-                                                <taxonomy>
-                                                  <id>286419</id>
-                                                  <scientific_name>Canis lupus dingo</scientific_name>
-                                                  <common_name>Dingo</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00020031324</accession>
-                                                  <name>RBMS2-201</name>
-                                                  <location>QKWQ01002226.1:15218549-15242991</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00845008621</name>
                                                 <taxonomy>
                                                   <id>9615</id>
@@ -5305,6 +5291,20 @@
                                                   <location>10:775277-837640</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00020024460</name>
+                                                <taxonomy>
+                                                  <id>286419</id>
+                                                  <scientific_name>Canis lupus dingo</scientific_name>
+                                                  <common_name>Dingo</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00020031324</accession>
+                                                  <name>RBMS2-201</name>
+                                                  <location>QKWQ01002226.1:15218549-15242991</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.013106">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -650,6 +650,41 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
+                                                          <taxonomy>
+                                                            <id>9903</id>
+                                                            <scientific_name>Bos</scientific_name>
+                                                            <common_name>Cattle</common_name>
+                                                          </taxonomy>
+                                                          <clade branch_length="0.002625">
+                                                            <name>ENSBIXG00005027086</name>
+                                                            <taxonomy>
+                                                              <id>30522</id>
+                                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                              <common_name>Hybrid - Bos Indicus</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBIXP00005024538</accession>
+                                                              <name>PTRHD1-201</name>
+                                                              <location>11:73683072-73690112</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                          </clade>
+                                                          <clade branch_length="0.064516">
+                                                            <name>ENSBMUG00000006473</name>
+                                                            <taxonomy>
+                                                              <id>72004</id>
+                                                              <scientific_name>Bos mutus</scientific_name>
+                                                              <common_name>Wild yak</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBMUP00000008248</accession>
+                                                              <name>PTRHD1-202</name>
+                                                              <location>JH881124.1:5753800-5763930</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
                                                           <confidence type="bootstrap">100</confidence>
                                                           <taxonomy>
                                                             <id>9903</id>
@@ -683,41 +718,6 @@
                                                               <location>11:74433206-74443093</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <taxonomy>
-                                                            <id>9903</id>
-                                                            <scientific_name>Bos</scientific_name>
-                                                            <common_name>Cattle</common_name>
-                                                          </taxonomy>
-                                                          <clade branch_length="0.002625">
-                                                            <name>ENSBIXG00005027086</name>
-                                                            <taxonomy>
-                                                              <id>30522</id>
-                                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                              <common_name>Hybrid - Bos Indicus</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBIXP00005024538</accession>
-                                                              <name>PTRHD1-201</name>
-                                                              <location>11:73683072-73690112</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                          </clade>
-                                                          <clade branch_length="0.064516">
-                                                            <name>ENSBMUG00000006473</name>
-                                                            <taxonomy>
-                                                              <id>72004</id>
-                                                              <scientific_name>Bos mutus</scientific_name>
-                                                              <common_name>Wild yak</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBMUP00000008248</accession>
-                                                              <name>PTRHD1-202</name>
-                                                              <location>JH881124.1:5753800-5763930</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                           </clade>
                                                         </clade>
                                                       </clade>
@@ -1441,20 +1441,6 @@
                                                   <scientific_name>Rhinopithecus</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSRROG00000029627</name>
-                                                  <taxonomy>
-                                                    <id>61622</id>
-                                                    <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                    <common_name>Golden snub-nosed monkey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSRROP00000010447</accession>
-                                                    <name>PTRHD1-201</name>
-                                                    <location>KN300177.1:1603110-1607028</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSRBIG00000032190</name>
                                                   <taxonomy>
                                                     <id>61621</id>
@@ -1467,6 +1453,20 @@
                                                     <location>MCGX01008196.1:1730109-1733310</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSRROG00000029627</name>
+                                                  <taxonomy>
+                                                    <id>61622</id>
+                                                    <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                    <common_name>Golden snub-nosed monkey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSRROP00000010447</accession>
+                                                    <name>PTRHD1-201</name>
+                                                    <location>KN300177.1:1603110-1607028</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.002641">
@@ -2528,19 +2528,6 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
-                      <name>ENSPCTG00005015895</name>
-                      <taxonomy>
-                        <id>9755</id>
-                        <scientific_name>Physeter macrocephalus</scientific_name>
-                        <common_name>Sperm whale</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSPCTP00005022198</accession>
-                        <location>ML165411.1:1907-3074</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                    </clade>
-                    <clade branch_length="0">
                       <name>ENSPCTG00005014726</name>
                       <taxonomy>
                         <id>9755</id>
@@ -2550,6 +2537,19 @@
                       <sequence>
                         <accession source="Ensembl">ENSPCTP00005020662</accession>
                         <location>PGGR02121737.1:661-1828</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                    </clade>
+                    <clade branch_length="0">
+                      <name>ENSPCTG00005015895</name>
+                      <taxonomy>
+                        <id>9755</id>
+                        <scientific_name>Physeter macrocephalus</scientific_name>
+                        <common_name>Sperm whale</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSPCTP00005022198</accession>
+                        <location>ML165411.1:1907-3074</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
                     </clade>
@@ -2762,20 +2762,6 @@
                                       <scientific_name>Poecilia</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPLAG00000018019</name>
-                                      <taxonomy>
-                                        <id>48699</id>
-                                        <scientific_name>Poecilia latipinna</scientific_name>
-                                        <common_name>Sailfin molly</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPLAP00000028550</accession>
-                                        <name>ptrhd1-201</name>
-                                        <location>KQ545940.1:168563-169030</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPFOG00000004468</name>
                                       <taxonomy>
                                         <id>48698</id>
@@ -2788,6 +2774,20 @@
                                         <location>KI519932.1:375925-376437</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPLAG00000018019</name>
+                                      <taxonomy>
+                                        <id>48699</id>
+                                        <scientific_name>Poecilia latipinna</scientific_name>
+                                        <common_name>Sailfin molly</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPLAP00000028550</accession>
+                                        <name>ptrhd1-201</name>
+                                        <location>KQ545940.1:168563-169030</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.013594">

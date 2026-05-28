@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -960,19 +960,6 @@
                                                             <common_name>Cattle</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSBMUG00000019014</name>
-                                                            <taxonomy>
-                                                              <id>72004</id>
-                                                              <scientific_name>Bos mutus</scientific_name>
-                                                              <common_name>Wild yak</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBMUP00000025344</accession>
-                                                              <location>JH882250.1:70343-116564</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSBGRG00000025260</name>
                                                             <taxonomy>
                                                               <id>30521</id>
@@ -985,6 +972,19 @@
                                                               <location>6:53619539-54057420</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSBMUG00000019014</name>
+                                                            <taxonomy>
+                                                              <id>72004</id>
+                                                              <scientific_name>Bos mutus</scientific_name>
+                                                              <common_name>Wild yak</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBMUP00000025344</accession>
+                                                              <location>JH882250.1:70343-116564</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.035463">
@@ -1189,44 +1189,6 @@
                                                 <clade branch_length="0">
                                                   <confidence type="duplication_confidence_score">1</confidence>
                                                   <taxonomy>
-                                                    <id>29073</id>
-                                                    <scientific_name>Ursus maritimus</scientific_name>
-                                                    <common_name>Polar bear</common_name>
-                                                  </taxonomy>
-                                                  <events>
-                                                    <type>speciation_or_duplication</type>
-                                                    <duplications>1</duplications>
-                                                  </events>
-                                                  <clade branch_length="0">
-                                                    <name>ENSUMAG00000002701</name>
-                                                    <taxonomy>
-                                                      <id>29073</id>
-                                                      <scientific_name>Ursus maritimus</scientific_name>
-                                                      <common_name>Polar bear</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSUMAP00000003118</accession>
-                                                      <location>KK498665.1:11823696-11858507</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                  </clade>
-                                                  <clade branch_length="0.097366">
-                                                    <name>ENSUMAG00000002706</name>
-                                                    <taxonomy>
-                                                      <id>29073</id>
-                                                      <scientific_name>Ursus maritimus</scientific_name>
-                                                      <common_name>Polar bear</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSUMAP00000003128</accession>
-                                                      <location>KK498665.1:11949945-12254379</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <confidence type="duplication_confidence_score">1</confidence>
-                                                  <taxonomy>
                                                     <id>9643</id>
                                                     <scientific_name>Ursus americanus</scientific_name>
                                                     <common_name>American black bear</common_name>
@@ -1260,6 +1222,44 @@
                                                       <location>LZNR01014924.1:77374-97268</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <confidence type="duplication_confidence_score">1</confidence>
+                                                  <taxonomy>
+                                                    <id>29073</id>
+                                                    <scientific_name>Ursus maritimus</scientific_name>
+                                                    <common_name>Polar bear</common_name>
+                                                  </taxonomy>
+                                                  <events>
+                                                    <type>speciation_or_duplication</type>
+                                                    <duplications>1</duplications>
+                                                  </events>
+                                                  <clade branch_length="0">
+                                                    <name>ENSUMAG00000002701</name>
+                                                    <taxonomy>
+                                                      <id>29073</id>
+                                                      <scientific_name>Ursus maritimus</scientific_name>
+                                                      <common_name>Polar bear</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSUMAP00000003118</accession>
+                                                      <location>KK498665.1:11823696-11858507</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                                  </clade>
+                                                  <clade branch_length="0.097366">
+                                                    <name>ENSUMAG00000002706</name>
+                                                    <taxonomy>
+                                                      <id>29073</id>
+                                                      <scientific_name>Ursus maritimus</scientific_name>
+                                                      <common_name>Polar bear</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSUMAP00000003128</accession>
+                                                      <location>KK498665.1:11949945-12254379</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -2318,19 +2318,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSLAFG00000029777</name>
-                                <taxonomy>
-                                  <id>9785</id>
-                                  <scientific_name>Loxodonta africana</scientific_name>
-                                  <common_name>Elephant</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSLAFP00000018471</accession>
-                                  <location>scaffold_38:4580565-4677410</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSLAFG00000008179</name>
                                 <taxonomy>
                                   <id>9785</id>
@@ -2340,6 +2327,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSLAFP00000006863</accession>
                                   <location>scaffold_38:4128760-4193026</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSLAFG00000029777</name>
+                                <taxonomy>
+                                  <id>9785</id>
+                                  <scientific_name>Loxodonta africana</scientific_name>
+                                  <common_name>Elephant</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSLAFP00000018471</accession>
+                                  <location>scaffold_38:4580565-4677410</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
                               </clade>
@@ -2453,19 +2453,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSMODG00000036443</name>
-                              <taxonomy>
-                                <id>13616</id>
-                                <scientific_name>Monodelphis domestica</scientific_name>
-                                <common_name>Opossum</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMODP00000059701</accession>
-                                <location>5:173022061-173071615</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodelphis_domestica</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSMODG00000020649</name>
                               <taxonomy>
                                 <id>13616</id>
@@ -2475,6 +2462,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSMODP00000025834</accession>
                                 <location>5:172581539-172793449</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodelphis_domestica</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSMODG00000036443</name>
+                              <taxonomy>
+                                <id>13616</id>
+                                <scientific_name>Monodelphis domestica</scientific_name>
+                                <common_name>Opossum</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMODP00000059701</accession>
+                                <location>5:173022061-173071615</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodelphis_domestica</property>
                             </clade>
@@ -2497,19 +2497,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSPCIG00000014778</name>
-                                <taxonomy>
-                                  <id>38626</id>
-                                  <scientific_name>Phascolarctos cinereus</scientific_name>
-                                  <common_name>Koala</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPCIP00000019315</accession>
-                                  <location>MSTS01000003.1:967894-1012266</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSPCIG00000019814</name>
                                 <taxonomy>
                                   <id>38626</id>
@@ -2519,6 +2506,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSPCIP00000026443</accession>
                                   <location>MSTS01000003.1:590459-673863</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSPCIG00000014778</name>
+                                <taxonomy>
+                                  <id>38626</id>
+                                  <scientific_name>Phascolarctos cinereus</scientific_name>
+                                  <common_name>Koala</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPCIP00000019315</accession>
+                                  <location>MSTS01000003.1:967894-1012266</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
                               </clade>
@@ -2649,19 +2649,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSPSIG00000005201</name>
-                          <taxonomy>
-                            <id>13735</id>
-                            <scientific_name>Pelodiscus sinensis</scientific_name>
-                            <common_name>Chinese softshell turtle</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSPSIP00000005598</accession>
-                            <location>JH206105.1:1890329-1952600</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pelodiscus_sinensis</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSPSIG00000005150</name>
                           <taxonomy>
                             <id>13735</id>
@@ -2671,6 +2658,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSPSIP00000005531</accession>
                             <location>JH206105.1:1647458-1682529</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pelodiscus_sinensis</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSPSIG00000005201</name>
+                          <taxonomy>
+                            <id>13735</id>
+                            <scientific_name>Pelodiscus sinensis</scientific_name>
+                            <common_name>Chinese softshell turtle</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSPSIP00000005598</accession>
+                            <location>JH206105.1:1890329-1952600</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pelodiscus_sinensis</property>
                         </clade>
@@ -4927,20 +4927,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSDARG00000093336</name>
-                            <taxonomy>
-                              <id>7955</id>
-                              <scientific_name>Danio rerio</scientific_name>
-                              <common_name>Zebrafish</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSDARP00000116646</accession>
-                              <name>si:ch73-249k16.4-201</name>
-                              <location>20:23007470-23021393</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSDARG00000040005</name>
                             <taxonomy>
                               <id>7955</id>
@@ -4951,6 +4937,20 @@
                               <accession source="Ensembl">ENSDARP00000104899</accession>
                               <name>scfd2-202</name>
                               <location>20:22799641-23021279</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSDARG00000093336</name>
+                            <taxonomy>
+                              <id>7955</id>
+                              <scientific_name>Danio rerio</scientific_name>
+                              <common_name>Zebrafish</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSDARP00000116646</accession>
+                              <name>si:ch73-249k16.4-201</name>
+                              <location>20:23007470-23021393</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
                           </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9381</confidence>
       <taxonomy>
@@ -8565,6 +8565,42 @@
                               </events>
                               <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                               <clade branch_length="0">
+                                <confidence type="bootstrap">20</confidence>
+                                <taxonomy>
+                                  <id>504568</id>
+                                  <scientific_name>Salmoninae</scientific_name>
+                                  <common_name>Trouts, salmons &amp; chars</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.004467">
+                                  <name>ENSOMYG00000040160</name>
+                                  <taxonomy>
+                                    <id>8022</id>
+                                    <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                    <common_name>Rainbow trout</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSOMYP00000086767</accession>
+                                    <name>ogfrl1-201</name>
+                                    <location>23:23000050-23006324</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                </clade>
+                                <clade branch_length="0.005621">
+                                  <name>ENSSTUG00000046108</name>
+                                  <taxonomy>
+                                    <id>8032</id>
+                                    <scientific_name>Salmo trutta</scientific_name>
+                                    <common_name>Brown trout</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSTUP00000103150</accession>
+                                    <name>ogfrl1-201</name>
+                                    <location>18:33059511-33066159</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
                                 <taxonomy>
                                   <id>504568</id>
                                   <scientific_name>Salmoninae</scientific_name>
@@ -8618,42 +8654,6 @@
                                     <location>1:62728269-62734753</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="bootstrap">20</confidence>
-                                <taxonomy>
-                                  <id>504568</id>
-                                  <scientific_name>Salmoninae</scientific_name>
-                                  <common_name>Trouts, salmons &amp; chars</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.004467">
-                                  <name>ENSOMYG00000040160</name>
-                                  <taxonomy>
-                                    <id>8022</id>
-                                    <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                    <common_name>Rainbow trout</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSOMYP00000086767</accession>
-                                    <name>ogfrl1-201</name>
-                                    <location>23:23000050-23006324</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                </clade>
-                                <clade branch_length="0.005621">
-                                  <name>ENSSTUG00000046108</name>
-                                  <taxonomy>
-                                    <id>8032</id>
-                                    <scientific_name>Salmo trutta</scientific_name>
-                                    <common_name>Brown trout</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSTUP00000103150</accession>
-                                    <name>ogfrl1-201</name>
-                                    <location>18:33059511-33066159</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -8867,20 +8867,6 @@
                                           <scientific_name>Poecilia</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0.00143">
-                                          <name>ENSPFOG00000019006</name>
-                                          <taxonomy>
-                                            <id>48698</id>
-                                            <scientific_name>Poecilia formosa</scientific_name>
-                                            <common_name>Amazon molly</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPFOP00000019115</accession>
-                                            <name>OGFRL1-201</name>
-                                            <location>KI519652.1:188721-197355</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                        </clade>
-                                        <clade branch_length="0.00143">
                                           <name>ENSPLAG00000015509</name>
                                           <taxonomy>
                                             <id>48699</id>
@@ -8893,6 +8879,20 @@
                                             <location>KQ545338.1:48884-57560</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                        </clade>
+                                        <clade branch_length="0.00143">
+                                          <name>ENSPFOG00000019006</name>
+                                          <taxonomy>
+                                            <id>48698</id>
+                                            <scientific_name>Poecilia formosa</scientific_name>
+                                            <common_name>Amazon molly</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPFOP00000019115</accession>
+                                            <name>OGFRL1-201</name>
+                                            <location>KI519652.1:188721-197355</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.001435">
@@ -9440,20 +9440,6 @@
                                               <scientific_name>Amphiprion</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSAPEG00000007402</name>
-                                              <taxonomy>
-                                                <id>161767</id>
-                                                <scientific_name>Amphiprion percula</scientific_name>
-                                                <common_name>Orange clownfish</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSAPEP00000010322</accession>
-                                                <name>OGFRL1-202</name>
-                                                <location>20:24213898-24224782</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSAOCG00000028338</name>
                                               <taxonomy>
                                                 <id>80972</id>
@@ -9466,6 +9452,20 @@
                                                 <location>16:25895104-25902991</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_ocellaris</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSAPEG00000007402</name>
+                                              <taxonomy>
+                                                <id>161767</id>
+                                                <scientific_name>Amphiprion percula</scientific_name>
+                                                <common_name>Orange clownfish</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSAPEP00000010322</accession>
+                                                <name>OGFRL1-202</name>
+                                                <location>20:24213898-24224782</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.012727">
@@ -10859,20 +10859,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRROG00000032575</name>
-                                              <taxonomy>
-                                                <id>61622</id>
-                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                <common_name>Golden snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRROP00000016918</accession>
-                                                <name>OGFRL1-201</name>
-                                                <location>KN294387.1:1529651-1542685</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRBIG00000037067</name>
                                               <taxonomy>
                                                 <id>61621</id>
@@ -10885,6 +10871,20 @@
                                                 <location>MCGX01002316.1:3515481-3528614</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRROG00000032575</name>
+                                              <taxonomy>
+                                                <id>61622</id>
+                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                <common_name>Golden snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRROP00000016918</accession>
+                                                <name>OGFRL1-201</name>
+                                                <location>KN294387.1:1529651-1542685</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -11411,6 +11411,297 @@
                                   <common_name>Laurasiatherian mammals</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <taxonomy>
+                                    <id>314145</id>
+                                    <scientific_name>Laurasiatheria</scientific_name>
+                                    <common_name>Laurasiatherian mammals</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.008686">
+                                    <confidence type="bootstrap">20</confidence>
+                                    <taxonomy>
+                                      <id>9362</id>
+                                      <scientific_name>Eulipotyphla</scientific_name>
+                                      <common_name>Insectivores</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.047081">
+                                      <name>ENSSARG00000005645</name>
+                                      <taxonomy>
+                                        <id>42254</id>
+                                        <scientific_name>Sorex araneus</scientific_name>
+                                        <common_name>Shrew</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSARP00000005092</accession>
+                                        <name>OGFRL1-201</name>
+                                        <location>scaffold_255157:87631-97273</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
+                                    </clade>
+                                    <clade branch_length="0.048375">
+                                      <name>ENSEEUG00000012329</name>
+                                      <taxonomy>
+                                        <id>9365</id>
+                                        <scientific_name>Erinaceus europaeus</scientific_name>
+                                        <common_name>Hedgehog</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSEEUP00000011244</accession>
+                                        <name>OGFRL1-201</name>
+                                        <location>scaffold_369600:48548-66419</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.016344">
+                                    <confidence type="bootstrap">35</confidence>
+                                    <taxonomy>
+                                      <id>33554</id>
+                                      <scientific_name>Carnivora</scientific_name>
+                                      <common_name>Carnivores</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.005885">
+                                      <confidence type="bootstrap">33</confidence>
+                                      <taxonomy>
+                                        <id>379584</id>
+                                        <scientific_name>Caniformia</scientific_name>
+                                        <common_name>Caniforms</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.004679">
+                                        <confidence type="bootstrap">36</confidence>
+                                        <taxonomy>
+                                          <id>379584</id>
+                                          <scientific_name>Caniformia</scientific_name>
+                                          <common_name>Caniforms</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.006796">
+                                          <confidence type="bootstrap">25</confidence>
+                                          <taxonomy>
+                                            <id>9632</id>
+                                            <scientific_name>Ursidae</scientific_name>
+                                            <common_name>Bears</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.003471">
+                                            <confidence type="bootstrap">25</confidence>
+                                            <taxonomy>
+                                              <id>9639</id>
+                                              <scientific_name>Ursus</scientific_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <name>ENSUMAG00000011900</name>
+                                              <taxonomy>
+                                                <id>29073</id>
+                                                <scientific_name>Ursus maritimus</scientific_name>
+                                                <common_name>Polar bear</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSUMAP00000016198</accession>
+                                                <name>OGFRL1-201</name>
+                                                <location>KK498536.1:6957568-6971104</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSUAMG00000015586</name>
+                                              <taxonomy>
+                                                <id>9643</id>
+                                                <scientific_name>Ursus americanus</scientific_name>
+                                                <common_name>American black bear</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSUAMP00000019708</accession>
+                                                <location>LZNR01007449.1:87985-92920</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.006636">
+                                            <name>ENSAMEG00000004858</name>
+                                            <taxonomy>
+                                              <id>9646</id>
+                                              <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
+                                              <common_name>Giant panda</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSAMEP00000005119</accession>
+                                              <location>19:23599090-23605922</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.009497">
+                                          <confidence type="bootstrap">99</confidence>
+                                          <taxonomy>
+                                            <id>9608</id>
+                                            <scientific_name>Canidae</scientific_name>
+                                            <common_name>Dog, coyote, wolf, fox</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.001416">
+                                            <confidence type="bootstrap">99</confidence>
+                                            <taxonomy>
+                                              <id>9612</id>
+                                              <scientific_name>Canis lupus</scientific_name>
+                                              <common_name>Gray wolf</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00845010164</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845013949</accession>
+                                                <name>OGFRL1-201</name>
+                                                <location>12:34217507-34235492</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00020009281</name>
+                                              <taxonomy>
+                                                <id>286419</id>
+                                                <scientific_name>Canis lupus dingo</scientific_name>
+                                                <common_name>Dingo</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00020011519</accession>
+                                                <name>OGFRL1-201</name>
+                                                <location>QKWQ01002203.1:4965185-4978459</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.002948">
+                                            <name>ENSVVUG00000009555</name>
+                                            <taxonomy>
+                                              <id>9627</id>
+                                              <scientific_name>Vulpes vulpes</scientific_name>
+                                              <common_name>Red fox</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSVVUP00000013037</accession>
+                                              <name>OGFRL1-201</name>
+                                              <location>NBDQ01000008.1:31530941-31541659</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
+                                          </clade>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.013896">
+                                        <confidence type="bootstrap">100</confidence>
+                                        <taxonomy>
+                                          <id>169418</id>
+                                          <scientific_name>Mustelinae</scientific_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.001422">
+                                          <name>ENSMPUG00000006251</name>
+                                          <taxonomy>
+                                            <id>9669</id>
+                                            <scientific_name>Mustela putorius furo</scientific_name>
+                                            <common_name>Ferret</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMPUP00000006198</accession>
+                                            <name>OGFRL1-201</name>
+                                            <location>GL897045.1:4660000-4671118</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
+                                        </clade>
+                                        <clade branch_length="0.002934">
+                                          <name>ENSNVIG00000016956</name>
+                                          <taxonomy>
+                                            <id>452646</id>
+                                            <scientific_name>Neogale vison</scientific_name>
+                                            <common_name>American mink</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSNVIP00000021683</accession>
+                                            <name>OGFRL1-201</name>
+                                            <location>FNWR01000211.1:2898934-2912364</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neovison_vison</property>
+                                        </clade>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.012709">
+                                      <taxonomy>
+                                        <id>9681</id>
+                                        <scientific_name>Felidae</scientific_name>
+                                        <common_name>Cat family</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0">
+                                        <taxonomy>
+                                          <id>9688</id>
+                                          <scientific_name>Panthera</scientific_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.001447">
+                                          <confidence type="bootstrap">76</confidence>
+                                          <taxonomy>
+                                            <id>9688</id>
+                                            <scientific_name>Panthera</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSPTIG00000018139</name>
+                                            <taxonomy>
+                                              <id>74533</id>
+                                              <scientific_name>Panthera tigris altaica</scientific_name>
+                                              <common_name>Tiger</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPTIP00000020781</accession>
+                                              <name>OGFRL1-201</name>
+                                              <location>KE721922.1:3633005-3646142</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                          </clade>
+                                          <clade branch_length="0.002898">
+                                            <name>ENSPPRG00000016406</name>
+                                            <taxonomy>
+                                              <id>9691</id>
+                                              <scientific_name>Panthera pardus</scientific_name>
+                                              <common_name>Leopard</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPRP00000025975</accession>
+                                              <name>OGFRL1-201</name>
+                                              <location>KV860342.1:9442347-9455741</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.001448">
+                                          <name>ENSPLOG00000010118</name>
+                                          <taxonomy>
+                                            <id>9689</id>
+                                            <scientific_name>Panthera leo</scientific_name>
+                                            <common_name>Lion</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPLOP00000013863</accession>
+                                            <name>OGFRL1-202</name>
+                                            <location>B3:32474086-32490797</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSFCTG00005013423</name>
+                                        <taxonomy>
+                                          <id>9685</id>
+                                          <scientific_name>Felis catus reference breed</scientific_name>
+                                          <common_name>Domestic cat</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSFCTP00005026681</accession>
+                                          <name>OGFRL1-201</name>
+                                          <location>B2:64261867-64363539</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                                      </clade>
+                                    </clade>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="duplication_confidence_score">0</confidence>
                                   <taxonomy>
                                     <id>314145</id>
@@ -11688,20 +11979,6 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSBGRG00000021196</name>
-                                                          <taxonomy>
-                                                            <id>30521</id>
-                                                            <scientific_name>Bos grunniens</scientific_name>
-                                                            <common_name>Domestic yak</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBGRP00000033949</accession>
-                                                            <name>OGFRL1-201</name>
-                                                            <location>10:83914913-83931019</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSBIXG00005021578</name>
                                                           <taxonomy>
                                                             <id>30522</id>
@@ -11714,6 +11991,20 @@
                                                             <location>9:10518228-10533468</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBGRG00000021196</name>
+                                                          <taxonomy>
+                                                            <id>30521</id>
+                                                            <scientific_name>Bos grunniens</scientific_name>
+                                                            <common_name>Domestic yak</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBGRP00000033949</accession>
+                                                            <name>OGFRL1-201</name>
+                                                            <location>10:83914913-83931019</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0">
@@ -11878,297 +12169,6 @@
                                     </clade>
                                   </clade>
                                 </clade>
-                                <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>314145</id>
-                                    <scientific_name>Laurasiatheria</scientific_name>
-                                    <common_name>Laurasiatherian mammals</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.008686">
-                                    <confidence type="bootstrap">20</confidence>
-                                    <taxonomy>
-                                      <id>9362</id>
-                                      <scientific_name>Eulipotyphla</scientific_name>
-                                      <common_name>Insectivores</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.047081">
-                                      <name>ENSSARG00000005645</name>
-                                      <taxonomy>
-                                        <id>42254</id>
-                                        <scientific_name>Sorex araneus</scientific_name>
-                                        <common_name>Shrew</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSARP00000005092</accession>
-                                        <name>OGFRL1-201</name>
-                                        <location>scaffold_255157:87631-97273</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
-                                    </clade>
-                                    <clade branch_length="0.048375">
-                                      <name>ENSEEUG00000012329</name>
-                                      <taxonomy>
-                                        <id>9365</id>
-                                        <scientific_name>Erinaceus europaeus</scientific_name>
-                                        <common_name>Hedgehog</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSEEUP00000011244</accession>
-                                        <name>OGFRL1-201</name>
-                                        <location>scaffold_369600:48548-66419</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.016344">
-                                    <confidence type="bootstrap">35</confidence>
-                                    <taxonomy>
-                                      <id>33554</id>
-                                      <scientific_name>Carnivora</scientific_name>
-                                      <common_name>Carnivores</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.005885">
-                                      <confidence type="bootstrap">33</confidence>
-                                      <taxonomy>
-                                        <id>379584</id>
-                                        <scientific_name>Caniformia</scientific_name>
-                                        <common_name>Caniforms</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.004679">
-                                        <confidence type="bootstrap">36</confidence>
-                                        <taxonomy>
-                                          <id>379584</id>
-                                          <scientific_name>Caniformia</scientific_name>
-                                          <common_name>Caniforms</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.006796">
-                                          <confidence type="bootstrap">25</confidence>
-                                          <taxonomy>
-                                            <id>9632</id>
-                                            <scientific_name>Ursidae</scientific_name>
-                                            <common_name>Bears</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.003471">
-                                            <confidence type="bootstrap">25</confidence>
-                                            <taxonomy>
-                                              <id>9639</id>
-                                              <scientific_name>Ursus</scientific_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <name>ENSUAMG00000015586</name>
-                                              <taxonomy>
-                                                <id>9643</id>
-                                                <scientific_name>Ursus americanus</scientific_name>
-                                                <common_name>American black bear</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSUAMP00000019708</accession>
-                                                <location>LZNR01007449.1:87985-92920</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSUMAG00000011900</name>
-                                              <taxonomy>
-                                                <id>29073</id>
-                                                <scientific_name>Ursus maritimus</scientific_name>
-                                                <common_name>Polar bear</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSUMAP00000016198</accession>
-                                                <name>OGFRL1-201</name>
-                                                <location>KK498536.1:6957568-6971104</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.006636">
-                                            <name>ENSAMEG00000004858</name>
-                                            <taxonomy>
-                                              <id>9646</id>
-                                              <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
-                                              <common_name>Giant panda</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSAMEP00000005119</accession>
-                                              <location>19:23599090-23605922</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.009497">
-                                          <confidence type="bootstrap">99</confidence>
-                                          <taxonomy>
-                                            <id>9608</id>
-                                            <scientific_name>Canidae</scientific_name>
-                                            <common_name>Dog, coyote, wolf, fox</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.001416">
-                                            <confidence type="bootstrap">99</confidence>
-                                            <taxonomy>
-                                              <id>9612</id>
-                                              <scientific_name>Canis lupus</scientific_name>
-                                              <common_name>Gray wolf</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <name>ENSCAFG00020009281</name>
-                                              <taxonomy>
-                                                <id>286419</id>
-                                                <scientific_name>Canis lupus dingo</scientific_name>
-                                                <common_name>Dingo</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00020011519</accession>
-                                                <name>OGFRL1-201</name>
-                                                <location>QKWQ01002203.1:4965185-4978459</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSCAFG00845010164</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845013949</accession>
-                                                <name>OGFRL1-201</name>
-                                                <location>12:34217507-34235492</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.002948">
-                                            <name>ENSVVUG00000009555</name>
-                                            <taxonomy>
-                                              <id>9627</id>
-                                              <scientific_name>Vulpes vulpes</scientific_name>
-                                              <common_name>Red fox</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSVVUP00000013037</accession>
-                                              <name>OGFRL1-201</name>
-                                              <location>NBDQ01000008.1:31530941-31541659</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
-                                          </clade>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.013896">
-                                        <confidence type="bootstrap">100</confidence>
-                                        <taxonomy>
-                                          <id>169418</id>
-                                          <scientific_name>Mustelinae</scientific_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.001422">
-                                          <name>ENSMPUG00000006251</name>
-                                          <taxonomy>
-                                            <id>9669</id>
-                                            <scientific_name>Mustela putorius furo</scientific_name>
-                                            <common_name>Ferret</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMPUP00000006198</accession>
-                                            <name>OGFRL1-201</name>
-                                            <location>GL897045.1:4660000-4671118</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
-                                        </clade>
-                                        <clade branch_length="0.002934">
-                                          <name>ENSNVIG00000016956</name>
-                                          <taxonomy>
-                                            <id>452646</id>
-                                            <scientific_name>Neogale vison</scientific_name>
-                                            <common_name>American mink</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSNVIP00000021683</accession>
-                                            <name>OGFRL1-201</name>
-                                            <location>FNWR01000211.1:2898934-2912364</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neovison_vison</property>
-                                        </clade>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.012709">
-                                      <taxonomy>
-                                        <id>9681</id>
-                                        <scientific_name>Felidae</scientific_name>
-                                        <common_name>Cat family</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0">
-                                        <taxonomy>
-                                          <id>9688</id>
-                                          <scientific_name>Panthera</scientific_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.001447">
-                                          <confidence type="bootstrap">76</confidence>
-                                          <taxonomy>
-                                            <id>9688</id>
-                                            <scientific_name>Panthera</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSPTIG00000018139</name>
-                                            <taxonomy>
-                                              <id>74533</id>
-                                              <scientific_name>Panthera tigris altaica</scientific_name>
-                                              <common_name>Tiger</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPTIP00000020781</accession>
-                                              <name>OGFRL1-201</name>
-                                              <location>KE721922.1:3633005-3646142</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                          </clade>
-                                          <clade branch_length="0.002898">
-                                            <name>ENSPPRG00000016406</name>
-                                            <taxonomy>
-                                              <id>9691</id>
-                                              <scientific_name>Panthera pardus</scientific_name>
-                                              <common_name>Leopard</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPRP00000025975</accession>
-                                              <name>OGFRL1-201</name>
-                                              <location>KV860342.1:9442347-9455741</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.001448">
-                                          <name>ENSPLOG00000010118</name>
-                                          <taxonomy>
-                                            <id>9689</id>
-                                            <scientific_name>Panthera leo</scientific_name>
-                                            <common_name>Lion</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPLOP00000013863</accession>
-                                            <name>OGFRL1-202</name>
-                                            <location>B3:32474086-32490797</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSFCTG00005013423</name>
-                                        <taxonomy>
-                                          <id>9685</id>
-                                          <scientific_name>Felis catus reference breed</scientific_name>
-                                          <common_name>Domestic cat</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSFCTP00005026681</accession>
-                                          <name>OGFRL1-201</name>
-                                          <location>B2:64261867-64363539</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                                      </clade>
-                                    </clade>
-                                  </clade>
-                                </clade>
                               </clade>
                             </clade>
                             <clade branch_length="0.024459">
@@ -12227,20 +12227,6 @@
                                   <scientific_name>Equus</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSEASG00005004388</name>
-                                  <taxonomy>
-                                    <id>9793</id>
-                                    <scientific_name>Equus asinus reference breed</scientific_name>
-                                    <common_name>Donkey</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSEASP00005037277</accession>
-                                    <name>OGFRL1-203</name>
-                                    <location>8:91817025-91903230</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSECAG00000023753</name>
                                   <taxonomy>
                                     <id>9796</id>
@@ -12253,6 +12239,20 @@
                                     <location>20:63797198-63812541</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSEASG00005004388</name>
+                                  <taxonomy>
+                                    <id>9793</id>
+                                    <scientific_name>Equus asinus reference breed</scientific_name>
+                                    <common_name>Donkey</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSEASP00005037277</accession>
+                                    <name>OGFRL1-203</name>
+                                    <location>8:91817025-91903230</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
                                 </clade>
                               </clade>
                             </clade>

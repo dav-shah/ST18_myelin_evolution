@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0426</confidence>
       <taxonomy>
@@ -69,19 +69,6 @@
                         <scientific_name>Ursus</scientific_name>
                       </taxonomy>
                       <clade branch_length="0">
-                        <name>ENSUAMG00000024099</name>
-                        <taxonomy>
-                          <id>9643</id>
-                          <scientific_name>Ursus americanus</scientific_name>
-                          <common_name>American black bear</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSUAMP00000031442</accession>
-                          <location>LZNR01016809.1:20103-20747</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSUMAG00000015675</name>
                         <taxonomy>
                           <id>29073</id>
@@ -94,6 +81,19 @@
                           <location>KK498688.1:25825-26469</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSUAMG00000024099</name>
+                        <taxonomy>
+                          <id>9643</id>
+                          <scientific_name>Ursus americanus</scientific_name>
+                          <common_name>American black bear</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSUAMP00000031442</accession>
+                          <location>LZNR01016809.1:20103-20747</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                       </clade>
                     </clade>
                     <clade branch_length="0.005879">
@@ -223,19 +223,6 @@
                       <scientific_name>Panthera</scientific_name>
                     </taxonomy>
                     <clade branch_length="0">
-                      <name>ENSPPRG00000010785</name>
-                      <taxonomy>
-                        <id>9691</id>
-                        <scientific_name>Panthera pardus</scientific_name>
-                        <common_name>Leopard</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSPPRP00000019418</accession>
-                        <location>KV860598.1:111730-112371</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                    </clade>
-                    <clade branch_length="0">
                       <name>ENSPLOG00000022395</name>
                       <taxonomy>
                         <id>9689</id>
@@ -247,6 +234,19 @@
                         <location>VOCV01000872.1:31906-32547</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                    </clade>
+                    <clade branch_length="0">
+                      <name>ENSPPRG00000010785</name>
+                      <taxonomy>
+                        <id>9691</id>
+                        <scientific_name>Panthera pardus</scientific_name>
+                        <common_name>Leopard</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSPPRP00000019418</accession>
+                        <location>KV860598.1:111730-112371</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                     </clade>
                   </clade>
                   <clade branch_length="0.001475">
@@ -311,6 +311,19 @@
                 <scientific_name>Equus</scientific_name>
               </taxonomy>
               <clade branch_length="0">
+                <name>ENSECAG00000057775</name>
+                <taxonomy>
+                  <id>9796</id>
+                  <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                  <common_name>Horse</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSECAP00000067566</accession>
+                  <location>X:47149532-47199833</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+              </clade>
+              <clade branch_length="0">
                 <name>ENSEASG00005025930</name>
                 <taxonomy>
                   <id>9793</id>
@@ -323,19 +336,6 @@
                   <location>X:39997438-40036116</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-              </clade>
-              <clade branch_length="0">
-                <name>ENSECAG00000057775</name>
-                <taxonomy>
-                  <id>9796</id>
-                  <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                  <common_name>Horse</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSECAP00000067566</accession>
-                  <location>X:47149532-47199833</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
               </clade>
             </clade>
           </clade>
@@ -470,6 +470,47 @@
                         <common_name>Hominines</common_name>
                       </taxonomy>
                       <clade branch_length="0.001475">
+                        <confidence type="bootstrap">91</confidence>
+                        <confidence type="duplication_confidence_score">1</confidence>
+                        <taxonomy>
+                          <id>9606</id>
+                          <scientific_name>Homo sapiens</scientific_name>
+                          <common_name>Human</common_name>
+                        </taxonomy>
+                        <events>
+                          <type>speciation_or_duplication</type>
+                          <duplications>1</duplications>
+                        </events>
+                        <clade branch_length="0">
+                          <name>ENSG00000268350</name>
+                          <taxonomy>
+                            <id>9606</id>
+                            <scientific_name>Homo sapiens</scientific_name>
+                            <common_name>Human</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSP00000482142</accession>
+                            <name>FAM156A-221</name>
+                            <location>X:52926402-52995564</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSG00000179304</name>
+                          <taxonomy>
+                            <id>9606</id>
+                            <scientific_name>Homo sapiens</scientific_name>
+                            <common_name>Human</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSP00000424864</accession>
+                            <name>FAM156B-201</name>
+                            <location>X:52891306-52908560</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0.001475">
                         <confidence type="bootstrap">93</confidence>
                         <taxonomy>
                           <id>9596</id>
@@ -528,47 +569,6 @@
                             <location>X:52355015-52355656</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0.001475">
-                        <confidence type="bootstrap">91</confidence>
-                        <confidence type="duplication_confidence_score">1</confidence>
-                        <taxonomy>
-                          <id>9606</id>
-                          <scientific_name>Homo sapiens</scientific_name>
-                          <common_name>Human</common_name>
-                        </taxonomy>
-                        <events>
-                          <type>speciation_or_duplication</type>
-                          <duplications>1</duplications>
-                        </events>
-                        <clade branch_length="0">
-                          <name>ENSG00000268350</name>
-                          <taxonomy>
-                            <id>9606</id>
-                            <scientific_name>Homo sapiens</scientific_name>
-                            <common_name>Human</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSP00000482142</accession>
-                            <name>FAM156A-221</name>
-                            <location>X:52926402-52995564</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                        </clade>
-                        <clade branch_length="0">
-                          <name>ENSG00000179304</name>
-                          <taxonomy>
-                            <id>9606</id>
-                            <scientific_name>Homo sapiens</scientific_name>
-                            <common_name>Human</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSP00000424864</accession>
-                            <name>FAM156B-201</name>
-                            <location>X:52891306-52908560</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
                         </clade>
                       </clade>
                     </clade>

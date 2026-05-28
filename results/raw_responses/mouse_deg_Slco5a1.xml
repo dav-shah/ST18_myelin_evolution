@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.799</confidence>
       <taxonomy>
@@ -54,19 +54,6 @@
                   <duplications>1</duplications>
                 </events>
                 <clade branch_length="0">
-                  <name>ENSCMIG00000001775</name>
-                  <taxonomy>
-                    <id>7868</id>
-                    <scientific_name>Callorhinchus milii</scientific_name>
-                    <common_name>Elephant shark</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSCMIP00000003023</accession>
-                    <location>KI635861.1:1240685-1310240</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-                </clade>
-                <clade branch_length="0">
                   <name>ENSCMIG00000001789</name>
                   <taxonomy>
                     <id>7868</id>
@@ -77,6 +64,19 @@
                     <accession source="Ensembl">ENSCMIP00000003038</accession>
                     <name>slco5a1a-201</name>
                     <location>KI635861.1:1249566-1310847</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+                </clade>
+                <clade branch_length="0">
+                  <name>ENSCMIG00000001775</name>
+                  <taxonomy>
+                    <id>7868</id>
+                    <scientific_name>Callorhinchus milii</scientific_name>
+                    <common_name>Elephant shark</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSCMIP00000003023</accession>
+                    <location>KI635861.1:1240685-1310240</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
                 </clade>
@@ -4502,20 +4502,6 @@
                                                         <scientific_name>Mus</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0.00118">
-                                                        <name>ENSMSPG00010025650</name>
-                                                        <taxonomy>
-                                                          <id>10096</id>
-                                                          <scientific_name>Mus spretus reference strain</scientific_name>
-                                                          <common_name>Western wild mouse</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMSPP00010029855</accession>
-                                                          <name>Slco5a1-205</name>
-                                                          <location>1:10605179-10723859</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
-                                                      </clade>
-                                                      <clade branch_length="0.00118">
                                                         <name>ENSMSIG00000031047</name>
                                                         <taxonomy>
                                                           <id>10103</id>
@@ -4528,6 +4514,20 @@
                                                           <location>QGOO01037324.1:2100312-2222590</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                      </clade>
+                                                      <clade branch_length="0.00118">
+                                                        <name>ENSMSPG00010025650</name>
+                                                        <taxonomy>
+                                                          <id>10096</id>
+                                                          <scientific_name>Mus spretus reference strain</scientific_name>
+                                                          <common_name>Western wild mouse</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMSPP00010029855</accession>
+                                                          <name>Slco5a1-205</name>
+                                                          <location>1:10605179-10723859</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.002361">
@@ -10509,20 +10509,6 @@
                                                               <common_name>Cattle</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSBMUG00000026516</name>
-                                                              <taxonomy>
-                                                                <id>72004</id>
-                                                                <scientific_name>Bos mutus</scientific_name>
-                                                                <common_name>Wild yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBMUP00000035687</accession>
-                                                                <name>SLCO4C1-201</name>
-                                                                <location>JH880558.1:626645-711573</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSBGRG00000017759</name>
                                                               <taxonomy>
                                                                 <id>30521</id>
@@ -10535,6 +10521,20 @@
                                                                 <location>8:110447330-110545775</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSBMUG00000026516</name>
+                                                              <taxonomy>
+                                                                <id>72004</id>
+                                                                <scientific_name>Bos mutus</scientific_name>
+                                                                <common_name>Wild yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBMUP00000035687</accession>
+                                                                <name>SLCO4C1-201</name>
+                                                                <location>JH880558.1:626645-711573</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.00059">
@@ -10895,20 +10895,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00020012011</name>
-                                                <taxonomy>
-                                                  <id>286419</id>
-                                                  <scientific_name>Canis lupus dingo</scientific_name>
-                                                  <common_name>Dingo</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00020014889</accession>
-                                                  <name>SLCO4C1-201</name>
-                                                  <location>QKWQ01000898.1:83930282-84004585</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00845002027</name>
                                                 <taxonomy>
                                                   <id>9615</id>
@@ -10921,6 +10907,20 @@
                                                   <location>3:8640994-8715745</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00020012011</name>
+                                                <taxonomy>
+                                                  <id>286419</id>
+                                                  <scientific_name>Canis lupus dingo</scientific_name>
+                                                  <common_name>Dingo</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00020014889</accession>
+                                                  <name>SLCO4C1-201</name>
+                                                  <location>QKWQ01000898.1:83930282-84004585</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.01961">
@@ -11654,6 +11654,63 @@
                                                   </taxonomy>
                                                   <clade branch_length="0">
                                                     <taxonomy>
+                                                      <id>9539</id>
+                                                      <scientific_name>Macaca</scientific_name>
+                                                      <common_name>Macaques</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0.0006">
+                                                      <confidence type="bootstrap">47</confidence>
+                                                      <taxonomy>
+                                                        <id>9539</id>
+                                                        <scientific_name>Macaca</scientific_name>
+                                                        <common_name>Macaques</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0.000593">
+                                                        <name>ENSMFAG00000046265</name>
+                                                        <taxonomy>
+                                                          <id>9541</id>
+                                                          <scientific_name>Macaca fascicularis</scientific_name>
+                                                          <common_name>Crab-eating macaque</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMFAP00000040182</accession>
+                                                          <name>SLCO4C1-201</name>
+                                                          <location>6:98891924-98960145</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                      </clade>
+                                                      <clade branch_length="0.001187">
+                                                        <name>ENSMMUG00000007773</name>
+                                                        <taxonomy>
+                                                          <id>9544</id>
+                                                          <scientific_name>Macaca mulatta</scientific_name>
+                                                          <common_name>Macaque</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMMUP00000010217</accession>
+                                                          <name>SLCO4C1-201</name>
+                                                          <location>6:99612123-99683282</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0.032844">
+                                                      <name>ENSMNEG00000038860</name>
+                                                      <taxonomy>
+                                                        <id>9545</id>
+                                                        <scientific_name>Macaca nemestrina</scientific_name>
+                                                        <common_name>Pig-tailed macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMNEP00000030823</accession>
+                                                        <name>SLCO4C1-201</name>
+                                                        <location>KQ008235.1:5070339-5132685</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <taxonomy>
                                                       <id>9528</id>
                                                       <scientific_name>Cercopithecinae</scientific_name>
                                                       <common_name>Old World monkeys</common_name>
@@ -11732,63 +11789,6 @@
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                                       </clade>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <taxonomy>
-                                                      <id>9539</id>
-                                                      <scientific_name>Macaca</scientific_name>
-                                                      <common_name>Macaques</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0.0006">
-                                                      <confidence type="bootstrap">47</confidence>
-                                                      <taxonomy>
-                                                        <id>9539</id>
-                                                        <scientific_name>Macaca</scientific_name>
-                                                        <common_name>Macaques</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0.000593">
-                                                        <name>ENSMFAG00000046265</name>
-                                                        <taxonomy>
-                                                          <id>9541</id>
-                                                          <scientific_name>Macaca fascicularis</scientific_name>
-                                                          <common_name>Crab-eating macaque</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMFAP00000040182</accession>
-                                                          <name>SLCO4C1-201</name>
-                                                          <location>6:98891924-98960145</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                      </clade>
-                                                      <clade branch_length="0.001187">
-                                                        <name>ENSMMUG00000007773</name>
-                                                        <taxonomy>
-                                                          <id>9544</id>
-                                                          <scientific_name>Macaca mulatta</scientific_name>
-                                                          <common_name>Macaque</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMMUP00000010217</accession>
-                                                          <name>SLCO4C1-201</name>
-                                                          <location>6:99612123-99683282</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0.032844">
-                                                      <name>ENSMNEG00000038860</name>
-                                                      <taxonomy>
-                                                        <id>9545</id>
-                                                        <scientific_name>Macaca nemestrina</scientific_name>
-                                                        <common_name>Pig-tailed macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMNEP00000030823</accession>
-                                                        <name>SLCO4C1-201</name>
-                                                        <location>KQ008235.1:5070339-5132685</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>

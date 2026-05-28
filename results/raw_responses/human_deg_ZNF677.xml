@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.3387</confidence>
       <taxonomy>
@@ -593,19 +593,6 @@
                                 <common_name>Cattle</common_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <name>ENSBIXG00005018076</name>
-                                <taxonomy>
-                                  <id>30522</id>
-                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                  <common_name>Hybrid - Bos Indicus</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSBIXP00005014014</accession>
-                                  <location>18:5741250-5742478</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSBTAG00000072075</name>
                                 <taxonomy>
                                   <id>9913</id>
@@ -617,6 +604,19 @@
                                   <location>18:60093770-60098829</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSBIXG00005018076</name>
+                                <taxonomy>
+                                  <id>30522</id>
+                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                  <common_name>Hybrid - Bos Indicus</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSBIXP00005014014</accession>
+                                  <location>18:5741250-5742478</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                               </clade>
                             </clade>
                             <clade branch_length="0.017092">
@@ -1030,19 +1030,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSECAG00000032503</name>
-                            <taxonomy>
-                              <id>9796</id>
-                              <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                              <common_name>Horse</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSECAP00000038801</accession>
-                              <location>10:22726122-22828434</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSECAG00000058114</name>
                             <taxonomy>
                               <id>9796</id>
@@ -1052,6 +1039,19 @@
                             <sequence>
                               <accession source="Ensembl">ENSECAP00000034264</accession>
                               <location>10:22755986-22769797</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSECAG00000032503</name>
+                            <taxonomy>
+                              <id>9796</id>
+                              <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                              <common_name>Horse</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSECAP00000038801</accession>
+                              <location>10:22726122-22828434</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                           </clade>
@@ -2904,20 +2904,6 @@
                                   <common_name>Chimpanzees</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSPTRG00000023083</name>
-                                  <taxonomy>
-                                    <id>9598</id>
-                                    <scientific_name>Pan troglodytes</scientific_name>
-                                    <common_name>Chimpanzee</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPTRP00000019616</accession>
-                                    <name>ZNF677-201</name>
-                                    <location>19:55556209-55572447</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSPPAG00000043184</name>
                                   <taxonomy>
                                     <id>9597</id>
@@ -2930,6 +2916,20 @@
                                     <location>19:59034165-59049959</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPTRG00000023083</name>
+                                  <taxonomy>
+                                    <id>9598</id>
+                                    <scientific_name>Pan troglodytes</scientific_name>
+                                    <common_name>Chimpanzee</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPTRP00000019616</accession>
+                                    <name>ZNF677-201</name>
+                                    <location>19:55556209-55572447</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0.002758">

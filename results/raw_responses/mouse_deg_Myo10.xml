@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -226,19 +226,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSHCOG00000011982</name>
-                                          <taxonomy>
-                                            <id>109280</id>
-                                            <scientific_name>Hippocampus comes</scientific_name>
-                                            <common_name>Tiger tail seahorse</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSHCOP00000009535</accession>
-                                            <location>KV880057.1:751612-763075</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSHCOG00000012049</name>
                                           <taxonomy>
                                             <id>109280</id>
@@ -249,6 +236,19 @@
                                             <accession source="Ensembl">ENSHCOP00000023454</accession>
                                             <name>MYO10-201</name>
                                             <location>KV880057.1:730844-749938</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSHCOG00000011982</name>
+                                          <taxonomy>
+                                            <id>109280</id>
+                                            <scientific_name>Hippocampus comes</scientific_name>
+                                            <common_name>Tiger tail seahorse</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSHCOP00000009535</accession>
+                                            <location>KV880057.1:751612-763075</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
                                         </clade>
@@ -2867,42 +2867,6 @@
                                                           <common_name>Macaques</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <confidence type="bootstrap">34</confidence>
-                                                          <taxonomy>
-                                                            <id>9539</id>
-                                                            <scientific_name>Macaca</scientific_name>
-                                                            <common_name>Macaques</common_name>
-                                                          </taxonomy>
-                                                          <clade branch_length="0.000385">
-                                                            <name>ENSMMUG00000012672</name>
-                                                            <taxonomy>
-                                                              <id>9544</id>
-                                                              <scientific_name>Macaca mulatta</scientific_name>
-                                                              <common_name>Macaque</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMMUP00000034923</accession>
-                                                              <name>MYO10-202</name>
-                                                              <location>6:16904482-17176464</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                          </clade>
-                                                          <clade branch_length="0.008447">
-                                                            <name>ENSMNEG00000043997</name>
-                                                            <taxonomy>
-                                                              <id>9545</id>
-                                                              <scientific_name>Macaca nemestrina</scientific_name>
-                                                              <common_name>Pig-tailed macaque</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMNEP00000042640</accession>
-                                                              <name>MYO10-202</name>
-                                                              <location>KQ005458.1:2469195-2753651</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <confidence type="duplication_confidence_score">1</confidence>
                                                           <taxonomy>
                                                             <id>9541</id>
@@ -2938,6 +2902,42 @@
                                                               <location>6:17125899-17246094</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <confidence type="bootstrap">34</confidence>
+                                                          <taxonomy>
+                                                            <id>9539</id>
+                                                            <scientific_name>Macaca</scientific_name>
+                                                            <common_name>Macaques</common_name>
+                                                          </taxonomy>
+                                                          <clade branch_length="0.000385">
+                                                            <name>ENSMMUG00000012672</name>
+                                                            <taxonomy>
+                                                              <id>9544</id>
+                                                              <scientific_name>Macaca mulatta</scientific_name>
+                                                              <common_name>Macaque</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMMUP00000034923</accession>
+                                                              <name>MYO10-202</name>
+                                                              <location>6:16904482-17176464</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                          </clade>
+                                                          <clade branch_length="0.008447">
+                                                            <name>ENSMNEG00000043997</name>
+                                                            <taxonomy>
+                                                              <id>9545</id>
+                                                              <scientific_name>Macaca nemestrina</scientific_name>
+                                                              <common_name>Pig-tailed macaque</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMNEP00000042640</accession>
+                                                              <name>MYO10-202</name>
+                                                              <location>KQ005458.1:2469195-2753651</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                           </clade>
                                                         </clade>
                                                       </clade>

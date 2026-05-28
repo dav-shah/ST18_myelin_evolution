@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -232,41 +232,6 @@
                               <common_name>Perching birds</common_name>
                             </taxonomy>
                             <clade branch_length="0">
-                              <confidence type="bootstrap">13</confidence>
-                              <taxonomy>
-                                <id>175121</id>
-                                <scientific_name>Passeroidea</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0.013599">
-                                <name>ENSTGUG00000010745</name>
-                                <taxonomy>
-                                  <id>59729</id>
-                                  <scientific_name>Taeniopygia guttata</scientific_name>
-                                  <common_name>Zebra finch</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSTGUP00000031007</accession>
-                                  <name>CHST1-202</name>
-                                  <location>5:23909846-23919095</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
-                              </clade>
-                              <clade branch_length="0.015713">
-                                <name>ENSSCAG00000002594</name>
-                                <taxonomy>
-                                  <id>9135</id>
-                                  <scientific_name>Serinus canaria</scientific_name>
-                                  <common_name>Common canary</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSCAP00000002992</accession>
-                                  <name>CHST1-201</name>
-                                  <location>HG009212.1:37188372-37189631</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
                               <confidence type="bootstrap">1</confidence>
                               <taxonomy>
                                 <id>9126</id>
@@ -300,6 +265,41 @@
                                   <location>JH739902.1:2124944-2126167</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">geospiza_fortis</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <confidence type="bootstrap">13</confidence>
+                              <taxonomy>
+                                <id>175121</id>
+                                <scientific_name>Passeroidea</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.013599">
+                                <name>ENSTGUG00000010745</name>
+                                <taxonomy>
+                                  <id>59729</id>
+                                  <scientific_name>Taeniopygia guttata</scientific_name>
+                                  <common_name>Zebra finch</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSTGUP00000031007</accession>
+                                  <name>CHST1-202</name>
+                                  <location>5:23909846-23919095</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
+                              </clade>
+                              <clade branch_length="0.015713">
+                                <name>ENSSCAG00000002594</name>
+                                <taxonomy>
+                                  <id>9135</id>
+                                  <scientific_name>Serinus canaria</scientific_name>
+                                  <common_name>Common canary</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSCAP00000002992</accession>
+                                  <name>CHST1-201</name>
+                                  <location>HG009212.1:37188372-37189631</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                               </clade>
                             </clade>
                           </clade>
@@ -1810,20 +1810,6 @@
                                             <common_name>Cattle</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSBIXG00005017606</name>
-                                            <taxonomy>
-                                              <id>30522</id>
-                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                              <common_name>Hybrid - Bos Indicus</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSBIXP00005013479</accession>
-                                              <name>CHST1-203</name>
-                                              <location>15:8248543-8267360</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSBTAG00000003721</name>
                                             <taxonomy>
                                               <id>9913</id>
@@ -1836,6 +1822,20 @@
                                               <location>15:75701918-75721102</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSBIXG00005017606</name>
+                                            <taxonomy>
+                                              <id>30522</id>
+                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                              <common_name>Hybrid - Bos Indicus</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSBIXP00005013479</accession>
+                                              <name>CHST1-203</name>
+                                              <location>15:8248543-8267360</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                           </clade>
                                         </clade>
                                       </clade>

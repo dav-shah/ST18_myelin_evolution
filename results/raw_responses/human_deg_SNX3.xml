@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -573,20 +573,6 @@
                                                   <scientific_name>Panthera</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPLOG00000022162</name>
-                                                  <taxonomy>
-                                                    <id>9689</id>
-                                                    <scientific_name>Panthera leo</scientific_name>
-                                                    <common_name>Lion</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPLOP00000030324</accession>
-                                                    <name>SNX12-201</name>
-                                                    <location>VOCV01000391.1:98445314-98456741</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPPRG00000001773</name>
                                                   <taxonomy>
                                                     <id>9691</id>
@@ -599,6 +585,20 @@
                                                     <location>KV860390.1:4561719-4572147</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPLOG00000022162</name>
+                                                  <taxonomy>
+                                                    <id>9689</id>
+                                                    <scientific_name>Panthera leo</scientific_name>
+                                                    <common_name>Lion</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPLOP00000030324</accession>
+                                                    <name>SNX12-201</name>
+                                                    <location>VOCV01000391.1:98445314-98456741</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.023837">
@@ -1681,6 +1681,67 @@
                                             </events>
                                             <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                             <clade branch_length="0">
+                                              <confidence type="bootstrap">13</confidence>
+                                              <taxonomy>
+                                                <id>9527</id>
+                                                <scientific_name>Cercopithecidae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.030133">
+                                                <confidence type="bootstrap">19</confidence>
+                                                <confidence type="duplication_confidence_score">1</confidence>
+                                                <taxonomy>
+                                                  <id>60711</id>
+                                                  <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                  <common_name>Vervet-AGM</common_name>
+                                                </taxonomy>
+                                                <events>
+                                                  <type>speciation_or_duplication</type>
+                                                  <duplications>1</duplications>
+                                                </events>
+                                                <clade branch_length="0.029092">
+                                                  <name>ENSCSAG00000018424</name>
+                                                  <taxonomy>
+                                                    <id>60711</id>
+                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                    <common_name>Vervet-AGM</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCSAP00000017966</accession>
+                                                    <location>9:47442247-47442732</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                                </clade>
+                                                <clade branch_length="0.072418">
+                                                  <name>ENSCSAG00000011535</name>
+                                                  <taxonomy>
+                                                    <id>60711</id>
+                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                    <common_name>Vervet-AGM</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCSAP00000007738</accession>
+                                                    <location>X:60845811-60850425</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.039437">
+                                                <name>ENSRBIG00000033967</name>
+                                                <taxonomy>
+                                                  <id>61621</id>
+                                                  <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                  <common_name>Black snub-nosed monkey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSRBIP00000019978</accession>
+                                                  <name>SNX12-202</name>
+                                                  <location>MCGX01031913.1:12116-24551</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <taxonomy>
                                                 <id>9527</id>
                                                 <scientific_name>Cercopithecidae</scientific_name>
@@ -1826,67 +1887,6 @@
                                                   <location>KN299831.1:232543-244923</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <confidence type="bootstrap">13</confidence>
-                                              <taxonomy>
-                                                <id>9527</id>
-                                                <scientific_name>Cercopithecidae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.030133">
-                                                <confidence type="bootstrap">19</confidence>
-                                                <confidence type="duplication_confidence_score">1</confidence>
-                                                <taxonomy>
-                                                  <id>60711</id>
-                                                  <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                  <common_name>Vervet-AGM</common_name>
-                                                </taxonomy>
-                                                <events>
-                                                  <type>speciation_or_duplication</type>
-                                                  <duplications>1</duplications>
-                                                </events>
-                                                <clade branch_length="0.029092">
-                                                  <name>ENSCSAG00000018424</name>
-                                                  <taxonomy>
-                                                    <id>60711</id>
-                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                    <common_name>Vervet-AGM</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCSAP00000017966</accession>
-                                                    <location>9:47442247-47442732</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                                </clade>
-                                                <clade branch_length="0.072418">
-                                                  <name>ENSCSAG00000011535</name>
-                                                  <taxonomy>
-                                                    <id>60711</id>
-                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                    <common_name>Vervet-AGM</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCSAP00000007738</accession>
-                                                    <location>X:60845811-60850425</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.039437">
-                                                <name>ENSRBIG00000033967</name>
-                                                <taxonomy>
-                                                  <id>61621</id>
-                                                  <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                  <common_name>Black snub-nosed monkey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSRBIP00000019978</accession>
-                                                  <name>SNX12-202</name>
-                                                  <location>MCGX01031913.1:12116-24551</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -5416,20 +5416,6 @@
                                       <scientific_name>Marmotini</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSSTOG00000007274</name>
-                                      <taxonomy>
-                                        <id>43179</id>
-                                        <scientific_name>Ictidomys tridecemlineatus</scientific_name>
-                                        <common_name>Squirrel</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSTOP00000006492</accession>
-                                        <name>SNX3-201</name>
-                                        <location>JH393374.1:4471652-4520785</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSUPAG00010011668</name>
                                       <taxonomy>
                                         <id>9999</id>
@@ -5442,6 +5428,20 @@
                                         <location>QVIC01000071.1:2404236-2460337</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSSTOG00000007274</name>
+                                      <taxonomy>
+                                        <id>43179</id>
+                                        <scientific_name>Ictidomys tridecemlineatus</scientific_name>
+                                        <common_name>Squirrel</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSTOP00000006492</accession>
+                                        <name>SNX3-201</name>
+                                        <location>JH393374.1:4471652-4520785</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.004727">
@@ -5865,64 +5865,6 @@
                                                   <common_name>Old World monkeys</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <confidence type="bootstrap">5</confidence>
-                                                  <taxonomy>
-                                                    <id>9539</id>
-                                                    <scientific_name>Macaca</scientific_name>
-                                                    <common_name>Macaques</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <confidence type="bootstrap">26</confidence>
-                                                    <taxonomy>
-                                                      <id>9539</id>
-                                                      <scientific_name>Macaca</scientific_name>
-                                                      <common_name>Macaques</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0">
-                                                      <name>ENSMNEG00000027766</name>
-                                                      <taxonomy>
-                                                        <id>9545</id>
-                                                        <scientific_name>Macaca nemestrina</scientific_name>
-                                                        <common_name>Pig-tailed macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMNEP00000006672</accession>
-                                                        <name>SNX3-201</name>
-                                                        <location>KQ005426.1:1908315-1959682</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <name>ENSMMUG00000020366</name>
-                                                      <taxonomy>
-                                                        <id>9544</id>
-                                                        <scientific_name>Macaca mulatta</scientific_name>
-                                                        <common_name>Macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMMUP00000026798</accession>
-                                                        <name>SNX3-201</name>
-                                                        <location>4:11907275-11956809</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0.002324">
-                                                    <name>ENSMFAG00000039300</name>
-                                                    <taxonomy>
-                                                      <id>9541</id>
-                                                      <scientific_name>Macaca fascicularis</scientific_name>
-                                                      <common_name>Crab-eating macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMFAP00000043854</accession>
-                                                      <name>SNX3-202</name>
-                                                      <location>4:12132896-12183360</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <taxonomy>
                                                     <id>9528</id>
                                                     <scientific_name>Cercopithecinae</scientific_name>
@@ -6028,6 +5970,64 @@
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                                   </clade>
                                                 </clade>
+                                                <clade branch_length="0">
+                                                  <confidence type="bootstrap">5</confidence>
+                                                  <taxonomy>
+                                                    <id>9539</id>
+                                                    <scientific_name>Macaca</scientific_name>
+                                                    <common_name>Macaques</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <confidence type="bootstrap">26</confidence>
+                                                    <taxonomy>
+                                                      <id>9539</id>
+                                                      <scientific_name>Macaca</scientific_name>
+                                                      <common_name>Macaques</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMNEG00000027766</name>
+                                                      <taxonomy>
+                                                        <id>9545</id>
+                                                        <scientific_name>Macaca nemestrina</scientific_name>
+                                                        <common_name>Pig-tailed macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMNEP00000006672</accession>
+                                                        <name>SNX3-201</name>
+                                                        <location>KQ005426.1:1908315-1959682</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMMUG00000020366</name>
+                                                      <taxonomy>
+                                                        <id>9544</id>
+                                                        <scientific_name>Macaca mulatta</scientific_name>
+                                                        <common_name>Macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMMUP00000026798</accession>
+                                                        <name>SNX3-201</name>
+                                                        <location>4:11907275-11956809</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0.002324">
+                                                    <name>ENSMFAG00000039300</name>
+                                                    <taxonomy>
+                                                      <id>9541</id>
+                                                      <scientific_name>Macaca fascicularis</scientific_name>
+                                                      <common_name>Crab-eating macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMFAP00000043854</accession>
+                                                      <name>SNX3-202</name>
+                                                      <location>4:12132896-12183360</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                  </clade>
+                                                </clade>
                                               </clade>
                                               <clade branch_length="0.004666">
                                                 <name>ENSRROG00000037899</name>
@@ -6065,69 +6065,6 @@
                                                     <common_name>Hominines</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <confidence type="bootstrap">17</confidence>
-                                                    <taxonomy>
-                                                      <id>9596</id>
-                                                      <scientific_name>Pan</scientific_name>
-                                                      <common_name>Chimpanzees</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0.00233">
-                                                      <confidence type="bootstrap">61</confidence>
-                                                      <confidence type="duplication_confidence_score">1</confidence>
-                                                      <taxonomy>
-                                                        <id>9598</id>
-                                                        <scientific_name>Pan troglodytes</scientific_name>
-                                                        <common_name>Chimpanzee</common_name>
-                                                      </taxonomy>
-                                                      <events>
-                                                        <type>speciation_or_duplication</type>
-                                                        <duplications>1</duplications>
-                                                      </events>
-                                                      <clade branch_length="0">
-                                                        <name>ENSPTRG00000018473</name>
-                                                        <taxonomy>
-                                                          <id>9598</id>
-                                                          <scientific_name>Pan troglodytes</scientific_name>
-                                                          <common_name>Chimpanzee</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTRP00000031552</accession>
-                                                          <name>SNX3-201</name>
-                                                          <location>6:111694443-111744115</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <name>ENSPTRG00000046352</name>
-                                                        <taxonomy>
-                                                          <id>9598</id>
-                                                          <scientific_name>Pan troglodytes</scientific_name>
-                                                          <common_name>Chimpanzee</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTRP00000067936</accession>
-                                                          <name>SNX3-201</name>
-                                                          <location>KV420849.1:150322-200037</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <name>ENSPPAG00000032382</name>
-                                                      <taxonomy>
-                                                        <id>9597</id>
-                                                        <scientific_name>Pan paniscus</scientific_name>
-                                                        <common_name>Bonobo</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSPPAP00000018507</accession>
-                                                        <name>SNX3-201</name>
-                                                        <location>6:109874105-109924185</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <taxonomy>
                                                       <id>207598</id>
                                                       <scientific_name>Homininae</scientific_name>
@@ -6160,6 +6097,69 @@
                                                         <location>6:110390124-110438697</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <confidence type="bootstrap">17</confidence>
+                                                    <taxonomy>
+                                                      <id>9596</id>
+                                                      <scientific_name>Pan</scientific_name>
+                                                      <common_name>Chimpanzees</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0.00233">
+                                                      <confidence type="bootstrap">61</confidence>
+                                                      <confidence type="duplication_confidence_score">1</confidence>
+                                                      <taxonomy>
+                                                        <id>9598</id>
+                                                        <scientific_name>Pan troglodytes</scientific_name>
+                                                        <common_name>Chimpanzee</common_name>
+                                                      </taxonomy>
+                                                      <events>
+                                                        <type>speciation_or_duplication</type>
+                                                        <duplications>1</duplications>
+                                                      </events>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPTRG00000046352</name>
+                                                        <taxonomy>
+                                                          <id>9598</id>
+                                                          <scientific_name>Pan troglodytes</scientific_name>
+                                                          <common_name>Chimpanzee</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTRP00000067936</accession>
+                                                          <name>SNX3-201</name>
+                                                          <location>KV420849.1:150322-200037</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPTRG00000018473</name>
+                                                        <taxonomy>
+                                                          <id>9598</id>
+                                                          <scientific_name>Pan troglodytes</scientific_name>
+                                                          <common_name>Chimpanzee</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTRP00000031552</accession>
+                                                          <name>SNX3-201</name>
+                                                          <location>6:111694443-111744115</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSPPAG00000032382</name>
+                                                      <taxonomy>
+                                                        <id>9597</id>
+                                                        <scientific_name>Pan paniscus</scientific_name>
+                                                        <common_name>Bonobo</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSPPAP00000018507</accession>
+                                                        <name>SNX3-201</name>
+                                                        <location>6:109874105-109924185</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>

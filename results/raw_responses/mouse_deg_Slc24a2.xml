@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9849</confidence>
       <taxonomy>
@@ -4227,20 +4227,6 @@
                                                                   <common_name>Cattle</common_name>
                                                                 </taxonomy>
                                                                 <clade branch_length="0">
-                                                                  <name>ENSBMUG00000010616</name>
-                                                                  <taxonomy>
-                                                                    <id>72004</id>
-                                                                    <scientific_name>Bos mutus</scientific_name>
-                                                                    <common_name>Wild yak</common_name>
-                                                                  </taxonomy>
-                                                                  <sequence>
-                                                                    <accession source="Ensembl">ENSBMUP00000013936</accession>
-                                                                    <name>SLC24A4-201</name>
-                                                                    <location>JH882412.1:39173-96832</location>
-                                                                  </sequence>
-                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                                </clade>
-                                                                <clade branch_length="0">
                                                                   <name>ENSBIXG00005007573</name>
                                                                   <taxonomy>
                                                                     <id>30522</id>
@@ -4253,6 +4239,20 @@
                                                                     <location>21:56951328-57140069</location>
                                                                   </sequence>
                                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                                </clade>
+                                                                <clade branch_length="0">
+                                                                  <name>ENSBMUG00000010616</name>
+                                                                  <taxonomy>
+                                                                    <id>72004</id>
+                                                                    <scientific_name>Bos mutus</scientific_name>
+                                                                    <common_name>Wild yak</common_name>
+                                                                  </taxonomy>
+                                                                  <sequence>
+                                                                    <accession source="Ensembl">ENSBMUP00000013936</accession>
+                                                                    <name>SLC24A4-201</name>
+                                                                    <location>JH882412.1:39173-96832</location>
+                                                                  </sequence>
+                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                                 </clade>
                                                               </clade>
                                                               <clade branch_length="0.001962">
@@ -15367,6 +15367,41 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
+                                                <confidence type="bootstrap">41</confidence>
+                                                <taxonomy>
+                                                  <id>8016</id>
+                                                  <scientific_name>Oncorhynchus</scientific_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.004003">
+                                                  <name>ENSOMYG00000072662</name>
+                                                  <taxonomy>
+                                                    <id>8022</id>
+                                                    <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                                    <common_name>Rainbow trout</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSOMYP00000140069</accession>
+                                                    <name>slc24a5-201</name>
+                                                    <location>6:80432982-80468457</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                                </clade>
+                                                <clade branch_length="0.004602">
+                                                  <name>ENSOKIG00005025301</name>
+                                                  <taxonomy>
+                                                    <id>8019</id>
+                                                    <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                                    <common_name>Coho salmon</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSOKIP00005058962</accession>
+                                                    <name>SLC24A5-201</name>
+                                                    <location>MPKV02001501.1:1095-9156</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">9</confidence>
                                                 <taxonomy>
                                                   <id>8016</id>
@@ -15420,41 +15455,6 @@
                                                     <location>26:40805542-40832177</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <confidence type="bootstrap">41</confidence>
-                                                <taxonomy>
-                                                  <id>8016</id>
-                                                  <scientific_name>Oncorhynchus</scientific_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.004003">
-                                                  <name>ENSOMYG00000072662</name>
-                                                  <taxonomy>
-                                                    <id>8022</id>
-                                                    <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                                    <common_name>Rainbow trout</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSOMYP00000140069</accession>
-                                                    <name>slc24a5-201</name>
-                                                    <location>6:80432982-80468457</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                                </clade>
-                                                <clade branch_length="0.004602">
-                                                  <name>ENSOKIG00005025301</name>
-                                                  <taxonomy>
-                                                    <id>8019</id>
-                                                    <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                                    <common_name>Coho salmon</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSOKIP00005058962</accession>
-                                                    <name>SLC24A5-201</name>
-                                                    <location>MPKV02001501.1:1095-9156</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -17418,20 +17418,6 @@
                                                         <scientific_name>Ursus</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSUAMG00000020106</name>
-                                                        <taxonomy>
-                                                          <id>9643</id>
-                                                          <scientific_name>Ursus americanus</scientific_name>
-                                                          <common_name>American black bear</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSUAMP00000025891</accession>
-                                                          <name>SLC24A5-201</name>
-                                                          <location>LZNR01004590.1:119246-143523</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSUMAG00000009735</name>
                                                         <taxonomy>
                                                           <id>29073</id>
@@ -17444,6 +17430,20 @@
                                                           <location>KK498720.1:2561965-2585330</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSUAMG00000020106</name>
+                                                        <taxonomy>
+                                                          <id>9643</id>
+                                                          <scientific_name>Ursus americanus</scientific_name>
+                                                          <common_name>American black bear</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSUAMP00000025891</accession>
+                                                          <name>SLC24A5-201</name>
+                                                          <location>LZNR01004590.1:119246-143523</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.007461">
@@ -17914,20 +17914,6 @@
                                                               <common_name>Cattle</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSBIXG00005000248</name>
-                                                              <taxonomy>
-                                                                <id>30522</id>
-                                                                <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                                <common_name>Hybrid - Bos Indicus</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBIXP00005009317</accession>
-                                                                <name>SLC24A5-201</name>
-                                                                <location>10:56077417-56099517</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSBTAG00000004854</name>
                                                               <taxonomy>
                                                                 <id>9913</id>
@@ -17940,6 +17926,20 @@
                                                                 <location>10:62241698-62264752</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSBIXG00005000248</name>
+                                                              <taxonomy>
+                                                                <id>30522</id>
+                                                                <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                                <common_name>Hybrid - Bos Indicus</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBIXP00005009317</accession>
+                                                                <name>SLC24A5-201</name>
+                                                                <location>10:56077417-56099517</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.002847">
@@ -22800,42 +22800,6 @@
                                                         <common_name>Old World monkeys</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <confidence type="bootstrap">10</confidence>
-                                                        <taxonomy>
-                                                          <id>9528</id>
-                                                          <scientific_name>Cercopithecinae</scientific_name>
-                                                          <common_name>Old World monkeys</common_name>
-                                                        </taxonomy>
-                                                        <clade branch_length="0.00097">
-                                                          <name>ENSCATG00000034684</name>
-                                                          <taxonomy>
-                                                            <id>9531</id>
-                                                            <scientific_name>Cercocebus atys</scientific_name>
-                                                            <common_name>Sooty mangabey</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSCATP00000022044</accession>
-                                                            <name>SLC24A1-202</name>
-                                                            <location>KQ011413.1:7119800-7168326</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                        </clade>
-                                                        <clade branch_length="0.001944">
-                                                          <name>ENSPANG00000016700</name>
-                                                          <taxonomy>
-                                                            <id>9555</id>
-                                                            <scientific_name>Papio anubis</scientific_name>
-                                                            <common_name>Olive baboon</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPANP00000014151</accession>
-                                                            <name>SLC24A1-204</name>
-                                                            <location>7:123624403-123665273</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <taxonomy>
                                                           <id>9528</id>
                                                           <scientific_name>Cercopithecinae</scientific_name>
@@ -22911,6 +22875,42 @@
                                                             <location>KN973207.1:3917775-3966572</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <confidence type="bootstrap">10</confidence>
+                                                        <taxonomy>
+                                                          <id>9528</id>
+                                                          <scientific_name>Cercopithecinae</scientific_name>
+                                                          <common_name>Old World monkeys</common_name>
+                                                        </taxonomy>
+                                                        <clade branch_length="0.00097">
+                                                          <name>ENSCATG00000034684</name>
+                                                          <taxonomy>
+                                                            <id>9531</id>
+                                                            <scientific_name>Cercocebus atys</scientific_name>
+                                                            <common_name>Sooty mangabey</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSCATP00000022044</accession>
+                                                            <name>SLC24A1-202</name>
+                                                            <location>KQ011413.1:7119800-7168326</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                        </clade>
+                                                        <clade branch_length="0.001944">
+                                                          <name>ENSPANG00000016700</name>
+                                                          <taxonomy>
+                                                            <id>9555</id>
+                                                            <scientific_name>Papio anubis</scientific_name>
+                                                            <common_name>Olive baboon</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPANP00000014151</accession>
+                                                            <name>SLC24A1-204</name>
+                                                            <location>7:123624403-123665273</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -23751,20 +23751,6 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSBIXG00005029443</name>
-                                                          <taxonomy>
-                                                            <id>30522</id>
-                                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                            <common_name>Hybrid - Bos Indicus</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBIXP00005028152</accession>
-                                                            <name>SLC24A1-201</name>
-                                                            <location>10:6252608-6293427</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSBTAG00000025826</name>
                                                           <taxonomy>
                                                             <id>9913</id>
@@ -23777,6 +23763,20 @@
                                                             <location>10:12501903-12550615</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBIXG00005029443</name>
+                                                          <taxonomy>
+                                                            <id>30522</id>
+                                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                            <common_name>Hybrid - Bos Indicus</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBIXP00005028152</accession>
+                                                            <name>SLC24A1-201</name>
+                                                            <location>10:6252608-6293427</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.004601">
@@ -24545,19 +24545,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSLACG00000001538</name>
-                          <taxonomy>
-                            <id>7897</id>
-                            <scientific_name>Latimeria chalumnae</scientific_name>
-                            <common_name>Coelacanth</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSLACP00000001719</accession>
-                            <location>JH127523.1:21780-23000</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSLACG00000007222</name>
                           <taxonomy>
                             <id>7897</id>
@@ -24567,6 +24554,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSLACP00000008156</accession>
                             <location>JH127523.1:263772-316050</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSLACG00000001538</name>
+                          <taxonomy>
+                            <id>7897</id>
+                            <scientific_name>Latimeria chalumnae</scientific_name>
+                            <common_name>Coelacanth</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSLACP00000001719</accession>
+                            <location>JH127523.1:21780-23000</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
                         </clade>
@@ -27499,6 +27499,103 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <confidence type="bootstrap">6</confidence>
+                                        <taxonomy>
+                                          <id>504568</id>
+                                          <scientific_name>Salmoninae</scientific_name>
+                                          <common_name>Trouts, salmons &amp; chars</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.0124">
+                                          <confidence type="bootstrap">76</confidence>
+                                          <taxonomy>
+                                            <id>504568</id>
+                                            <scientific_name>Salmoninae</scientific_name>
+                                            <common_name>Trouts, salmons &amp; chars</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.007905">
+                                            <confidence type="bootstrap">79</confidence>
+                                            <taxonomy>
+                                              <id>8016</id>
+                                              <scientific_name>Oncorhynchus</scientific_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.002361">
+                                              <confidence type="bootstrap">82</confidence>
+                                              <taxonomy>
+                                                <id>8016</id>
+                                                <scientific_name>Oncorhynchus</scientific_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.00194">
+                                                <name>ENSOTSG00005059383</name>
+                                                <taxonomy>
+                                                  <id>74940</id>
+                                                  <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                                  <common_name>Chinook salmon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSOTSP00005072692</accession>
+                                                  <name>SLC24A2-203</name>
+                                                  <location>LG11:7174406-7192871</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                                              </clade>
+                                              <clade branch_length="0.00392">
+                                                <name>ENSOKIG00005012410</name>
+                                                <taxonomy>
+                                                  <id>8019</id>
+                                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                                  <common_name>Coho salmon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSOKIP00005028796</accession>
+                                                  <location>LG7:8110147-8152881</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.003524">
+                                              <name>ENSOMYG00000017338</name>
+                                              <taxonomy>
+                                                <id>8022</id>
+                                                <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                                <common_name>Rainbow trout</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSOMYP00000037557</accession>
+                                                <location>19:17310543-17325455</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.011347">
+                                            <name>ENSSSAG00000002775</name>
+                                            <taxonomy>
+                                              <id>8030</id>
+                                              <scientific_name>Salmo salar</scientific_name>
+                                              <common_name>Atlantic salmon</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSSSAP00000005568</accession>
+                                              <location>8:7311767-7345375</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.007914">
+                                          <name>ENSHHUG00000049782</name>
+                                          <taxonomy>
+                                            <id>62062</id>
+                                            <scientific_name>Hucho hucho</scientific_name>
+                                            <common_name>Huchen</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSHHUP00000085978</accession>
+                                            <name>slc24a2-201</name>
+                                            <location>QNTS01002772.1:105441-123134</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <confidence type="duplication_confidence_score">0.1667</confidence>
                                         <taxonomy>
                                           <id>504568</id>
@@ -27640,103 +27737,6 @@
                                             <location>11:6756843-6758688</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <confidence type="bootstrap">6</confidence>
-                                        <taxonomy>
-                                          <id>504568</id>
-                                          <scientific_name>Salmoninae</scientific_name>
-                                          <common_name>Trouts, salmons &amp; chars</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.0124">
-                                          <confidence type="bootstrap">76</confidence>
-                                          <taxonomy>
-                                            <id>504568</id>
-                                            <scientific_name>Salmoninae</scientific_name>
-                                            <common_name>Trouts, salmons &amp; chars</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.007905">
-                                            <confidence type="bootstrap">79</confidence>
-                                            <taxonomy>
-                                              <id>8016</id>
-                                              <scientific_name>Oncorhynchus</scientific_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.002361">
-                                              <confidence type="bootstrap">82</confidence>
-                                              <taxonomy>
-                                                <id>8016</id>
-                                                <scientific_name>Oncorhynchus</scientific_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.00194">
-                                                <name>ENSOTSG00005059383</name>
-                                                <taxonomy>
-                                                  <id>74940</id>
-                                                  <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                                  <common_name>Chinook salmon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSOTSP00005072692</accession>
-                                                  <name>SLC24A2-203</name>
-                                                  <location>LG11:7174406-7192871</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                              </clade>
-                                              <clade branch_length="0.00392">
-                                                <name>ENSOKIG00005012410</name>
-                                                <taxonomy>
-                                                  <id>8019</id>
-                                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                                  <common_name>Coho salmon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSOKIP00005028796</accession>
-                                                  <location>LG7:8110147-8152881</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.003524">
-                                              <name>ENSOMYG00000017338</name>
-                                              <taxonomy>
-                                                <id>8022</id>
-                                                <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                                <common_name>Rainbow trout</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSOMYP00000037557</accession>
-                                                <location>19:17310543-17325455</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.011347">
-                                            <name>ENSSSAG00000002775</name>
-                                            <taxonomy>
-                                              <id>8030</id>
-                                              <scientific_name>Salmo salar</scientific_name>
-                                              <common_name>Atlantic salmon</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSSSAP00000005568</accession>
-                                              <location>8:7311767-7345375</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.007914">
-                                          <name>ENSHHUG00000049782</name>
-                                          <taxonomy>
-                                            <id>62062</id>
-                                            <scientific_name>Hucho hucho</scientific_name>
-                                            <common_name>Huchen</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSHHUP00000085978</accession>
-                                            <name>slc24a2-201</name>
-                                            <location>QNTS01002772.1:105441-123134</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                         </clade>
                                       </clade>
                                     </clade>

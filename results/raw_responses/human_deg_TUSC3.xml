@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0101</confidence>
       <taxonomy>
@@ -1835,6 +1835,44 @@
                                             <common_name>Turkeys</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
+                                            <confidence type="duplication_confidence_score">1</confidence>
+                                            <taxonomy>
+                                              <id>9103</id>
+                                              <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                              <common_name>Turkey</common_name>
+                                            </taxonomy>
+                                            <events>
+                                              <type>speciation_or_duplication</type>
+                                              <duplications>1</duplications>
+                                            </events>
+                                            <clade branch_length="0">
+                                              <name>ENSMGAG00000011614</name>
+                                              <taxonomy>
+                                                <id>9103</id>
+                                                <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                                <common_name>Turkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMGAP00000012166</accession>
+                                                <location>4:43888736-43901038</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMGAG00000022578</name>
+                                              <taxonomy>
+                                                <id>9103</id>
+                                                <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                                <common_name>Turkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMGAP00000026479</accession>
+                                                <location>4:43869062-43869992</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">100</confidence>
                                             <taxonomy>
                                               <id>9005</id>
@@ -1868,44 +1906,6 @@
                                                 <location>4:57380213-57479571</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="duplication_confidence_score">1</confidence>
-                                            <taxonomy>
-                                              <id>9103</id>
-                                              <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                              <common_name>Turkey</common_name>
-                                            </taxonomy>
-                                            <events>
-                                              <type>speciation_or_duplication</type>
-                                              <duplications>1</duplications>
-                                            </events>
-                                            <clade branch_length="0">
-                                              <name>ENSMGAG00000022578</name>
-                                              <taxonomy>
-                                                <id>9103</id>
-                                                <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                                <common_name>Turkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMGAP00000026479</accession>
-                                                <location>4:43869062-43869992</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSMGAG00000011614</name>
-                                              <taxonomy>
-                                                <id>9103</id>
-                                                <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                                <common_name>Turkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMGAP00000012166</accession>
-                                                <location>4:43888736-43901038</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -3047,20 +3047,6 @@
                                                             <common_name>Macaques</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSMNEG00000040027</name>
-                                                            <taxonomy>
-                                                              <id>9545</id>
-                                                              <scientific_name>Macaca nemestrina</scientific_name>
-                                                              <common_name>Pig-tailed macaque</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMNEP00000033562</accession>
-                                                              <name>TUSC3-203</name>
-                                                              <location>KQ005362.1:202817-414786</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSMMUG00000007068</name>
                                                             <taxonomy>
                                                               <id>9544</id>
@@ -3073,6 +3059,20 @@
                                                               <location>8:15649611-15856323</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSMNEG00000040027</name>
+                                                            <taxonomy>
+                                                              <id>9545</id>
+                                                              <scientific_name>Macaca nemestrina</scientific_name>
+                                                              <common_name>Pig-tailed macaque</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMNEP00000033562</accession>
+                                                              <name>TUSC3-203</name>
+                                                              <location>KQ005362.1:202817-414786</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                           </clade>
                                                         </clade>
                                                       </clade>
@@ -3701,20 +3701,6 @@
                                                       <scientific_name>Panthera</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSPPRG00000024305</name>
-                                                      <taxonomy>
-                                                        <id>9691</id>
-                                                        <scientific_name>Panthera pardus</scientific_name>
-                                                        <common_name>Leopard</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSPPRP00000001168</accession>
-                                                        <name>TUSC3-201</name>
-                                                        <location>KV860321.1:3020587-3298819</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSPLOG00000000316</name>
                                                       <taxonomy>
                                                         <id>9689</id>
@@ -3727,6 +3713,20 @@
                                                         <location>B2:22163551-22412308</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSPPRG00000024305</name>
+                                                      <taxonomy>
+                                                        <id>9691</id>
+                                                        <scientific_name>Panthera pardus</scientific_name>
+                                                        <common_name>Leopard</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSPPRP00000001168</accession>
+                                                        <name>TUSC3-201</name>
+                                                        <location>KV860321.1:3020587-3298819</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">
@@ -5582,20 +5582,6 @@
                                                               <common_name>Cattle</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSBGRG00000015408</name>
-                                                              <taxonomy>
-                                                                <id>30521</id>
-                                                                <scientific_name>Bos grunniens</scientific_name>
-                                                                <common_name>Domestic yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBGRP00000024521</accession>
-                                                                <name>MAGT1-201</name>
-                                                                <location>X:80895508-80950645</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSBMUG00000017005</name>
                                                               <taxonomy>
                                                                 <id>72004</id>
@@ -5608,6 +5594,20 @@
                                                                 <location>JH880440.1:377590-425830</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSBGRG00000015408</name>
+                                                              <taxonomy>
+                                                                <id>30521</id>
+                                                                <scientific_name>Bos grunniens</scientific_name>
+                                                                <common_name>Domestic yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBGRP00000024521</accession>
+                                                                <name>MAGT1-201</name>
+                                                                <location>X:80895508-80950645</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.001268">
@@ -5725,20 +5725,6 @@
                                                     <common_name>Gray wolf</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSCAFG00020024703</name>
-                                                    <taxonomy>
-                                                      <id>286419</id>
-                                                      <scientific_name>Canis lupus dingo</scientific_name>
-                                                      <common_name>Dingo</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCAFP00020031672</accession>
-                                                      <name>MAGT1-201</name>
-                                                      <location>QKWQ01001565.1:10661860-10721102</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSCAFG00845019924</name>
                                                     <taxonomy>
                                                       <id>9615</id>
@@ -5751,6 +5737,20 @@
                                                       <location>X:61365458-61425243</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSCAFG00020024703</name>
+                                                    <taxonomy>
+                                                      <id>286419</id>
+                                                      <scientific_name>Canis lupus dingo</scientific_name>
+                                                      <common_name>Dingo</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCAFP00020031672</accession>
+                                                      <name>MAGT1-201</name>
+                                                      <location>QKWQ01001565.1:10661860-10721102</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.003786">
@@ -5797,20 +5797,6 @@
                                                   <scientific_name>Ursus</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSUMAG00000018638</name>
-                                                  <taxonomy>
-                                                    <id>29073</id>
-                                                    <scientific_name>Ursus maritimus</scientific_name>
-                                                    <common_name>Polar bear</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSUMAP00000025580</accession>
-                                                    <name>MAGT1-201</name>
-                                                    <location>KK498702.1:704804-771583</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSUAMG00000021343</name>
                                                   <taxonomy>
                                                     <id>9643</id>
@@ -5823,6 +5809,20 @@
                                                     <location>LZNR01008620.1:17709-34813</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSUMAG00000018638</name>
+                                                  <taxonomy>
+                                                    <id>29073</id>
+                                                    <scientific_name>Ursus maritimus</scientific_name>
+                                                    <common_name>Polar bear</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSUMAP00000025580</accession>
+                                                    <name>MAGT1-201</name>
+                                                    <location>KK498702.1:704804-771583</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.046409">
@@ -6085,20 +6085,6 @@
                                                                 <common_name>Chimpanzees</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSPPAG00000037154</name>
-                                                                <taxonomy>
-                                                                  <id>9597</id>
-                                                                  <scientific_name>Pan paniscus</scientific_name>
-                                                                  <common_name>Bonobo</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSPPAP00000028207</accession>
-                                                                  <name>MAGT1-201</name>
-                                                                  <location>X:77122801-77190690</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSPTRG00000022048</name>
                                                                 <taxonomy>
                                                                   <id>9598</id>
@@ -6111,6 +6097,20 @@
                                                                   <location>X:77330968-77422773</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSPPAG00000037154</name>
+                                                                <taxonomy>
+                                                                  <id>9597</id>
+                                                                  <scientific_name>Pan paniscus</scientific_name>
+                                                                  <common_name>Bonobo</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSPPAP00000028207</accession>
+                                                                  <name>MAGT1-201</name>
+                                                                  <location>X:77122801-77190690</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0">

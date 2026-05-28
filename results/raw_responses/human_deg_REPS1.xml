@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -943,6 +943,85 @@
                               <common_name>Laurasiatherian mammals</common_name>
                             </taxonomy>
                             <clade branch_length="0">
+                              <confidence type="bootstrap">6</confidence>
+                              <taxonomy>
+                                <id>314145</id>
+                                <scientific_name>Laurasiatheria</scientific_name>
+                                <common_name>Laurasiatherian mammals</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.007392">
+                                <confidence type="bootstrap">82</confidence>
+                                <taxonomy>
+                                  <id>9397</id>
+                                  <scientific_name>Chiroptera</scientific_name>
+                                  <common_name>Bats</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.0161">
+                                  <name>ENSPVAG00000012458</name>
+                                  <taxonomy>
+                                    <id>132908</id>
+                                    <scientific_name>Pteropus vampyrus</scientific_name>
+                                    <common_name>Megabat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPVAP00000011744</accession>
+                                    <name>REPS1-201</name>
+                                    <location>GeneScaffold_1620:345553-386162</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
+                                </clade>
+                                <clade branch_length="0.025638">
+                                  <name>ENSMLUG00000003636</name>
+                                  <taxonomy>
+                                    <id>59463</id>
+                                    <scientific_name>Myotis lucifugus</scientific_name>
+                                    <common_name>Microbat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMLUP00000003313</accession>
+                                    <name>REPS1-201</name>
+                                    <location>GL429778:10486310-10528352</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.045679">
+                                <confidence type="bootstrap">100</confidence>
+                                <taxonomy>
+                                  <id>9789</id>
+                                  <scientific_name>Equus</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0.001455">
+                                  <name>ENSEASG00005012008</name>
+                                  <taxonomy>
+                                    <id>9793</id>
+                                    <scientific_name>Equus asinus reference breed</scientific_name>
+                                    <common_name>Donkey</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSEASP00005017342</accession>
+                                    <name>REPS1-201</name>
+                                    <location>21:9277269-9357388</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                                </clade>
+                                <clade branch_length="0.00151">
+                                  <name>ENSECAG00000016188</name>
+                                  <taxonomy>
+                                    <id>9796</id>
+                                    <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                    <common_name>Horse</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSECAP00000014263</accession>
+                                    <name>REPS1-204</name>
+                                    <location>10:85055021-85134679</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                                </clade>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
                               <taxonomy>
                                 <id>314145</id>
                                 <scientific_name>Laurasiatheria</scientific_name>
@@ -1180,20 +1259,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBGRG00000011029</name>
-                                                      <taxonomy>
-                                                        <id>30521</id>
-                                                        <scientific_name>Bos grunniens</scientific_name>
-                                                        <common_name>Domestic yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBGRP00000019791</accession>
-                                                        <name>REPS1-201</name>
-                                                        <location>10:11266779-11365184</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBMUG00000010068</name>
                                                       <taxonomy>
                                                         <id>72004</id>
@@ -1206,6 +1271,20 @@
                                                         <location>JH880761.1:211762-303031</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBGRG00000011029</name>
+                                                      <taxonomy>
+                                                        <id>30521</id>
+                                                        <scientific_name>Bos grunniens</scientific_name>
+                                                        <common_name>Domestic yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBGRP00000019791</accession>
+                                                        <name>REPS1-201</name>
+                                                        <location>10:11266779-11365184</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.000493">
@@ -1621,85 +1700,6 @@
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
                                   </clade>
-                                </clade>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="bootstrap">6</confidence>
-                              <taxonomy>
-                                <id>314145</id>
-                                <scientific_name>Laurasiatheria</scientific_name>
-                                <common_name>Laurasiatherian mammals</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.007392">
-                                <confidence type="bootstrap">82</confidence>
-                                <taxonomy>
-                                  <id>9397</id>
-                                  <scientific_name>Chiroptera</scientific_name>
-                                  <common_name>Bats</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.0161">
-                                  <name>ENSPVAG00000012458</name>
-                                  <taxonomy>
-                                    <id>132908</id>
-                                    <scientific_name>Pteropus vampyrus</scientific_name>
-                                    <common_name>Megabat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPVAP00000011744</accession>
-                                    <name>REPS1-201</name>
-                                    <location>GeneScaffold_1620:345553-386162</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
-                                </clade>
-                                <clade branch_length="0.025638">
-                                  <name>ENSMLUG00000003636</name>
-                                  <taxonomy>
-                                    <id>59463</id>
-                                    <scientific_name>Myotis lucifugus</scientific_name>
-                                    <common_name>Microbat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMLUP00000003313</accession>
-                                    <name>REPS1-201</name>
-                                    <location>GL429778:10486310-10528352</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.045679">
-                                <confidence type="bootstrap">100</confidence>
-                                <taxonomy>
-                                  <id>9789</id>
-                                  <scientific_name>Equus</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0.001455">
-                                  <name>ENSEASG00005012008</name>
-                                  <taxonomy>
-                                    <id>9793</id>
-                                    <scientific_name>Equus asinus reference breed</scientific_name>
-                                    <common_name>Donkey</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSEASP00005017342</accession>
-                                    <name>REPS1-201</name>
-                                    <location>21:9277269-9357388</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                                </clade>
-                                <clade branch_length="0.00151">
-                                  <name>ENSECAG00000016188</name>
-                                  <taxonomy>
-                                    <id>9796</id>
-                                    <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                    <common_name>Horse</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSECAP00000014263</accession>
-                                    <name>REPS1-204</name>
-                                    <location>10:85055021-85134679</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -3883,6 +3883,19 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <name>ENSOMEG00000002149</name>
+                                          <taxonomy>
+                                            <id>30732</id>
+                                            <scientific_name>Oryzias melastigma</scientific_name>
+                                            <common_name>Indian medaka</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSOMEP00000022543</accession>
+                                            <location>NVQA01000023.1:4544475-4552658</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <name>ENSOMEG00000002170</name>
                                           <taxonomy>
                                             <id>30732</id>
@@ -3893,19 +3906,6 @@
                                             <accession source="Ensembl">ENSOMEP00000001275</accession>
                                             <name>reps1-201</name>
                                             <location>NVQA01000023.1:4528999-4542399</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSOMEG00000002149</name>
-                                          <taxonomy>
-                                            <id>30732</id>
-                                            <scientific_name>Oryzias melastigma</scientific_name>
-                                            <common_name>Indian medaka</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSOMEP00000022543</accession>
-                                            <location>NVQA01000023.1:4544475-4552658</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
                                         </clade>

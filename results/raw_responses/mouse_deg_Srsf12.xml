@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1408,20 +1408,6 @@
                                                     <common_name>Old World monkeys</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSCSAG00000017325</name>
-                                                    <taxonomy>
-                                                      <id>60711</id>
-                                                      <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                      <common_name>Vervet-AGM</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCSAP00000013359</accession>
-                                                      <name>SRSF12-201</name>
-                                                      <location>13:13864870-13884334</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPANG00000016731</name>
                                                     <taxonomy>
                                                       <id>9555</id>
@@ -1434,6 +1420,20 @@
                                                       <location>6:84291405-84310904</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSCSAG00000017325</name>
+                                                    <taxonomy>
+                                                      <id>60711</id>
+                                                      <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                      <common_name>Vervet-AGM</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCSAP00000013359</accession>
+                                                      <name>SRSF12-201</name>
+                                                      <location>13:13864870-13884334</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.013728">
@@ -2052,45 +2052,6 @@
                                                       <clade branch_length="0">
                                                         <confidence type="duplication_confidence_score">1</confidence>
                                                         <taxonomy>
-                                                          <id>40151</id>
-                                                          <scientific_name>Monodon monoceros</scientific_name>
-                                                          <common_name>Narwhal</common_name>
-                                                        </taxonomy>
-                                                        <events>
-                                                          <type>speciation_or_duplication</type>
-                                                          <duplications>1</duplications>
-                                                        </events>
-                                                        <clade branch_length="0">
-                                                          <name>ENSMMNG00015022000</name>
-                                                          <taxonomy>
-                                                            <id>40151</id>
-                                                            <scientific_name>Monodon monoceros</scientific_name>
-                                                            <common_name>Narwhal</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMMNP00015030217</accession>
-                                                            <name>SRSF12-201</name>
-                                                            <location>SIHG01006957.1:21785785-21792182</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <name>ENSMMNG00015022002</name>
-                                                          <taxonomy>
-                                                            <id>40151</id>
-                                                            <scientific_name>Monodon monoceros</scientific_name>
-                                                            <common_name>Narwhal</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMMNP00015030219</accession>
-                                                            <location>SIHG01006957.1:21792875-21802217</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <confidence type="duplication_confidence_score">1</confidence>
-                                                        <taxonomy>
                                                           <id>9771</id>
                                                           <scientific_name>Balaenoptera musculus</scientific_name>
                                                           <common_name>Blue whale</common_name>
@@ -2125,6 +2086,45 @@
                                                             <location>12:69066126-69083179</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <confidence type="duplication_confidence_score">1</confidence>
+                                                        <taxonomy>
+                                                          <id>40151</id>
+                                                          <scientific_name>Monodon monoceros</scientific_name>
+                                                          <common_name>Narwhal</common_name>
+                                                        </taxonomy>
+                                                        <events>
+                                                          <type>speciation_or_duplication</type>
+                                                          <duplications>1</duplications>
+                                                        </events>
+                                                        <clade branch_length="0">
+                                                          <name>ENSMMNG00015022000</name>
+                                                          <taxonomy>
+                                                            <id>40151</id>
+                                                            <scientific_name>Monodon monoceros</scientific_name>
+                                                            <common_name>Narwhal</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMMNP00015030217</accession>
+                                                            <name>SRSF12-201</name>
+                                                            <location>SIHG01006957.1:21785785-21792182</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSMMNG00015022002</name>
+                                                          <taxonomy>
+                                                            <id>40151</id>
+                                                            <scientific_name>Monodon monoceros</scientific_name>
+                                                            <common_name>Narwhal</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMMNP00015030219</accession>
+                                                            <location>SIHG01006957.1:21792875-21802217</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -2494,20 +2494,6 @@
                                               <scientific_name>Bovinae</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSBMUG00000021063</name>
-                                              <taxonomy>
-                                                <id>72004</id>
-                                                <scientific_name>Bos mutus</scientific_name>
-                                                <common_name>Wild yak</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSBMUP00000028109</accession>
-                                                <name>SRSF12-201</name>
-                                                <location>JH880495.1:2733431-2744399</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSBBBG00000005613</name>
                                               <taxonomy>
                                                 <id>43346</id>
@@ -2520,6 +2506,20 @@
                                                 <location>KN264750.1:8343921-8355093</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSBMUG00000021063</name>
+                                              <taxonomy>
+                                                <id>72004</id>
+                                                <scientific_name>Bos mutus</scientific_name>
+                                                <common_name>Wild yak</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSBMUP00000028109</accession>
+                                                <name>SRSF12-201</name>
+                                                <location>JH880495.1:2733431-2744399</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.034546">
@@ -2592,6 +2592,41 @@
                                                 <common_name>Caniforms</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <confidence type="bootstrap">52</confidence>
+                                                <taxonomy>
+                                                  <id>169418</id>
+                                                  <scientific_name>Mustelinae</scientific_name>
+                                                </taxonomy>
+                                                <clade branch_length="0">
+                                                  <name>ENSMPUG00000009344</name>
+                                                  <taxonomy>
+                                                    <id>9669</id>
+                                                    <scientific_name>Mustela putorius furo</scientific_name>
+                                                    <common_name>Ferret</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMPUP00000009269</accession>
+                                                    <name>SRSF12-201</name>
+                                                    <location>GL897023.1:4578478-4584548</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
+                                                </clade>
+                                                <clade branch_length="0.017026">
+                                                  <name>ENSNVIG00000002300</name>
+                                                  <taxonomy>
+                                                    <id>452646</id>
+                                                    <scientific_name>Neogale vison</scientific_name>
+                                                    <common_name>American mink</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSNVIP00000002883</accession>
+                                                    <name>SRSF12-201</name>
+                                                    <location>FNWR01000030.1:11029925-11046924</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neovison_vison</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">100</confidence>
                                                 <taxonomy>
                                                   <id>9632</id>
@@ -2625,41 +2660,6 @@
                                                     <location>10:41039892-41047798</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <confidence type="bootstrap">52</confidence>
-                                                <taxonomy>
-                                                  <id>169418</id>
-                                                  <scientific_name>Mustelinae</scientific_name>
-                                                </taxonomy>
-                                                <clade branch_length="0">
-                                                  <name>ENSMPUG00000009344</name>
-                                                  <taxonomy>
-                                                    <id>9669</id>
-                                                    <scientific_name>Mustela putorius furo</scientific_name>
-                                                    <common_name>Ferret</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMPUP00000009269</accession>
-                                                    <name>SRSF12-201</name>
-                                                    <location>GL897023.1:4578478-4584548</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
-                                                </clade>
-                                                <clade branch_length="0.017026">
-                                                  <name>ENSNVIG00000002300</name>
-                                                  <taxonomy>
-                                                    <id>452646</id>
-                                                    <scientific_name>Neogale vison</scientific_name>
-                                                    <common_name>American mink</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSNVIP00000002883</accession>
-                                                    <name>SRSF12-201</name>
-                                                    <location>FNWR01000030.1:11029925-11046924</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neovison_vison</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -2912,20 +2912,6 @@
                                           <scientific_name>Mus</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSMSIG00000012381</name>
-                                          <taxonomy>
-                                            <id>10103</id>
-                                            <scientific_name>Mus spicilegus</scientific_name>
-                                            <common_name>Steppe mouse</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMSIP00000014332</accession>
-                                            <name>Srsf12-201</name>
-                                            <location>QGOO01037309.1:1521490-1543859</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSMUSG00000054679</name>
                                           <taxonomy>
                                             <id>10090</id>
@@ -2938,6 +2924,20 @@
                                             <location>4:33208991-33233340</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSMSIG00000012381</name>
+                                          <taxonomy>
+                                            <id>10103</id>
+                                            <scientific_name>Mus spicilegus</scientific_name>
+                                            <common_name>Steppe mouse</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMSIP00000014332</accession>
+                                            <name>Srsf12-201</name>
+                                            <location>QGOO01037309.1:1521490-1543859</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.018723">

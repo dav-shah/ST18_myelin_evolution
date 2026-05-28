@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -727,19 +727,6 @@
                                                         <scientific_name>Monodontidae</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSDLEG00000014305</name>
-                                                        <taxonomy>
-                                                          <id>9749</id>
-                                                          <scientific_name>Delphinapterus leucas</scientific_name>
-                                                          <common_name>Beluga whale</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSDLEP00000019625</accession>
-                                                          <location>ML702084.1:14399480-14406801</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSMMNG00015018332</name>
                                                         <taxonomy>
                                                           <id>40151</id>
@@ -751,6 +738,19 @@
                                                           <location>SIHG01006960.1:142915595-142922943</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSDLEG00000014305</name>
+                                                        <taxonomy>
+                                                          <id>9749</id>
+                                                          <scientific_name>Delphinapterus leucas</scientific_name>
+                                                          <common_name>Beluga whale</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSDLEP00000019625</accession>
+                                                          <location>ML702084.1:14399480-14406801</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.004054">
@@ -839,6 +839,58 @@
                                                 <type>speciation_or_duplication</type>
                                                 <duplications>1</duplications>
                                               </events>
+                                              <clade branch_length="0">
+                                                <taxonomy>
+                                                  <id>35500</id>
+                                                  <scientific_name>Pecora</scientific_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.004478">
+                                                  <confidence type="bootstrap">39</confidence>
+                                                  <taxonomy>
+                                                    <id>35500</id>
+                                                    <scientific_name>Pecora</scientific_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0.008103">
+                                                    <name>ENSMMSG00000019655</name>
+                                                    <taxonomy>
+                                                      <id>68415</id>
+                                                      <scientific_name>Moschus moschiferus</scientific_name>
+                                                      <common_name>Siberian musk deer</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMMSP00000026107</accession>
+                                                      <location>PVHU020014279.1:16196126-16205119</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">moschus_moschiferus</property>
+                                                  </clade>
+                                                  <clade branch_length="0.067266">
+                                                    <name>ENSCHIG00000010502</name>
+                                                    <taxonomy>
+                                                      <id>9925</id>
+                                                      <scientific_name>Capra hircus reference breed</scientific_name>
+                                                      <common_name>Goat</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCHIP00000006772</accession>
+                                                      <location>3:114580476-114580751</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0.036327">
+                                                  <name>ENSCHYG00000005644</name>
+                                                  <taxonomy>
+                                                    <id>84702</id>
+                                                    <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                                    <common_name>Yarkand deer</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCHYP00000008869</accession>
+                                                    <location>9:38331983-38332258</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                                </clade>
+                                              </clade>
                                               <clade branch_length="0">
                                                 <taxonomy>
                                                   <id>35500</id>
@@ -998,58 +1050,6 @@
                                                   <sequence>
                                                     <accession source="Ensembl">ENSCHYP00000016509</accession>
                                                     <location>14:920939-921214</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <taxonomy>
-                                                  <id>35500</id>
-                                                  <scientific_name>Pecora</scientific_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.004478">
-                                                  <confidence type="bootstrap">39</confidence>
-                                                  <taxonomy>
-                                                    <id>35500</id>
-                                                    <scientific_name>Pecora</scientific_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0.008103">
-                                                    <name>ENSMMSG00000019655</name>
-                                                    <taxonomy>
-                                                      <id>68415</id>
-                                                      <scientific_name>Moschus moschiferus</scientific_name>
-                                                      <common_name>Siberian musk deer</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMMSP00000026107</accession>
-                                                      <location>PVHU020014279.1:16196126-16205119</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">moschus_moschiferus</property>
-                                                  </clade>
-                                                  <clade branch_length="0.067266">
-                                                    <name>ENSCHIG00000010502</name>
-                                                    <taxonomy>
-                                                      <id>9925</id>
-                                                      <scientific_name>Capra hircus reference breed</scientific_name>
-                                                      <common_name>Goat</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCHIP00000006772</accession>
-                                                      <location>3:114580476-114580751</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0.036327">
-                                                  <name>ENSCHYG00000005644</name>
-                                                  <taxonomy>
-                                                    <id>84702</id>
-                                                    <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                                    <common_name>Yarkand deer</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCHYP00000008869</accession>
-                                                    <location>9:38331983-38332258</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
                                                 </clade>
@@ -1611,19 +1611,6 @@
                                                 <scientific_name>Panthera</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPTIG00000009640</name>
-                                                <taxonomy>
-                                                  <id>74533</id>
-                                                  <scientific_name>Panthera tigris altaica</scientific_name>
-                                                  <common_name>Tiger</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPTIP00000008231</accession>
-                                                  <location>KE721694.1:7315395-7323029</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPPRG00000011891</name>
                                                 <taxonomy>
                                                   <id>9691</id>
@@ -1635,6 +1622,19 @@
                                                   <location>KV860288.1:28996850-29004493</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPTIG00000009640</name>
+                                                <taxonomy>
+                                                  <id>74533</id>
+                                                  <scientific_name>Panthera tigris altaica</scientific_name>
+                                                  <common_name>Tiger</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPTIP00000008231</accession>
+                                                  <location>KE721694.1:7315395-7323029</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.004429">
@@ -1818,44 +1818,6 @@
                                                           <scientific_name>Mus</scientific_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <confidence type="duplication_confidence_score">1</confidence>
-                                                          <taxonomy>
-                                                            <id>10103</id>
-                                                            <scientific_name>Mus spicilegus</scientific_name>
-                                                            <common_name>Steppe mouse</common_name>
-                                                          </taxonomy>
-                                                          <events>
-                                                            <type>speciation_or_duplication</type>
-                                                            <duplications>1</duplications>
-                                                          </events>
-                                                          <clade branch_length="0">
-                                                            <name>ENSMSIG00000014983</name>
-                                                            <taxonomy>
-                                                              <id>10103</id>
-                                                              <scientific_name>Mus spicilegus</scientific_name>
-                                                              <common_name>Steppe mouse</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMSIP00000017549</accession>
-                                                              <location>QGOO01037007.1:886001-894434</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                                          </clade>
-                                                          <clade branch_length="0.0697">
-                                                            <name>ENSMSIG00000006734</name>
-                                                            <taxonomy>
-                                                              <id>10103</id>
-                                                              <scientific_name>Mus spicilegus</scientific_name>
-                                                              <common_name>Steppe mouse</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMSIP00000007554</accession>
-                                                              <location>QGOO01036151.1:56248-56586</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <confidence type="bootstrap">22</confidence>
                                                           <taxonomy>
                                                             <id>862507</id>
@@ -1909,6 +1871,44 @@
                                                               <location>4:115924162-115932268</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <confidence type="duplication_confidence_score">1</confidence>
+                                                          <taxonomy>
+                                                            <id>10103</id>
+                                                            <scientific_name>Mus spicilegus</scientific_name>
+                                                            <common_name>Steppe mouse</common_name>
+                                                          </taxonomy>
+                                                          <events>
+                                                            <type>speciation_or_duplication</type>
+                                                            <duplications>1</duplications>
+                                                          </events>
+                                                          <clade branch_length="0">
+                                                            <name>ENSMSIG00000014983</name>
+                                                            <taxonomy>
+                                                              <id>10103</id>
+                                                              <scientific_name>Mus spicilegus</scientific_name>
+                                                              <common_name>Steppe mouse</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMSIP00000017549</accession>
+                                                              <location>QGOO01037007.1:886001-894434</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                          </clade>
+                                                          <clade branch_length="0.0697">
+                                                            <name>ENSMSIG00000006734</name>
+                                                            <taxonomy>
+                                                              <id>10103</id>
+                                                              <scientific_name>Mus spicilegus</scientific_name>
+                                                              <common_name>Steppe mouse</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMSIP00000007554</accession>
+                                                              <location>QGOO01036151.1:56248-56586</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                                           </clade>
                                                         </clade>
                                                       </clade>
@@ -3855,19 +3855,6 @@
                                                       <scientific_name>Haplochromini</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMZEG00005004300</name>
-                                                      <taxonomy>
-                                                        <id>106582</id>
-                                                        <scientific_name>Maylandia zebra</scientific_name>
-                                                        <common_name>Zebra mbuna</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMZEP00005005559</accession>
-                                                        <location>LG18:18541000-18545295</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSACLG00000032974</name>
                                                       <taxonomy>
                                                         <id>8154</id>
@@ -3880,6 +3867,19 @@
                                                         <location>18:23569130-23572536</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMZEG00005004300</name>
+                                                      <taxonomy>
+                                                        <id>106582</id>
+                                                        <scientific_name>Maylandia zebra</scientific_name>
+                                                        <common_name>Zebra mbuna</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMZEP00005005559</accession>
+                                                        <location>LG18:18541000-18545295</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.056746">
@@ -5045,20 +5045,6 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
-                                                <name>ENSLBEG00000014524</name>
-                                                <taxonomy>
-                                                  <id>56723</id>
-                                                  <scientific_name>Labrus bergylta</scientific_name>
-                                                  <common_name>Ballan wrasse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSLBEP00000018933</accession>
-                                                  <name>uqcrh-201</name>
-                                                  <location>FKLU01002488.1:16577-19576</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSLBEG00000018641</name>
                                                 <taxonomy>
                                                   <id>56723</id>
@@ -5069,6 +5055,20 @@
                                                   <accession source="Ensembl">ENSLBEP00000024362</accession>
                                                   <name>uqcrh-201</name>
                                                   <location>FKLU01000351.1:423450-426446</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSLBEG00000014524</name>
+                                                <taxonomy>
+                                                  <id>56723</id>
+                                                  <scientific_name>Labrus bergylta</scientific_name>
+                                                  <common_name>Ballan wrasse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSLBEP00000018933</accession>
+                                                  <name>uqcrh-201</name>
+                                                  <location>FKLU01002488.1:16577-19576</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
                                               </clade>

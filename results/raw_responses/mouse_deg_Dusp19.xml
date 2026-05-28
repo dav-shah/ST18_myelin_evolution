@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1102,20 +1102,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBIXG00005008681</name>
-                                                      <taxonomy>
-                                                        <id>30522</id>
-                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                        <common_name>Hybrid - Bos Indicus</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBIXP00005028888</accession>
-                                                        <name>DUSP19-201</name>
-                                                        <location>2:13343754-13361394</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBGRG00000002575</name>
                                                       <taxonomy>
                                                         <id>30521</id>
@@ -1128,6 +1114,20 @@
                                                         <location>2:135328387-135346915</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBIXG00005008681</name>
+                                                      <taxonomy>
+                                                        <id>30522</id>
+                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                        <common_name>Hybrid - Bos Indicus</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBIXP00005028888</accession>
+                                                        <name>DUSP19-201</name>
+                                                        <location>2:13343754-13361394</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">
@@ -1710,6 +1710,42 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
+                                              <confidence type="bootstrap">2</confidence>
+                                              <taxonomy>
+                                                <id>9528</id>
+                                                <scientific_name>Cercopithecinae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.003549">
+                                                <name>ENSPANG00000000355</name>
+                                                <taxonomy>
+                                                  <id>9555</id>
+                                                  <scientific_name>Papio anubis</scientific_name>
+                                                  <common_name>Olive baboon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPANP00000005748</accession>
+                                                  <name>DUSP19-201</name>
+                                                  <location>10:66764265-66781056</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                              </clade>
+                                              <clade branch_length="0.007102">
+                                                <name>ENSCATG00000034242</name>
+                                                <taxonomy>
+                                                  <id>9531</id>
+                                                  <scientific_name>Cercocebus atys</scientific_name>
+                                                  <common_name>Sooty mangabey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCATP00000021001</accession>
+                                                  <name>DUSP19-201</name>
+                                                  <location>KQ012552.1:14431727-14450538</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <taxonomy>
                                                 <id>9528</id>
                                                 <scientific_name>Cercopithecinae</scientific_name>
@@ -1785,42 +1821,6 @@
                                                   <location>KN978396.1:1941800-1959222</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <confidence type="bootstrap">2</confidence>
-                                              <taxonomy>
-                                                <id>9528</id>
-                                                <scientific_name>Cercopithecinae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.003549">
-                                                <name>ENSPANG00000000355</name>
-                                                <taxonomy>
-                                                  <id>9555</id>
-                                                  <scientific_name>Papio anubis</scientific_name>
-                                                  <common_name>Olive baboon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPANP00000005748</accession>
-                                                  <name>DUSP19-201</name>
-                                                  <location>10:66764265-66781056</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                              </clade>
-                                              <clade branch_length="0.007102">
-                                                <name>ENSCATG00000034242</name>
-                                                <taxonomy>
-                                                  <id>9531</id>
-                                                  <scientific_name>Cercocebus atys</scientific_name>
-                                                  <common_name>Sooty mangabey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCATP00000021001</accession>
-                                                  <name>DUSP19-201</name>
-                                                  <location>KQ012552.1:14431727-14450538</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                               </clade>
                                             </clade>
                                           </clade>

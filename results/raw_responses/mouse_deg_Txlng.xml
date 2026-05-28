@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -2572,6 +2572,39 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>314293</id>
+                                              <scientific_name>Simiiformes</scientific_name>
+                                              <common_name>Simians</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.017165">
+                                              <name>ENSRROG00000036184</name>
+                                              <taxonomy>
+                                                <id>61622</id>
+                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                <common_name>Golden snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRROP00000024782</accession>
+                                                <location>KN298942.1:398676-399815</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                            </clade>
+                                            <clade branch_length="0.045889">
+                                              <name>ENSSBOG00000036156</name>
+                                              <taxonomy>
+                                                <id>39432</id>
+                                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                                <common_name>Bolivian squirrel monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSSBOP00000040336</accession>
+                                                <location>JH378114.1:44184690-44245601</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">34</confidence>
                                             <taxonomy>
                                               <id>314293</id>
@@ -2973,39 +3006,6 @@
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
                                               </clade>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>314293</id>
-                                              <scientific_name>Simiiformes</scientific_name>
-                                              <common_name>Simians</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.017165">
-                                              <name>ENSRROG00000036184</name>
-                                              <taxonomy>
-                                                <id>61622</id>
-                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                <common_name>Golden snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRROP00000024782</accession>
-                                                <location>KN298942.1:398676-399815</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                            </clade>
-                                            <clade branch_length="0.045889">
-                                              <name>ENSSBOG00000036156</name>
-                                              <taxonomy>
-                                                <id>39432</id>
-                                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                                <common_name>Bolivian squirrel monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSSBOP00000040336</accession>
-                                                <location>JH378114.1:44184690-44245601</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -5237,19 +5237,6 @@
                   <duplications>1</duplications>
                 </events>
                 <clade branch_length="0">
-                  <name>ENSXETG00000041777</name>
-                  <taxonomy>
-                    <id>8364</id>
-                    <scientific_name>Xenopus tropicalis</scientific_name>
-                    <common_name>Tropical clawed frog</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSXETP00000088640</accession>
-                    <location>2:94655340-94672075</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xenopus_tropicalis</property>
-                </clade>
-                <clade branch_length="0">
                   <name>ENSXETG00000001109</name>
                   <taxonomy>
                     <id>8364</id>
@@ -5260,6 +5247,19 @@
                     <accession source="Ensembl">ENSXETP00000098388</accession>
                     <name>txlng-201</name>
                     <location>2:94655769-94678974</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xenopus_tropicalis</property>
+                </clade>
+                <clade branch_length="0">
+                  <name>ENSXETG00000041777</name>
+                  <taxonomy>
+                    <id>8364</id>
+                    <scientific_name>Xenopus tropicalis</scientific_name>
+                    <common_name>Tropical clawed frog</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSXETP00000088640</accession>
+                    <location>2:94655340-94672075</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xenopus_tropicalis</property>
                 </clade>

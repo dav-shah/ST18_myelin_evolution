@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -20,6 +20,45 @@
             <scientific_name>Vertebrata</scientific_name>
             <common_name>Vertebrates</common_name>
           </taxonomy>
+          <clade branch_length="0">
+            <confidence type="duplication_confidence_score">1</confidence>
+            <taxonomy>
+              <id>7764</id>
+              <scientific_name>Eptatretus burgeri</scientific_name>
+              <common_name>Hagfish</common_name>
+            </taxonomy>
+            <events>
+              <type>speciation_or_duplication</type>
+              <duplications>1</duplications>
+            </events>
+            <clade branch_length="0">
+              <name>ENSEBUG00000008322</name>
+              <taxonomy>
+                <id>7764</id>
+                <scientific_name>Eptatretus burgeri</scientific_name>
+                <common_name>Hagfish</common_name>
+              </taxonomy>
+              <sequence>
+                <accession source="Ensembl">ENSEBUP00000013148</accession>
+                <name>usp39-201</name>
+                <location>FYBX02009425.1:831430-843874</location>
+              </sequence>
+              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+            </clade>
+            <clade branch_length="0">
+              <name>ENSEBUG00000006585</name>
+              <taxonomy>
+                <id>7764</id>
+                <scientific_name>Eptatretus burgeri</scientific_name>
+                <common_name>Hagfish</common_name>
+              </taxonomy>
+              <sequence>
+                <accession source="Ensembl">ENSEBUP00000010260</accession>
+                <location>FYBX02009425.1:849042-894760</location>
+              </sequence>
+              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+            </clade>
+          </clade>
           <clade branch_length="0">
             <confidence type="duplication_confidence_score">0.016</confidence>
             <taxonomy>
@@ -4509,45 +4548,6 @@
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
               </clade>
-            </clade>
-          </clade>
-          <clade branch_length="0">
-            <confidence type="duplication_confidence_score">1</confidence>
-            <taxonomy>
-              <id>7764</id>
-              <scientific_name>Eptatretus burgeri</scientific_name>
-              <common_name>Hagfish</common_name>
-            </taxonomy>
-            <events>
-              <type>speciation_or_duplication</type>
-              <duplications>1</duplications>
-            </events>
-            <clade branch_length="0">
-              <name>ENSEBUG00000006585</name>
-              <taxonomy>
-                <id>7764</id>
-                <scientific_name>Eptatretus burgeri</scientific_name>
-                <common_name>Hagfish</common_name>
-              </taxonomy>
-              <sequence>
-                <accession source="Ensembl">ENSEBUP00000010260</accession>
-                <location>FYBX02009425.1:849042-894760</location>
-              </sequence>
-              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
-            </clade>
-            <clade branch_length="0">
-              <name>ENSEBUG00000008322</name>
-              <taxonomy>
-                <id>7764</id>
-                <scientific_name>Eptatretus burgeri</scientific_name>
-                <common_name>Hagfish</common_name>
-              </taxonomy>
-              <sequence>
-                <accession source="Ensembl">ENSEBUP00000013148</accession>
-                <name>usp39-201</name>
-                <location>FYBX02009425.1:831430-843874</location>
-              </sequence>
-              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
             </clade>
           </clade>
         </clade>

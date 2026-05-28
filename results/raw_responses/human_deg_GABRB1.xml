@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.5544</confidence>
       <taxonomy>
@@ -180,41 +180,6 @@
                                         <common_name>Tooth whales</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <confidence type="bootstrap">64</confidence>
-                                        <taxonomy>
-                                          <id>9747</id>
-                                          <scientific_name>Monodontidae</scientific_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <name>ENSDLEG00000012313</name>
-                                          <taxonomy>
-                                            <id>9749</id>
-                                            <scientific_name>Delphinapterus leucas</scientific_name>
-                                            <common_name>Beluga whale</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSDLEP00000016782</accession>
-                                            <name>GABRB1-201</name>
-                                            <location>ML702087.1:17015338-17419673</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                        </clade>
-                                        <clade branch_length="0.000888">
-                                          <name>ENSMMNG00015005558</name>
-                                          <taxonomy>
-                                            <id>40151</id>
-                                            <scientific_name>Monodon monoceros</scientific_name>
-                                            <common_name>Narwhal</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMMNP00015007494</accession>
-                                            <name>GABRB1-201</name>
-                                            <location>SIHG01006963.1:67037317-67424291</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <taxonomy>
                                           <id>9722</id>
                                           <scientific_name>Odontoceti</scientific_name>
@@ -247,6 +212,41 @@
                                             <location>GeneScaffold_753:127642-521292</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <confidence type="bootstrap">64</confidence>
+                                        <taxonomy>
+                                          <id>9747</id>
+                                          <scientific_name>Monodontidae</scientific_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <name>ENSDLEG00000012313</name>
+                                          <taxonomy>
+                                            <id>9749</id>
+                                            <scientific_name>Delphinapterus leucas</scientific_name>
+                                            <common_name>Beluga whale</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSDLEP00000016782</accession>
+                                            <name>GABRB1-201</name>
+                                            <location>ML702087.1:17015338-17419673</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                        </clade>
+                                        <clade branch_length="0.000888">
+                                          <name>ENSMMNG00015005558</name>
+                                          <taxonomy>
+                                            <id>40151</id>
+                                            <scientific_name>Monodon monoceros</scientific_name>
+                                            <common_name>Narwhal</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMMNP00015007494</accession>
+                                            <name>GABRB1-201</name>
+                                            <location>SIHG01006963.1:67037317-67424291</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -2675,19 +2675,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSNSUG00000010009</name>
-                                    <taxonomy>
-                                      <id>8663</id>
-                                      <scientific_name>Notechis scutatus</scientific_name>
-                                      <common_name>Mainland tiger snake</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSNSUP00000013439</accession>
-                                      <location>ULFQ01000157.1:779492-931068</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSNSUG00000002613</name>
                                     <taxonomy>
                                       <id>8663</id>
@@ -2697,6 +2684,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSNSUP00000003205</accession>
                                       <location>ULFQ01000159.1:778769-926570</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSNSUG00000010009</name>
+                                    <taxonomy>
+                                      <id>8663</id>
+                                      <scientific_name>Notechis scutatus</scientific_name>
+                                      <common_name>Mainland tiger snake</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSNSUP00000013439</accession>
+                                      <location>ULFQ01000157.1:779492-931068</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
                                   </clade>
@@ -4842,20 +4842,6 @@
                                                     <common_name>Macaques</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0.000883">
-                                                    <name>ENSMFAG00000033709</name>
-                                                    <taxonomy>
-                                                      <id>9541</id>
-                                                      <scientific_name>Macaca fascicularis</scientific_name>
-                                                      <common_name>Crab-eating macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMFAP00000043246</accession>
-                                                      <name>GABRB2-202</name>
-                                                      <location>6:158439239-158696654</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                  </clade>
-                                                  <clade branch_length="0.000883">
                                                     <name>ENSMNEG00000029340</name>
                                                     <taxonomy>
                                                       <id>9545</id>
@@ -4868,6 +4854,20 @@
                                                       <location>KQ009293.1:362460-643473</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                  </clade>
+                                                  <clade branch_length="0.000883">
+                                                    <name>ENSMFAG00000033709</name>
+                                                    <taxonomy>
+                                                      <id>9541</id>
+                                                      <scientific_name>Macaca fascicularis</scientific_name>
+                                                      <common_name>Crab-eating macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMFAP00000043246</accession>
+                                                      <name>GABRB2-202</name>
+                                                      <location>6:158439239-158696654</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0">
@@ -6013,41 +6013,6 @@
                                                     <scientific_name>Haplochromini</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <confidence type="bootstrap">78</confidence>
-                                                    <taxonomy>
-                                                      <id>319058</id>
-                                                      <scientific_name>Haplochromini</scientific_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0">
-                                                      <name>ENSHBUG00000004284</name>
-                                                      <taxonomy>
-                                                        <id>8153</id>
-                                                        <scientific_name>Haplochromis burtoni</scientific_name>
-                                                        <common_name>Burton's mouthbrooder</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSHBUP00000023455</accession>
-                                                        <name>GABRB2-202</name>
-                                                        <location>JH425656.1:368357-433112</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                                    </clade>
-                                                    <clade branch_length="0.000881">
-                                                      <name>ENSACLG00000012305</name>
-                                                      <taxonomy>
-                                                        <id>8154</id>
-                                                        <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                        <common_name>Eastern happy</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSACLP00000053685</accession>
-                                                        <name>GABRB2-203</name>
-                                                        <location>10:21914776-21977649</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <confidence type="bootstrap">8</confidence>
                                                     <taxonomy>
                                                       <id>319058</id>
@@ -6080,6 +6045,41 @@
                                                         <location>LG10:21438633-21508026</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <confidence type="bootstrap">78</confidence>
+                                                    <taxonomy>
+                                                      <id>319058</id>
+                                                      <scientific_name>Haplochromini</scientific_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0">
+                                                      <name>ENSHBUG00000004284</name>
+                                                      <taxonomy>
+                                                        <id>8153</id>
+                                                        <scientific_name>Haplochromis burtoni</scientific_name>
+                                                        <common_name>Burton's mouthbrooder</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSHBUP00000023455</accession>
+                                                        <name>GABRB2-202</name>
+                                                        <location>JH425656.1:368357-433112</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
+                                                    </clade>
+                                                    <clade branch_length="0.000881">
+                                                      <name>ENSACLG00000012305</name>
+                                                      <taxonomy>
+                                                        <id>8154</id>
+                                                        <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                        <common_name>Eastern happy</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSACLP00000053685</accession>
+                                                        <name>GABRB2-203</name>
+                                                        <location>10:21914776-21977649</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -845,20 +845,6 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
-                                                <name>ENSPTRG00000051323</name>
-                                                <taxonomy>
-                                                  <id>9598</id>
-                                                  <scientific_name>Pan troglodytes</scientific_name>
-                                                  <common_name>Chimpanzee</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPTRP00000077440</accession>
-                                                  <name>LRRD1-201</name>
-                                                  <location>KV420888.1:4483078-4517725</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPTRG00000041391</name>
                                                 <taxonomy>
                                                   <id>9598</id>
@@ -869,6 +855,20 @@
                                                   <accession source="Ensembl">ENSPTRP00000060321</accession>
                                                   <name>LRRD1-202</name>
                                                   <location>7:95003584-95040127</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPTRG00000051323</name>
+                                                <taxonomy>
+                                                  <id>9598</id>
+                                                  <scientific_name>Pan troglodytes</scientific_name>
+                                                  <common_name>Chimpanzee</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPTRP00000077440</accession>
+                                                  <name>LRRD1-201</name>
+                                                  <location>KV420888.1:4483078-4517725</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                               </clade>
@@ -1935,44 +1935,6 @@
                                     <common_name>Cat family</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <confidence type="duplication_confidence_score">1</confidence>
-                                    <taxonomy>
-                                      <id>9685</id>
-                                      <scientific_name>Felis catus reference breed</scientific_name>
-                                      <common_name>Domestic cat</common_name>
-                                    </taxonomy>
-                                    <events>
-                                      <type>speciation_or_duplication</type>
-                                      <duplications>1</duplications>
-                                    </events>
-                                    <clade branch_length="0">
-                                      <name>ENSFCTG00005005653</name>
-                                      <taxonomy>
-                                        <id>9685</id>
-                                        <scientific_name>Felis catus reference breed</scientific_name>
-                                        <common_name>Domestic cat</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSFCTP00005010685</accession>
-                                        <location>A2:95702846-95703949</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <name>ENSFCTG00005005641</name>
-                                      <taxonomy>
-                                        <id>9685</id>
-                                        <scientific_name>Felis catus reference breed</scientific_name>
-                                        <common_name>Domestic cat</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSFCTP00005010669</accession>
-                                        <location>A2:95685326-95699385</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <taxonomy>
                                       <id>9688</id>
                                       <scientific_name>Panthera</scientific_name>
@@ -2024,6 +1986,44 @@
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                     </clade>
                                   </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="duplication_confidence_score">1</confidence>
+                                    <taxonomy>
+                                      <id>9685</id>
+                                      <scientific_name>Felis catus reference breed</scientific_name>
+                                      <common_name>Domestic cat</common_name>
+                                    </taxonomy>
+                                    <events>
+                                      <type>speciation_or_duplication</type>
+                                      <duplications>1</duplications>
+                                    </events>
+                                    <clade branch_length="0">
+                                      <name>ENSFCTG00005005653</name>
+                                      <taxonomy>
+                                        <id>9685</id>
+                                        <scientific_name>Felis catus reference breed</scientific_name>
+                                        <common_name>Domestic cat</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSFCTP00005010685</accession>
+                                        <location>A2:95702846-95703949</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSFCTG00005005641</name>
+                                      <taxonomy>
+                                        <id>9685</id>
+                                        <scientific_name>Felis catus reference breed</scientific_name>
+                                        <common_name>Domestic cat</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSFCTP00005010669</accession>
+                                        <location>A2:95685326-95699385</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                                    </clade>
+                                  </clade>
                                 </clade>
                               </clade>
                             </clade>
@@ -2045,19 +2045,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSRFEG00010017236</name>
-                                  <taxonomy>
-                                    <id>59479</id>
-                                    <scientific_name>Rhinolophus ferrumequinum</scientific_name>
-                                    <common_name>Greater horseshoe bat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSRFEP00010025884</accession>
-                                    <location>20:33975986-33977184</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSRFEG00010017252</name>
                                   <taxonomy>
                                     <id>59479</id>
@@ -2067,6 +2054,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSRFEP00010025923</accession>
                                     <location>20:33982460-33986797</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSRFEG00010017236</name>
+                                  <taxonomy>
+                                    <id>59479</id>
+                                    <scientific_name>Rhinolophus ferrumequinum</scientific_name>
+                                    <common_name>Greater horseshoe bat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSRFEP00010025884</accession>
+                                    <location>20:33975986-33977184</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
                                 </clade>

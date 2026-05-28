@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -20,19 +20,6 @@
           <duplications>1</duplications>
         </events>
         <clade branch_length="0">
-          <name>ENSCMIG00000009741</name>
-          <taxonomy>
-            <id>7868</id>
-            <scientific_name>Callorhinchus milii</scientific_name>
-            <common_name>Elephant shark</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSCMIP00000021335</accession>
-            <location>KI635921.1:3095563-3146706</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-        </clade>
-        <clade branch_length="0">
           <name>ENSCMIG00000009739</name>
           <taxonomy>
             <id>7868</id>
@@ -43,6 +30,19 @@
             <accession source="Ensembl">ENSCMIP00000021329</accession>
             <name>rxfp1-201</name>
             <location>KI635921.1:3082831-3091393</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+        </clade>
+        <clade branch_length="0">
+          <name>ENSCMIG00000009741</name>
+          <taxonomy>
+            <id>7868</id>
+            <scientific_name>Callorhinchus milii</scientific_name>
+            <common_name>Elephant shark</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSCMIP00000021335</accession>
+            <location>KI635921.1:3095563-3146706</location>
           </sequence>
           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
         </clade>
@@ -1792,42 +1792,6 @@
                                           <common_name>Old World monkeys</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <confidence type="bootstrap">46</confidence>
-                                          <taxonomy>
-                                            <id>9528</id>
-                                            <scientific_name>Cercopithecinae</scientific_name>
-                                            <common_name>Old World monkeys</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.000483">
-                                            <name>ENSMLEG00000035284</name>
-                                            <taxonomy>
-                                              <id>9568</id>
-                                              <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                              <common_name>Drill</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMLEP00000022658</accession>
-                                              <name>RXFP1-201</name>
-                                              <location>KN979329.1:4544818-4684736</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                          </clade>
-                                          <clade branch_length="0.00145">
-                                            <name>ENSCATG00000042730</name>
-                                            <taxonomy>
-                                              <id>9531</id>
-                                              <scientific_name>Cercocebus atys</scientific_name>
-                                              <common_name>Sooty mangabey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCATP00000040409</accession>
-                                              <name>RXFP1-202</name>
-                                              <location>KQ010939.1:26004924-26129855</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <confidence type="bootstrap">51</confidence>
                                           <taxonomy>
                                             <id>9528</id>
@@ -1905,6 +1869,42 @@
                                               <location>3:30735143-30861028</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <confidence type="bootstrap">46</confidence>
+                                          <taxonomy>
+                                            <id>9528</id>
+                                            <scientific_name>Cercopithecinae</scientific_name>
+                                            <common_name>Old World monkeys</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.000483">
+                                            <name>ENSMLEG00000035284</name>
+                                            <taxonomy>
+                                              <id>9568</id>
+                                              <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                              <common_name>Drill</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMLEP00000022658</accession>
+                                              <name>RXFP1-201</name>
+                                              <location>KN979329.1:4544818-4684736</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                          </clade>
+                                          <clade branch_length="0.00145">
+                                            <name>ENSCATG00000042730</name>
+                                            <taxonomy>
+                                              <id>9531</id>
+                                              <scientific_name>Cercocebus atys</scientific_name>
+                                              <common_name>Sooty mangabey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCATP00000040409</accession>
+                                              <name>RXFP1-202</name>
+                                              <location>KQ010939.1:26004924-26129855</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                           </clade>
                                         </clade>
                                       </clade>

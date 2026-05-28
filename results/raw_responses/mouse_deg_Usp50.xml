@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1271,20 +1271,6 @@
                                           <common_name>Gray wolf</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSCAFG00020019320</name>
-                                          <taxonomy>
-                                            <id>286419</id>
-                                            <scientific_name>Canis lupus dingo</scientific_name>
-                                            <common_name>Dingo</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCAFP00020024557</accession>
-                                            <name>USP50-201</name>
-                                            <location>QKWQ01001293.1:23851137-23895398</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCAFG00845023997</name>
                                           <taxonomy>
                                             <id>9615</id>
@@ -1297,6 +1283,20 @@
                                             <location>30:16553220-16597711</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCAFG00020019320</name>
+                                          <taxonomy>
+                                            <id>286419</id>
+                                            <scientific_name>Canis lupus dingo</scientific_name>
+                                            <common_name>Dingo</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCAFP00020024557</accession>
+                                            <name>USP50-201</name>
+                                            <location>QKWQ01001293.1:23851137-23895398</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.007473">
@@ -1648,42 +1648,6 @@
                                                 <common_name>Cattle</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <confidence type="bootstrap">10</confidence>
-                                                <taxonomy>
-                                                  <id>9903</id>
-                                                  <scientific_name>Bos</scientific_name>
-                                                  <common_name>Cattle</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.001015">
-                                                  <name>ENSBGRG00000010940</name>
-                                                  <taxonomy>
-                                                    <id>30521</id>
-                                                    <scientific_name>Bos grunniens</scientific_name>
-                                                    <common_name>Domestic yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBGRP00000017412</accession>
-                                                    <name>USP50-201</name>
-                                                    <location>11:47618746-47641990</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                </clade>
-                                                <clade branch_length="0.002392">
-                                                  <name>ENSBMUG00000010870</name>
-                                                  <taxonomy>
-                                                    <id>72004</id>
-                                                    <scientific_name>Bos mutus</scientific_name>
-                                                    <common_name>Wild yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBMUP00000014283</accession>
-                                                    <name>USP50-201</name>
-                                                    <location>JH881644.1:1653754-1663064</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">19</confidence>
                                                 <taxonomy>
                                                   <id>9903</id>
@@ -1717,6 +1681,42 @@
                                                     <location>10:59759248-59796937</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <confidence type="bootstrap">10</confidence>
+                                                <taxonomy>
+                                                  <id>9903</id>
+                                                  <scientific_name>Bos</scientific_name>
+                                                  <common_name>Cattle</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.001015">
+                                                  <name>ENSBGRG00000010940</name>
+                                                  <taxonomy>
+                                                    <id>30521</id>
+                                                    <scientific_name>Bos grunniens</scientific_name>
+                                                    <common_name>Domestic yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBGRP00000017412</accession>
+                                                    <name>USP50-201</name>
+                                                    <location>11:47618746-47641990</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                </clade>
+                                                <clade branch_length="0.002392">
+                                                  <name>ENSBMUG00000010870</name>
+                                                  <taxonomy>
+                                                    <id>72004</id>
+                                                    <scientific_name>Bos mutus</scientific_name>
+                                                    <common_name>Wild yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBMUP00000014283</accession>
+                                                    <name>USP50-201</name>
+                                                    <location>JH881644.1:1653754-1663064</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                 </clade>
                                               </clade>
                                             </clade>

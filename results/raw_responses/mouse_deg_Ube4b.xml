@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -4581,19 +4581,6 @@
                     <duplications>1</duplications>
                   </events>
                   <clade branch_length="0">
-                    <name>ENSCSAVG00000000605</name>
-                    <taxonomy>
-                      <id>51511</id>
-                      <scientific_name>Ciona savignyi</scientific_name>
-                      <common_name>C.savignyi</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSCSAVP00000001085</accession>
-                      <location>reftig_677:12274-13931</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_savignyi</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSCSAVG00000000607</name>
                     <taxonomy>
                       <id>51511</id>
@@ -4603,6 +4590,19 @@
                     <sequence>
                       <accession source="Ensembl">ENSCSAVP00000001088</accession>
                       <location>reftig_677:19739-22458</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_savignyi</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSCSAVG00000000605</name>
+                    <taxonomy>
+                      <id>51511</id>
+                      <scientific_name>Ciona savignyi</scientific_name>
+                      <common_name>C.savignyi</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSCSAVP00000001085</accession>
+                      <location>reftig_677:12274-13931</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_savignyi</property>
                   </clade>
@@ -7484,6 +7484,83 @@
                                               <scientific_name>Percomorphaceae</scientific_name>
                                               <common_name>Teleost fishes</common_name>
                                             </taxonomy>
+                                            <clade branch_length="0.01227">
+                                              <confidence type="bootstrap">34</confidence>
+                                              <taxonomy>
+                                                <id>1489904</id>
+                                                <scientific_name>Carangaria</scientific_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.025632">
+                                                <confidence type="bootstrap">100</confidence>
+                                                <taxonomy>
+                                                  <id>8160</id>
+                                                  <scientific_name>Seriola</scientific_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.002989">
+                                                  <name>ENSSDUG00000020613</name>
+                                                  <taxonomy>
+                                                    <id>41447</id>
+                                                    <scientific_name>Seriola dumerili</scientific_name>
+                                                    <common_name>Greater amberjack</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSSDUP00000028576</accession>
+                                                    <name>UBE4A-201</name>
+                                                    <location>BDQW01000199.1:264837-273173</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
+                                                </clade>
+                                                <clade branch_length="0.006351">
+                                                  <name>ENSSLDG00000016103</name>
+                                                  <taxonomy>
+                                                    <id>1841481</id>
+                                                    <scientific_name>Seriola lalandi dorsalis</scientific_name>
+                                                    <common_name>Yellowtail amberjack</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSSLDP00000020615</accession>
+                                                    <name>UBE4A-201</name>
+                                                    <location>PEQF01097544.1:192592-204663</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.056791">
+                                                <name>ENSSMAG00000016498</name>
+                                                <taxonomy>
+                                                  <id>52904</id>
+                                                  <scientific_name>Scophthalmus maximus</scientific_name>
+                                                  <common_name>Turbot</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSSMAP00000027098</accession>
+                                                  <name>ube4a-202</name>
+                                                  <location>3:14999637-15014017</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.077035">
+                                              <name>ENSMAMG00000009568</name>
+                                              <taxonomy>
+                                                <id>205130</id>
+                                                <scientific_name>Mastacembelus armatus</scientific_name>
+                                                <common_name>Zig-zag eel</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMAMP00000053816</accession>
+                                                <name>ube4a-201</name>
+                                                <location>13:8619281-8632227</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>1489872</id>
+                                              <scientific_name>Percomorphaceae</scientific_name>
+                                              <common_name>Teleost fishes</common_name>
+                                            </taxonomy>
                                             <clade branch_length="0.005984">
                                               <taxonomy>
                                                 <id>1489872</id>
@@ -7574,83 +7651,6 @@
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
                                               </clade>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>1489872</id>
-                                              <scientific_name>Percomorphaceae</scientific_name>
-                                              <common_name>Teleost fishes</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.01227">
-                                              <confidence type="bootstrap">34</confidence>
-                                              <taxonomy>
-                                                <id>1489904</id>
-                                                <scientific_name>Carangaria</scientific_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.025632">
-                                                <confidence type="bootstrap">100</confidence>
-                                                <taxonomy>
-                                                  <id>8160</id>
-                                                  <scientific_name>Seriola</scientific_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.002989">
-                                                  <name>ENSSDUG00000020613</name>
-                                                  <taxonomy>
-                                                    <id>41447</id>
-                                                    <scientific_name>Seriola dumerili</scientific_name>
-                                                    <common_name>Greater amberjack</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSSDUP00000028576</accession>
-                                                    <name>UBE4A-201</name>
-                                                    <location>BDQW01000199.1:264837-273173</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
-                                                </clade>
-                                                <clade branch_length="0.006351">
-                                                  <name>ENSSLDG00000016103</name>
-                                                  <taxonomy>
-                                                    <id>1841481</id>
-                                                    <scientific_name>Seriola lalandi dorsalis</scientific_name>
-                                                    <common_name>Yellowtail amberjack</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSSLDP00000020615</accession>
-                                                    <name>UBE4A-201</name>
-                                                    <location>PEQF01097544.1:192592-204663</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.056791">
-                                                <name>ENSSMAG00000016498</name>
-                                                <taxonomy>
-                                                  <id>52904</id>
-                                                  <scientific_name>Scophthalmus maximus</scientific_name>
-                                                  <common_name>Turbot</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSSMAP00000027098</accession>
-                                                  <name>ube4a-202</name>
-                                                  <location>3:14999637-15014017</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.077035">
-                                              <name>ENSMAMG00000009568</name>
-                                              <taxonomy>
-                                                <id>205130</id>
-                                                <scientific_name>Mastacembelus armatus</scientific_name>
-                                                <common_name>Zig-zag eel</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMAMP00000053816</accession>
-                                                <name>ube4a-201</name>
-                                                <location>13:8619281-8632227</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
                                             </clade>
                                           </clade>
                                         </clade>

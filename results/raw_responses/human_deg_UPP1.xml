@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1396,6 +1396,42 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <confidence type="bootstrap">70</confidence>
+                            <taxonomy>
+                              <id>504568</id>
+                              <scientific_name>Salmoninae</scientific_name>
+                              <common_name>Trouts, salmons &amp; chars</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.071707">
+                              <name>ENSHHUG00000052215</name>
+                              <taxonomy>
+                                <id>62062</id>
+                                <scientific_name>Hucho hucho</scientific_name>
+                                <common_name>Huchen</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSHHUP00000090435</accession>
+                                <name>upp1-201</name>
+                                <location>QNTS01002801.1:34922-37544</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                            </clade>
+                            <clade branch_length="0.083537">
+                              <name>ENSSSAG00000117376</name>
+                              <taxonomy>
+                                <id>8030</id>
+                                <scientific_name>Salmo salar</scientific_name>
+                                <common_name>Atlantic salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSSAP00000058536</accession>
+                                <name>UPP1-201</name>
+                                <location>2:7166192-7170665</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <confidence type="bootstrap">1</confidence>
                             <taxonomy>
                               <id>504568</id>
@@ -1568,42 +1604,6 @@
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">70</confidence>
-                            <taxonomy>
-                              <id>504568</id>
-                              <scientific_name>Salmoninae</scientific_name>
-                              <common_name>Trouts, salmons &amp; chars</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.071707">
-                              <name>ENSHHUG00000052215</name>
-                              <taxonomy>
-                                <id>62062</id>
-                                <scientific_name>Hucho hucho</scientific_name>
-                                <common_name>Huchen</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSHHUP00000090435</accession>
-                                <name>upp1-201</name>
-                                <location>QNTS01002801.1:34922-37544</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                            </clade>
-                            <clade branch_length="0.083537">
-                              <name>ENSSSAG00000117376</name>
-                              <taxonomy>
-                                <id>8030</id>
-                                <scientific_name>Salmo salar</scientific_name>
-                                <common_name>Atlantic salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSSAP00000058536</accession>
-                                <name>UPP1-201</name>
-                                <location>2:7166192-7170665</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                             </clade>
                           </clade>
                         </clade>
@@ -3142,19 +3142,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSODEG00000013351</name>
-                                          <taxonomy>
-                                            <id>10160</id>
-                                            <scientific_name>Octodon degus</scientific_name>
-                                            <common_name>Degu</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSODEP00000018107</accession>
-                                            <location>JH651550.1:3609084-3610239</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSODEG00000014180</name>
                                           <taxonomy>
                                             <id>10160</id>
@@ -3164,6 +3151,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSODEP00000019227</accession>
                                             <location>JH651550.1:3609084-3635775</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSODEG00000013351</name>
+                                          <taxonomy>
+                                            <id>10160</id>
+                                            <scientific_name>Octodon degus</scientific_name>
+                                            <common_name>Degu</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSODEP00000018107</accession>
+                                            <location>JH651550.1:3609084-3610239</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
                                         </clade>
@@ -4492,20 +4492,6 @@
                                           <scientific_name>Panthera</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0.001186">
-                                          <name>ENSPPRG00000012162</name>
-                                          <taxonomy>
-                                            <id>9691</id>
-                                            <scientific_name>Panthera pardus</scientific_name>
-                                            <common_name>Leopard</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPPRP00000021311</accession>
-                                            <name>UPP1-201</name>
-                                            <location>KV860292.1:2687573-2721467</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                        </clade>
-                                        <clade branch_length="0.001186">
                                           <name>ENSPLOG00000008834</name>
                                           <taxonomy>
                                             <id>9689</id>
@@ -4518,6 +4504,20 @@
                                             <location>A3:58041670-58070606</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                        </clade>
+                                        <clade branch_length="0.001186">
+                                          <name>ENSPPRG00000012162</name>
+                                          <taxonomy>
+                                            <id>9691</id>
+                                            <scientific_name>Panthera pardus</scientific_name>
+                                            <common_name>Leopard</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPPRP00000021311</accession>
+                                            <name>UPP1-201</name>
+                                            <location>KV860292.1:2687573-2721467</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.005107">

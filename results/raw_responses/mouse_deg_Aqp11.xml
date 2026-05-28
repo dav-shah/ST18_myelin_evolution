@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -295,20 +295,6 @@
                                                   <scientific_name>Monodontidae</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSDLEG00000004294</name>
-                                                  <taxonomy>
-                                                    <id>9749</id>
-                                                    <scientific_name>Delphinapterus leucas</scientific_name>
-                                                    <common_name>Beluga whale</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSDLEP00000005753</accession>
-                                                    <name>AQP11-201</name>
-                                                    <location>ML702012.1:5771456-5783160</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSMMNG00015018453</name>
                                                   <taxonomy>
                                                     <id>40151</id>
@@ -321,6 +307,20 @@
                                                     <location>SIHG01006970.1:53163533-53175260</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSDLEG00000004294</name>
+                                                  <taxonomy>
+                                                    <id>9749</id>
+                                                    <scientific_name>Delphinapterus leucas</scientific_name>
+                                                    <common_name>Beluga whale</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSDLEP00000005753</accession>
+                                                    <name>AQP11-201</name>
+                                                    <location>ML702012.1:5771456-5783160</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -451,6 +451,42 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
+                                                  <confidence type="bootstrap">30</confidence>
+                                                  <taxonomy>
+                                                    <id>9903</id>
+                                                    <scientific_name>Bos</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBTAG00000019928</name>
+                                                    <taxonomy>
+                                                      <id>9913</id>
+                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBTAP00000079307</accession>
+                                                      <name>AQP11-202</name>
+                                                      <location>29:18369318-18393400</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBGRG00000018686</name>
+                                                    <taxonomy>
+                                                      <id>30521</id>
+                                                      <scientific_name>Bos grunniens</scientific_name>
+                                                      <common_name>Domestic yak</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBGRP00000029590</accession>
+                                                      <name>AQP11-202</name>
+                                                      <location>29:25734858-25759838</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
                                                   <confidence type="bootstrap">96</confidence>
                                                   <taxonomy>
                                                     <id>9903</id>
@@ -484,42 +520,6 @@
                                                       <location>JH883095.1:10876-22732</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <confidence type="bootstrap">30</confidence>
-                                                  <taxonomy>
-                                                    <id>9903</id>
-                                                    <scientific_name>Bos</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBGRG00000018686</name>
-                                                    <taxonomy>
-                                                      <id>30521</id>
-                                                      <scientific_name>Bos grunniens</scientific_name>
-                                                      <common_name>Domestic yak</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBGRP00000029590</accession>
-                                                      <name>AQP11-202</name>
-                                                      <location>29:25734858-25759838</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBTAG00000019928</name>
-                                                    <taxonomy>
-                                                      <id>9913</id>
-                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBTAP00000079307</accession>
-                                                      <name>AQP11-202</name>
-                                                      <location>29:18369318-18393400</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -3590,6 +3590,19 @@
                                                 <scientific_name>Haplochromini</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <name>ENSMZEG00005011123</name>
+                                                <taxonomy>
+                                                  <id>106582</id>
+                                                  <scientific_name>Maylandia zebra</scientific_name>
+                                                  <common_name>Zebra mbuna</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMZEP00005014771</accession>
+                                                  <location>LG10:26270894-26275084</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <name>ENSACLG00000023144</name>
                                                 <taxonomy>
                                                   <id>8154</id>
@@ -3602,19 +3615,6 @@
                                                   <location>10:27371446-27374191</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSMZEG00005011123</name>
-                                                <taxonomy>
-                                                  <id>106582</id>
-                                                  <scientific_name>Maylandia zebra</scientific_name>
-                                                  <common_name>Zebra mbuna</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMZEP00005014771</accession>
-                                                  <location>LG10:26270894-26275084</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.002606">
@@ -6486,19 +6486,6 @@
                                             <scientific_name>Rhinopithecus</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSRROG00000033165</name>
-                                            <taxonomy>
-                                              <id>61622</id>
-                                              <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                              <common_name>Golden snub-nosed monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSRROP00000018191</accession>
-                                              <location>KN300323.1:40549-47074</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSRBIG00000039030</name>
                                             <taxonomy>
                                               <id>61621</id>
@@ -6510,6 +6497,19 @@
                                               <location>MCGX01019120.1:191494-197703</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSRROG00000033165</name>
+                                            <taxonomy>
+                                              <id>61622</id>
+                                              <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                              <common_name>Golden snub-nosed monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSRROP00000018191</accession>
+                                              <location>KN300323.1:40549-47074</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                           </clade>
                                         </clade>
                                       </clade>

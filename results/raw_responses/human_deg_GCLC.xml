@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -190,6 +190,81 @@
                     <type>speciation_or_duplication</type>
                     <duplications>1</duplications>
                   </events>
+                  <clade branch_length="0">
+                    <taxonomy>
+                      <id>117571</id>
+                      <scientific_name>Euteleostomi</scientific_name>
+                      <common_name>Bony vertebrates</common_name>
+                    </taxonomy>
+                    <clade branch_length="0.66623">
+                      <confidence type="bootstrap">72</confidence>
+                      <taxonomy>
+                        <id>32561</id>
+                        <scientific_name>Sauria</scientific_name>
+                        <common_name>Reptiles and birds</common_name>
+                      </taxonomy>
+                      <clade branch_length="0.062832">
+                        <confidence type="bootstrap">76</confidence>
+                        <taxonomy>
+                          <id>1329799</id>
+                          <scientific_name>Archelosauria</scientific_name>
+                          <common_name>Birds and turtles</common_name>
+                        </taxonomy>
+                        <clade branch_length="0.043995">
+                          <name>ENSCABG00000019849</name>
+                          <taxonomy>
+                            <id>106734</id>
+                            <scientific_name>Chelonoidis abingdonii</scientific_name>
+                            <common_name>Abingdon island giant tortoise</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSCABP00000027055</accession>
+                            <location>PKMU01007177.1:880230-881140</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                        </clade>
+                        <clade branch_length="0.167228">
+                          <name>ENSCPRG00005010697</name>
+                          <taxonomy>
+                            <id>8502</id>
+                            <scientific_name>Crocodylus porosus</scientific_name>
+                            <common_name>Australian saltwater crocodile</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSCPRP00005015232</accession>
+                            <location>MDVP01000039.1:43408376-43408975</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0.067147">
+                        <name>ENSSPUG00000002784</name>
+                        <taxonomy>
+                          <id>8508</id>
+                          <scientific_name>Sphenodon punctatus</scientific_name>
+                          <common_name>Tuatara</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSSPUP00000003635</accession>
+                          <location>QEPC01012460.1:225322-225744</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                      </clade>
+                    </clade>
+                    <clade branch_length="0.181904">
+                      <name>ENSECRG00000014985</name>
+                      <taxonomy>
+                        <id>27687</id>
+                        <scientific_name>Erpetoichthys calabaricus</scientific_name>
+                        <common_name>Reedfish</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSECRP00000022161</accession>
+                        <location>CAADRL010000267.1:14422-14580</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erpetoichthys_calabaricus</property>
+                    </clade>
+                  </clade>
                   <clade branch_length="0">
                     <taxonomy>
                       <id>117571</id>
@@ -2075,20 +2150,6 @@
                                                     <common_name>Gray wolf</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSCAFG00020013347</name>
-                                                    <taxonomy>
-                                                      <id>286419</id>
-                                                      <scientific_name>Canis lupus dingo</scientific_name>
-                                                      <common_name>Dingo</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCAFP00020016639</accession>
-                                                      <name>GCLC-201</name>
-                                                      <location>QKWQ01001619.1:21075676-21123344</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSCAFG00845010300</name>
                                                     <taxonomy>
                                                       <id>9615</id>
@@ -2101,6 +2162,20 @@
                                                       <location>12:21496624-21545459</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSCAFG00020013347</name>
+                                                    <taxonomy>
+                                                      <id>286419</id>
+                                                      <scientific_name>Canis lupus dingo</scientific_name>
+                                                      <common_name>Dingo</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCAFP00020016639</accession>
+                                                      <name>GCLC-201</name>
+                                                      <location>QKWQ01001619.1:21075676-21123344</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.002578">
@@ -4551,81 +4626,6 @@
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erpetoichthys_calabaricus</property>
                       </clade>
-                    </clade>
-                  </clade>
-                  <clade branch_length="0">
-                    <taxonomy>
-                      <id>117571</id>
-                      <scientific_name>Euteleostomi</scientific_name>
-                      <common_name>Bony vertebrates</common_name>
-                    </taxonomy>
-                    <clade branch_length="0.66623">
-                      <confidence type="bootstrap">72</confidence>
-                      <taxonomy>
-                        <id>32561</id>
-                        <scientific_name>Sauria</scientific_name>
-                        <common_name>Reptiles and birds</common_name>
-                      </taxonomy>
-                      <clade branch_length="0.062832">
-                        <confidence type="bootstrap">76</confidence>
-                        <taxonomy>
-                          <id>1329799</id>
-                          <scientific_name>Archelosauria</scientific_name>
-                          <common_name>Birds and turtles</common_name>
-                        </taxonomy>
-                        <clade branch_length="0.043995">
-                          <name>ENSCABG00000019849</name>
-                          <taxonomy>
-                            <id>106734</id>
-                            <scientific_name>Chelonoidis abingdonii</scientific_name>
-                            <common_name>Abingdon island giant tortoise</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSCABP00000027055</accession>
-                            <location>PKMU01007177.1:880230-881140</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                        </clade>
-                        <clade branch_length="0.167228">
-                          <name>ENSCPRG00005010697</name>
-                          <taxonomy>
-                            <id>8502</id>
-                            <scientific_name>Crocodylus porosus</scientific_name>
-                            <common_name>Australian saltwater crocodile</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSCPRP00005015232</accession>
-                            <location>MDVP01000039.1:43408376-43408975</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0.067147">
-                        <name>ENSSPUG00000002784</name>
-                        <taxonomy>
-                          <id>8508</id>
-                          <scientific_name>Sphenodon punctatus</scientific_name>
-                          <common_name>Tuatara</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSSPUP00000003635</accession>
-                          <location>QEPC01012460.1:225322-225744</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0.181904">
-                      <name>ENSECRG00000014985</name>
-                      <taxonomy>
-                        <id>27687</id>
-                        <scientific_name>Erpetoichthys calabaricus</scientific_name>
-                        <common_name>Reedfish</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSECRP00000022161</accession>
-                        <location>CAADRL010000267.1:14422-14580</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erpetoichthys_calabaricus</property>
                     </clade>
                   </clade>
                 </clade>

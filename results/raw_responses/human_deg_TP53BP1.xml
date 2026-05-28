@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -20,6 +20,69 @@
           <type>speciation_or_duplication</type>
           <duplications>1</duplications>
         </events>
+        <clade branch_length="0">
+          <confidence type="bootstrap">28</confidence>
+          <confidence type="duplication_confidence_score">0</confidence>
+          <taxonomy>
+            <id>7742</id>
+            <scientific_name>Vertebrata</scientific_name>
+            <common_name>Vertebrates</common_name>
+          </taxonomy>
+          <events>
+            <type>speciation_or_duplication</type>
+            <duplications>1</duplications>
+          </events>
+          <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+          <clade branch_length="0.168578">
+            <confidence type="bootstrap">45</confidence>
+            <taxonomy>
+              <id>7742</id>
+              <scientific_name>Vertebrata</scientific_name>
+              <common_name>Vertebrates</common_name>
+            </taxonomy>
+            <clade branch_length="0.278863">
+              <name>ENSDCDG00010026372</name>
+              <taxonomy>
+                <id>299321</id>
+                <scientific_name>Denticeps clupeoides reference strain</scientific_name>
+                <common_name>Denticle herring</common_name>
+              </taxonomy>
+              <sequence>
+                <accession source="Ensembl">ENSDCDP00010041647</accession>
+                <name>TP53BP1-201</name>
+                <location>CAADHS020000371.1:314810-323399</location>
+              </sequence>
+              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">denticeps_clupeoides</property>
+            </clade>
+            <clade branch_length="1.10525">
+              <name>ENSEBUG00000014313</name>
+              <taxonomy>
+                <id>7764</id>
+                <scientific_name>Eptatretus burgeri</scientific_name>
+                <common_name>Hagfish</common_name>
+              </taxonomy>
+              <sequence>
+                <accession source="Ensembl">ENSEBUP00000023243</accession>
+                <location>FYBX02010794.1:2319045-2346001</location>
+              </sequence>
+              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+            </clade>
+          </clade>
+          <clade branch_length="0.704119">
+            <name>ENSCMIG00000008521</name>
+            <taxonomy>
+              <id>7868</id>
+              <scientific_name>Callorhinchus milii</scientific_name>
+              <common_name>Elephant shark</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSCMIP00000017994</accession>
+              <name>tp53bp1-201</name>
+              <location>KI635859.1:9718099-9747278</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+          </clade>
+        </clade>
         <clade branch_length="0">
           <confidence type="bootstrap">17</confidence>
           <taxonomy>
@@ -2376,20 +2439,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00020002260</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020003963</accession>
-                                              <name>TP53BP1-201</name>
-                                              <location>QKWQ01001293.1:30065628-30137138</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00845023383</name>
                                             <taxonomy>
                                               <id>9615</id>
@@ -2402,6 +2451,20 @@
                                               <location>30:10399747-10497556</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00020002260</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020003963</accession>
+                                              <name>TP53BP1-201</name>
+                                              <location>QKWQ01001293.1:30065628-30137138</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.001674">
@@ -4338,69 +4401,6 @@
               <location>GL476395:192880-245435</location>
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
-          </clade>
-        </clade>
-        <clade branch_length="0">
-          <confidence type="bootstrap">28</confidence>
-          <confidence type="duplication_confidence_score">0</confidence>
-          <taxonomy>
-            <id>7742</id>
-            <scientific_name>Vertebrata</scientific_name>
-            <common_name>Vertebrates</common_name>
-          </taxonomy>
-          <events>
-            <type>speciation_or_duplication</type>
-            <duplications>1</duplications>
-          </events>
-          <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-          <clade branch_length="0.168578">
-            <confidence type="bootstrap">45</confidence>
-            <taxonomy>
-              <id>7742</id>
-              <scientific_name>Vertebrata</scientific_name>
-              <common_name>Vertebrates</common_name>
-            </taxonomy>
-            <clade branch_length="0.278863">
-              <name>ENSDCDG00010026372</name>
-              <taxonomy>
-                <id>299321</id>
-                <scientific_name>Denticeps clupeoides reference strain</scientific_name>
-                <common_name>Denticle herring</common_name>
-              </taxonomy>
-              <sequence>
-                <accession source="Ensembl">ENSDCDP00010041647</accession>
-                <name>TP53BP1-201</name>
-                <location>CAADHS020000371.1:314810-323399</location>
-              </sequence>
-              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">denticeps_clupeoides</property>
-            </clade>
-            <clade branch_length="1.10525">
-              <name>ENSEBUG00000014313</name>
-              <taxonomy>
-                <id>7764</id>
-                <scientific_name>Eptatretus burgeri</scientific_name>
-                <common_name>Hagfish</common_name>
-              </taxonomy>
-              <sequence>
-                <accession source="Ensembl">ENSEBUP00000023243</accession>
-                <location>FYBX02010794.1:2319045-2346001</location>
-              </sequence>
-              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
-            </clade>
-          </clade>
-          <clade branch_length="0.704119">
-            <name>ENSCMIG00000008521</name>
-            <taxonomy>
-              <id>7868</id>
-              <scientific_name>Callorhinchus milii</scientific_name>
-              <common_name>Elephant shark</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSCMIP00000017994</accession>
-              <name>tp53bp1-201</name>
-              <location>KI635859.1:9718099-9747278</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
           </clade>
         </clade>
       </clade>

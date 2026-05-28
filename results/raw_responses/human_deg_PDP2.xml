@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -816,20 +816,6 @@
                                                 <scientific_name>Poecilia</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPFOG00000018045</name>
-                                                <taxonomy>
-                                                  <id>48698</id>
-                                                  <scientific_name>Poecilia formosa</scientific_name>
-                                                  <common_name>Amazon molly</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPFOP00000018151</accession>
-                                                  <name>pdp2-201</name>
-                                                  <location>KI519623.1:2987853-2993703</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPLAG00000015436</name>
                                                 <taxonomy>
                                                   <id>48699</id>
@@ -842,6 +828,20 @@
                                                   <location>KQ546120.1:131280-136501</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPFOG00000018045</name>
+                                                <taxonomy>
+                                                  <id>48698</id>
+                                                  <scientific_name>Poecilia formosa</scientific_name>
+                                                  <common_name>Amazon molly</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPFOP00000018151</accession>
+                                                  <name>pdp2-201</name>
+                                                  <location>KI519623.1:2987853-2993703</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.011473">
@@ -1607,19 +1607,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSVURG00010009641</name>
-                          <taxonomy>
-                            <id>29139</id>
-                            <scientific_name>Vombatus ursinus</scientific_name>
-                            <common_name>Common wombat</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSVURP00010012480</accession>
-                            <location>UNPS02014864.1:4676468-4678072</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSVURG00010010430</name>
                           <taxonomy>
                             <id>29139</id>
@@ -1629,6 +1616,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSVURP00010013546</accession>
                             <location>UNPS02014864.1:17401346-17402950</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSVURG00010009641</name>
+                          <taxonomy>
+                            <id>29139</id>
+                            <scientific_name>Vombatus ursinus</scientific_name>
+                            <common_name>Common wombat</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSVURP00010012480</accession>
+                            <location>UNPS02014864.1:4676468-4678072</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                         </clade>
@@ -2476,6 +2476,42 @@
                                       <common_name>Old World monkeys</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
+                                      <confidence type="bootstrap">44</confidence>
+                                      <taxonomy>
+                                        <id>9528</id>
+                                        <scientific_name>Cercopithecinae</scientific_name>
+                                        <common_name>Old World monkeys</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.002686">
+                                        <name>ENSCATG00000002549</name>
+                                        <taxonomy>
+                                          <id>9531</id>
+                                          <scientific_name>Cercocebus atys</scientific_name>
+                                          <common_name>Sooty mangabey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCATP00000000518</accession>
+                                          <name>PDP2-201</name>
+                                          <location>KQ009501.1:23239387-23240976</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                      </clade>
+                                      <clade branch_length="0.002692">
+                                        <name>ENSPANG00000008640</name>
+                                        <taxonomy>
+                                          <id>9555</id>
+                                          <scientific_name>Papio anubis</scientific_name>
+                                          <common_name>Olive baboon</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPANP00000013043</accession>
+                                          <name>PDP2-201</name>
+                                          <location>18:23025802-23027391</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <confidence type="bootstrap">3</confidence>
                                       <taxonomy>
                                         <id>9528</id>
@@ -2553,42 +2589,6 @@
                                           <location>KN975404.1:96785-98374</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <confidence type="bootstrap">44</confidence>
-                                      <taxonomy>
-                                        <id>9528</id>
-                                        <scientific_name>Cercopithecinae</scientific_name>
-                                        <common_name>Old World monkeys</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.002686">
-                                        <name>ENSCATG00000002549</name>
-                                        <taxonomy>
-                                          <id>9531</id>
-                                          <scientific_name>Cercocebus atys</scientific_name>
-                                          <common_name>Sooty mangabey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCATP00000000518</accession>
-                                          <name>PDP2-201</name>
-                                          <location>KQ009501.1:23239387-23240976</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                      </clade>
-                                      <clade branch_length="0.002692">
-                                        <name>ENSPANG00000008640</name>
-                                        <taxonomy>
-                                          <id>9555</id>
-                                          <scientific_name>Papio anubis</scientific_name>
-                                          <common_name>Olive baboon</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPANP00000013043</accession>
-                                          <name>PDP2-201</name>
-                                          <location>18:23025802-23027391</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -3242,20 +3242,6 @@
                                       <scientific_name>Panthera</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPTIG00000006204</name>
-                                      <taxonomy>
-                                        <id>74533</id>
-                                        <scientific_name>Panthera tigris altaica</scientific_name>
-                                        <common_name>Tiger</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPTIP00000003430</accession>
-                                        <name>PDP2-201</name>
-                                        <location>KE721923.1:10410053-10411645</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPPRG00000016536</name>
                                       <taxonomy>
                                         <id>9691</id>
@@ -3268,6 +3254,20 @@
                                         <location>KV860300.1:6778668-6780260</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPTIG00000006204</name>
+                                      <taxonomy>
+                                        <id>74533</id>
+                                        <scientific_name>Panthera tigris altaica</scientific_name>
+                                        <common_name>Tiger</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPTIP00000003430</accession>
+                                        <name>PDP2-201</name>
+                                        <location>KE721923.1:10410053-10411645</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -1005,20 +1005,6 @@
                                         <scientific_name>Panthera</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPTIG00000013715</name>
-                                        <taxonomy>
-                                          <id>74533</id>
-                                          <scientific_name>Panthera tigris altaica</scientific_name>
-                                          <common_name>Tiger</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPTIP00000014217</accession>
-                                          <name>DNAJC15-201</name>
-                                          <location>KE721817.1:7597716-7668198</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPPRG00000017077</name>
                                         <taxonomy>
                                           <id>9691</id>
@@ -1031,6 +1017,20 @@
                                           <location>KV860286.1:6306349-6379192</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPTIG00000013715</name>
+                                        <taxonomy>
+                                          <id>74533</id>
+                                          <scientific_name>Panthera tigris altaica</scientific_name>
+                                          <common_name>Tiger</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPTIP00000014217</accession>
+                                          <name>DNAJC15-201</name>
+                                          <location>KE721817.1:7597716-7668198</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.011951">
@@ -3148,6 +3148,61 @@
                         <common_name>Trouts, salmons &amp; chars</common_name>
                       </taxonomy>
                       <clade branch_length="0">
+                        <taxonomy>
+                          <id>8016</id>
+                          <scientific_name>Oncorhynchus</scientific_name>
+                        </taxonomy>
+                        <clade branch_length="0.099928">
+                          <confidence type="bootstrap">100</confidence>
+                          <taxonomy>
+                            <id>8016</id>
+                            <scientific_name>Oncorhynchus</scientific_name>
+                          </taxonomy>
+                          <clade branch_length="0.004601">
+                            <name>ENSOMYG00000033047</name>
+                            <taxonomy>
+                              <id>8022</id>
+                              <scientific_name>Oncorhynchus mykiss</scientific_name>
+                              <common_name>Rainbow trout</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSOMYP00000127980</accession>
+                              <name>dnajc15-202</name>
+                              <location>22:29606060-29619971</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                          </clade>
+                          <clade branch_length="0.005178">
+                            <name>ENSOKIG00005027837</name>
+                            <taxonomy>
+                              <id>8019</id>
+                              <scientific_name>Oncorhynchus kisutch</scientific_name>
+                              <common_name>Coho salmon</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSOKIP00005064831</accession>
+                              <name>dnajc15-201</name>
+                              <location>LG26:29086567-29107162</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0.163241">
+                          <name>ENSOTSG00005070201</name>
+                          <taxonomy>
+                            <id>74940</id>
+                            <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                            <common_name>Chinook salmon</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSOTSP00005121654</accession>
+                            <name>DNAJC15-201</name>
+                            <location>LG26:30263677-30277437</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0">
                         <confidence type="bootstrap">100</confidence>
                         <taxonomy>
                           <id>504568</id>
@@ -3202,61 +3257,6 @@
                             <location>QNTS01000500.1:301492-310828</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0">
-                        <taxonomy>
-                          <id>8016</id>
-                          <scientific_name>Oncorhynchus</scientific_name>
-                        </taxonomy>
-                        <clade branch_length="0.099928">
-                          <confidence type="bootstrap">100</confidence>
-                          <taxonomy>
-                            <id>8016</id>
-                            <scientific_name>Oncorhynchus</scientific_name>
-                          </taxonomy>
-                          <clade branch_length="0.004601">
-                            <name>ENSOMYG00000033047</name>
-                            <taxonomy>
-                              <id>8022</id>
-                              <scientific_name>Oncorhynchus mykiss</scientific_name>
-                              <common_name>Rainbow trout</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSOMYP00000127980</accession>
-                              <name>dnajc15-202</name>
-                              <location>22:29606060-29619971</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                          </clade>
-                          <clade branch_length="0.005178">
-                            <name>ENSOKIG00005027837</name>
-                            <taxonomy>
-                              <id>8019</id>
-                              <scientific_name>Oncorhynchus kisutch</scientific_name>
-                              <common_name>Coho salmon</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSOKIP00005064831</accession>
-                              <name>dnajc15-201</name>
-                              <location>LG26:29086567-29107162</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0.163241">
-                          <name>ENSOTSG00005070201</name>
-                          <taxonomy>
-                            <id>74940</id>
-                            <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                            <common_name>Chinook salmon</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSOTSP00005121654</accession>
-                            <name>DNAJC15-201</name>
-                            <location>LG26:30263677-30277437</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
                         </clade>
                       </clade>
                     </clade>
@@ -3887,102 +3887,6 @@
                           <common_name>Teleost fishes</common_name>
                         </taxonomy>
                         <clade branch_length="0">
-                          <taxonomy>
-                            <id>1489872</id>
-                            <scientific_name>Percomorphaceae</scientific_name>
-                            <common_name>Teleost fishes</common_name>
-                          </taxonomy>
-                          <clade branch_length="0.000969">
-                            <taxonomy>
-                              <id>1489892</id>
-                              <scientific_name>Anabantaria</scientific_name>
-                            </taxonomy>
-                            <clade branch_length="0.08485">
-                              <name>ENSATEG00000025813</name>
-                              <taxonomy>
-                                <id>64144</id>
-                                <scientific_name>Anabas testudineus reference strain</scientific_name>
-                                <common_name>Climbing perch</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSATEP00000053220</accession>
-                                <location>21:7295223-7298540</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
-                            </clade>
-                            <clade branch_length="0.111077">
-                              <name>ENSMAMG00000025276</name>
-                              <taxonomy>
-                                <id>205130</id>
-                                <scientific_name>Mastacembelus armatus</scientific_name>
-                                <common_name>Zig-zag eel</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMAMP00000028528</accession>
-                                <location>21:20073733-20075753</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.088521">
-                            <confidence type="bootstrap">66</confidence>
-                            <taxonomy>
-                              <id>30863</id>
-                              <scientific_name>Pomacentridae</scientific_name>
-                              <common_name>Damselfishes</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.016258">
-                              <confidence type="bootstrap">100</confidence>
-                              <taxonomy>
-                                <id>80969</id>
-                                <scientific_name>Amphiprion</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0">
-                                <name>ENSAPEG00000002376</name>
-                                <taxonomy>
-                                  <id>161767</id>
-                                  <scientific_name>Amphiprion percula</scientific_name>
-                                  <common_name>Orange clownfish</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSAPEP00000003292</accession>
-                                  <name>dnajc15-201</name>
-                                  <location>12:33743042-33747890</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                              </clade>
-                              <clade branch_length="0.002427">
-                                <name>ENSAOCG00000031716</name>
-                                <taxonomy>
-                                  <id>80972</id>
-                                  <scientific_name>Amphiprion ocellaris ecotype Okinawa</scientific_name>
-                                  <common_name>Clown anemonefish</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSAOCP00000059420</accession>
-                                  <name>DNAJC15-201</name>
-                                  <location>11:4458872-4463616</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_ocellaris</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.086576">
-                              <name>ENSAPOG00000004336</name>
-                              <taxonomy>
-                                <id>80966</id>
-                                <scientific_name>Acanthochromis polyacanthus</scientific_name>
-                                <common_name>Spiny chromis</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSAPOP00000022871</accession>
-                                <name>dnajc15-201</name>
-                                <location>MVNR01000544.1:25785-30384</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
-                            </clade>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
                           <confidence type="duplication_confidence_score">0</confidence>
                           <taxonomy>
                             <id>1489872</id>
@@ -4210,6 +4114,102 @@
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
                               </clade>
+                            </clade>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
+                          <taxonomy>
+                            <id>1489872</id>
+                            <scientific_name>Percomorphaceae</scientific_name>
+                            <common_name>Teleost fishes</common_name>
+                          </taxonomy>
+                          <clade branch_length="0.000969">
+                            <taxonomy>
+                              <id>1489892</id>
+                              <scientific_name>Anabantaria</scientific_name>
+                            </taxonomy>
+                            <clade branch_length="0.08485">
+                              <name>ENSATEG00000025813</name>
+                              <taxonomy>
+                                <id>64144</id>
+                                <scientific_name>Anabas testudineus reference strain</scientific_name>
+                                <common_name>Climbing perch</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSATEP00000053220</accession>
+                                <location>21:7295223-7298540</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
+                            </clade>
+                            <clade branch_length="0.111077">
+                              <name>ENSMAMG00000025276</name>
+                              <taxonomy>
+                                <id>205130</id>
+                                <scientific_name>Mastacembelus armatus</scientific_name>
+                                <common_name>Zig-zag eel</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMAMP00000028528</accession>
+                                <location>21:20073733-20075753</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.088521">
+                            <confidence type="bootstrap">66</confidence>
+                            <taxonomy>
+                              <id>30863</id>
+                              <scientific_name>Pomacentridae</scientific_name>
+                              <common_name>Damselfishes</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.016258">
+                              <confidence type="bootstrap">100</confidence>
+                              <taxonomy>
+                                <id>80969</id>
+                                <scientific_name>Amphiprion</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0">
+                                <name>ENSAPEG00000002376</name>
+                                <taxonomy>
+                                  <id>161767</id>
+                                  <scientific_name>Amphiprion percula</scientific_name>
+                                  <common_name>Orange clownfish</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSAPEP00000003292</accession>
+                                  <name>dnajc15-201</name>
+                                  <location>12:33743042-33747890</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
+                              </clade>
+                              <clade branch_length="0.002427">
+                                <name>ENSAOCG00000031716</name>
+                                <taxonomy>
+                                  <id>80972</id>
+                                  <scientific_name>Amphiprion ocellaris ecotype Okinawa</scientific_name>
+                                  <common_name>Clown anemonefish</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSAOCP00000059420</accession>
+                                  <name>DNAJC15-201</name>
+                                  <location>11:4458872-4463616</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_ocellaris</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.086576">
+                              <name>ENSAPOG00000004336</name>
+                              <taxonomy>
+                                <id>80966</id>
+                                <scientific_name>Acanthochromis polyacanthus</scientific_name>
+                                <common_name>Spiny chromis</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSAPOP00000022871</accession>
+                                <name>dnajc15-201</name>
+                                <location>MVNR01000544.1:25785-30384</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
                             </clade>
                           </clade>
                         </clade>

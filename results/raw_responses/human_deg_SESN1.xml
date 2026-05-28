@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -986,20 +986,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBMUG00000017686</name>
-                                                      <taxonomy>
-                                                        <id>72004</id>
-                                                        <scientific_name>Bos mutus</scientific_name>
-                                                        <common_name>Wild yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMUP00000023592</accession>
-                                                        <name>SESN2-201</name>
-                                                        <location>JH881135.1:2960774-2978493</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBGRG00000014010</name>
                                                       <taxonomy>
                                                         <id>30521</id>
@@ -1012,6 +998,20 @@
                                                         <location>2:12618471-12638249</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBMUG00000017686</name>
+                                                      <taxonomy>
+                                                        <id>72004</id>
+                                                        <scientific_name>Bos mutus</scientific_name>
+                                                        <common_name>Wild yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMUP00000023592</accession>
+                                                        <name>SESN2-201</name>
+                                                        <location>JH881135.1:2960774-2978493</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">
@@ -7441,42 +7441,6 @@
                                                   <common_name>Hominines</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <confidence type="bootstrap">41</confidence>
-                                                  <taxonomy>
-                                                    <id>9596</id>
-                                                    <scientific_name>Pan</scientific_name>
-                                                    <common_name>Chimpanzees</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSPPAG00000041767</name>
-                                                    <taxonomy>
-                                                      <id>9597</id>
-                                                      <scientific_name>Pan paniscus</scientific_name>
-                                                      <common_name>Bonobo</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPPAP00000038099</accession>
-                                                      <name>SESN1-202</name>
-                                                      <location>6:110839631-110946276</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                  </clade>
-                                                  <clade branch_length="0.000944">
-                                                    <name>ENSPTRG00000018479</name>
-                                                    <taxonomy>
-                                                      <id>9598</id>
-                                                      <scientific_name>Pan troglodytes</scientific_name>
-                                                      <common_name>Chimpanzee</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPTRP00000031562</accession>
-                                                      <name>SESN1-203</name>
-                                                      <location>6:112491465-112613081</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <confidence type="bootstrap">4</confidence>
                                                   <taxonomy>
                                                     <id>207598</id>
@@ -7510,6 +7474,42 @@
                                                       <location>6:111170635-111277171</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <confidence type="bootstrap">41</confidence>
+                                                  <taxonomy>
+                                                    <id>9596</id>
+                                                    <scientific_name>Pan</scientific_name>
+                                                    <common_name>Chimpanzees</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPPAG00000041767</name>
+                                                    <taxonomy>
+                                                      <id>9597</id>
+                                                      <scientific_name>Pan paniscus</scientific_name>
+                                                      <common_name>Bonobo</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPPAP00000038099</accession>
+                                                      <name>SESN1-202</name>
+                                                      <location>6:110839631-110946276</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                  </clade>
+                                                  <clade branch_length="0.000944">
+                                                    <name>ENSPTRG00000018479</name>
+                                                    <taxonomy>
+                                                      <id>9598</id>
+                                                      <scientific_name>Pan troglodytes</scientific_name>
+                                                      <common_name>Chimpanzee</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPTRP00000031562</accession>
+                                                      <name>SESN1-203</name>
+                                                      <location>6:112491465-112613081</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -10234,20 +10234,6 @@
                                                         <scientific_name>Monodontidae</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSMMNG00015019600</name>
-                                                        <taxonomy>
-                                                          <id>40151</id>
-                                                          <scientific_name>Monodon monoceros</scientific_name>
-                                                          <common_name>Narwhal</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMMNP00015026822</accession>
-                                                          <name>SESN3-201</name>
-                                                          <location>SIHG01006970.1:37430657-37497316</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSDLEG00000008313</name>
                                                         <taxonomy>
                                                           <id>9749</id>
@@ -10260,6 +10246,20 @@
                                                           <location>ML702097.1:7463524-7529235</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSMMNG00015019600</name>
+                                                        <taxonomy>
+                                                          <id>40151</id>
+                                                          <scientific_name>Monodon monoceros</scientific_name>
+                                                          <common_name>Narwhal</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMMNP00015026822</accession>
+                                                          <name>SESN3-201</name>
+                                                          <location>SIHG01006970.1:37430657-37497316</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.002848">
@@ -10475,20 +10475,6 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSBMUG00000015187</name>
-                                                          <taxonomy>
-                                                            <id>72004</id>
-                                                            <scientific_name>Bos mutus</scientific_name>
-                                                            <common_name>Wild yak</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBMUP00000020145</accession>
-                                                            <name>SESN3-201</name>
-                                                            <location>JH883393.1:171185-244640</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSBGRG00000011794</name>
                                                           <taxonomy>
                                                             <id>30521</id>
@@ -10501,6 +10487,20 @@
                                                             <location>13:73873974-73959070</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBMUG00000015187</name>
+                                                          <taxonomy>
+                                                            <id>72004</id>
+                                                            <scientific_name>Bos mutus</scientific_name>
+                                                            <common_name>Wild yak</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBMUP00000020145</accession>
+                                                            <name>SESN3-201</name>
+                                                            <location>JH883393.1:171185-244640</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.000949">

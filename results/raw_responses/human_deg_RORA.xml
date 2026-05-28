@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0105</confidence>
       <taxonomy>
@@ -3481,19 +3481,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSPANG00000049830</name>
-                                                        <taxonomy>
-                                                          <id>9555</id>
-                                                          <scientific_name>Papio anubis</scientific_name>
-                                                          <common_name>Olive baboon</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPANP00000057525</accession>
-                                                          <location>VSMJ01000059.1:409290-444409</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPANG00000017172</name>
                                                         <taxonomy>
                                                           <id>9555</id>
@@ -3503,6 +3490,19 @@
                                                         <sequence>
                                                           <accession source="Ensembl">ENSPANP00000034389</accession>
                                                           <location>7:127798264-128529092</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPANG00000049830</name>
+                                                        <taxonomy>
+                                                          <id>9555</id>
+                                                          <scientific_name>Papio anubis</scientific_name>
+                                                          <common_name>Olive baboon</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPANP00000057525</accession>
+                                                          <location>VSMJ01000059.1:409290-444409</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                                       </clade>
@@ -3806,42 +3806,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0.000975">
-                                                      <confidence type="bootstrap">73</confidence>
-                                                      <taxonomy>
-                                                        <id>9903</id>
-                                                        <scientific_name>Bos</scientific_name>
-                                                        <common_name>Cattle</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBIXG00005020235</name>
-                                                        <taxonomy>
-                                                          <id>30522</id>
-                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                          <common_name>Hybrid - Bos Indicus</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBIXP00005016603</accession>
-                                                          <name>RORA-201</name>
-                                                          <location>10:42742922-43553311</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                      </clade>
-                                                      <clade branch_length="0.000975">
-                                                        <name>ENSBTAG00000015904</name>
-                                                        <taxonomy>
-                                                          <id>9913</id>
-                                                          <scientific_name>Bos taurus reference breed</scientific_name>
-                                                          <common_name>Cattle</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBTAP00000069722</accession>
-                                                          <name>RORA-201</name>
-                                                          <location>10:48892326-49699330</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0.000975">
                                                       <confidence type="bootstrap">81</confidence>
                                                       <taxonomy>
                                                         <id>9903</id>
@@ -3875,6 +3839,42 @@
                                                           <location>JH882184.1:885274-1686091</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0.000975">
+                                                      <confidence type="bootstrap">73</confidence>
+                                                      <taxonomy>
+                                                        <id>9903</id>
+                                                        <scientific_name>Bos</scientific_name>
+                                                        <common_name>Cattle</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBIXG00005020235</name>
+                                                        <taxonomy>
+                                                          <id>30522</id>
+                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                          <common_name>Hybrid - Bos Indicus</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBIXP00005016603</accession>
+                                                          <name>RORA-201</name>
+                                                          <location>10:42742922-43553311</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                      <clade branch_length="0.000975">
+                                                        <name>ENSBTAG00000015904</name>
+                                                        <taxonomy>
+                                                          <id>9913</id>
+                                                          <scientific_name>Bos taurus reference breed</scientific_name>
+                                                          <common_name>Cattle</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBTAP00000069722</accession>
+                                                          <name>RORA-201</name>
+                                                          <location>10:48892326-49699330</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0684</confidence>
       <taxonomy>
@@ -1693,20 +1693,6 @@
                                               <common_name>Gray wolf</common_name>
                                             </taxonomy>
                                             <clade branch_length="0.000708">
-                                              <name>ENSCAFG00845014889</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845020999</accession>
-                                                <name>TCF20-202</name>
-                                                <location>10:23885658-23994451</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                            <clade branch_length="0.000708">
                                               <name>ENSCAFG00020000288</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -1719,6 +1705,20 @@
                                                 <location>QKWQ01001844.1:7966914-8022961</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0.000708">
+                                              <name>ENSCAFG00845014889</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845020999</accession>
+                                                <name>TCF20-202</name>
+                                                <location>10:23885658-23994451</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.003871">
@@ -3347,19 +3347,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSAMXG00000043374</name>
-                            <taxonomy>
-                              <id>7994</id>
-                              <scientific_name>Astyanax mexicanus</scientific_name>
-                              <common_name>Mexican tetra</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSAMXP00000048728</accession>
-                              <location>APWO02002300.1:254066-255577</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSAMXG00000036037</name>
                             <taxonomy>
                               <id>7994</id>
@@ -3370,6 +3357,19 @@
                               <accession source="Ensembl">ENSAMXP00000035223</accession>
                               <name>tcf20-201</name>
                               <location>APWO02002300.1:248874-254048</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSAMXG00000043374</name>
+                            <taxonomy>
+                              <id>7994</id>
+                              <scientific_name>Astyanax mexicanus</scientific_name>
+                              <common_name>Mexican tetra</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSAMXP00000048728</accession>
+                              <location>APWO02002300.1:254066-255577</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
                           </clade>
@@ -3593,6 +3593,60 @@
                         <scientific_name>Salmoninae</scientific_name>
                         <common_name>Trouts, salmons &amp; chars</common_name>
                       </taxonomy>
+                      <clade branch_length="0.001371">
+                        <confidence type="bootstrap">2</confidence>
+                        <taxonomy>
+                          <id>504568</id>
+                          <scientific_name>Salmoninae</scientific_name>
+                          <common_name>Trouts, salmons &amp; chars</common_name>
+                        </taxonomy>
+                        <clade branch_length="0.022292">
+                          <name>ENSOTSG00005058872</name>
+                          <taxonomy>
+                            <id>74940</id>
+                            <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                            <common_name>Chinook salmon</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSOTSP00005116452</accession>
+                            <location>LG09:79482530-79487293</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                        </clade>
+                        <clade branch_length="0.027878">
+                          <name>ENSHHUG00000036589</name>
+                          <taxonomy>
+                            <id>62062</id>
+                            <scientific_name>Hucho hucho</scientific_name>
+                            <common_name>Huchen</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSHHUP00000061792</accession>
+                            <location>QNTS01001280.1:73796-76927</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0.011787">
+                        <name>ENSSTUG00000004320</name>
+                        <taxonomy>
+                          <id>8032</id>
+                          <scientific_name>Salmo trutta</scientific_name>
+                          <common_name>Brown trout</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSSTUP00000008701</accession>
+                          <location>32:18554400-18555975</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                      </clade>
+                    </clade>
+                    <clade branch_length="0">
+                      <taxonomy>
+                        <id>504568</id>
+                        <scientific_name>Salmoninae</scientific_name>
+                        <common_name>Trouts, salmons &amp; chars</common_name>
+                      </taxonomy>
                       <clade branch_length="0">
                         <confidence type="duplication_confidence_score">1</confidence>
                         <taxonomy>
@@ -3676,19 +3730,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSSSAG00000109206</name>
-                              <taxonomy>
-                                <id>8030</id>
-                                <scientific_name>Salmo salar</scientific_name>
-                                <common_name>Atlantic salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSSAP00000170181</accession>
-                                <location>6:34839958-34846991</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSSSAG00000112212</name>
                               <taxonomy>
                                 <id>8030</id>
@@ -3698,6 +3739,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSSSAP00000129019</accession>
                                 <location>6:34837925-34839520</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSSSAG00000109206</name>
+                              <taxonomy>
+                                <id>8030</id>
+                                <scientific_name>Salmo salar</scientific_name>
+                                <common_name>Atlantic salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSSAP00000170181</accession>
+                                <location>6:34839958-34846991</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                             </clade>
@@ -3775,60 +3829,6 @@
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                         </clade>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0">
-                      <taxonomy>
-                        <id>504568</id>
-                        <scientific_name>Salmoninae</scientific_name>
-                        <common_name>Trouts, salmons &amp; chars</common_name>
-                      </taxonomy>
-                      <clade branch_length="0.001371">
-                        <confidence type="bootstrap">2</confidence>
-                        <taxonomy>
-                          <id>504568</id>
-                          <scientific_name>Salmoninae</scientific_name>
-                          <common_name>Trouts, salmons &amp; chars</common_name>
-                        </taxonomy>
-                        <clade branch_length="0.022292">
-                          <name>ENSOTSG00005058872</name>
-                          <taxonomy>
-                            <id>74940</id>
-                            <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                            <common_name>Chinook salmon</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSOTSP00005116452</accession>
-                            <location>LG09:79482530-79487293</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                        </clade>
-                        <clade branch_length="0.027878">
-                          <name>ENSHHUG00000036589</name>
-                          <taxonomy>
-                            <id>62062</id>
-                            <scientific_name>Hucho hucho</scientific_name>
-                            <common_name>Huchen</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSHHUP00000061792</accession>
-                            <location>QNTS01001280.1:73796-76927</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0.011787">
-                        <name>ENSSTUG00000004320</name>
-                        <taxonomy>
-                          <id>8032</id>
-                          <scientific_name>Salmo trutta</scientific_name>
-                          <common_name>Brown trout</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSSTUP00000008701</accession>
-                          <location>32:18554400-18555975</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
                       </clade>
                     </clade>
                   </clade>

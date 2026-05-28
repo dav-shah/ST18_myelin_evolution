@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -774,6 +774,41 @@
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <taxonomy>
+                                                  <id>9528</id>
+                                                  <scientific_name>Cercopithecinae</scientific_name>
+                                                  <common_name>Old World monkeys</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.00055">
+                                                  <name>ENSMLEG00000036376</name>
+                                                  <taxonomy>
+                                                    <id>9568</id>
+                                                    <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                    <common_name>Drill</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMLEP00000024439</accession>
+                                                    <name>BTBD8-201</name>
+                                                    <location>KN973493.1:8690-26617</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                </clade>
+                                                <clade branch_length="0.002757">
+                                                  <name>ENSPANG00000005230</name>
+                                                  <taxonomy>
+                                                    <id>9555</id>
+                                                    <scientific_name>Papio anubis</scientific_name>
+                                                    <common_name>Olive baboon</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPANP00000003715</accession>
+                                                    <name>BTBD8-201</name>
+                                                    <location>1:90729331-90824342</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">5</confidence>
                                                 <taxonomy>
                                                   <id>9539</id>
@@ -829,41 +864,6 @@
                                                     <location>1:131946581-132155079</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <taxonomy>
-                                                  <id>9528</id>
-                                                  <scientific_name>Cercopithecinae</scientific_name>
-                                                  <common_name>Old World monkeys</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.00055">
-                                                  <name>ENSMLEG00000036376</name>
-                                                  <taxonomy>
-                                                    <id>9568</id>
-                                                    <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                    <common_name>Drill</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMLEP00000024439</accession>
-                                                    <name>BTBD8-201</name>
-                                                    <location>KN973493.1:8690-26617</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                </clade>
-                                                <clade branch_length="0.002757">
-                                                  <name>ENSPANG00000005230</name>
-                                                  <taxonomy>
-                                                    <id>9555</id>
-                                                    <scientific_name>Papio anubis</scientific_name>
-                                                    <common_name>Olive baboon</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPANP00000003715</accession>
-                                                    <name>BTBD8-201</name>
-                                                    <location>1:90729331-90824342</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -1382,19 +1382,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSEASG00005037362</name>
-                                          <taxonomy>
-                                            <id>9793</id>
-                                            <scientific_name>Equus asinus reference breed</scientific_name>
-                                            <common_name>Donkey</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSEASP00005059240</accession>
-                                            <location>16:23452595-23458240</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSEASG00005032361</name>
                                           <taxonomy>
                                             <id>9793</id>
@@ -1404,6 +1391,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSEASP00005036598</accession>
                                             <location>16:23449062-23451323</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSEASG00005037362</name>
+                                          <taxonomy>
+                                            <id>9793</id>
+                                            <scientific_name>Equus asinus reference breed</scientific_name>
+                                            <common_name>Donkey</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSEASP00005059240</accession>
+                                            <location>16:23452595-23458240</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
                                         </clade>
@@ -2321,6 +2321,19 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <name>ENSCPRG00005016571</name>
+                            <taxonomy>
+                              <id>8502</id>
+                              <scientific_name>Crocodylus porosus</scientific_name>
+                              <common_name>Australian saltwater crocodile</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCPRP00005023889</accession>
+                              <location>MDVP01000029.1:34086794-34087225</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
+                          </clade>
+                          <clade branch_length="0">
                             <name>ENSCPRG00005016574</name>
                             <taxonomy>
                               <id>8502</id>
@@ -2331,19 +2344,6 @@
                               <accession source="Ensembl">ENSCPRP00005023893</accession>
                               <name>KIAA1107-201</name>
                               <location>MDVP01000029.1:34088420-34129754</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSCPRG00005016571</name>
-                            <taxonomy>
-                              <id>8502</id>
-                              <scientific_name>Crocodylus porosus</scientific_name>
-                              <common_name>Australian saltwater crocodile</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCPRP00005023889</accession>
-                              <location>MDVP01000029.1:34086794-34087225</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
                           </clade>
@@ -2706,19 +2706,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSTMTG00000008622</name>
-                                  <taxonomy>
-                                    <id>2587831</id>
-                                    <scientific_name>Terrapene triunguis</scientific_name>
-                                    <common_name>Three-toed box turtle</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSTMTP00000011905</accession>
-                                    <location>PRFB02000211.1:36172947-36173378</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSTMTG00000008629</name>
                                   <taxonomy>
                                     <id>2587831</id>
@@ -2728,6 +2715,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSTMTP00000011956</accession>
                                     <location>PRFB02000211.1:36174814-36237442</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSTMTG00000008622</name>
+                                  <taxonomy>
+                                    <id>2587831</id>
+                                    <scientific_name>Terrapene triunguis</scientific_name>
+                                    <common_name>Three-toed box turtle</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSTMTP00000011905</accession>
+                                    <location>PRFB02000211.1:36172947-36173378</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
                                 </clade>

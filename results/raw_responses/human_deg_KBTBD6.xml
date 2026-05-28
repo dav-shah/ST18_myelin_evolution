@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.6782</confidence>
       <taxonomy>
@@ -814,20 +814,6 @@
                                       <common_name>Cattle</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSBIXG00005006842</name>
-                                      <taxonomy>
-                                        <id>30522</id>
-                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                        <common_name>Hybrid - Bos Indicus</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSBIXP00005021117</accession>
-                                        <name>KBTBD6-201</name>
-                                        <location>12:11147234-11149351</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSBTAG00000008656</name>
                                       <taxonomy>
                                         <id>9913</id>
@@ -840,6 +826,20 @@
                                         <location>12:11333417-11336403</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSBIXG00005006842</name>
+                                      <taxonomy>
+                                        <id>30522</id>
+                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                        <common_name>Hybrid - Bos Indicus</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSBIXP00005021117</accession>
+                                        <name>KBTBD6-201</name>
+                                        <location>12:11147234-11149351</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.009161">
@@ -1277,19 +1277,6 @@
                     <duplications>1</duplications>
                   </events>
                   <clade branch_length="0">
-                    <name>ENSCGRG00015028391</name>
-                    <taxonomy>
-                      <id>10029</id>
-                      <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
-                      <common_name>Chinese hamster PICR</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSCGRP00015037951</accession>
-                      <location>RAZU02000002.1:233785337-233788869</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSCGRG00015003819</name>
                     <taxonomy>
                       <id>10029</id>
@@ -1299,6 +1286,19 @@
                     <sequence>
                       <accession source="Ensembl">ENSCGRP00015056873</accession>
                       <location>RAZU02000002.1:233798169-233800071</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSCGRG00015028391</name>
+                    <taxonomy>
+                      <id>10029</id>
+                      <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
+                      <common_name>Chinese hamster PICR</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSCGRP00015037951</accession>
+                      <location>RAZU02000002.1:233785337-233788869</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
                   </clade>
@@ -1472,86 +1472,6 @@
               <duplications>1</duplications>
             </events>
             <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-            <clade branch_length="0">
-              <taxonomy>
-                <id>314146</id>
-                <scientific_name>Euarchontoglires</scientific_name>
-                <common_name>Primates and Rodents</common_name>
-              </taxonomy>
-              <clade branch_length="0.010881">
-                <taxonomy>
-                  <id>314147</id>
-                  <scientific_name>Glires</scientific_name>
-                  <common_name>Rodents and rabbits</common_name>
-                </taxonomy>
-                <clade branch_length="0.046347">
-                  <confidence type="bootstrap">99</confidence>
-                  <confidence type="duplication_confidence_score">1</confidence>
-                  <taxonomy>
-                    <id>9986</id>
-                    <scientific_name>Oryctolagus cuniculus</scientific_name>
-                    <common_name>Rabbit</common_name>
-                  </taxonomy>
-                  <events>
-                    <type>speciation_or_duplication</type>
-                    <duplications>1</duplications>
-                  </events>
-                  <clade branch_length="0.02384">
-                    <name>ENSOCUG00000014016</name>
-                    <taxonomy>
-                      <id>9986</id>
-                      <scientific_name>Oryctolagus cuniculus</scientific_name>
-                      <common_name>Rabbit</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSOCUP00000032573</accession>
-                      <location>8:53829774-53833543</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
-                  </clade>
-                  <clade branch_length="0.115744">
-                    <name>ENSOCUG00000006712</name>
-                    <taxonomy>
-                      <id>9986</id>
-                      <scientific_name>Oryctolagus cuniculus</scientific_name>
-                      <common_name>Rabbit</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSOCUP00000025095</accession>
-                      <location>7:60585332-60587380</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
-                  </clade>
-                </clade>
-                <clade branch_length="0.095931">
-                  <name>ENSHGLG00000020078</name>
-                  <taxonomy>
-                    <id>10181</id>
-                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                    <common_name>Naked mole-rat female</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSHGLP00000027967</accession>
-                    <name>KBTBD7-201</name>
-                    <location>11:33465891-33471084</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                </clade>
-              </clade>
-              <clade branch_length="0.042056">
-                <name>ENSPSMG00000006064</name>
-                <taxonomy>
-                  <id>1328070</id>
-                  <scientific_name>Prolemur simus</scientific_name>
-                  <common_name>Greater bamboo lemur</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSPSMP00000008208</accession>
-                  <location>MPIZ01003633.1:343-1380</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
-              </clade>
-            </clade>
             <clade branch_length="0">
               <taxonomy>
                 <id>314146</id>
@@ -2454,6 +2374,86 @@
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
                   </clade>
                 </clade>
+              </clade>
+            </clade>
+            <clade branch_length="0">
+              <taxonomy>
+                <id>314146</id>
+                <scientific_name>Euarchontoglires</scientific_name>
+                <common_name>Primates and Rodents</common_name>
+              </taxonomy>
+              <clade branch_length="0.010881">
+                <taxonomy>
+                  <id>314147</id>
+                  <scientific_name>Glires</scientific_name>
+                  <common_name>Rodents and rabbits</common_name>
+                </taxonomy>
+                <clade branch_length="0.046347">
+                  <confidence type="bootstrap">99</confidence>
+                  <confidence type="duplication_confidence_score">1</confidence>
+                  <taxonomy>
+                    <id>9986</id>
+                    <scientific_name>Oryctolagus cuniculus</scientific_name>
+                    <common_name>Rabbit</common_name>
+                  </taxonomy>
+                  <events>
+                    <type>speciation_or_duplication</type>
+                    <duplications>1</duplications>
+                  </events>
+                  <clade branch_length="0.02384">
+                    <name>ENSOCUG00000014016</name>
+                    <taxonomy>
+                      <id>9986</id>
+                      <scientific_name>Oryctolagus cuniculus</scientific_name>
+                      <common_name>Rabbit</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSOCUP00000032573</accession>
+                      <location>8:53829774-53833543</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
+                  </clade>
+                  <clade branch_length="0.115744">
+                    <name>ENSOCUG00000006712</name>
+                    <taxonomy>
+                      <id>9986</id>
+                      <scientific_name>Oryctolagus cuniculus</scientific_name>
+                      <common_name>Rabbit</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSOCUP00000025095</accession>
+                      <location>7:60585332-60587380</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
+                  </clade>
+                </clade>
+                <clade branch_length="0.095931">
+                  <name>ENSHGLG00000020078</name>
+                  <taxonomy>
+                    <id>10181</id>
+                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                    <common_name>Naked mole-rat female</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSHGLP00000027967</accession>
+                    <name>KBTBD7-201</name>
+                    <location>11:33465891-33471084</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                </clade>
+              </clade>
+              <clade branch_length="0.042056">
+                <name>ENSPSMG00000006064</name>
+                <taxonomy>
+                  <id>1328070</id>
+                  <scientific_name>Prolemur simus</scientific_name>
+                  <common_name>Greater bamboo lemur</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSPSMP00000008208</accession>
+                  <location>MPIZ01003633.1:343-1380</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
               </clade>
             </clade>
           </clade>

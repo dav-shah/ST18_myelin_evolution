@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -490,19 +490,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSSPUG00000008195</name>
-                        <taxonomy>
-                          <id>8508</id>
-                          <scientific_name>Sphenodon punctatus</scientific_name>
-                          <common_name>Tuatara</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSSPUP00000010655</accession>
-                          <location>QEPC01004304.1:3658367-3689601</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSSPUG00000008163</name>
                         <taxonomy>
                           <id>8508</id>
@@ -512,6 +499,19 @@
                         <sequence>
                           <accession source="Ensembl">ENSSPUP00000010576</accession>
                           <location>QEPC01004304.1:3364773-3544536</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSSPUG00000008195</name>
+                        <taxonomy>
+                          <id>8508</id>
+                          <scientific_name>Sphenodon punctatus</scientific_name>
+                          <common_name>Tuatara</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSSPUP00000010655</accession>
+                          <location>QEPC01004304.1:3658367-3689601</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                       </clade>
@@ -1823,42 +1823,6 @@
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <confidence type="bootstrap">31</confidence>
-                                                <taxonomy>
-                                                  <id>9528</id>
-                                                  <scientific_name>Cercopithecinae</scientific_name>
-                                                  <common_name>Old World monkeys</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.003701">
-                                                  <name>ENSCSAG00000014015</name>
-                                                  <taxonomy>
-                                                    <id>60711</id>
-                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                    <common_name>Vervet-AGM</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCSAP00000010155</accession>
-                                                    <name>NAV1-201</name>
-                                                    <location>25:27594709-27761637</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                                </clade>
-                                                <clade branch_length="0.005804">
-                                                  <name>ENSMLEG00000034018</name>
-                                                  <taxonomy>
-                                                    <id>9568</id>
-                                                    <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                    <common_name>Drill</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMLEP00000020029</accession>
-                                                    <name>NAV1-206</name>
-                                                    <location>KN976057.1:4706232-4888423</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">10</confidence>
                                                 <taxonomy>
                                                   <id>9528</id>
@@ -1956,6 +1920,42 @@
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                   </clade>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <confidence type="bootstrap">31</confidence>
+                                                <taxonomy>
+                                                  <id>9528</id>
+                                                  <scientific_name>Cercopithecinae</scientific_name>
+                                                  <common_name>Old World monkeys</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.003701">
+                                                  <name>ENSCSAG00000014015</name>
+                                                  <taxonomy>
+                                                    <id>60711</id>
+                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                    <common_name>Vervet-AGM</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCSAP00000010155</accession>
+                                                    <name>NAV1-201</name>
+                                                    <location>25:27594709-27761637</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                                </clade>
+                                                <clade branch_length="0.005804">
+                                                  <name>ENSMLEG00000034018</name>
+                                                  <taxonomy>
+                                                    <id>9568</id>
+                                                    <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                    <common_name>Drill</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMLEP00000020029</accession>
+                                                    <name>NAV1-206</name>
+                                                    <location>KN976057.1:4706232-4888423</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -5237,19 +5237,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSHHUG00000035158</name>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHHUP00000059161</accession>
-                                  <location>QNTS01001221.1:415013-425085</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSHHUG00000035112</name>
                                 <taxonomy>
                                   <id>62062</id>
@@ -5259,6 +5246,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSHHUP00000059070</accession>
                                   <location>QNTS01001221.1:305118-411665</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSHHUG00000035158</name>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHHUP00000059161</accession>
+                                  <location>QNTS01001221.1:415013-425085</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>
@@ -5404,19 +5404,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSHHUG00000048544</name>
-                                    <taxonomy>
-                                      <id>62062</id>
-                                      <scientific_name>Hucho hucho</scientific_name>
-                                      <common_name>Huchen</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSHHUP00000083690</accession>
-                                      <location>QNTS01000327.1:110204-113582</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSHHUG00000048538</name>
                                     <taxonomy>
                                       <id>62062</id>
@@ -5426,6 +5413,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSHHUP00000083675</accession>
                                       <location>QNTS01000327.1:37823-105675</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSHHUG00000048544</name>
+                                    <taxonomy>
+                                      <id>62062</id>
+                                      <scientific_name>Hucho hucho</scientific_name>
+                                      <common_name>Huchen</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSHHUP00000083690</accession>
+                                      <location>QNTS01000327.1:110204-113582</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                   </clade>

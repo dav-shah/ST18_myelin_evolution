@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -616,20 +616,6 @@
                                         <common_name>Gray wolf</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSCAFG00845016560</name>
-                                        <taxonomy>
-                                          <id>9615</id>
-                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                          <common_name>Dog</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCAFP00845023083</accession>
-                                          <name>SHISA4-201</name>
-                                          <location>7:1067011-1075299</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSCAFG00020016204</name>
                                         <taxonomy>
                                           <id>286419</id>
@@ -642,6 +628,20 @@
                                           <location>QKWQ01002294.1:1054541-1059525</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSCAFG00845016560</name>
+                                        <taxonomy>
+                                          <id>9615</id>
+                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                          <common_name>Dog</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCAFP00845023083</accession>
+                                          <name>SHISA4-201</name>
+                                          <location>7:1067011-1075299</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.01101">
@@ -1393,6 +1393,42 @@
                                           <common_name>Hominines</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <confidence type="bootstrap">48</confidence>
+                                          <taxonomy>
+                                            <id>9596</id>
+                                            <scientific_name>Pan</scientific_name>
+                                            <common_name>Chimpanzees</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSPPAG00000041154</name>
+                                            <taxonomy>
+                                              <id>9597</id>
+                                              <scientific_name>Pan paniscus</scientific_name>
+                                              <common_name>Bonobo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPAP00000036803</accession>
+                                              <name>SHISA4-201</name>
+                                              <location>1:181787839-181791472</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPTRG00000001839</name>
+                                            <taxonomy>
+                                              <id>9598</id>
+                                              <scientific_name>Pan troglodytes</scientific_name>
+                                              <common_name>Chimpanzee</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPTRP00000051334</accession>
+                                              <name>SHISA4-201</name>
+                                              <location>1:180747257-180751044</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">3</confidence>
                                           <taxonomy>
                                             <id>207598</id>
@@ -1426,42 +1462,6 @@
                                               <location>1:201888679-201892587</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">48</confidence>
-                                          <taxonomy>
-                                            <id>9596</id>
-                                            <scientific_name>Pan</scientific_name>
-                                            <common_name>Chimpanzees</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSPTRG00000001839</name>
-                                            <taxonomy>
-                                              <id>9598</id>
-                                              <scientific_name>Pan troglodytes</scientific_name>
-                                              <common_name>Chimpanzee</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPTRP00000051334</accession>
-                                              <name>SHISA4-201</name>
-                                              <location>1:180747257-180751044</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSPPAG00000041154</name>
-                                            <taxonomy>
-                                              <id>9597</id>
-                                              <scientific_name>Pan paniscus</scientific_name>
-                                              <common_name>Bonobo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPAP00000036803</accession>
-                                              <name>SHISA4-201</name>
-                                              <location>1:181787839-181791472</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -1551,85 +1551,6 @@
                                           <common_name>Old World monkeys</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <taxonomy>
-                                            <id>9528</id>
-                                            <scientific_name>Cercopithecinae</scientific_name>
-                                            <common_name>Old World monkeys</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.002101">
-                                            <confidence type="bootstrap">14</confidence>
-                                            <taxonomy>
-                                              <id>9539</id>
-                                              <scientific_name>Macaca</scientific_name>
-                                              <common_name>Macaques</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <confidence type="bootstrap">76</confidence>
-                                              <taxonomy>
-                                                <id>9539</id>
-                                                <scientific_name>Macaca</scientific_name>
-                                                <common_name>Macaques</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSMFAG00000061611</name>
-                                                <taxonomy>
-                                                  <id>9541</id>
-                                                  <scientific_name>Macaca fascicularis</scientific_name>
-                                                  <common_name>Crab-eating macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMFAP00000057229</accession>
-                                                  <name>SHISA4-201</name>
-                                                  <location>1:59498365-59503028</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSMNEG00000041267</name>
-                                                <taxonomy>
-                                                  <id>9545</id>
-                                                  <scientific_name>Macaca nemestrina</scientific_name>
-                                                  <common_name>Pig-tailed macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMNEP00000036263</accession>
-                                                  <name>SHISA4-201</name>
-                                                  <location>KQ004830.1:32111808-32115599</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.07798">
-                                              <name>ENSMMUG00000001921</name>
-                                              <taxonomy>
-                                                <id>9544</id>
-                                                <scientific_name>Macaca mulatta</scientific_name>
-                                                <common_name>Macaque</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMMUP00000002570</accession>
-                                                <name>SHISA4-202</name>
-                                                <location>1:59317121-59321781</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.002103">
-                                            <name>ENSPANG00000009053</name>
-                                            <taxonomy>
-                                              <id>9555</id>
-                                              <scientific_name>Papio anubis</scientific_name>
-                                              <common_name>Olive baboon</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPANP00000014991</accession>
-                                              <name>SHISA4-201</name>
-                                              <location>1:159894998-159897852</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <confidence type="bootstrap">31</confidence>
                                           <taxonomy>
                                             <id>9528</id>
@@ -1663,6 +1584,85 @@
                                               <location>KQ009569.1:5115987-5119779</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <taxonomy>
+                                            <id>9528</id>
+                                            <scientific_name>Cercopithecinae</scientific_name>
+                                            <common_name>Old World monkeys</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.002101">
+                                            <confidence type="bootstrap">14</confidence>
+                                            <taxonomy>
+                                              <id>9539</id>
+                                              <scientific_name>Macaca</scientific_name>
+                                              <common_name>Macaques</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">76</confidence>
+                                              <taxonomy>
+                                                <id>9539</id>
+                                                <scientific_name>Macaca</scientific_name>
+                                                <common_name>Macaques</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <name>ENSMNEG00000041267</name>
+                                                <taxonomy>
+                                                  <id>9545</id>
+                                                  <scientific_name>Macaca nemestrina</scientific_name>
+                                                  <common_name>Pig-tailed macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMNEP00000036263</accession>
+                                                  <name>SHISA4-201</name>
+                                                  <location>KQ004830.1:32111808-32115599</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSMFAG00000061611</name>
+                                                <taxonomy>
+                                                  <id>9541</id>
+                                                  <scientific_name>Macaca fascicularis</scientific_name>
+                                                  <common_name>Crab-eating macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMFAP00000057229</accession>
+                                                  <name>SHISA4-201</name>
+                                                  <location>1:59498365-59503028</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.07798">
+                                              <name>ENSMMUG00000001921</name>
+                                              <taxonomy>
+                                                <id>9544</id>
+                                                <scientific_name>Macaca mulatta</scientific_name>
+                                                <common_name>Macaque</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMMUP00000002570</accession>
+                                                <name>SHISA4-202</name>
+                                                <location>1:59317121-59321781</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.002103">
+                                            <name>ENSPANG00000009053</name>
+                                            <taxonomy>
+                                              <id>9555</id>
+                                              <scientific_name>Papio anubis</scientific_name>
+                                              <common_name>Olive baboon</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPANP00000014991</accession>
+                                              <name>SHISA4-201</name>
+                                              <location>1:159894998-159897852</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -2000,20 +2000,6 @@
                                                 <scientific_name>Mus</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSMUSG00000041889</name>
-                                                <taxonomy>
-                                                  <id>10090</id>
-                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                  <common_name>Mouse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMUSP00000046033</accession>
-                                                  <name>Shisa4-201</name>
-                                                  <location>1:135298795-135302975</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSMSPG00010011467</name>
                                                 <taxonomy>
                                                   <id>10096</id>
@@ -2026,6 +2012,20 @@
                                                   <location>1:134083164-134087293</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSMUSG00000041889</name>
+                                                <taxonomy>
+                                                  <id>10090</id>
+                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                  <common_name>Mouse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMUSP00000046033</accession>
+                                                  <name>Shisa4-201</name>
+                                                  <location>1:135298795-135302975</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0">

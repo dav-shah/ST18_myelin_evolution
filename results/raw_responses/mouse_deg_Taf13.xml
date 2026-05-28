@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -850,20 +850,6 @@
                                                       <scientific_name>Haplochromini</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMZEG00005022104</name>
-                                                      <taxonomy>
-                                                        <id>106582</id>
-                                                        <scientific_name>Maylandia zebra</scientific_name>
-                                                        <common_name>Zebra mbuna</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMZEP00005029636</accession>
-                                                        <name>taf13-201</name>
-                                                        <location>LG20:13239868-13240242</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSPNYG00000009588</name>
                                                       <taxonomy>
                                                         <id>303518</id>
@@ -876,6 +862,20 @@
                                                         <location>JH419352.1:1099566-1099940</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMZEG00005022104</name>
+                                                      <taxonomy>
+                                                        <id>106582</id>
+                                                        <scientific_name>Maylandia zebra</scientific_name>
+                                                        <common_name>Zebra mbuna</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMZEP00005029636</accession>
+                                                        <name>taf13-201</name>
+                                                        <location>LG20:13239868-13240242</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">
@@ -2784,6 +2784,46 @@
                                                 <scientific_name>Marmotini</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <confidence type="bootstrap">2</confidence>
+                                                <confidence type="duplication_confidence_score">1</confidence>
+                                                <taxonomy>
+                                                  <id>9994</id>
+                                                  <scientific_name>Marmota marmota marmota</scientific_name>
+                                                  <common_name>Alpine marmot</common_name>
+                                                </taxonomy>
+                                                <events>
+                                                  <type>speciation_or_duplication</type>
+                                                  <duplications>1</duplications>
+                                                </events>
+                                                <clade branch_length="0.006766">
+                                                  <name>ENSMMMG00000020316</name>
+                                                  <taxonomy>
+                                                    <id>9994</id>
+                                                    <scientific_name>Marmota marmota marmota</scientific_name>
+                                                    <common_name>Alpine marmot</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMMMP00000023185</accession>
+                                                    <name>Taf13-201</name>
+                                                    <location>CZRN01000101.1:1975777-1984156</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                                                </clade>
+                                                <clade branch_length="0.034463">
+                                                  <name>ENSMMMG00000007438</name>
+                                                  <taxonomy>
+                                                    <id>9994</id>
+                                                    <scientific_name>Marmota marmota marmota</scientific_name>
+                                                    <common_name>Alpine marmot</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMMMP00000008304</accession>
+                                                    <location>CZRN01000011.1:29717526-29717900</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <taxonomy>
                                                   <id>337730</id>
                                                   <scientific_name>Marmotini</scientific_name>
@@ -2865,46 +2905,6 @@
                                                     <location>JH393514.1:613261-623401</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <confidence type="bootstrap">2</confidence>
-                                                <confidence type="duplication_confidence_score">1</confidence>
-                                                <taxonomy>
-                                                  <id>9994</id>
-                                                  <scientific_name>Marmota marmota marmota</scientific_name>
-                                                  <common_name>Alpine marmot</common_name>
-                                                </taxonomy>
-                                                <events>
-                                                  <type>speciation_or_duplication</type>
-                                                  <duplications>1</duplications>
-                                                </events>
-                                                <clade branch_length="0.006766">
-                                                  <name>ENSMMMG00000020316</name>
-                                                  <taxonomy>
-                                                    <id>9994</id>
-                                                    <scientific_name>Marmota marmota marmota</scientific_name>
-                                                    <common_name>Alpine marmot</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMMMP00000023185</accession>
-                                                    <name>Taf13-201</name>
-                                                    <location>CZRN01000101.1:1975777-1984156</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
-                                                </clade>
-                                                <clade branch_length="0.034463">
-                                                  <name>ENSMMMG00000007438</name>
-                                                  <taxonomy>
-                                                    <id>9994</id>
-                                                    <scientific_name>Marmota marmota marmota</scientific_name>
-                                                    <common_name>Alpine marmot</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMMMP00000008304</accession>
-                                                    <location>CZRN01000011.1:29717526-29717900</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -4100,20 +4100,6 @@
                                                   <scientific_name>Panthera</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPPRG00000011859</name>
-                                                  <taxonomy>
-                                                    <id>9691</id>
-                                                    <scientific_name>Panthera pardus</scientific_name>
-                                                    <common_name>Leopard</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPPRP00000020917</accession>
-                                                    <name>TAF13-201</name>
-                                                    <location>KV860303.1:14152986-14165357</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPLOG00000008370</name>
                                                   <taxonomy>
                                                     <id>9689</id>
@@ -4126,6 +4112,20 @@
                                                     <location>C2:126087460-126095778</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPPRG00000011859</name>
+                                                  <taxonomy>
+                                                    <id>9691</id>
+                                                    <scientific_name>Panthera pardus</scientific_name>
+                                                    <common_name>Leopard</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPPRP00000020917</accession>
+                                                    <name>TAF13-201</name>
+                                                    <location>KV860303.1:14152986-14165357</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.006769">
@@ -4971,20 +4971,6 @@
                                                 <scientific_name>Equus</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSECAG00000006458</name>
-                                                <taxonomy>
-                                                  <id>9796</id>
-                                                  <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                                  <common_name>Horse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSECAP00000079618</accession>
-                                                  <name>TAF13-205</name>
-                                                  <location>5:55542757-55550017</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSEASG00005034616</name>
                                                 <taxonomy>
                                                   <id>9793</id>
@@ -4997,6 +4983,20 @@
                                                   <location>16:9825479-9832717</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSECAG00000006458</name>
+                                                <taxonomy>
+                                                  <id>9796</id>
+                                                  <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                                  <common_name>Horse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSECAP00000079618</accession>
+                                                  <name>TAF13-205</name>
+                                                  <location>5:55542757-55550017</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -5037,19 +5037,6 @@
                                                       <scientific_name>Monodontidae</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSDLEG00000016931</name>
-                                                      <taxonomy>
-                                                        <id>9749</id>
-                                                        <scientific_name>Delphinapterus leucas</scientific_name>
-                                                        <common_name>Beluga whale</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSDLEP00000023338</accession>
-                                                        <location>ML702092.1:2634821-2636259</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMMNG00015020980</name>
                                                       <taxonomy>
                                                         <id>40151</id>
@@ -5061,6 +5048,19 @@
                                                         <location>SIHG01006963.1:35888585-35890023</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSDLEG00000016931</name>
+                                                      <taxonomy>
+                                                        <id>9749</id>
+                                                        <scientific_name>Delphinapterus leucas</scientific_name>
+                                                        <common_name>Beluga whale</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSDLEP00000023338</accession>
+                                                        <location>ML702092.1:2634821-2636259</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">

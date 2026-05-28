@@ -49,19 +49,6 @@
                   <duplications>1</duplications>
                 </events>
                 <clade branch_length="0">
-                  <name>ENSLLEG00000010487</name>
-                  <taxonomy>
-                    <id>445787</id>
-                    <scientific_name>Leptobrachium leishanense</scientific_name>
-                    <common_name>Leishan spiny toad</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSLLEP00000016472</accession>
-                    <location>9:62600225-62608155</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">leptobrachium_leishanense</property>
-                </clade>
-                <clade branch_length="0">
                   <name>ENSLLEG00000022402</name>
                   <taxonomy>
                     <id>445787</id>
@@ -71,6 +58,19 @@
                   <sequence>
                     <accession source="Ensembl">ENSLLEP00000035367</accession>
                     <location>6:111159883-111160122</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">leptobrachium_leishanense</property>
+                </clade>
+                <clade branch_length="0">
+                  <name>ENSLLEG00000010487</name>
+                  <taxonomy>
+                    <id>445787</id>
+                    <scientific_name>Leptobrachium leishanense</scientific_name>
+                    <common_name>Leishan spiny toad</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSLLEP00000016472</accession>
+                    <location>9:62600225-62608155</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">leptobrachium_leishanense</property>
                 </clade>
@@ -1900,19 +1900,6 @@
                                             <scientific_name>Rhinopithecus</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSRROG00000012128</name>
-                                            <taxonomy>
-                                              <id>61622</id>
-                                              <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                              <common_name>Golden snub-nosed monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSRROP00000003031</accession>
-                                              <location>KN295441.1:890704-891263</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSRBIG00000014916</name>
                                             <taxonomy>
                                               <id>61621</id>
@@ -1924,6 +1911,19 @@
                                               <location>MCGX01004600.1:772916-773476</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSRROG00000012128</name>
+                                            <taxonomy>
+                                              <id>61622</id>
+                                              <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                              <common_name>Golden snub-nosed monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSRROP00000003031</accession>
+                                              <location>KN295441.1:890704-891263</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.008922">
@@ -2142,47 +2142,65 @@
                                                 <scientific_name>Cercopithecidae</scientific_name>
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
+                                              <clade branch_length="0.003493">
+                                                <confidence type="bootstrap">5</confidence>
+                                                <taxonomy>
+                                                  <id>542827</id>
+                                                  <scientific_name>Rhinopithecus</scientific_name>
+                                                </taxonomy>
+                                                <clade branch_length="0">
+                                                  <name>ENSRBIG00000031130</name>
+                                                  <taxonomy>
+                                                    <id>61621</id>
+                                                    <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                    <common_name>Black snub-nosed monkey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSRBIP00000014073</accession>
+                                                    <location>MCGX01016928.1:26851-32813</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                                </clade>
+                                                <clade branch_length="0.003493">
+                                                  <name>ENSRROG00000022117</name>
+                                                  <taxonomy>
+                                                    <id>61622</id>
+                                                    <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                    <common_name>Golden snub-nosed monkey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSRROP00000005353</accession>
+                                                    <location>KN297245.1:2753746-2753988</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.003492">
+                                                <name>ENSPANG00000013663</name>
+                                                <taxonomy>
+                                                  <id>9555</id>
+                                                  <scientific_name>Papio anubis</scientific_name>
+                                                  <common_name>Olive baboon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPANP00000011289</accession>
+                                                  <location>12:115130089-115130331</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <taxonomy>
+                                                <id>9527</id>
+                                                <scientific_name>Cercopithecidae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
                                               <clade branch_length="0">
                                                 <taxonomy>
                                                   <id>9528</id>
                                                   <scientific_name>Cercopithecinae</scientific_name>
                                                   <common_name>Old World monkeys</common_name>
                                                 </taxonomy>
-                                                <clade branch_length="0">
-                                                  <taxonomy>
-                                                    <id>9528</id>
-                                                    <scientific_name>Cercopithecinae</scientific_name>
-                                                    <common_name>Old World monkeys</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSMLEG00000039336</name>
-                                                    <taxonomy>
-                                                      <id>9568</id>
-                                                      <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                      <common_name>Drill</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMLEP00000030258</accession>
-                                                      <name>COX7B-201</name>
-                                                      <location>KN979212.1:362255-368217</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                  </clade>
-                                                  <clade branch_length="0.003492">
-                                                    <name>ENSCATG00000034438</name>
-                                                    <taxonomy>
-                                                      <id>9531</id>
-                                                      <scientific_name>Cercocebus atys</scientific_name>
-                                                      <common_name>Sooty mangabey</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCATP00000021433</accession>
-                                                      <name>COX7B-201</name>
-                                                      <location>KQ010683.1:287324-293266</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                  </clade>
-                                                </clade>
                                                 <clade branch_length="0">
                                                   <taxonomy>
                                                     <id>9528</id>
@@ -2258,6 +2276,41 @@
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                                   </clade>
                                                 </clade>
+                                                <clade branch_length="0">
+                                                  <taxonomy>
+                                                    <id>9528</id>
+                                                    <scientific_name>Cercopithecinae</scientific_name>
+                                                    <common_name>Old World monkeys</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSMLEG00000039336</name>
+                                                    <taxonomy>
+                                                      <id>9568</id>
+                                                      <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                      <common_name>Drill</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMLEP00000030258</accession>
+                                                      <name>COX7B-201</name>
+                                                      <location>KN979212.1:362255-368217</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                  </clade>
+                                                  <clade branch_length="0.003492">
+                                                    <name>ENSCATG00000034438</name>
+                                                    <taxonomy>
+                                                      <id>9531</id>
+                                                      <scientific_name>Cercocebus atys</scientific_name>
+                                                      <common_name>Sooty mangabey</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCATP00000021433</accession>
+                                                      <name>COX7B-201</name>
+                                                      <location>KQ010683.1:287324-293266</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                  </clade>
+                                                </clade>
                                               </clade>
                                               <clade branch_length="0.003493">
                                                 <confidence type="bootstrap">8</confidence>
@@ -2291,59 +2344,6 @@
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                                 </clade>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <taxonomy>
-                                                <id>9527</id>
-                                                <scientific_name>Cercopithecidae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.003493">
-                                                <confidence type="bootstrap">5</confidence>
-                                                <taxonomy>
-                                                  <id>542827</id>
-                                                  <scientific_name>Rhinopithecus</scientific_name>
-                                                </taxonomy>
-                                                <clade branch_length="0">
-                                                  <name>ENSRBIG00000031130</name>
-                                                  <taxonomy>
-                                                    <id>61621</id>
-                                                    <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                    <common_name>Black snub-nosed monkey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSRBIP00000014073</accession>
-                                                    <location>MCGX01016928.1:26851-32813</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                                </clade>
-                                                <clade branch_length="0.003493">
-                                                  <name>ENSRROG00000022117</name>
-                                                  <taxonomy>
-                                                    <id>61622</id>
-                                                    <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                    <common_name>Golden snub-nosed monkey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSRROP00000005353</accession>
-                                                    <location>KN297245.1:2753746-2753988</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.003492">
-                                                <name>ENSPANG00000013663</name>
-                                                <taxonomy>
-                                                  <id>9555</id>
-                                                  <scientific_name>Papio anubis</scientific_name>
-                                                  <common_name>Olive baboon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPANP00000011289</accession>
-                                                  <location>12:115130089-115130331</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -2623,19 +2623,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSOCUG00000028159</name>
-                                            <taxonomy>
-                                              <id>9986</id>
-                                              <scientific_name>Oryctolagus cuniculus</scientific_name>
-                                              <common_name>Rabbit</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSOCUP00000023029</accession>
-                                              <location>GL018803:179069-179372</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSOCUG00000036425</name>
                                             <taxonomy>
                                               <id>9986</id>
@@ -2645,6 +2632,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSOCUP00000029310</accession>
                                               <location>X:69633586-69638788</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSOCUG00000028159</name>
+                                            <taxonomy>
+                                              <id>9986</id>
+                                              <scientific_name>Oryctolagus cuniculus</scientific_name>
+                                              <common_name>Rabbit</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSOCUP00000023029</accession>
+                                              <location>GL018803:179069-179372</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
                                           </clade>
@@ -3078,6 +3078,350 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <confidence type="bootstrap">10</confidence>
+                                          <taxonomy>
+                                            <id>35500</id>
+                                            <scientific_name>Pecora</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.00485">
+                                            <confidence type="bootstrap">40</confidence>
+                                            <taxonomy>
+                                              <id>9895</id>
+                                              <scientific_name>Bovidae</scientific_name>
+                                              <common_name>Bovids</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.009595">
+                                              <confidence type="bootstrap">60</confidence>
+                                              <confidence type="duplication_confidence_score">0.8</confidence>
+                                              <taxonomy>
+                                                <id>27592</id>
+                                                <scientific_name>Bovinae</scientific_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0.003187">
+                                                <taxonomy>
+                                                  <id>9903</id>
+                                                  <scientific_name>Bos</scientific_name>
+                                                  <common_name>Cattle</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0">
+                                                  <taxonomy>
+                                                    <id>9903</id>
+                                                    <scientific_name>Bos</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <confidence type="duplication_confidence_score">1</confidence>
+                                                    <taxonomy>
+                                                      <id>9903</id>
+                                                      <scientific_name>Bos</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <events>
+                                                      <type>speciation_or_duplication</type>
+                                                      <duplications>1</duplications>
+                                                    </events>
+                                                    <clade branch_length="0">
+                                                      <taxonomy>
+                                                        <id>9903</id>
+                                                        <scientific_name>Bos</scientific_name>
+                                                        <common_name>Cattle</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0">
+                                                        <confidence type="duplication_confidence_score">1</confidence>
+                                                        <taxonomy>
+                                                          <id>9913</id>
+                                                          <scientific_name>Bos taurus reference breed</scientific_name>
+                                                          <common_name>Cattle</common_name>
+                                                        </taxonomy>
+                                                        <events>
+                                                          <type>speciation_or_duplication</type>
+                                                          <duplications>1</duplications>
+                                                        </events>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBTAG00000047768</name>
+                                                          <taxonomy>
+                                                            <id>9913</id>
+                                                            <scientific_name>Bos taurus reference breed</scientific_name>
+                                                            <common_name>Cattle</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBTAP00000054163</accession>
+                                                            <name>COX7B-201</name>
+                                                            <location>X:74502511-74507315</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBTAG00000074355</name>
+                                                          <taxonomy>
+                                                            <id>9913</id>
+                                                            <scientific_name>Bos taurus reference breed</scientific_name>
+                                                            <common_name>Cattle</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBTAP00000106408</accession>
+                                                            <location>17:58042537-58042794</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBIXG00005004198</name>
+                                                        <taxonomy>
+                                                          <id>30522</id>
+                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                          <common_name>Hybrid - Bos Indicus</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBIXP00005021595</accession>
+                                                          <location>X:69896255-69901567</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <taxonomy>
+                                                        <id>9903</id>
+                                                        <scientific_name>Bos</scientific_name>
+                                                        <common_name>Cattle</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBIXG00005026865</name>
+                                                        <taxonomy>
+                                                          <id>30522</id>
+                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                          <common_name>Hybrid - Bos Indicus</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBIXP00005024267</accession>
+                                                          <location>7:69658617-69658859</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBTAG00000030735</name>
+                                                        <taxonomy>
+                                                          <id>9913</id>
+                                                          <scientific_name>Bos taurus reference breed</scientific_name>
+                                                          <common_name>Cattle</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBTAP00000041017</accession>
+                                                          <name>COX7B-201</name>
+                                                          <location>7:40939174-40939431</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                      </clade>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBMUG00000016989</name>
+                                                    <taxonomy>
+                                                      <id>72004</id>
+                                                      <scientific_name>Bos mutus</scientific_name>
+                                                      <common_name>Wild yak</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBMUP00000022572</accession>
+                                                      <location>JH880440.1:363040-367089</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBGRG00000015336</name>
+                                                  <taxonomy>
+                                                    <id>30521</id>
+                                                    <scientific_name>Bos grunniens</scientific_name>
+                                                    <common_name>Domestic yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBGRP00000024450</accession>
+                                                    <location>X:80878428-80882225</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.007307">
+                                                <taxonomy>
+                                                  <id>27592</id>
+                                                  <scientific_name>Bovinae</scientific_name>
+                                                </taxonomy>
+                                                <clade branch_length="0">
+                                                  <taxonomy>
+                                                    <id>9903</id>
+                                                    <scientific_name>Bos</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <confidence type="bootstrap">2</confidence>
+                                                    <taxonomy>
+                                                      <id>9903</id>
+                                                      <scientific_name>Bos</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0">
+                                                      <confidence type="bootstrap">67</confidence>
+                                                      <taxonomy>
+                                                        <id>9903</id>
+                                                        <scientific_name>Bos</scientific_name>
+                                                        <common_name>Cattle</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBGRG00000008580</name>
+                                                        <taxonomy>
+                                                          <id>30521</id>
+                                                          <scientific_name>Bos grunniens</scientific_name>
+                                                          <common_name>Domestic yak</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBGRP00000013531</accession>
+                                                          <location>Y:9950200-9950454</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBIXG00005010228</name>
+                                                        <taxonomy>
+                                                          <id>30522</id>
+                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                          <common_name>Hybrid - Bos Indicus</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBIXP00005030164</accession>
+                                                          <location>X:8122007-8122264</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBMUG00000010493</name>
+                                                      <taxonomy>
+                                                        <id>72004</id>
+                                                        <scientific_name>Bos mutus</scientific_name>
+                                                        <common_name>Wild yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMUP00000013753</accession>
+                                                        <location>JH884005.1:157347-157604</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0.003474">
+                                                    <name>ENSBTAG00000076793</name>
+                                                    <taxonomy>
+                                                      <id>9913</id>
+                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBTAP00000107000</accession>
+                                                      <location>NKLS02002210.1:419636-419878</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBBBG00000005552</name>
+                                                  <taxonomy>
+                                                    <id>43346</id>
+                                                    <scientific_name>Bison bison bison</scientific_name>
+                                                    <common_name>American bison</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBBBP00000012929</accession>
+                                                    <location>KN258836.1:7745-8002</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
+                                                </clade>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.084733">
+                                              <name>ENSCHIG00000019619</name>
+                                              <taxonomy>
+                                                <id>9925</id>
+                                                <scientific_name>Capra hircus reference breed</scientific_name>
+                                                <common_name>Goat</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCHIP00000021219</accession>
+                                                <location>29:47198765-47199009</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.007022">
+                                            <confidence type="bootstrap">12</confidence>
+                                            <confidence type="duplication_confidence_score">1</confidence>
+                                            <taxonomy>
+                                              <id>84702</id>
+                                              <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                              <common_name>Yarkand deer</common_name>
+                                            </taxonomy>
+                                            <events>
+                                              <type>speciation_or_duplication</type>
+                                              <duplications>1</duplications>
+                                            </events>
+                                            <clade branch_length="0.00348">
+                                              <confidence type="bootstrap">21</confidence>
+                                              <confidence type="duplication_confidence_score">1</confidence>
+                                              <taxonomy>
+                                                <id>84702</id>
+                                                <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                                <common_name>Yarkand deer</common_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0">
+                                                <name>ENSCHYG00000025696</name>
+                                                <taxonomy>
+                                                  <id>84702</id>
+                                                  <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                                  <common_name>Yarkand deer</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCHYP00000038641</accession>
+                                                  <location>22:41386005-41386187</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCHYG00000010895</name>
+                                                <taxonomy>
+                                                  <id>84702</id>
+                                                  <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                                  <common_name>Yarkand deer</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCHYP00000016427</accession>
+                                                  <location>X:72121675-72125534</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.003467">
+                                              <name>ENSCHYG00000012150</name>
+                                              <taxonomy>
+                                                <id>84702</id>
+                                                <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                                <common_name>Yarkand deer</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCHYP00000018194</accession>
+                                                <location>12:20330696-20330938</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                            </clade>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">1</confidence>
                                           <taxonomy>
                                             <id>9895</id>
@@ -3220,350 +3564,6 @@
                                                 <location>KN264933.1:6201000-6201242</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
-                                            </clade>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">10</confidence>
-                                          <taxonomy>
-                                            <id>35500</id>
-                                            <scientific_name>Pecora</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.00485">
-                                            <confidence type="bootstrap">40</confidence>
-                                            <taxonomy>
-                                              <id>9895</id>
-                                              <scientific_name>Bovidae</scientific_name>
-                                              <common_name>Bovids</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.009595">
-                                              <confidence type="bootstrap">60</confidence>
-                                              <confidence type="duplication_confidence_score">0.8</confidence>
-                                              <taxonomy>
-                                                <id>27592</id>
-                                                <scientific_name>Bovinae</scientific_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0.003187">
-                                                <taxonomy>
-                                                  <id>9903</id>
-                                                  <scientific_name>Bos</scientific_name>
-                                                  <common_name>Cattle</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0">
-                                                  <taxonomy>
-                                                    <id>9903</id>
-                                                    <scientific_name>Bos</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <confidence type="duplication_confidence_score">1</confidence>
-                                                    <taxonomy>
-                                                      <id>9903</id>
-                                                      <scientific_name>Bos</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <events>
-                                                      <type>speciation_or_duplication</type>
-                                                      <duplications>1</duplications>
-                                                    </events>
-                                                    <clade branch_length="0">
-                                                      <taxonomy>
-                                                        <id>9903</id>
-                                                        <scientific_name>Bos</scientific_name>
-                                                        <common_name>Cattle</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <confidence type="duplication_confidence_score">1</confidence>
-                                                        <taxonomy>
-                                                          <id>9913</id>
-                                                          <scientific_name>Bos taurus reference breed</scientific_name>
-                                                          <common_name>Cattle</common_name>
-                                                        </taxonomy>
-                                                        <events>
-                                                          <type>speciation_or_duplication</type>
-                                                          <duplications>1</duplications>
-                                                        </events>
-                                                        <clade branch_length="0">
-                                                          <name>ENSBTAG00000074355</name>
-                                                          <taxonomy>
-                                                            <id>9913</id>
-                                                            <scientific_name>Bos taurus reference breed</scientific_name>
-                                                            <common_name>Cattle</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBTAP00000106408</accession>
-                                                            <location>17:58042537-58042794</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <name>ENSBTAG00000047768</name>
-                                                          <taxonomy>
-                                                            <id>9913</id>
-                                                            <scientific_name>Bos taurus reference breed</scientific_name>
-                                                            <common_name>Cattle</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBTAP00000054163</accession>
-                                                            <name>COX7B-201</name>
-                                                            <location>X:74502511-74507315</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBIXG00005004198</name>
-                                                        <taxonomy>
-                                                          <id>30522</id>
-                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                          <common_name>Hybrid - Bos Indicus</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBIXP00005021595</accession>
-                                                          <location>X:69896255-69901567</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <taxonomy>
-                                                        <id>9903</id>
-                                                        <scientific_name>Bos</scientific_name>
-                                                        <common_name>Cattle</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBIXG00005026865</name>
-                                                        <taxonomy>
-                                                          <id>30522</id>
-                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                          <common_name>Hybrid - Bos Indicus</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBIXP00005024267</accession>
-                                                          <location>7:69658617-69658859</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBTAG00000030735</name>
-                                                        <taxonomy>
-                                                          <id>9913</id>
-                                                          <scientific_name>Bos taurus reference breed</scientific_name>
-                                                          <common_name>Cattle</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBTAP00000041017</accession>
-                                                          <name>COX7B-201</name>
-                                                          <location>7:40939174-40939431</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                      </clade>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBMUG00000016989</name>
-                                                    <taxonomy>
-                                                      <id>72004</id>
-                                                      <scientific_name>Bos mutus</scientific_name>
-                                                      <common_name>Wild yak</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBMUP00000022572</accession>
-                                                      <location>JH880440.1:363040-367089</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <name>ENSBGRG00000015336</name>
-                                                  <taxonomy>
-                                                    <id>30521</id>
-                                                    <scientific_name>Bos grunniens</scientific_name>
-                                                    <common_name>Domestic yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBGRP00000024450</accession>
-                                                    <location>X:80878428-80882225</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.007307">
-                                                <taxonomy>
-                                                  <id>27592</id>
-                                                  <scientific_name>Bovinae</scientific_name>
-                                                </taxonomy>
-                                                <clade branch_length="0">
-                                                  <taxonomy>
-                                                    <id>9903</id>
-                                                    <scientific_name>Bos</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <confidence type="bootstrap">2</confidence>
-                                                    <taxonomy>
-                                                      <id>9903</id>
-                                                      <scientific_name>Bos</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0">
-                                                      <confidence type="bootstrap">67</confidence>
-                                                      <taxonomy>
-                                                        <id>9903</id>
-                                                        <scientific_name>Bos</scientific_name>
-                                                        <common_name>Cattle</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBIXG00005010228</name>
-                                                        <taxonomy>
-                                                          <id>30522</id>
-                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                          <common_name>Hybrid - Bos Indicus</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBIXP00005030164</accession>
-                                                          <location>X:8122007-8122264</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBGRG00000008580</name>
-                                                        <taxonomy>
-                                                          <id>30521</id>
-                                                          <scientific_name>Bos grunniens</scientific_name>
-                                                          <common_name>Domestic yak</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBGRP00000013531</accession>
-                                                          <location>Y:9950200-9950454</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <name>ENSBMUG00000010493</name>
-                                                      <taxonomy>
-                                                        <id>72004</id>
-                                                        <scientific_name>Bos mutus</scientific_name>
-                                                        <common_name>Wild yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMUP00000013753</accession>
-                                                        <location>JH884005.1:157347-157604</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0.003474">
-                                                    <name>ENSBTAG00000076793</name>
-                                                    <taxonomy>
-                                                      <id>9913</id>
-                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBTAP00000107000</accession>
-                                                      <location>NKLS02002210.1:419636-419878</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <name>ENSBBBG00000005552</name>
-                                                  <taxonomy>
-                                                    <id>43346</id>
-                                                    <scientific_name>Bison bison bison</scientific_name>
-                                                    <common_name>American bison</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBBBP00000012929</accession>
-                                                    <location>KN258836.1:7745-8002</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
-                                                </clade>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.084733">
-                                              <name>ENSCHIG00000019619</name>
-                                              <taxonomy>
-                                                <id>9925</id>
-                                                <scientific_name>Capra hircus reference breed</scientific_name>
-                                                <common_name>Goat</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCHIP00000021219</accession>
-                                                <location>29:47198765-47199009</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.007022">
-                                            <confidence type="bootstrap">12</confidence>
-                                            <confidence type="duplication_confidence_score">1</confidence>
-                                            <taxonomy>
-                                              <id>84702</id>
-                                              <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                              <common_name>Yarkand deer</common_name>
-                                            </taxonomy>
-                                            <events>
-                                              <type>speciation_or_duplication</type>
-                                              <duplications>1</duplications>
-                                            </events>
-                                            <clade branch_length="0.00348">
-                                              <confidence type="bootstrap">21</confidence>
-                                              <confidence type="duplication_confidence_score">1</confidence>
-                                              <taxonomy>
-                                                <id>84702</id>
-                                                <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                                <common_name>Yarkand deer</common_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0">
-                                                <name>ENSCHYG00000010895</name>
-                                                <taxonomy>
-                                                  <id>84702</id>
-                                                  <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                                  <common_name>Yarkand deer</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCHYP00000016427</accession>
-                                                  <location>X:72121675-72125534</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSCHYG00000025696</name>
-                                                <taxonomy>
-                                                  <id>84702</id>
-                                                  <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                                  <common_name>Yarkand deer</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCHYP00000038641</accession>
-                                                  <location>22:41386005-41386187</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.003467">
-                                              <name>ENSCHYG00000012150</name>
-                                              <taxonomy>
-                                                <id>84702</id>
-                                                <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                                <common_name>Yarkand deer</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCHYP00000018194</accession>
-                                                <location>12:20330696-20330938</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -3721,19 +3721,6 @@
                                           <scientific_name>Panthera</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPLOG00000015994</name>
-                                          <taxonomy>
-                                            <id>9689</id>
-                                            <scientific_name>Panthera leo</scientific_name>
-                                            <common_name>Lion</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPLOP00000021877</accession>
-                                            <location>VOCV01000391.1:105353588-105359158</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPTIG00000021523</name>
                                           <taxonomy>
                                             <id>74533</id>
@@ -3745,6 +3732,19 @@
                                             <location>KE721940.1:867130-872851</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPLOG00000015994</name>
+                                          <taxonomy>
+                                            <id>9689</id>
+                                            <scientific_name>Panthera leo</scientific_name>
+                                            <common_name>Lion</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPLOP00000021877</accession>
+                                            <location>VOCV01000391.1:105353588-105359158</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.003481">
@@ -5245,20 +5245,6 @@
                                                     <common_name>Chimpanzees</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSPTRG00000016027</name>
-                                                    <taxonomy>
-                                                      <id>9598</id>
-                                                      <scientific_name>Pan troglodytes</scientific_name>
-                                                      <common_name>Chimpanzee</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPTRP00000027575</accession>
-                                                      <name>COX7B2-201</name>
-                                                      <location>4:85353257-85353502</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPPAG00000017844</name>
                                                     <taxonomy>
                                                       <id>9597</id>
@@ -5271,6 +5257,20 @@
                                                       <location>4:86148780-86149025</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPTRG00000016027</name>
+                                                    <taxonomy>
+                                                      <id>9598</id>
+                                                      <scientific_name>Pan troglodytes</scientific_name>
+                                                      <common_name>Chimpanzee</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPTRP00000027575</accession>
+                                                      <name>COX7B2-201</name>
+                                                      <location>4:85353257-85353502</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.007046">
@@ -6166,6 +6166,41 @@
                                           <scientific_name>Mus</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <confidence type="bootstrap">78</confidence>
+                                          <taxonomy>
+                                            <id>862507</id>
+                                            <scientific_name>Mus</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSMSPG00010037297</name>
+                                            <taxonomy>
+                                              <id>10096</id>
+                                              <scientific_name>Mus spretus reference strain</scientific_name>
+                                              <common_name>Western wild mouse</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMSPP00010047780</accession>
+                                              <name>Cox7b-201</name>
+                                              <location>X:90277146-90283560</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSMSIG00000014063</name>
+                                            <taxonomy>
+                                              <id>10103</id>
+                                              <scientific_name>Mus spicilegus</scientific_name>
+                                              <common_name>Steppe mouse</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMSIP00000016352</accession>
+                                              <name>Cox7b-201</name>
+                                              <location>QGOO01035472.1:52213-58374</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <taxonomy>
                                             <id>862507</id>
                                             <scientific_name>Mus</scientific_name>
@@ -6197,41 +6232,6 @@
                                               <location>X:100040458-100047183</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">78</confidence>
-                                          <taxonomy>
-                                            <id>862507</id>
-                                            <scientific_name>Mus</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSMSIG00000014063</name>
-                                            <taxonomy>
-                                              <id>10103</id>
-                                              <scientific_name>Mus spicilegus</scientific_name>
-                                              <common_name>Steppe mouse</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMSIP00000016352</accession>
-                                              <name>Cox7b-201</name>
-                                              <location>QGOO01035472.1:52213-58374</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSMSPG00010037297</name>
-                                            <taxonomy>
-                                              <id>10096</id>
-                                              <scientific_name>Mus spretus reference strain</scientific_name>
-                                              <common_name>Western wild mouse</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMSPP00010047780</accession>
-                                              <name>Cox7b-201</name>
-                                              <location>X:90277146-90283560</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -6889,19 +6889,6 @@
                                 <scientific_name>Xiphophorus</scientific_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <name>ENSXMAG00000024451</name>
-                                <taxonomy>
-                                  <id>8083</id>
-                                  <scientific_name>Xiphophorus maculatus</scientific_name>
-                                  <common_name>Platyfish</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSXMAP00000022916</accession>
-                                  <location>11:8401710-8405253</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSXCOG00000004011</name>
                                 <taxonomy>
                                   <id>32473</id>
@@ -6913,6 +6900,19 @@
                                   <location>KQ557203.1:415193-418718</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSXMAG00000024451</name>
+                                <taxonomy>
+                                  <id>8083</id>
+                                  <scientific_name>Xiphophorus maculatus</scientific_name>
+                                  <common_name>Platyfish</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSXMAP00000022916</accession>
+                                  <location>11:8401710-8405253</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
                               </clade>
                             </clade>
                             <clade branch_length="0.099664">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -472,19 +472,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0.004875">
-                                            <name>ENSMPUG00000009865</name>
-                                            <taxonomy>
-                                              <id>9669</id>
-                                              <scientific_name>Mustela putorius furo</scientific_name>
-                                              <common_name>Ferret</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMPUP00000009791</accession>
-                                              <location>GL897214.1:220438-222073</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
-                                          </clade>
-                                          <clade branch_length="0.004875">
                                             <name>ENSMPUG00000013386</name>
                                             <taxonomy>
                                               <id>9669</id>
@@ -494,6 +481,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSMPUP00000013287</accession>
                                               <location>GL896907.1:13546169-13548963</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
+                                          </clade>
+                                          <clade branch_length="0.004875">
+                                            <name>ENSMPUG00000009865</name>
+                                            <taxonomy>
+                                              <id>9669</id>
+                                              <scientific_name>Mustela putorius furo</scientific_name>
+                                              <common_name>Ferret</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMPUP00000009791</accession>
+                                              <location>GL897214.1:220438-222073</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
                                           </clade>
@@ -1339,42 +1339,6 @@
                                                       <common_name>Hominines</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <confidence type="bootstrap">18</confidence>
-                                                      <taxonomy>
-                                                        <id>207598</id>
-                                                        <scientific_name>Homininae</scientific_name>
-                                                        <common_name>Hominines</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0.001739">
-                                                        <name>ENSG00000128272</name>
-                                                        <taxonomy>
-                                                          <id>9606</id>
-                                                          <scientific_name>Homo sapiens</scientific_name>
-                                                          <common_name>Human</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSP00000501863</accession>
-                                                          <name>ATF4-206</name>
-                                                          <location>22:39519695-39522690</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                                      </clade>
-                                                      <clade branch_length="0.004744">
-                                                        <name>ENSGGOG00000010115</name>
-                                                        <taxonomy>
-                                                          <id>9595</id>
-                                                          <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                          <common_name>Gorilla</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSGGOP00000009869</accession>
-                                                          <name>ATF4-201</name>
-                                                          <location>22:23044420-23046920</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <confidence type="duplication_confidence_score">0.5</confidence>
                                                       <taxonomy>
                                                         <id>9596</id>
@@ -1434,6 +1398,42 @@
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                       </clade>
                                                     </clade>
+                                                    <clade branch_length="0">
+                                                      <confidence type="bootstrap">18</confidence>
+                                                      <taxonomy>
+                                                        <id>207598</id>
+                                                        <scientific_name>Homininae</scientific_name>
+                                                        <common_name>Hominines</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0.001739">
+                                                        <name>ENSG00000128272</name>
+                                                        <taxonomy>
+                                                          <id>9606</id>
+                                                          <scientific_name>Homo sapiens</scientific_name>
+                                                          <common_name>Human</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSP00000501863</accession>
+                                                          <name>ATF4-206</name>
+                                                          <location>22:39519695-39522690</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                                      </clade>
+                                                      <clade branch_length="0.004744">
+                                                        <name>ENSGGOG00000010115</name>
+                                                        <taxonomy>
+                                                          <id>9595</id>
+                                                          <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                          <common_name>Gorilla</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSGGOP00000009869</accession>
+                                                          <name>ATF4-201</name>
+                                                          <location>22:23044420-23046920</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                                      </clade>
+                                                    </clade>
                                                   </clade>
                                                   <clade branch_length="0.01185">
                                                     <confidence type="bootstrap">77</confidence>
@@ -1489,19 +1489,6 @@
                                                         <common_name>Chimpanzees</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0.001781">
-                                                        <name>ENSPTRG00000050654</name>
-                                                        <taxonomy>
-                                                          <id>9598</id>
-                                                          <scientific_name>Pan troglodytes</scientific_name>
-                                                          <common_name>Chimpanzee</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTRP00000069696</accession>
-                                                          <location>11:114193566-114194611</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                      </clade>
-                                                      <clade branch_length="0.001781">
                                                         <name>ENSPPAG00000029813</name>
                                                         <taxonomy>
                                                           <id>9597</id>
@@ -1513,6 +1500,19 @@
                                                           <location>11:112511146-112512191</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                      </clade>
+                                                      <clade branch_length="0.001781">
+                                                        <name>ENSPTRG00000050654</name>
+                                                        <taxonomy>
+                                                          <id>9598</id>
+                                                          <scientific_name>Pan troglodytes</scientific_name>
+                                                          <common_name>Chimpanzee</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTRP00000069696</accession>
+                                                          <location>11:114193566-114194611</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -4081,20 +4081,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSAPOG00000004302</name>
-                                              <taxonomy>
-                                                <id>80966</id>
-                                                <scientific_name>Acanthochromis polyacanthus</scientific_name>
-                                                <common_name>Spiny chromis</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSAPOP00000002867</accession>
-                                                <name>atf4a-201</name>
-                                                <location>MVNR01001501.1:160088-164756</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSAPOG00000017092</name>
                                               <taxonomy>
                                                 <id>80966</id>
@@ -4105,6 +4091,20 @@
                                                 <accession source="Ensembl">ENSAPOP00000014214</accession>
                                                 <name>atf4a-201</name>
                                                 <location>MVNR01006433.1:1806-6494</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSAPOG00000004302</name>
+                                              <taxonomy>
+                                                <id>80966</id>
+                                                <scientific_name>Acanthochromis polyacanthus</scientific_name>
+                                                <common_name>Spiny chromis</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSAPOP00000002867</accession>
+                                                <name>atf4a-201</name>
+                                                <location>MVNR01001501.1:160088-164756</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
                                             </clade>
@@ -5859,20 +5859,6 @@
                                                   <scientific_name>Haplochromini</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSACLG00000032027</name>
-                                                  <taxonomy>
-                                                    <id>8154</id>
-                                                    <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                    <common_name>Eastern happy</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSACLP00000061365</accession>
-                                                    <name>atf4b-201</name>
-                                                    <location>4:22882304-22889720</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSMZEG00005006842</name>
                                                   <taxonomy>
                                                     <id>106582</id>
@@ -5885,6 +5871,20 @@
                                                     <location>LG4:8773792-8776779</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSACLG00000032027</name>
+                                                  <taxonomy>
+                                                    <id>8154</id>
+                                                    <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                    <common_name>Eastern happy</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSACLP00000061365</accession>
+                                                    <name>atf4b-201</name>
+                                                    <location>4:22882304-22889720</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.001628">
@@ -6668,20 +6668,6 @@
                                               <common_name>Gray wolf</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSCAFG00845020078</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845027690</accession>
-                                                <name>ATF5-201</name>
-                                                <location>1:107153129-107157813</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSCAFG00020022286</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -6694,6 +6680,20 @@
                                                 <location>QKWQ01000848.1:107160448-107162177</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00845020078</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845027690</accession>
+                                                <name>ATF5-201</name>
+                                                <location>1:107153129-107157813</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.002975">
@@ -6884,20 +6884,6 @@
                                                 <scientific_name>Monodontidae</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSMMNG00015005682</name>
-                                                <taxonomy>
-                                                  <id>40151</id>
-                                                  <scientific_name>Monodon monoceros</scientific_name>
-                                                  <common_name>Narwhal</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMMNP00015007643</accession>
-                                                  <name>ATF5-201</name>
-                                                  <location>SIHG01006952.1:51743512-51746406</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSDLEG00000003324</name>
                                                 <taxonomy>
                                                   <id>9749</id>
@@ -6910,6 +6896,20 @@
                                                   <location>ML702024.1:6407343-6410238</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSMMNG00015005682</name>
+                                                <taxonomy>
+                                                  <id>40151</id>
+                                                  <scientific_name>Monodon monoceros</scientific_name>
+                                                  <common_name>Narwhal</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMMNP00015007643</accession>
+                                                  <name>ATF5-201</name>
+                                                  <location>SIHG01006952.1:51743512-51746406</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.005779">
@@ -7447,19 +7447,6 @@
                                                   <duplications>1</duplications>
                                                 </events>
                                                 <clade branch_length="0">
-                                                  <name>ENSGGOG00000036915</name>
-                                                  <taxonomy>
-                                                    <id>9595</id>
-                                                    <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                    <common_name>Gorilla</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSGGOP00000038558</accession>
-                                                    <location>19:49239436-49244684</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSGGOG00000039266</name>
                                                   <taxonomy>
                                                     <id>9595</id>
@@ -7469,6 +7456,19 @@
                                                   <sequence>
                                                     <accession source="Ensembl">ENSGGOP00000034005</accession>
                                                     <location>19:49209270-49213761</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSGGOG00000036915</name>
+                                                  <taxonomy>
+                                                    <id>9595</id>
+                                                    <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                    <common_name>Gorilla</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSGGOP00000038558</accession>
+                                                    <location>19:49239436-49244684</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                                 </clade>
@@ -9072,20 +9072,6 @@
                                                     <scientific_name>Haplochromini</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSACLG00000018720</name>
-                                                    <taxonomy>
-                                                      <id>8154</id>
-                                                      <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                      <common_name>Eastern happy</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSACLP00000027565</accession>
-                                                      <name>atf5b-201</name>
-                                                      <location>14:35483776-35488100</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSMZEG00005019087</name>
                                                     <taxonomy>
                                                       <id>106582</id>
@@ -9098,6 +9084,20 @@
                                                       <location>LG14:180412-185618</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSACLG00000018720</name>
+                                                    <taxonomy>
+                                                      <id>8154</id>
+                                                      <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                      <common_name>Eastern happy</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSACLP00000027565</accession>
+                                                      <name>atf5b-201</name>
+                                                      <location>14:35483776-35488100</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0">
@@ -9773,104 +9773,6 @@
                                 </events>
                                 <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                 <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>1489872</id>
-                                    <scientific_name>Percomorphaceae</scientific_name>
-                                    <common_name>Teleost fishes</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.001615">
-                                    <taxonomy>
-                                      <id>1489922</id>
-                                      <scientific_name>Eupercaria</scientific_name>
-                                      <common_name>Teleost fishes</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.024481">
-                                      <confidence type="bootstrap">86</confidence>
-                                      <taxonomy>
-                                        <id>8100</id>
-                                        <scientific_name>Cottioidei</scientific_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.027752">
-                                        <name>ENSCLMG00005008120</name>
-                                        <taxonomy>
-                                          <id>8103</id>
-                                          <scientific_name>Cyclopterus lumpus</scientific_name>
-                                          <common_name>Lumpfish</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCLMP00005015614</accession>
-                                          <name>atf5a-201</name>
-                                          <location>14:14569700-14574483</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
-                                      </clade>
-                                      <clade branch_length="0.03677">
-                                        <name>ENSGACG00000037264</name>
-                                        <taxonomy>
-                                          <id>481459</id>
-                                          <scientific_name>Gasterosteus aculeatus aculeatus reference strain</scientific_name>
-                                          <common_name>Stickleback</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSGACP00000052733</accession>
-                                          <name>atf5a-202</name>
-                                          <location>VII:20790227-20795385</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gasterosteus_aculeatus</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.046331">
-                                      <name>ENSLBEG00000024980</name>
-                                      <taxonomy>
-                                        <id>56723</id>
-                                        <scientific_name>Labrus bergylta</scientific_name>
-                                        <common_name>Ballan wrasse</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSLBEP00000033161</accession>
-                                        <name>atf5a-201</name>
-                                        <location>FKLU01000253.1:403001-410177</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.006901">
-                                    <taxonomy>
-                                      <id>1489872</id>
-                                      <scientific_name>Percomorphaceae</scientific_name>
-                                      <common_name>Teleost fishes</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.051792">
-                                      <name>ENSBSLG00000011911</name>
-                                      <taxonomy>
-                                        <id>158456</id>
-                                        <scientific_name>Betta splendens</scientific_name>
-                                        <common_name>Siamese fighting fish</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSBSLP00000023426</accession>
-                                        <name>atf5a-201</name>
-                                        <location>14:7733628-7738734</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">betta_splendens</property>
-                                    </clade>
-                                    <clade branch_length="0.067085">
-                                      <name>ENSSMAG00000014273</name>
-                                      <taxonomy>
-                                        <id>52904</id>
-                                        <scientific_name>Scophthalmus maximus</scientific_name>
-                                        <common_name>Turbot</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSMAP00000023389</accession>
-                                        <name>atf5a-201</name>
-                                        <location>4:12989687-12991733</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
-                                    </clade>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
                                   <confidence type="bootstrap">12</confidence>
                                   <taxonomy>
                                     <id>1489872</id>
@@ -10015,20 +9917,6 @@
                                                       <scientific_name>Haplochromini</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMZEG00005016522</name>
-                                                      <taxonomy>
-                                                        <id>106582</id>
-                                                        <scientific_name>Maylandia zebra</scientific_name>
-                                                        <common_name>Zebra mbuna</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMZEP00005022021</accession>
-                                                        <name>atf5a-201</name>
-                                                        <location>LG10:11778657-11783225</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSACLG00000014827</name>
                                                       <taxonomy>
                                                         <id>8154</id>
@@ -10041,6 +9929,20 @@
                                                         <location>10:12799372-12803434</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMZEG00005016522</name>
+                                                      <taxonomy>
+                                                        <id>106582</id>
+                                                        <scientific_name>Maylandia zebra</scientific_name>
+                                                        <common_name>Zebra mbuna</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMZEP00005022021</accession>
+                                                        <name>atf5a-201</name>
+                                                        <location>LG10:11778657-11783225</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.001567">
@@ -10269,6 +10171,104 @@
                                         <location>14:10612821-10615944</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
+                                    </clade>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
+                                  <taxonomy>
+                                    <id>1489872</id>
+                                    <scientific_name>Percomorphaceae</scientific_name>
+                                    <common_name>Teleost fishes</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.001615">
+                                    <taxonomy>
+                                      <id>1489922</id>
+                                      <scientific_name>Eupercaria</scientific_name>
+                                      <common_name>Teleost fishes</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.024481">
+                                      <confidence type="bootstrap">86</confidence>
+                                      <taxonomy>
+                                        <id>8100</id>
+                                        <scientific_name>Cottioidei</scientific_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.027752">
+                                        <name>ENSCLMG00005008120</name>
+                                        <taxonomy>
+                                          <id>8103</id>
+                                          <scientific_name>Cyclopterus lumpus</scientific_name>
+                                          <common_name>Lumpfish</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCLMP00005015614</accession>
+                                          <name>atf5a-201</name>
+                                          <location>14:14569700-14574483</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
+                                      </clade>
+                                      <clade branch_length="0.03677">
+                                        <name>ENSGACG00000037264</name>
+                                        <taxonomy>
+                                          <id>481459</id>
+                                          <scientific_name>Gasterosteus aculeatus aculeatus reference strain</scientific_name>
+                                          <common_name>Stickleback</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSGACP00000052733</accession>
+                                          <name>atf5a-202</name>
+                                          <location>VII:20790227-20795385</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gasterosteus_aculeatus</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.046331">
+                                      <name>ENSLBEG00000024980</name>
+                                      <taxonomy>
+                                        <id>56723</id>
+                                        <scientific_name>Labrus bergylta</scientific_name>
+                                        <common_name>Ballan wrasse</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSLBEP00000033161</accession>
+                                        <name>atf5a-201</name>
+                                        <location>FKLU01000253.1:403001-410177</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.006901">
+                                    <taxonomy>
+                                      <id>1489872</id>
+                                      <scientific_name>Percomorphaceae</scientific_name>
+                                      <common_name>Teleost fishes</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.051792">
+                                      <name>ENSBSLG00000011911</name>
+                                      <taxonomy>
+                                        <id>158456</id>
+                                        <scientific_name>Betta splendens</scientific_name>
+                                        <common_name>Siamese fighting fish</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSBSLP00000023426</accession>
+                                        <name>atf5a-201</name>
+                                        <location>14:7733628-7738734</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">betta_splendens</property>
+                                    </clade>
+                                    <clade branch_length="0.067085">
+                                      <name>ENSSMAG00000014273</name>
+                                      <taxonomy>
+                                        <id>52904</id>
+                                        <scientific_name>Scophthalmus maximus</scientific_name>
+                                        <common_name>Turbot</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSMAP00000023389</accession>
+                                        <name>atf5a-201</name>
+                                        <location>4:12989687-12991733</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
                                     </clade>
                                   </clade>
                                 </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9397</confidence>
       <taxonomy>
@@ -2672,6 +2672,40 @@
                                     <scientific_name>Elapidae</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
+                                    <taxonomy>
+                                      <id>42167</id>
+                                      <scientific_name>Acanthophiinae</scientific_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.025871">
+                                      <name>ENSNSUG00000003302</name>
+                                      <taxonomy>
+                                        <id>8663</id>
+                                        <scientific_name>Notechis scutatus</scientific_name>
+                                        <common_name>Mainland tiger snake</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSNSUP00000004147</accession>
+                                        <name>EFHC1-201</name>
+                                        <location>ULFQ01000178.1:1322929-1326601</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                    </clade>
+                                    <clade branch_length="0.026258">
+                                      <name>ENSPTXG00000006452</name>
+                                      <taxonomy>
+                                        <id>8673</id>
+                                        <scientific_name>Pseudonaja textilis</scientific_name>
+                                        <common_name>Eastern brown snake</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPTXP00000008958</accession>
+                                        <name>EFHC1-201</name>
+                                        <location>ULFR01000057.1:277749-302165</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
                                     <confidence type="bootstrap">9</confidence>
                                     <taxonomy>
                                       <id>8602</id>
@@ -2704,40 +2738,6 @@
                                         <location>1:174899106-174910071</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <taxonomy>
-                                      <id>42167</id>
-                                      <scientific_name>Acanthophiinae</scientific_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.025871">
-                                      <name>ENSNSUG00000003302</name>
-                                      <taxonomy>
-                                        <id>8663</id>
-                                        <scientific_name>Notechis scutatus</scientific_name>
-                                        <common_name>Mainland tiger snake</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSNSUP00000004147</accession>
-                                        <name>EFHC1-201</name>
-                                        <location>ULFQ01000178.1:1322929-1326601</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                    </clade>
-                                    <clade branch_length="0.026258">
-                                      <name>ENSPTXG00000006452</name>
-                                      <taxonomy>
-                                        <id>8673</id>
-                                        <scientific_name>Pseudonaja textilis</scientific_name>
-                                        <common_name>Eastern brown snake</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPTXP00000008958</accession>
-                                        <name>EFHC1-201</name>
-                                        <location>ULFR01000057.1:277749-302165</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                                     </clade>
                                   </clade>
                                 </clade>
@@ -5121,20 +5121,6 @@
                                                         <common_name>Chimpanzees</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0.0008">
-                                                        <name>ENSPTRG00000014681</name>
-                                                        <taxonomy>
-                                                          <id>9598</id>
-                                                          <scientific_name>Pan troglodytes</scientific_name>
-                                                          <common_name>Chimpanzee</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTRP00000025326</accession>
-                                                          <name>EFHB-201</name>
-                                                          <location>3:20333921-20390880</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                      </clade>
-                                                      <clade branch_length="0.0008">
                                                         <name>ENSPPAG00000027704</name>
                                                         <taxonomy>
                                                           <id>9597</id>
@@ -5147,6 +5133,20 @@
                                                           <location>3:20128668-20184718</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                      </clade>
+                                                      <clade branch_length="0.0008">
+                                                        <name>ENSPTRG00000014681</name>
+                                                        <taxonomy>
+                                                          <id>9598</id>
+                                                          <scientific_name>Pan troglodytes</scientific_name>
+                                                          <common_name>Chimpanzee</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTRP00000025326</accession>
+                                                          <name>EFHB-201</name>
+                                                          <location>3:20333921-20390880</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.003213">

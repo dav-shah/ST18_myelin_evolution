@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -2262,6 +2262,44 @@
                             <common_name>Core landbirds</common_name>
                           </taxonomy>
                           <clade branch_length="0">
+                            <confidence type="duplication_confidence_score">1</confidence>
+                            <taxonomy>
+                              <id>223781</id>
+                              <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                              <common_name>Golden eagle</common_name>
+                            </taxonomy>
+                            <events>
+                              <type>speciation_or_duplication</type>
+                              <duplications>1</duplications>
+                            </events>
+                            <clade branch_length="0">
+                              <name>ENSACCG00020011267</name>
+                              <taxonomy>
+                                <id>223781</id>
+                                <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                                <common_name>Golden eagle</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSACCP00020016455</accession>
+                                <location>14:6368341-6380955</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSACCG00020011247</name>
+                              <taxonomy>
+                                <id>223781</id>
+                                <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                                <common_name>Golden eagle</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSACCP00020016436</accession>
+                                <location>14:6344039-6354436</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <taxonomy>
                               <id>3073809</id>
                               <scientific_name>Australaves</scientific_name>
@@ -2387,44 +2425,6 @@
                                 <location>2:52547757-52584580</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <confidence type="duplication_confidence_score">1</confidence>
-                            <taxonomy>
-                              <id>223781</id>
-                              <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                              <common_name>Golden eagle</common_name>
-                            </taxonomy>
-                            <events>
-                              <type>speciation_or_duplication</type>
-                              <duplications>1</duplications>
-                            </events>
-                            <clade branch_length="0">
-                              <name>ENSACCG00020011247</name>
-                              <taxonomy>
-                                <id>223781</id>
-                                <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                                <common_name>Golden eagle</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSACCP00020016436</accession>
-                                <location>14:6344039-6354436</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
-                            </clade>
-                            <clade branch_length="0">
-                              <name>ENSACCG00020011267</name>
-                              <taxonomy>
-                                <id>223781</id>
-                                <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                                <common_name>Golden eagle</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSACCP00020016455</accession>
-                                <location>14:6368341-6380955</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
                             </clade>
                           </clade>
                         </clade>
@@ -2799,19 +2799,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSLLTG00000008701</name>
-                            <taxonomy>
-                              <id>8630</id>
-                              <scientific_name>Laticauda laticaudata</scientific_name>
-                              <common_name>Blue-ringed sea krait</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSLLTP00000011322</accession>
-                              <location>BHFT01003291.1:3412-8797</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSLLTG00000008735</name>
                             <taxonomy>
                               <id>8630</id>
@@ -2821,6 +2808,19 @@
                             <sequence>
                               <accession source="Ensembl">ENSLLTP00000011343</accession>
                               <location>BHFT01003291.1:13133-26751</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSLLTG00000008701</name>
+                            <taxonomy>
+                              <id>8630</id>
+                              <scientific_name>Laticauda laticaudata</scientific_name>
+                              <common_name>Blue-ringed sea krait</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSLLTP00000011322</accession>
+                              <location>BHFT01003291.1:3412-8797</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
                           </clade>

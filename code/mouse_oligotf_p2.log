@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/drs70/data/projects/myelin_evolution_project/repo/myelin_evolution/code/02_gene_tree_ancestor.py", line 172, in <module>
+    main()
+  File "/home/drs70/data/projects/myelin_evolution_project/repo/myelin_evolution/code/02_gene_tree_ancestor.py", line 100, in main
+    gene_df, resolved_gene_set = load_gene_set_dataframe(config, args.species, args.gene_set)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/drs70/projects/myelin_evolution_project/repo/myelin_evolution/code/pipeline_utils.py", line 64, in load_gene_set_dataframe
+    gene_set_config, resolved_gene_set = get_gene_set_config(config, species_key, gene_set_name)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/drs70/projects/myelin_evolution_project/repo/myelin_evolution/code/pipeline_utils.py", line 58, in get_gene_set_config
+    raise KeyError(f"Unknown gene set '{gene_set_name}' for species '{species_key}'")
+KeyError: "Unknown gene set 'oligo_tf' for species 'mouse'"

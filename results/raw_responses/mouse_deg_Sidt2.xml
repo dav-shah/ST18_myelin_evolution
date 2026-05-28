@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0102</confidence>
       <taxonomy>
@@ -184,19 +184,6 @@
                     <duplications>1</duplications>
                   </events>
                   <clade branch_length="0">
-                    <name>ENSCMIG00000011403</name>
-                    <taxonomy>
-                      <id>7868</id>
-                      <scientific_name>Callorhinchus milii</scientific_name>
-                      <common_name>Elephant shark</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSCMIP00000025981</accession>
-                      <location>KI635972.1:1797492-1801176</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSCMIG00000011407</name>
                     <taxonomy>
                       <id>7868</id>
@@ -206,6 +193,19 @@
                     <sequence>
                       <accession source="Ensembl">ENSCMIP00000025991</accession>
                       <location>KI635972.1:1801446-1814339</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSCMIG00000011403</name>
+                    <taxonomy>
+                      <id>7868</id>
+                      <scientific_name>Callorhinchus milii</scientific_name>
+                      <common_name>Elephant shark</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSCMIP00000025981</accession>
+                      <location>KI635972.1:1797492-1801176</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
                   </clade>
@@ -789,44 +789,6 @@
                                 <scientific_name>Elapidae</scientific_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <confidence type="duplication_confidence_score">1</confidence>
-                                <taxonomy>
-                                  <id>8630</id>
-                                  <scientific_name>Laticauda laticaudata</scientific_name>
-                                  <common_name>Blue-ringed sea krait</common_name>
-                                </taxonomy>
-                                <events>
-                                  <type>speciation_or_duplication</type>
-                                  <duplications>1</duplications>
-                                </events>
-                                <clade branch_length="0.051578">
-                                  <name>ENSLLTG00000011415</name>
-                                  <taxonomy>
-                                    <id>8630</id>
-                                    <scientific_name>Laticauda laticaudata</scientific_name>
-                                    <common_name>Blue-ringed sea krait</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSLLTP00000014877</accession>
-                                    <location>BHFT01058989.1:1384-3720</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                                </clade>
-                                <clade branch_length="0.054862">
-                                  <name>ENSLLTG00000011108</name>
-                                  <taxonomy>
-                                    <id>8630</id>
-                                    <scientific_name>Laticauda laticaudata</scientific_name>
-                                    <common_name>Blue-ringed sea krait</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSLLTP00000014569</accession>
-                                    <location>BHFT01070350.1:1099-40911</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
                                 <confidence type="bootstrap">3</confidence>
                                 <confidence type="duplication_confidence_score">0</confidence>
                                 <taxonomy>
@@ -886,6 +848,44 @@
                                     <location>ULFR01000060.1:3533242-3593792</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <confidence type="duplication_confidence_score">1</confidence>
+                                <taxonomy>
+                                  <id>8630</id>
+                                  <scientific_name>Laticauda laticaudata</scientific_name>
+                                  <common_name>Blue-ringed sea krait</common_name>
+                                </taxonomy>
+                                <events>
+                                  <type>speciation_or_duplication</type>
+                                  <duplications>1</duplications>
+                                </events>
+                                <clade branch_length="0.051578">
+                                  <name>ENSLLTG00000011415</name>
+                                  <taxonomy>
+                                    <id>8630</id>
+                                    <scientific_name>Laticauda laticaudata</scientific_name>
+                                    <common_name>Blue-ringed sea krait</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSLLTP00000014877</accession>
+                                    <location>BHFT01058989.1:1384-3720</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
+                                </clade>
+                                <clade branch_length="0.054862">
+                                  <name>ENSLLTG00000011108</name>
+                                  <taxonomy>
+                                    <id>8630</id>
+                                    <scientific_name>Laticauda laticaudata</scientific_name>
+                                    <common_name>Blue-ringed sea krait</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSLLTP00000014569</accession>
+                                    <location>BHFT01070350.1:1099-40911</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -4504,20 +4504,6 @@
                                                                     <common_name>Cattle</common_name>
                                                                   </taxonomy>
                                                                   <clade branch_length="0.000518">
-                                                                    <name>ENSBMUG00000013700</name>
-                                                                    <taxonomy>
-                                                                      <id>72004</id>
-                                                                      <scientific_name>Bos mutus</scientific_name>
-                                                                      <common_name>Wild yak</common_name>
-                                                                    </taxonomy>
-                                                                    <sequence>
-                                                                      <accession source="Ensembl">ENSBMUP00000018157</accession>
-                                                                      <name>SIDT2-201</name>
-                                                                      <location>JH881272.1:39577-55344</location>
-                                                                    </sequence>
-                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                                  </clade>
-                                                                  <clade branch_length="0.000518">
                                                                     <name>ENSBGRG00000025333</name>
                                                                     <taxonomy>
                                                                       <id>30521</id>
@@ -4530,6 +4516,20 @@
                                                                       <location>13:59824953-59841958</location>
                                                                     </sequence>
                                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                                  </clade>
+                                                                  <clade branch_length="0.000518">
+                                                                    <name>ENSBMUG00000013700</name>
+                                                                    <taxonomy>
+                                                                      <id>72004</id>
+                                                                      <scientific_name>Bos mutus</scientific_name>
+                                                                      <common_name>Wild yak</common_name>
+                                                                    </taxonomy>
+                                                                    <sequence>
+                                                                      <accession source="Ensembl">ENSBMUP00000018157</accession>
+                                                                      <name>SIDT2-201</name>
+                                                                      <location>JH881272.1:39577-55344</location>
+                                                                    </sequence>
+                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                                   </clade>
                                                                 </clade>
                                                                 <clade branch_length="0.003003">
@@ -4714,20 +4714,6 @@
                                                           <common_name>Gray wolf</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSCAFG00845004135</name>
-                                                          <taxonomy>
-                                                            <id>9615</id>
-                                                            <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                            <common_name>Dog</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSCAFP00845005867</accession>
-                                                            <name>SIDT2-201</name>
-                                                            <location>5:16341813-16357595</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSCAFG00020001891</name>
                                                           <taxonomy>
                                                             <id>286419</id>
@@ -4740,6 +4726,20 @@
                                                             <location>QKWQ01001341.1:16378874-16392544</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSCAFG00845004135</name>
+                                                          <taxonomy>
+                                                            <id>9615</id>
+                                                            <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                            <common_name>Dog</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSCAFP00845005867</accession>
+                                                            <name>SIDT2-201</name>
+                                                            <location>5:16341813-16357595</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>

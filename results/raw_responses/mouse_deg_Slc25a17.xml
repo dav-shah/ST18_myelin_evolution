@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -672,19 +672,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSTRUG00000027419</name>
-                                          <taxonomy>
-                                            <id>31033</id>
-                                            <scientific_name>Takifugu rubripes</scientific_name>
-                                            <common_name>Fugu</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSTRUP00000059466</accession>
-                                            <location>5:4884549-4885782</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">takifugu_rubripes</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSTRUG00000002474</name>
                                           <taxonomy>
                                             <id>31033</id>
@@ -695,6 +682,19 @@
                                             <accession source="Ensembl">ENSTRUP00000005726</accession>
                                             <name>slc25a17-201</name>
                                             <location>5:4881795-4884052</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">takifugu_rubripes</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSTRUG00000027419</name>
+                                          <taxonomy>
+                                            <id>31033</id>
+                                            <scientific_name>Takifugu rubripes</scientific_name>
+                                            <common_name>Fugu</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSTRUP00000059466</accession>
+                                            <location>5:4884549-4885782</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">takifugu_rubripes</property>
                                         </clade>
@@ -2928,41 +2928,6 @@
                                               <common_name>Tooth whales</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <confidence type="bootstrap">53</confidence>
-                                              <taxonomy>
-                                                <id>9747</id>
-                                                <scientific_name>Monodontidae</scientific_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.001148">
-                                                <name>ENSDLEG00000011720</name>
-                                                <taxonomy>
-                                                  <id>9749</id>
-                                                  <scientific_name>Delphinapterus leucas</scientific_name>
-                                                  <common_name>Beluga whale</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSDLEP00000015954</accession>
-                                                  <name>SLC25A17-201</name>
-                                                  <location>ML702122.1:3166973-3211151</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                              </clade>
-                                              <clade branch_length="0.002299">
-                                                <name>ENSMMNG00015017233</name>
-                                                <taxonomy>
-                                                  <id>40151</id>
-                                                  <scientific_name>Monodon monoceros</scientific_name>
-                                                  <common_name>Narwhal</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMMNP00015023548</accession>
-                                                  <name>SLC25A17-202</name>
-                                                  <location>SIHG01006969.1:92866018-92909292</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <confidence type="bootstrap">19</confidence>
                                               <taxonomy>
                                                 <id>9722</id>
@@ -2996,6 +2961,41 @@
                                                   <location>GeneScaffold_499:729391-774680</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">53</confidence>
+                                              <taxonomy>
+                                                <id>9747</id>
+                                                <scientific_name>Monodontidae</scientific_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.001148">
+                                                <name>ENSDLEG00000011720</name>
+                                                <taxonomy>
+                                                  <id>9749</id>
+                                                  <scientific_name>Delphinapterus leucas</scientific_name>
+                                                  <common_name>Beluga whale</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSDLEP00000015954</accession>
+                                                  <name>SLC25A17-201</name>
+                                                  <location>ML702122.1:3166973-3211151</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                              </clade>
+                                              <clade branch_length="0.002299">
+                                                <name>ENSMMNG00015017233</name>
+                                                <taxonomy>
+                                                  <id>40151</id>
+                                                  <scientific_name>Monodon monoceros</scientific_name>
+                                                  <common_name>Narwhal</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMMNP00015023548</accession>
+                                                  <name>SLC25A17-202</name>
+                                                  <location>SIHG01006969.1:92866018-92909292</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -3451,20 +3451,6 @@
                                         <common_name>Gray wolf</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSCAFG00020002111</name>
-                                        <taxonomy>
-                                          <id>286419</id>
-                                          <scientific_name>Canis lupus dingo</scientific_name>
-                                          <common_name>Dingo</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCAFP00020002491</accession>
-                                          <name>SLC25A17-201</name>
-                                          <location>QKWQ01001844.1:9191824-9236026</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSCAFG00845019500</name>
                                         <taxonomy>
                                           <id>9615</id>
@@ -3477,6 +3463,20 @@
                                           <location>10:25165031-25213315</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSCAFG00020002111</name>
+                                        <taxonomy>
+                                          <id>286419</id>
+                                          <scientific_name>Canis lupus dingo</scientific_name>
+                                          <common_name>Dingo</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCAFP00020002491</accession>
+                                          <name>SLC25A17-201</name>
+                                          <location>QKWQ01001844.1:9191824-9236026</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.004254">
@@ -3534,20 +3534,6 @@
                                       <scientific_name>Ursus</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSUMAG00000021756</name>
-                                      <taxonomy>
-                                        <id>29073</id>
-                                        <scientific_name>Ursus maritimus</scientific_name>
-                                        <common_name>Polar bear</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSUMAP00000030074</accession>
-                                        <name>SLC25A17-201</name>
-                                        <location>KK498679.1:7891404-7926941</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSUAMG00000010004</name>
                                       <taxonomy>
                                         <id>9643</id>
@@ -3560,6 +3546,20 @@
                                         <location>LZNR01012843.1:6683-43295</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSUMAG00000021756</name>
+                                      <taxonomy>
+                                        <id>29073</id>
+                                        <scientific_name>Ursus maritimus</scientific_name>
+                                        <common_name>Polar bear</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSUMAP00000030074</accession>
+                                        <name>SLC25A17-201</name>
+                                        <location>KK498679.1:7891404-7926941</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.00228">
@@ -3591,20 +3591,6 @@
                                     <scientific_name>Panthera</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0.00115">
-                                    <name>ENSPPRG00000011948</name>
-                                    <taxonomy>
-                                      <id>9691</id>
-                                      <scientific_name>Panthera pardus</scientific_name>
-                                      <common_name>Leopard</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPPRP00000021042</accession>
-                                      <name>SLC25A17-201</name>
-                                      <location>KV860285.1:25597498-25645401</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                  </clade>
-                                  <clade branch_length="0.00115">
                                     <name>ENSPLOG00000010995</name>
                                     <taxonomy>
                                       <id>9689</id>
@@ -3617,6 +3603,20 @@
                                       <location>C1:131295573-131341404</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                  </clade>
+                                  <clade branch_length="0.00115">
+                                    <name>ENSPPRG00000011948</name>
+                                    <taxonomy>
+                                      <id>9691</id>
+                                      <scientific_name>Panthera pardus</scientific_name>
+                                      <common_name>Leopard</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPPRP00000021042</accession>
+                                      <name>SLC25A17-201</name>
+                                      <location>KV860285.1:25597498-25645401</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.001149">

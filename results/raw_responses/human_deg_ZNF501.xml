@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -814,6 +814,19 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
+                              <name>ENSOTSG00005068206</name>
+                              <taxonomy>
+                                <id>74940</id>
+                                <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                <common_name>Chinook salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOTSP00005114389</accession>
+                                <location>JAEPEU010003020.1:60889-66718</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                            </clade>
+                            <clade branch_length="0">
                               <name>ENSOTSG00005055668</name>
                               <taxonomy>
                                 <id>74940</id>
@@ -824,19 +837,6 @@
                                 <accession source="Ensembl">ENSOTSP00005118178</accession>
                                 <name>ZNF157-201</name>
                                 <location>JAEPEU010007097.1:63718-69360</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                            </clade>
-                            <clade branch_length="0">
-                              <name>ENSOTSG00005068206</name>
-                              <taxonomy>
-                                <id>74940</id>
-                                <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                <common_name>Chinook salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOTSP00005114389</accession>
-                                <location>JAEPEU010003020.1:60889-66718</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
                             </clade>
@@ -3591,19 +3591,6 @@
                                                               <common_name>Macaques</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSMNEG00000033233</name>
-                                                              <taxonomy>
-                                                                <id>9545</id>
-                                                                <scientific_name>Macaca nemestrina</scientific_name>
-                                                                <common_name>Pig-tailed macaque</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSMNEP00000018667</accession>
-                                                                <location>KQ006470.1:158717-226183</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSMMUG00000063230</name>
                                                               <taxonomy>
                                                                 <id>9544</id>
@@ -3616,6 +3603,19 @@
                                                                 <location>3:58916841-58950647</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSMNEG00000033233</name>
+                                                              <taxonomy>
+                                                                <id>9545</id>
+                                                                <scientific_name>Macaca nemestrina</scientific_name>
+                                                                <common_name>Pig-tailed macaque</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSMNEP00000018667</accession>
+                                                                <location>KQ006470.1:158717-226183</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0">
@@ -6692,20 +6692,6 @@
                                                         <common_name>Cattle</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSBMUG00000004706</name>
-                                                        <taxonomy>
-                                                          <id>72004</id>
-                                                          <scientific_name>Bos mutus</scientific_name>
-                                                          <common_name>Wild yak</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBMUP00000006002</accession>
-                                                          <name>ZNF391-201</name>
-                                                          <location>JH883926.1:78916-79992</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSBGRG00000018080</name>
                                                         <taxonomy>
                                                           <id>30521</id>
@@ -6718,6 +6704,20 @@
                                                           <location>24:3833111-3834187</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBMUG00000004706</name>
+                                                        <taxonomy>
+                                                          <id>72004</id>
+                                                          <scientific_name>Bos mutus</scientific_name>
+                                                          <common_name>Wild yak</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBMUP00000006002</accession>
+                                                          <name>ZNF391-201</name>
+                                                          <location>JH883926.1:78916-79992</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.001209">
@@ -8241,20 +8241,6 @@
                                                       <scientific_name>Ursus</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSUMAG00000009969</name>
-                                                      <taxonomy>
-                                                        <id>29073</id>
-                                                        <scientific_name>Ursus maritimus</scientific_name>
-                                                        <common_name>Polar bear</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSUMAP00000013512</accession>
-                                                        <name>ZNF3-202</name>
-                                                        <location>KK498641.1:6806810-6814671</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSUAMG00000008955</name>
                                                       <taxonomy>
                                                         <id>9643</id>
@@ -8267,6 +8253,20 @@
                                                         <location>LZNR01004180.1:57869-63777</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSUMAG00000009969</name>
+                                                      <taxonomy>
+                                                        <id>29073</id>
+                                                        <scientific_name>Ursus maritimus</scientific_name>
+                                                        <common_name>Polar bear</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSUMAP00000013512</accession>
+                                                        <name>ZNF3-202</name>
+                                                        <location>KK498641.1:6806810-6814671</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.00452">
@@ -9100,19 +9100,6 @@
                                         <common_name>Macaques</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSMNEG00000035979</name>
-                                        <taxonomy>
-                                          <id>9545</id>
-                                          <scientific_name>Macaca nemestrina</scientific_name>
-                                          <common_name>Pig-tailed macaque</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMNEP00000024949</accession>
-                                          <location>KQ005061.1:421645-455747</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSMMUG00000044329</name>
                                         <taxonomy>
                                           <id>9544</id>
@@ -9125,6 +9112,19 @@
                                           <location>19:57786036-57810239</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSMNEG00000035979</name>
+                                        <taxonomy>
+                                          <id>9545</id>
+                                          <scientific_name>Macaca nemestrina</scientific_name>
+                                          <common_name>Pig-tailed macaque</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMNEP00000024949</accession>
+                                          <location>KQ005061.1:421645-455747</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.008072">
@@ -9762,20 +9762,6 @@
                                                     <scientific_name>Ursus</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSUMAG00000003988</name>
-                                                    <taxonomy>
-                                                      <id>29073</id>
-                                                      <scientific_name>Ursus maritimus</scientific_name>
-                                                      <common_name>Polar bear</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSUMAP00000004996</accession>
-                                                      <name>ZNF135-201</name>
-                                                      <location>KK498731.1:428286-432946</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSUAMG00000019492</name>
                                                     <taxonomy>
                                                       <id>9643</id>
@@ -9788,6 +9774,20 @@
                                                       <location>LZNR01001544.1:285248-289912</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSUMAG00000003988</name>
+                                                    <taxonomy>
+                                                      <id>29073</id>
+                                                      <scientific_name>Ursus maritimus</scientific_name>
+                                                      <common_name>Polar bear</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSUMAP00000004996</accession>
+                                                      <name>ZNF135-201</name>
+                                                      <location>KK498731.1:428286-432946</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.006704">
@@ -10755,20 +10755,6 @@
                                                   <common_name>Gray wolf</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSCAFG00845000856</name>
-                                                  <taxonomy>
-                                                    <id>9615</id>
-                                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                    <common_name>Dog</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCAFP00845001112</accession>
-                                                    <name>ZNF135-201</name>
-                                                    <location>1:100460151-100469899</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSCAFG00020014914</name>
                                                   <taxonomy>
                                                     <id>286419</id>
@@ -10781,6 +10767,20 @@
                                                     <location>QKWQ01000848.1:100490042-100493990</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSCAFG00845000856</name>
+                                                  <taxonomy>
+                                                    <id>9615</id>
+                                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                    <common_name>Dog</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCAFP00845001112</accession>
+                                                    <name>ZNF135-201</name>
+                                                    <location>1:100460151-100469899</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.007823">

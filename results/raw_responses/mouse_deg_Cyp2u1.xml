@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -410,19 +410,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSCABG00000003979</name>
-                                <taxonomy>
-                                  <id>106734</id>
-                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                  <common_name>Abingdon island giant tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCABP00000005282</accession>
-                                  <location>PKMU01005167.1:728962-744396</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSCABG00000003981</name>
                                 <taxonomy>
                                   <id>106734</id>
@@ -432,6 +419,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSCABP00000005286</accession>
                                   <location>PKMU01005167.1:746349-749219</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSCABG00000003979</name>
+                                <taxonomy>
+                                  <id>106734</id>
+                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                  <common_name>Abingdon island giant tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCABP00000005282</accession>
+                                  <location>PKMU01005167.1:728962-744396</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                               </clade>
@@ -1299,20 +1299,6 @@
                                                     <common_name>Chimpanzees</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSPTRG00000016349</name>
-                                                    <taxonomy>
-                                                      <id>9598</id>
-                                                      <scientific_name>Pan troglodytes</scientific_name>
-                                                      <common_name>Chimpanzee</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPTRP00000028088</accession>
-                                                      <name>CYP2U1-201</name>
-                                                      <location>4:110877231-110898393</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPPAG00000043345</name>
                                                     <taxonomy>
                                                       <id>9597</id>
@@ -1325,6 +1311,20 @@
                                                       <location>4:111009198-111031269</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPTRG00000016349</name>
+                                                    <taxonomy>
+                                                      <id>9598</id>
+                                                      <scientific_name>Pan troglodytes</scientific_name>
+                                                      <common_name>Chimpanzee</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPTRP00000028088</accession>
+                                                      <name>CYP2U1-201</name>
+                                                      <location>4:110877231-110898393</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.000675">
@@ -1414,6 +1414,42 @@
                                                   <common_name>Old World monkeys</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
+                                                  <confidence type="bootstrap">1</confidence>
+                                                  <taxonomy>
+                                                    <id>9528</id>
+                                                    <scientific_name>Cercopithecinae</scientific_name>
+                                                    <common_name>Old World monkeys</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0.001351">
+                                                    <name>ENSPANG00000011417</name>
+                                                    <taxonomy>
+                                                      <id>9555</id>
+                                                      <scientific_name>Papio anubis</scientific_name>
+                                                      <common_name>Olive baboon</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPANP00000004818</accession>
+                                                      <name>CYP2U1-204</name>
+                                                      <location>3:81132201-81156535</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                  </clade>
+                                                  <clade branch_length="0.002026">
+                                                    <name>ENSMLEG00000041080</name>
+                                                    <taxonomy>
+                                                      <id>9568</id>
+                                                      <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                      <common_name>Drill</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMLEP00000033777</accession>
+                                                      <name>CYP2U1-201</name>
+                                                      <location>KN975887.1:1559382-1581227</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
                                                   <taxonomy>
                                                     <id>9539</id>
                                                     <scientific_name>Macaca</scientific_name>
@@ -1470,42 +1506,6 @@
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                   </clade>
                                                 </clade>
-                                                <clade branch_length="0">
-                                                  <confidence type="bootstrap">1</confidence>
-                                                  <taxonomy>
-                                                    <id>9528</id>
-                                                    <scientific_name>Cercopithecinae</scientific_name>
-                                                    <common_name>Old World monkeys</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0.001351">
-                                                    <name>ENSPANG00000011417</name>
-                                                    <taxonomy>
-                                                      <id>9555</id>
-                                                      <scientific_name>Papio anubis</scientific_name>
-                                                      <common_name>Olive baboon</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPANP00000004818</accession>
-                                                      <name>CYP2U1-204</name>
-                                                      <location>3:81132201-81156535</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                  </clade>
-                                                  <clade branch_length="0.002026">
-                                                    <name>ENSMLEG00000041080</name>
-                                                    <taxonomy>
-                                                      <id>9568</id>
-                                                      <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                      <common_name>Drill</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMLEP00000033777</accession>
-                                                      <name>CYP2U1-201</name>
-                                                      <location>KN975887.1:1559382-1581227</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                  </clade>
-                                                </clade>
                                               </clade>
                                               <clade branch_length="0.045075">
                                                 <name>ENSCATG00000035461</name>
@@ -1544,20 +1544,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRBIG00000034596</name>
-                                              <taxonomy>
-                                                <id>61621</id>
-                                                <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                <common_name>Black snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRBIP00000021227</accession>
-                                                <name>CYP2U1-201</name>
-                                                <location>MCGX01012433.1:791791-814396</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRROG00000043971</name>
                                               <taxonomy>
                                                 <id>61622</id>
@@ -1570,6 +1556,20 @@
                                                 <location>KN297070.1:231060-253336</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRBIG00000034596</name>
+                                              <taxonomy>
+                                                <id>61621</id>
+                                                <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                <common_name>Black snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRBIP00000021227</accession>
+                                                <name>CYP2U1-201</name>
+                                                <location>MCGX01012433.1:791791-814396</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -2106,20 +2106,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBMUG00000018417</name>
-                                                      <taxonomy>
-                                                        <id>72004</id>
-                                                        <scientific_name>Bos mutus</scientific_name>
-                                                        <common_name>Wild yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMUP00000024509</accession>
-                                                        <name>CYP2U1-201</name>
-                                                        <location>JH881170.1:2829454-2849323</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBGRG00000006714</name>
                                                       <taxonomy>
                                                         <id>30521</id>
@@ -2132,6 +2118,20 @@
                                                         <location>6:109979096-110001038</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBMUG00000018417</name>
+                                                      <taxonomy>
+                                                        <id>72004</id>
+                                                        <scientific_name>Bos mutus</scientific_name>
+                                                        <common_name>Wild yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMUP00000024509</accession>
+                                                        <name>CYP2U1-201</name>
+                                                        <location>JH881170.1:2829454-2849323</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.004752">

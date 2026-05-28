@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>32525</id>
@@ -89,6 +89,41 @@
                     <common_name>Laurasiatherian mammals</common_name>
                   </taxonomy>
                   <clade branch_length="0">
+                    <confidence type="bootstrap">5</confidence>
+                    <taxonomy>
+                      <id>30559</id>
+                      <scientific_name>Yinpterochiroptera</scientific_name>
+                    </taxonomy>
+                    <clade branch_length="0.019863">
+                      <name>ENSRFEG00010013685</name>
+                      <taxonomy>
+                        <id>59479</id>
+                        <scientific_name>Rhinolophus ferrumequinum</scientific_name>
+                        <common_name>Greater horseshoe bat</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSRFEP00010020290</accession>
+                        <name>SVIP-201</name>
+                        <location>11:32074599-32080600</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
+                    </clade>
+                    <clade branch_length="0.072655">
+                      <name>ENSPVAG00000004483</name>
+                      <taxonomy>
+                        <id>132908</id>
+                        <scientific_name>Pteropus vampyrus</scientific_name>
+                        <common_name>Megabat</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSPVAP00000004242</accession>
+                        <name>SVIP-201</name>
+                        <location>GeneScaffold_3056:443034-448400</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
+                    </clade>
+                  </clade>
+                  <clade branch_length="0">
                     <taxonomy>
                       <id>314145</id>
                       <scientific_name>Laurasiatheria</scientific_name>
@@ -106,41 +141,6 @@
                           <scientific_name>Felidae</scientific_name>
                           <common_name>Cat family</common_name>
                         </taxonomy>
-                        <clade branch_length="0">
-                          <confidence type="bootstrap">98</confidence>
-                          <taxonomy>
-                            <id>9688</id>
-                            <scientific_name>Panthera</scientific_name>
-                          </taxonomy>
-                          <clade branch_length="0">
-                            <name>ENSPLOG00000020876</name>
-                            <taxonomy>
-                              <id>9689</id>
-                              <scientific_name>Panthera leo</scientific_name>
-                              <common_name>Lion</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPLOP00000028504</accession>
-                              <name>SVIP-201</name>
-                              <location>D2:73159979-73167550</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSPPRG00000015315</name>
-                            <taxonomy>
-                              <id>9691</id>
-                              <scientific_name>Panthera pardus</scientific_name>
-                              <common_name>Leopard</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPPRP00000025100</accession>
-                              <name>SVIP-201</name>
-                              <location>KV860301.1:15818758-15828223</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                          </clade>
-                        </clade>
                         <clade branch_length="0">
                           <confidence type="duplication_confidence_score">1</confidence>
                           <taxonomy>
@@ -178,6 +178,41 @@
                               <location>C2:99427245-99427502</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
+                          <confidence type="bootstrap">98</confidence>
+                          <taxonomy>
+                            <id>9688</id>
+                            <scientific_name>Panthera</scientific_name>
+                          </taxonomy>
+                          <clade branch_length="0">
+                            <name>ENSPPRG00000015315</name>
+                            <taxonomy>
+                              <id>9691</id>
+                              <scientific_name>Panthera pardus</scientific_name>
+                              <common_name>Leopard</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPPRP00000025100</accession>
+                              <name>SVIP-201</name>
+                              <location>KV860301.1:15818758-15828223</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSPLOG00000020876</name>
+                            <taxonomy>
+                              <id>9689</id>
+                              <scientific_name>Panthera leo</scientific_name>
+                              <common_name>Lion</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPLOP00000028504</accession>
+                              <name>SVIP-201</name>
+                              <location>D2:73159979-73167550</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                           </clade>
                         </clade>
                       </clade>
@@ -811,41 +846,6 @@
                       </clade>
                     </clade>
                   </clade>
-                  <clade branch_length="0">
-                    <confidence type="bootstrap">5</confidence>
-                    <taxonomy>
-                      <id>30559</id>
-                      <scientific_name>Yinpterochiroptera</scientific_name>
-                    </taxonomy>
-                    <clade branch_length="0.019863">
-                      <name>ENSRFEG00010013685</name>
-                      <taxonomy>
-                        <id>59479</id>
-                        <scientific_name>Rhinolophus ferrumequinum</scientific_name>
-                        <common_name>Greater horseshoe bat</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSRFEP00010020290</accession>
-                        <name>SVIP-201</name>
-                        <location>11:32074599-32080600</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
-                    </clade>
-                    <clade branch_length="0.072655">
-                      <name>ENSPVAG00000004483</name>
-                      <taxonomy>
-                        <id>132908</id>
-                        <scientific_name>Pteropus vampyrus</scientific_name>
-                        <common_name>Megabat</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSPVAP00000004242</accession>
-                        <name>SVIP-201</name>
-                        <location>GeneScaffold_3056:443034-448400</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
-                    </clade>
-                  </clade>
                 </clade>
                 <clade branch_length="0.020161">
                   <confidence type="bootstrap">51</confidence>
@@ -1128,20 +1128,6 @@
                                   <common_name>Macaques</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSMMUG00000020820</name>
-                                  <taxonomy>
-                                    <id>9544</id>
-                                    <scientific_name>Macaca mulatta</scientific_name>
-                                    <common_name>Macaque</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMMUP00000027402</accession>
-                                    <name>SVIP-201</name>
-                                    <location>14:42742035-42751469</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSMNEG00000019961</name>
                                   <taxonomy>
                                     <id>9545</id>
@@ -1154,6 +1140,20 @@
                                     <location>KQ004973.1:11675343-11682167</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSMMUG00000020820</name>
+                                  <taxonomy>
+                                    <id>9544</id>
+                                    <scientific_name>Macaca mulatta</scientific_name>
+                                    <common_name>Macaque</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMMUP00000027402</accession>
+                                    <name>SVIP-201</name>
+                                    <location>14:42742035-42751469</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0">
@@ -1294,19 +1294,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0.004914">
-                              <name>ENSSBOG00000014814</name>
-                              <taxonomy>
-                                <id>39432</id>
-                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                <common_name>Bolivian squirrel monkey</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSBOP00000002912</accession>
-                                <location>JH378152.1:9675730-9675963</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                            </clade>
-                            <clade branch_length="0.004914">
                               <name>ENSSBOG00000025364</name>
                               <taxonomy>
                                 <id>39432</id>
@@ -1316,6 +1303,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSSBOP00000017397</accession>
                                 <location>JH378105.1:26351127-26360596</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
+                            </clade>
+                            <clade branch_length="0.004914">
+                              <name>ENSSBOG00000014814</name>
+                              <taxonomy>
+                                <id>39432</id>
+                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                <common_name>Bolivian squirrel monkey</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSBOP00000002912</accession>
+                                <location>JH378152.1:9675730-9675963</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
                             </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0053</confidence>
       <taxonomy>
@@ -482,20 +482,6 @@
                                 <scientific_name>Oncorhynchus</scientific_name>
                               </taxonomy>
                               <clade branch_length="0.003698">
-                                <name>ENSOTSG00005072070</name>
-                                <taxonomy>
-                                  <id>74940</id>
-                                  <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                  <common_name>Chinook salmon</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOTSP00005064265</accession>
-                                  <name>TMEM132E-202</name>
-                                  <location>LG09:47537727-47652191</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                              </clade>
-                              <clade branch_length="0.003698">
                                 <name>ENSOKIG00005030279</name>
                                 <taxonomy>
                                   <id>8019</id>
@@ -508,6 +494,20 @@
                                   <location>LG6:47417133-47540009</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                              </clade>
+                              <clade branch_length="0.003698">
+                                <name>ENSOTSG00005072070</name>
+                                <taxonomy>
+                                  <id>74940</id>
+                                  <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                  <common_name>Chinook salmon</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOTSP00005064265</accession>
+                                  <name>TMEM132E-202</name>
+                                  <location>LG09:47537727-47652191</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
                               </clade>
                             </clade>
                             <clade branch_length="0.009652">
@@ -1683,19 +1683,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <name>ENSLACG00000019028</name>
-                <taxonomy>
-                  <id>7897</id>
-                  <scientific_name>Latimeria chalumnae</scientific_name>
-                  <common_name>Coelacanth</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSLACP00000021656</accession>
-                  <location>JH126567.1:6531124-6531993</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-              </clade>
-              <clade branch_length="0">
                 <name>ENSLACG00000019045</name>
                 <taxonomy>
                   <id>7897</id>
@@ -1706,6 +1693,19 @@
                   <accession source="Ensembl">ENSLACP00000021675</accession>
                   <name>tmem132e-201</name>
                   <location>JH126567.1:6738661-6766155</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+              </clade>
+              <clade branch_length="0">
+                <name>ENSLACG00000019028</name>
+                <taxonomy>
+                  <id>7897</id>
+                  <scientific_name>Latimeria chalumnae</scientific_name>
+                  <common_name>Coelacanth</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSLACP00000021656</accession>
+                  <location>JH126567.1:6531124-6531993</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
               </clade>
@@ -4242,19 +4242,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSVURG00010011968</name>
-                            <taxonomy>
-                              <id>29139</id>
-                              <scientific_name>Vombatus ursinus</scientific_name>
-                              <common_name>Common wombat</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSVURP00010015756</accession>
-                              <location>UNPS02014768.1:31923388-31938919</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSVURG00010015173</name>
                             <taxonomy>
                               <id>29139</id>
@@ -4264,6 +4251,19 @@
                             <sequence>
                               <accession source="Ensembl">ENSVURP00010020035</accession>
                               <location>UNPS02014768.1:1897231-1911311</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSVURG00010011968</name>
+                            <taxonomy>
+                              <id>29139</id>
+                              <scientific_name>Vombatus ursinus</scientific_name>
+                              <common_name>Common wombat</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSVURP00010015756</accession>
+                              <location>UNPS02014768.1:31923388-31938919</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                           </clade>

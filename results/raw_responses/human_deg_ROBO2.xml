@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0103</confidence>
       <taxonomy>
@@ -1367,19 +1367,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSHHUG00000019263</name>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHHUP00000030245</accession>
-                                  <location>QNTS01007568.1:29143-46160</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSHHUG00000019260</name>
                                 <taxonomy>
                                   <id>62062</id>
@@ -1389,6 +1376,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSHHUP00000030242</accession>
                                   <location>QNTS01007568.1:19932-26095</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSHHUG00000019263</name>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHHUP00000030245</accession>
+                                  <location>QNTS01007568.1:29143-46160</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>
@@ -4129,6 +4129,42 @@
                                           <common_name>Old World monkeys</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <confidence type="bootstrap">71</confidence>
+                                          <taxonomy>
+                                            <id>9528</id>
+                                            <scientific_name>Cercopithecinae</scientific_name>
+                                            <common_name>Old World monkeys</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.020147">
+                                            <name>ENSCSAG00000005865</name>
+                                            <taxonomy>
+                                              <id>60711</id>
+                                              <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                              <common_name>Vervet-AGM</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCSAP00000002171</accession>
+                                              <name>ROBO2-201</name>
+                                              <location>22:99333685-99442348</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                          </clade>
+                                          <clade branch_length="0.03368">
+                                            <name>ENSPANG00000016829</name>
+                                            <taxonomy>
+                                              <id>9555</id>
+                                              <scientific_name>Papio anubis</scientific_name>
+                                              <common_name>Olive baboon</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPANP00000052923</accession>
+                                              <name>ROBO2-204</name>
+                                              <location>2:203228-1909744</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">95</confidence>
                                           <taxonomy>
                                             <id>9528</id>
@@ -4228,42 +4264,6 @@
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                             </clade>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">71</confidence>
-                                          <taxonomy>
-                                            <id>9528</id>
-                                            <scientific_name>Cercopithecinae</scientific_name>
-                                            <common_name>Old World monkeys</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.020147">
-                                            <name>ENSCSAG00000005865</name>
-                                            <taxonomy>
-                                              <id>60711</id>
-                                              <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                              <common_name>Vervet-AGM</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCSAP00000002171</accession>
-                                              <name>ROBO2-201</name>
-                                              <location>22:99333685-99442348</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                          </clade>
-                                          <clade branch_length="0.03368">
-                                            <name>ENSPANG00000016829</name>
-                                            <taxonomy>
-                                              <id>9555</id>
-                                              <scientific_name>Papio anubis</scientific_name>
-                                              <common_name>Olive baboon</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPANP00000052923</accession>
-                                              <name>ROBO2-204</name>
-                                              <location>2:203228-1909744</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                           </clade>
                                         </clade>
                                       </clade>

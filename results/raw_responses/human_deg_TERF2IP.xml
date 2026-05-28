@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -582,19 +582,6 @@
                                                   <duplications>1</duplications>
                                                 </events>
                                                 <clade branch_length="0">
-                                                  <name>ENSBBBG00000019911</name>
-                                                  <taxonomy>
-                                                    <id>43346</id>
-                                                    <scientific_name>Bison bison bison</scientific_name>
-                                                    <common_name>American bison</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBBBP00000012036</accession>
-                                                    <location>KN265010.1:2292723-2293532</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSBBBG00000024748</name>
                                                   <taxonomy>
                                                     <id>43346</id>
@@ -604,6 +591,19 @@
                                                   <sequence>
                                                     <accession source="Ensembl">ENSBBBP00000028187</accession>
                                                     <location>JPYT01226354.1:1034-1708</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBBBG00000019911</name>
+                                                  <taxonomy>
+                                                    <id>43346</id>
+                                                    <scientific_name>Bison bison bison</scientific_name>
+                                                    <common_name>American bison</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBBBP00000012036</accession>
+                                                    <location>KN265010.1:2292723-2293532</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
                                                 </clade>
@@ -1305,42 +1305,6 @@
                                             <common_name>Old World monkeys</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <confidence type="bootstrap">44</confidence>
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.000801">
-                                              <name>ENSCSAG00000003658</name>
-                                              <taxonomy>
-                                                <id>60711</id>
-                                                <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                <common_name>Vervet-AGM</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCSAP00000000024</accession>
-                                                <name>TERF2IP-201</name>
-                                                <location>5:61133173-61141896</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                            </clade>
-                                            <clade branch_length="0.000801">
-                                              <name>ENSPANG00000002888</name>
-                                              <taxonomy>
-                                                <id>9555</id>
-                                                <scientific_name>Papio anubis</scientific_name>
-                                                <common_name>Olive baboon</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPANP00000006949</accession>
-                                                <name>TERF2IP-201</name>
-                                                <location>18:14380830-14390148</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <confidence type="bootstrap">8</confidence>
                                             <taxonomy>
                                               <id>9528</id>
@@ -1418,6 +1382,42 @@
                                                 <location>KQ009501.1:14530341-14541122</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <confidence type="bootstrap">44</confidence>
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.000801">
+                                              <name>ENSCSAG00000003658</name>
+                                              <taxonomy>
+                                                <id>60711</id>
+                                                <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                <common_name>Vervet-AGM</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCSAP00000000024</accession>
+                                                <name>TERF2IP-201</name>
+                                                <location>5:61133173-61141896</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                            </clade>
+                                            <clade branch_length="0.000801">
+                                              <name>ENSPANG00000002888</name>
+                                              <taxonomy>
+                                                <id>9555</id>
+                                                <scientific_name>Papio anubis</scientific_name>
+                                                <common_name>Olive baboon</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPANP00000006949</accession>
+                                                <name>TERF2IP-201</name>
+                                                <location>18:14380830-14390148</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                             </clade>
                                           </clade>
                                         </clade>

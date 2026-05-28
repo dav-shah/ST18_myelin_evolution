@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -116,6 +116,41 @@
                                 <scientific_name>Elapidae</scientific_name>
                               </taxonomy>
                               <clade branch_length="0">
+                                <confidence type="bootstrap">91</confidence>
+                                <taxonomy>
+                                  <id>42167</id>
+                                  <scientific_name>Acanthophiinae</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0.001691">
+                                  <name>ENSNSUG00000011142</name>
+                                  <taxonomy>
+                                    <id>8663</id>
+                                    <scientific_name>Notechis scutatus</scientific_name>
+                                    <common_name>Mainland tiger snake</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSNSUP00000015072</accession>
+                                    <name>CINP-201</name>
+                                    <location>ULFQ01000129.1:1123937-1132083</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                </clade>
+                                <clade branch_length="0.007466">
+                                  <name>ENSPTXG00000014823</name>
+                                  <taxonomy>
+                                    <id>8673</id>
+                                    <scientific_name>Pseudonaja textilis</scientific_name>
+                                    <common_name>Eastern brown snake</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPTXP00000021433</accession>
+                                    <name>CINP-201</name>
+                                    <location>ULFR01000011.1:1755231-1764029</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
                                 <confidence type="duplication_confidence_score">1</confidence>
                                 <taxonomy>
                                   <id>8630</id>
@@ -151,41 +186,6 @@
                                     <location>BHFT01033443.1:117-3989</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="bootstrap">91</confidence>
-                                <taxonomy>
-                                  <id>42167</id>
-                                  <scientific_name>Acanthophiinae</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0.001691">
-                                  <name>ENSNSUG00000011142</name>
-                                  <taxonomy>
-                                    <id>8663</id>
-                                    <scientific_name>Notechis scutatus</scientific_name>
-                                    <common_name>Mainland tiger snake</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSNSUP00000015072</accession>
-                                    <name>CINP-201</name>
-                                    <location>ULFQ01000129.1:1123937-1132083</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                </clade>
-                                <clade branch_length="0.007466">
-                                  <name>ENSPTXG00000014823</name>
-                                  <taxonomy>
-                                    <id>8673</id>
-                                    <scientific_name>Pseudonaja textilis</scientific_name>
-                                    <common_name>Eastern brown snake</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPTXP00000021433</accession>
-                                    <name>CINP-201</name>
-                                    <location>ULFR01000011.1:1755231-1764029</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -273,19 +273,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSABRG00000011291</name>
-                                      <taxonomy>
-                                        <id>132585</id>
-                                        <scientific_name>Anser brachyrhynchus</scientific_name>
-                                        <common_name>Pink-footed goose</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSABRP00000012594</accession>
-                                        <location>NXHY01000100.1:947463-947639</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSABRG00000011296</name>
                                       <taxonomy>
                                         <id>132585</id>
@@ -295,6 +282,19 @@
                                       <sequence>
                                         <accession source="Ensembl">ENSABRP00000012597</accession>
                                         <location>NXHY01000100.1:950827-954543</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSABRG00000011291</name>
+                                      <taxonomy>
+                                        <id>132585</id>
+                                        <scientific_name>Anser brachyrhynchus</scientific_name>
+                                        <common_name>Pink-footed goose</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSABRP00000012594</accession>
+                                        <location>NXHY01000100.1:947463-947639</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
                                     </clade>
@@ -2110,19 +2110,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0.001427">
-                                                        <name>ENSMSIG00000028063</name>
-                                                        <taxonomy>
-                                                          <id>10103</id>
-                                                          <scientific_name>Mus spicilegus</scientific_name>
-                                                          <common_name>Steppe mouse</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMSIP00000033564</accession>
-                                                          <location>QGOO01037498.1:336108-337640</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                                      </clade>
-                                                      <clade branch_length="0.001427">
                                                         <name>ENSMSIG00000008227</name>
                                                         <taxonomy>
                                                           <id>10103</id>
@@ -2132,6 +2119,19 @@
                                                         <sequence>
                                                           <accession source="Ensembl">ENSMSIP00000009522</accession>
                                                           <location>QGOO01037276.1:1765986-1779998</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                      </clade>
+                                                      <clade branch_length="0.001427">
+                                                        <name>ENSMSIG00000028063</name>
+                                                        <taxonomy>
+                                                          <id>10103</id>
+                                                          <scientific_name>Mus spicilegus</scientific_name>
+                                                          <common_name>Steppe mouse</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMSIP00000033564</accession>
+                                                          <location>QGOO01037498.1:336108-337640</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                                       </clade>

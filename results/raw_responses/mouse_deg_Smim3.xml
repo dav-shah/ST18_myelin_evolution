@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>32523</id>
@@ -78,42 +78,6 @@
                             <scientific_name>Artiodactyla</scientific_name>
                             <common_name>Cetaceans and Even-toed ungulates</common_name>
                           </taxonomy>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">39</confidence>
-                            <taxonomy>
-                              <id>9722</id>
-                              <scientific_name>Odontoceti</scientific_name>
-                              <common_name>Tooth whales</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.018736">
-                              <name>ENSPSNG00000015829</name>
-                              <taxonomy>
-                                <id>42100</id>
-                                <scientific_name>Phocoena sinus</scientific_name>
-                                <common_name>Vaquita</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPSNP00000021560</accession>
-                                <name>SMIM3-201</name>
-                                <location>3:45091700-45091882</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
-                            </clade>
-                            <clade branch_length="0.01969">
-                              <name>ENSPCTG00005000833</name>
-                              <taxonomy>
-                                <id>9755</id>
-                                <scientific_name>Physeter macrocephalus</scientific_name>
-                                <common_name>Sperm whale</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPCTP00005001070</accession>
-                                <name>SMIM3-201</name>
-                                <location>8:145293979-145294161</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                            </clade>
-                          </clade>
                           <clade branch_length="0">
                             <confidence type="bootstrap">2</confidence>
                             <taxonomy>
@@ -345,6 +309,42 @@
                               </clade>
                             </clade>
                           </clade>
+                          <clade branch_length="0">
+                            <confidence type="bootstrap">39</confidence>
+                            <taxonomy>
+                              <id>9722</id>
+                              <scientific_name>Odontoceti</scientific_name>
+                              <common_name>Tooth whales</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.018736">
+                              <name>ENSPSNG00000015829</name>
+                              <taxonomy>
+                                <id>42100</id>
+                                <scientific_name>Phocoena sinus</scientific_name>
+                                <common_name>Vaquita</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPSNP00000021560</accession>
+                                <name>SMIM3-201</name>
+                                <location>3:45091700-45091882</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
+                            </clade>
+                            <clade branch_length="0.01969">
+                              <name>ENSPCTG00005000833</name>
+                              <taxonomy>
+                                <id>9755</id>
+                                <scientific_name>Physeter macrocephalus</scientific_name>
+                                <common_name>Sperm whale</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPCTP00005001070</accession>
+                                <name>SMIM3-201</name>
+                                <location>8:145293979-145294161</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                            </clade>
+                          </clade>
                         </clade>
                         <clade branch_length="0.039954">
                           <name>ENSCDRG00005001961</name>
@@ -540,20 +540,6 @@
                                   <scientific_name>Panthera</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSPLOG00000003603</name>
-                                  <taxonomy>
-                                    <id>9689</id>
-                                    <scientific_name>Panthera leo</scientific_name>
-                                    <common_name>Lion</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPLOP00000004891</accession>
-                                    <name>SMIM3-201</name>
-                                    <location>A1:42928826-42929008</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSPPRG00000014899</name>
                                   <taxonomy>
                                     <id>9691</id>
@@ -567,6 +553,20 @@
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                 </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPLOG00000003603</name>
+                                  <taxonomy>
+                                    <id>9689</id>
+                                    <scientific_name>Panthera leo</scientific_name>
+                                    <common_name>Lion</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPLOP00000004891</accession>
+                                    <name>SMIM3-201</name>
+                                    <location>A1:42928826-42929008</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                </clade>
                               </clade>
                               <clade branch_length="0.133971">
                                 <confidence type="bootstrap">100</confidence>
@@ -574,19 +574,6 @@
                                   <id>9688</id>
                                   <scientific_name>Panthera</scientific_name>
                                 </taxonomy>
-                                <clade branch_length="0">
-                                  <name>ENSPLOG00000000818</name>
-                                  <taxonomy>
-                                    <id>9689</id>
-                                    <scientific_name>Panthera leo</scientific_name>
-                                    <common_name>Lion</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPLOP00000001086</accession>
-                                    <location>A1:95879853-95880365</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                </clade>
                                 <clade branch_length="0">
                                   <name>ENSPPRG00000000967</name>
                                   <taxonomy>
@@ -599,6 +586,19 @@
                                     <location>KV860312.1:11574176-11574690</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPLOG00000000818</name>
+                                  <taxonomy>
+                                    <id>9689</id>
+                                    <scientific_name>Panthera leo</scientific_name>
+                                    <common_name>Lion</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPLOP00000001086</accession>
+                                    <location>A1:95879853-95880365</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -774,20 +774,6 @@
                                         <common_name>Old World monkeys</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPANG00000029980</name>
-                                        <taxonomy>
-                                          <id>9555</id>
-                                          <scientific_name>Papio anubis</scientific_name>
-                                          <common_name>Olive baboon</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPANP00000028297</accession>
-                                          <name>SMIM3-201</name>
-                                          <location>5:143542772-143542954</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSMLEG00000003176</name>
                                         <taxonomy>
                                           <id>9568</id>
@@ -800,6 +786,20 @@
                                           <location>KN975005.1:1345738-1345920</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPANG00000029980</name>
+                                        <taxonomy>
+                                          <id>9555</id>
+                                          <scientific_name>Papio anubis</scientific_name>
+                                          <common_name>Olive baboon</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPANP00000028297</accession>
+                                          <name>SMIM3-201</name>
+                                          <location>5:143542772-143542954</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.006244">
@@ -2204,19 +2204,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSNNAG00000013556</name>
-                        <taxonomy>
-                          <id>35670</id>
-                          <scientific_name>Naja naja</scientific_name>
-                          <common_name>Indian cobra</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSNNAP00000020410</accession>
-                          <location>2:94370291-94370482</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSNNAG00000013549</name>
                         <taxonomy>
                           <id>35670</id>
@@ -2226,6 +2213,19 @@
                         <sequence>
                           <accession source="Ensembl">ENSNNAP00000020386</accession>
                           <location>2:94343686-94343856</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSNNAG00000013556</name>
+                        <taxonomy>
+                          <id>35670</id>
+                          <scientific_name>Naja naja</scientific_name>
+                          <common_name>Indian cobra</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSNNAP00000020410</accession>
+                          <location>2:94370291-94370482</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
                       </clade>

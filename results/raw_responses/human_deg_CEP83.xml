@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9188</confidence>
       <taxonomy>
@@ -3181,20 +3181,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00845008238</name>
-                                                <taxonomy>
-                                                  <id>9615</id>
-                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                  <common_name>Dog</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00845011239</accession>
-                                                  <name>LRRC45-201</name>
-                                                  <location>9:889283-897042</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00020010194</name>
                                                 <taxonomy>
                                                   <id>286419</id>
@@ -3207,6 +3193,20 @@
                                                   <location>QKWQ01000452.1:8245090-8252178</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00845008238</name>
+                                                <taxonomy>
+                                                  <id>9615</id>
+                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                  <common_name>Dog</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00845011239</accession>
+                                                  <name>LRRC45-201</name>
+                                                  <location>9:889283-897042</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.005553">
@@ -3571,42 +3571,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0.000631">
-                                                  <confidence type="bootstrap">61</confidence>
-                                                  <taxonomy>
-                                                    <id>9903</id>
-                                                    <scientific_name>Bos</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBIXG00005015698</name>
-                                                    <taxonomy>
-                                                      <id>30522</id>
-                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBIXP00005011169</accession>
-                                                      <name>LRRC45-201</name>
-                                                      <location>19:51963370-51970736</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                  </clade>
-                                                  <clade branch_length="0.001261">
-                                                    <name>ENSBTAG00000004111</name>
-                                                    <taxonomy>
-                                                      <id>9913</id>
-                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBTAP00000040289</accession>
-                                                      <name>LRRC45-201</name>
-                                                      <location>19:50879836-50887669</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0.000631">
                                                   <confidence type="bootstrap">62</confidence>
                                                   <taxonomy>
                                                     <id>9903</id>
@@ -3640,6 +3604,42 @@
                                                       <location>JH882459.1:356149-363177</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0.000631">
+                                                  <confidence type="bootstrap">61</confidence>
+                                                  <taxonomy>
+                                                    <id>9903</id>
+                                                    <scientific_name>Bos</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBIXG00005015698</name>
+                                                    <taxonomy>
+                                                      <id>30522</id>
+                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBIXP00005011169</accession>
+                                                      <name>LRRC45-201</name>
+                                                      <location>19:51963370-51970736</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                  </clade>
+                                                  <clade branch_length="0.001261">
+                                                    <name>ENSBTAG00000004111</name>
+                                                    <taxonomy>
+                                                      <id>9913</id>
+                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBTAP00000040289</accession>
+                                                      <name>LRRC45-201</name>
+                                                      <location>19:50879836-50887669</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                   </clade>
                                                 </clade>
                                               </clade>

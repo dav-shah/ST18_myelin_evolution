@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -78,19 +78,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSSPUG00000000112</name>
-                          <taxonomy>
-                            <id>8508</id>
-                            <scientific_name>Sphenodon punctatus</scientific_name>
-                            <common_name>Tuatara</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSSPUP00000000118</accession>
-                            <location>QEPC01004077.1:924651-980082</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSSPUG00000000157</name>
                           <taxonomy>
                             <id>8508</id>
@@ -100,6 +87,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSSPUP00000000159</accession>
                             <location>QEPC01004077.1:996407-1050128</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSSPUG00000000112</name>
+                          <taxonomy>
+                            <id>8508</id>
+                            <scientific_name>Sphenodon punctatus</scientific_name>
+                            <common_name>Tuatara</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSSPUP00000000118</accession>
+                            <location>QEPC01004077.1:924651-980082</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                         </clade>
@@ -590,44 +590,6 @@
                             <clade branch_length="0">
                               <confidence type="duplication_confidence_score">1</confidence>
                               <taxonomy>
-                                <id>106734</id>
-                                <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                <common_name>Abingdon island giant tortoise</common_name>
-                              </taxonomy>
-                              <events>
-                                <type>speciation_or_duplication</type>
-                                <duplications>1</duplications>
-                              </events>
-                              <clade branch_length="0">
-                                <name>ENSCABG00000015132</name>
-                                <taxonomy>
-                                  <id>106734</id>
-                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                  <common_name>Abingdon island giant tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCABP00000020529</accession>
-                                  <location>PKMU01007022.1:663073-695731</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSCABG00000015134</name>
-                                <taxonomy>
-                                  <id>106734</id>
-                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                  <common_name>Abingdon island giant tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCABP00000020533</accession>
-                                  <location>PKMU01007022.1:700317-761431</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="duplication_confidence_score">1</confidence>
-                              <taxonomy>
                                 <id>1825980</id>
                                 <scientific_name>Gopherus evgoodei</scientific_name>
                                 <common_name>Goodes thornscrub tortoise</common_name>
@@ -661,6 +623,44 @@
                                   <location>6:87649052-87674988</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <confidence type="duplication_confidence_score">1</confidence>
+                              <taxonomy>
+                                <id>106734</id>
+                                <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                <common_name>Abingdon island giant tortoise</common_name>
+                              </taxonomy>
+                              <events>
+                                <type>speciation_or_duplication</type>
+                                <duplications>1</duplications>
+                              </events>
+                              <clade branch_length="0">
+                                <name>ENSCABG00000015132</name>
+                                <taxonomy>
+                                  <id>106734</id>
+                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                  <common_name>Abingdon island giant tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCABP00000020529</accession>
+                                  <location>PKMU01007022.1:663073-695731</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSCABG00000015134</name>
+                                <taxonomy>
+                                  <id>106734</id>
+                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                  <common_name>Abingdon island giant tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCABP00000020533</accession>
+                                  <location>PKMU01007022.1:700317-761431</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                               </clade>
                             </clade>
                           </clade>
@@ -1391,19 +1391,6 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
-                                                    <name>ENSUAMG00000026008</name>
-                                                    <taxonomy>
-                                                      <id>9643</id>
-                                                      <scientific_name>Ursus americanus</scientific_name>
-                                                      <common_name>American black bear</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSUAMP00000034157</accession>
-                                                      <location>LZNR01005567.1:95606-152500</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSUAMG00000026018</name>
                                                     <taxonomy>
                                                       <id>9643</id>
@@ -1413,6 +1400,19 @@
                                                     <sequence>
                                                       <accession source="Ensembl">ENSUAMP00000034164</accession>
                                                       <location>LZNR01005567.1:165225-215493</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSUAMG00000026008</name>
+                                                    <taxonomy>
+                                                      <id>9643</id>
+                                                      <scientific_name>Ursus americanus</scientific_name>
+                                                      <common_name>American black bear</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSUAMP00000034157</accession>
+                                                      <location>LZNR01005567.1:95606-152500</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                                                   </clade>
@@ -1647,19 +1647,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSPVAG00000007164</name>
-                                            <taxonomy>
-                                              <id>132908</id>
-                                              <scientific_name>Pteropus vampyrus</scientific_name>
-                                              <common_name>Megabat</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPVAP00000006762</accession>
-                                              <location>GeneScaffold_2039:140499-259950</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPVAG00000007167</name>
                                             <taxonomy>
                                               <id>132908</id>
@@ -1669,6 +1656,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSPVAP00000006765</accession>
                                               <location>GeneScaffold_2039:269933-322151</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPVAG00000007164</name>
+                                            <taxonomy>
+                                              <id>132908</id>
+                                              <scientific_name>Pteropus vampyrus</scientific_name>
+                                              <common_name>Megabat</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPVAP00000006762</accession>
+                                              <location>GeneScaffold_2039:140499-259950</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
                                           </clade>
@@ -5380,19 +5380,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSCSEG00000019930</name>
-                                          <taxonomy>
-                                            <id>244447</id>
-                                            <scientific_name>Cynoglossus semilaevis</scientific_name>
-                                            <common_name>Tongue sole</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCSEP00000031139</accession>
-                                            <location>Z:9427933-9448782</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCSEG00000019935</name>
                                           <taxonomy>
                                             <id>244447</id>
@@ -5402,6 +5389,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSCSEP00000031149</accession>
                                             <location>Z:9450039-9454917</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCSEG00000019930</name>
+                                          <taxonomy>
+                                            <id>244447</id>
+                                            <scientific_name>Cynoglossus semilaevis</scientific_name>
+                                            <common_name>Tongue sole</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCSEP00000031139</accession>
+                                            <location>Z:9427933-9448782</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
                                         </clade>
@@ -5419,6 +5419,44 @@
                                             <scientific_name>Eupercaria</scientific_name>
                                             <common_name>Teleost fishes</common_name>
                                           </taxonomy>
+                                          <clade branch_length="0">
+                                            <confidence type="duplication_confidence_score">1</confidence>
+                                            <taxonomy>
+                                              <id>215358</id>
+                                              <scientific_name>Larimichthys crocea</scientific_name>
+                                              <common_name>Large yellow croaker</common_name>
+                                            </taxonomy>
+                                            <events>
+                                              <type>speciation_or_duplication</type>
+                                              <duplications>1</duplications>
+                                            </events>
+                                            <clade branch_length="0">
+                                              <name>ENSLCRG00005011269</name>
+                                              <taxonomy>
+                                                <id>215358</id>
+                                                <scientific_name>Larimichthys crocea</scientific_name>
+                                                <common_name>Large yellow croaker</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSLCRP00005028446</accession>
+                                                <location>III:35933538-35951156</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSLCRG00005011268</name>
+                                              <taxonomy>
+                                                <id>215358</id>
+                                                <scientific_name>Larimichthys crocea</scientific_name>
+                                                <common_name>Large yellow croaker</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSLCRP00005028443</accession>
+                                                <location>III:35929825-35931700</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
+                                            </clade>
+                                          </clade>
                                           <clade branch_length="0">
                                             <confidence type="duplication_confidence_score">1</confidence>
                                             <taxonomy>
@@ -5455,44 +5493,6 @@
                                                 <location>FKLU01000208.1:522799-535231</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="duplication_confidence_score">1</confidence>
-                                            <taxonomy>
-                                              <id>215358</id>
-                                              <scientific_name>Larimichthys crocea</scientific_name>
-                                              <common_name>Large yellow croaker</common_name>
-                                            </taxonomy>
-                                            <events>
-                                              <type>speciation_or_duplication</type>
-                                              <duplications>1</duplications>
-                                            </events>
-                                            <clade branch_length="0">
-                                              <name>ENSLCRG00005011268</name>
-                                              <taxonomy>
-                                                <id>215358</id>
-                                                <scientific_name>Larimichthys crocea</scientific_name>
-                                                <common_name>Large yellow croaker</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSLCRP00005028443</accession>
-                                                <location>III:35929825-35931700</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSLCRG00005011269</name>
-                                              <taxonomy>
-                                                <id>215358</id>
-                                                <scientific_name>Larimichthys crocea</scientific_name>
-                                                <common_name>Large yellow croaker</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSLCRP00005028446</accession>
-                                                <location>III:35933538-35951156</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -5657,19 +5657,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSHHUG00000005772</name>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHHUP00000009455</accession>
-                                  <location>QNTS01000870.1:220717-235930</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSHHUG00000005780</name>
                                 <taxonomy>
                                   <id>62062</id>
@@ -5679,6 +5666,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSHHUP00000009464</accession>
                                   <location>QNTS01000870.1:249180-254660</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSHHUG00000005772</name>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHHUP00000009455</accession>
+                                  <location>QNTS01000870.1:220717-235930</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>

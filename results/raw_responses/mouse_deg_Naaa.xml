@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9442</confidence>
       <taxonomy>
@@ -317,6 +317,40 @@
                                                       <common_name>Hominines</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
+                                                      <taxonomy>
+                                                        <id>207598</id>
+                                                        <scientific_name>Homininae</scientific_name>
+                                                        <common_name>Hominines</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0.008377">
+                                                        <name>ENSG00000138744</name>
+                                                        <taxonomy>
+                                                          <id>9606</id>
+                                                          <scientific_name>Homo sapiens</scientific_name>
+                                                          <common_name>Human</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSP00000286733</accession>
+                                                          <name>NAAA-201</name>
+                                                          <location>4:75910655-75941013</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                                      </clade>
+                                                      <clade branch_length="0.023151">
+                                                        <name>ENSGGOG00000014014</name>
+                                                        <taxonomy>
+                                                          <id>9595</id>
+                                                          <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                          <common_name>Gorilla</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSGGOP00000013667</accession>
+                                                          <location>4:86859375-86885374</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
                                                       <confidence type="bootstrap">94</confidence>
                                                       <taxonomy>
                                                         <id>9596</id>
@@ -350,40 +384,6 @@
                                                           <location>4:54102384-54128776</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <taxonomy>
-                                                        <id>207598</id>
-                                                        <scientific_name>Homininae</scientific_name>
-                                                        <common_name>Hominines</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0.008377">
-                                                        <name>ENSG00000138744</name>
-                                                        <taxonomy>
-                                                          <id>9606</id>
-                                                          <scientific_name>Homo sapiens</scientific_name>
-                                                          <common_name>Human</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSP00000286733</accession>
-                                                          <name>NAAA-201</name>
-                                                          <location>4:75910655-75941013</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                                      </clade>
-                                                      <clade branch_length="0.023151">
-                                                        <name>ENSGGOG00000014014</name>
-                                                        <taxonomy>
-                                                          <id>9595</id>
-                                                          <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                          <common_name>Gorilla</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSGGOP00000013667</accession>
-                                                          <location>4:86859375-86885374</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -7857,20 +7857,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSECAG00000030398</name>
-                                        <taxonomy>
-                                          <id>9796</id>
-                                          <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                          <common_name>Horse</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSECAP00000033104</accession>
-                                          <name>ASAH1-201</name>
-                                          <location>PJAA01003452.1:16915-46891</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSECAG00000042391</name>
                                         <taxonomy>
                                           <id>9796</id>
@@ -7881,6 +7867,20 @@
                                           <accession source="Ensembl">ENSECAP00000035837</accession>
                                           <name>ASAH1-201</name>
                                           <location>27:21170446-21200448</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSECAG00000030398</name>
+                                        <taxonomy>
+                                          <id>9796</id>
+                                          <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                          <common_name>Horse</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSECAP00000033104</accession>
+                                          <name>ASAH1-201</name>
+                                          <location>PJAA01003452.1:16915-46891</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                                       </clade>

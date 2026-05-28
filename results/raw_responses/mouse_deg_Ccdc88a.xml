@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1787,19 +1787,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSSCUG00000007055</name>
-                                    <taxonomy>
-                                      <id>441894</id>
-                                      <scientific_name>Struthio camelus australis</scientific_name>
-                                      <common_name>African ostrich</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSCUP00000009761</accession>
-                                      <location>KL206036.1:8606730-8647657</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">struthio_camelus_australis</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSSCUG00000007058</name>
                                     <taxonomy>
                                       <id>441894</id>
@@ -1809,6 +1796,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSSCUP00000009791</accession>
                                       <location>KL206036.1:8662357-8710860</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">struthio_camelus_australis</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSSCUG00000007055</name>
+                                    <taxonomy>
+                                      <id>441894</id>
+                                      <scientific_name>Struthio camelus australis</scientific_name>
+                                      <common_name>African ostrich</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSCUP00000009761</accession>
+                                      <location>KL206036.1:8606730-8647657</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">struthio_camelus_australis</property>
                                   </clade>
@@ -3827,6 +3827,42 @@
                                                             <common_name>Cattle</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0.000408">
+                                                            <confidence type="bootstrap">57</confidence>
+                                                            <taxonomy>
+                                                              <id>9903</id>
+                                                              <scientific_name>Bos</scientific_name>
+                                                              <common_name>Cattle</common_name>
+                                                            </taxonomy>
+                                                            <clade branch_length="0.000408">
+                                                              <name>ENSBMUG00000015192</name>
+                                                              <taxonomy>
+                                                                <id>72004</id>
+                                                                <scientific_name>Bos mutus</scientific_name>
+                                                                <common_name>Wild yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBMUP00000020725</accession>
+                                                                <name>CCDC88A-201</name>
+                                                                <location>JH880520.1:634289-750700</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                            </clade>
+                                                            <clade branch_length="0.000408">
+                                                              <name>ENSBGRG00000017768</name>
+                                                              <taxonomy>
+                                                                <id>30521</id>
+                                                                <scientific_name>Bos grunniens</scientific_name>
+                                                                <common_name>Domestic yak</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSBGRP00000028498</accession>
+                                                                <name>CCDC88A-201</name>
+                                                                <location>9:59054432-59179313</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                            </clade>
+                                                          </clade>
+                                                          <clade branch_length="0.000408">
                                                             <confidence type="bootstrap">91</confidence>
                                                             <taxonomy>
                                                               <id>9903</id>
@@ -3860,42 +3896,6 @@
                                                                 <location>11:38012490-38128182</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                            </clade>
-                                                          </clade>
-                                                          <clade branch_length="0.000408">
-                                                            <confidence type="bootstrap">57</confidence>
-                                                            <taxonomy>
-                                                              <id>9903</id>
-                                                              <scientific_name>Bos</scientific_name>
-                                                              <common_name>Cattle</common_name>
-                                                            </taxonomy>
-                                                            <clade branch_length="0.000408">
-                                                              <name>ENSBGRG00000017768</name>
-                                                              <taxonomy>
-                                                                <id>30521</id>
-                                                                <scientific_name>Bos grunniens</scientific_name>
-                                                                <common_name>Domestic yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBGRP00000028498</accession>
-                                                                <name>CCDC88A-201</name>
-                                                                <location>9:59054432-59179313</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                            </clade>
-                                                            <clade branch_length="0.000408">
-                                                              <name>ENSBMUG00000015192</name>
-                                                              <taxonomy>
-                                                                <id>72004</id>
-                                                                <scientific_name>Bos mutus</scientific_name>
-                                                                <common_name>Wild yak</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSBMUP00000020725</accession>
-                                                                <name>CCDC88A-201</name>
-                                                                <location>JH880520.1:634289-750700</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                             </clade>
                                                           </clade>
                                                         </clade>
@@ -5286,19 +5286,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSMAMG00000027028</name>
-                              <taxonomy>
-                                <id>205130</id>
-                                <scientific_name>Mastacembelus armatus</scientific_name>
-                                <common_name>Zig-zag eel</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMAMP00000067896</accession>
-                                <location>1:18515754-18519967</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSMAMG00000009394</name>
                               <taxonomy>
                                 <id>205130</id>
@@ -5309,6 +5296,19 @@
                                 <accession source="Ensembl">ENSMAMP00000013917</accession>
                                 <name>ccdc88aa-201</name>
                                 <location>1:18521223-18531597</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSMAMG00000027028</name>
+                              <taxonomy>
+                                <id>205130</id>
+                                <scientific_name>Mastacembelus armatus</scientific_name>
+                                <common_name>Zig-zag eel</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMAMP00000067896</accession>
+                                <location>1:18515754-18519967</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
                             </clade>
@@ -5591,19 +5591,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSCLMG00005000790</name>
-                                <taxonomy>
-                                  <id>8103</id>
-                                  <scientific_name>Cyclopterus lumpus</scientific_name>
-                                  <common_name>Lumpfish</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCLMP00005001406</accession>
-                                  <location>1:11125985-11132092</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSCLMG00005000788</name>
                                 <taxonomy>
                                   <id>8103</id>
@@ -5614,6 +5601,19 @@
                                   <accession source="Ensembl">ENSCLMP00005001404</accession>
                                   <name>ccdc88aa-201</name>
                                   <location>1:11121459-11125068</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSCLMG00005000790</name>
+                                <taxonomy>
+                                  <id>8103</id>
+                                  <scientific_name>Cyclopterus lumpus</scientific_name>
+                                  <common_name>Lumpfish</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCLMP00005001406</accession>
+                                  <location>1:11125985-11132092</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
                               </clade>

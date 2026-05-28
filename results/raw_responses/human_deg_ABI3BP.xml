@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9128</confidence>
       <taxonomy>
@@ -1859,20 +1859,6 @@
                                                     <common_name>Cattle</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0.000556">
-                                                    <name>ENSBIXG00005002485</name>
-                                                    <taxonomy>
-                                                      <id>30522</id>
-                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBIXP00005034795</accession>
-                                                      <name>FNDC1-201</name>
-                                                      <location>9:95816875-95928225</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                  </clade>
-                                                  <clade branch_length="0.000556">
                                                     <name>ENSBTAG00000003938</name>
                                                     <taxonomy>
                                                       <id>9913</id>
@@ -1885,6 +1871,20 @@
                                                       <location>9:95479849-95591344</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                  </clade>
+                                                  <clade branch_length="0.000556">
+                                                    <name>ENSBIXG00005002485</name>
+                                                    <taxonomy>
+                                                      <id>30522</id>
+                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBIXP00005034795</accession>
+                                                      <name>FNDC1-201</name>
+                                                      <location>9:95816875-95928225</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -4191,19 +4191,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSHHUG00000034584</name>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHHUP00000058137</accession>
-                                  <location>QNTS01006808.1:72240-81730</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSHHUG00000034574</name>
                                 <taxonomy>
                                   <id>62062</id>
@@ -4213,6 +4200,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSHHUP00000058073</accession>
                                   <location>QNTS01006808.1:45823-60341</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSHHUG00000034584</name>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHHUP00000058137</accession>
+                                  <location>QNTS01006808.1:72240-81730</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>
@@ -4460,6 +4460,40 @@
               <type>speciation_or_duplication</type>
               <duplications>1</duplications>
             </events>
+            <clade branch_length="0">
+              <confidence type="bootstrap">11</confidence>
+              <taxonomy>
+                <id>117571</id>
+                <scientific_name>Euteleostomi</scientific_name>
+                <common_name>Bony vertebrates</common_name>
+              </taxonomy>
+              <clade branch_length="0.193832">
+                <name>ENSLACG00000022533</name>
+                <taxonomy>
+                  <id>7897</id>
+                  <scientific_name>Latimeria chalumnae</scientific_name>
+                  <common_name>Coelacanth</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSLACP00000022761</accession>
+                  <location>JH126835.1:624137-638680</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+              </clade>
+              <clade branch_length="0.477614">
+                <name>ENSECRG00000012063</name>
+                <taxonomy>
+                  <id>27687</id>
+                  <scientific_name>Erpetoichthys calabaricus</scientific_name>
+                  <common_name>Reedfish</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSECRP00000018047</accession>
+                  <location>4:162271510-162322513</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erpetoichthys_calabaricus</property>
+              </clade>
+            </clade>
             <clade branch_length="0">
               <taxonomy>
                 <id>117571</id>
@@ -8239,20 +8273,6 @@
                                                           <common_name>Macaques</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSMNEG00000039863</name>
-                                                          <taxonomy>
-                                                            <id>9545</id>
-                                                            <scientific_name>Macaca nemestrina</scientific_name>
-                                                            <common_name>Pig-tailed macaque</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMNEP00000033340</accession>
-                                                            <name>ABI3BP-203</name>
-                                                            <location>KQ009138.1:9569061-9833577</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSMMUG00000002865</name>
                                                           <taxonomy>
                                                             <id>9544</id>
@@ -8265,6 +8285,20 @@
                                                             <location>2:175207499-175384702</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSMNEG00000039863</name>
+                                                          <taxonomy>
+                                                            <id>9545</id>
+                                                            <scientific_name>Macaca nemestrina</scientific_name>
+                                                            <common_name>Pig-tailed macaque</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMNEP00000033340</accession>
+                                                            <name>ABI3BP-203</name>
+                                                            <location>KQ009138.1:9569061-9833577</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.000561">
@@ -9068,19 +9102,6 @@
                                                             <duplications>1</duplications>
                                                           </events>
                                                           <clade branch_length="0">
-                                                            <name>ENSDLEG00000008401</name>
-                                                            <taxonomy>
-                                                              <id>9749</id>
-                                                              <scientific_name>Delphinapterus leucas</scientific_name>
-                                                              <common_name>Beluga whale</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSDLEP00000011537</accession>
-                                                              <location>ML702122.1:59912746-59985693</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSDLEG00000008338</name>
                                                             <taxonomy>
                                                               <id>9749</id>
@@ -9090,6 +9111,19 @@
                                                             <sequence>
                                                               <accession source="Ensembl">ENSDLEP00000011466</accession>
                                                               <location>ML702122.1:59786908-59837472</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSDLEG00000008401</name>
+                                                            <taxonomy>
+                                                              <id>9749</id>
+                                                              <scientific_name>Delphinapterus leucas</scientific_name>
+                                                              <common_name>Beluga whale</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSDLEP00000011537</accession>
+                                                              <location>ML702122.1:59912746-59985693</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                           </clade>
@@ -9540,19 +9574,6 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
-                                                <name>ENSAMEG00000003833</name>
-                                                <taxonomy>
-                                                  <id>9646</id>
-                                                  <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
-                                                  <common_name>Giant panda</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSAMEP00000004053</accession>
-                                                  <location>1:46011229-46133515</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSAMEG00000003855</name>
                                                 <taxonomy>
                                                   <id>9646</id>
@@ -9563,6 +9584,19 @@
                                                   <accession source="Ensembl">ENSAMEP00000027252</accession>
                                                   <name>ABI3BP-201</name>
                                                   <location>1:45890135-46010738</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSAMEG00000003833</name>
+                                                <taxonomy>
+                                                  <id>9646</id>
+                                                  <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
+                                                  <common_name>Giant panda</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSAMEP00000004053</accession>
+                                                  <location>1:46011229-46133515</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
                                               </clade>
@@ -9972,19 +10006,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSLAFG00000011981</name>
-                                  <taxonomy>
-                                    <id>9785</id>
-                                    <scientific_name>Loxodonta africana</scientific_name>
-                                    <common_name>Elephant</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSLAFP00000010018</accession>
-                                    <location>scaffold_66:3020020-3117407</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSLAFG00000029427</name>
                                   <taxonomy>
                                     <id>9785</id>
@@ -9994,6 +10015,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSLAFP00000025540</accession>
                                     <location>scaffold_66:2910494-2947099</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSLAFG00000011981</name>
+                                  <taxonomy>
+                                    <id>9785</id>
+                                    <scientific_name>Loxodonta africana</scientific_name>
+                                    <common_name>Elephant</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSLAFP00000010018</accession>
+                                    <location>scaffold_66:3020020-3117407</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
                                 </clade>
@@ -10208,40 +10242,6 @@
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anolis_carolinensis</property>
                 </clade>
-              </clade>
-            </clade>
-            <clade branch_length="0">
-              <confidence type="bootstrap">11</confidence>
-              <taxonomy>
-                <id>117571</id>
-                <scientific_name>Euteleostomi</scientific_name>
-                <common_name>Bony vertebrates</common_name>
-              </taxonomy>
-              <clade branch_length="0.193832">
-                <name>ENSLACG00000022533</name>
-                <taxonomy>
-                  <id>7897</id>
-                  <scientific_name>Latimeria chalumnae</scientific_name>
-                  <common_name>Coelacanth</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSLACP00000022761</accession>
-                  <location>JH126835.1:624137-638680</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-              </clade>
-              <clade branch_length="0.477614">
-                <name>ENSECRG00000012063</name>
-                <taxonomy>
-                  <id>27687</id>
-                  <scientific_name>Erpetoichthys calabaricus</scientific_name>
-                  <common_name>Reedfish</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSECRP00000018047</accession>
-                  <location>4:162271510-162322513</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erpetoichthys_calabaricus</property>
               </clade>
             </clade>
           </clade>

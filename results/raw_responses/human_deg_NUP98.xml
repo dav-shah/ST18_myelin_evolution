@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -584,19 +584,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSPNYG00000023835</name>
-                                <taxonomy>
-                                  <id>303518</id>
-                                  <scientific_name>Pundamilia nyererei</scientific_name>
-                                  <common_name>Makobe Island cichlid</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPNYP00000031601</accession>
-                                  <location>AFNX01059878.1:5044-11563</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSPNYG00000023834</name>
                                 <taxonomy>
                                   <id>303518</id>
@@ -606,6 +593,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSPNYP00000031599</accession>
                                   <location>AFNX01059878.1:992-4065</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSPNYG00000023835</name>
+                                <taxonomy>
+                                  <id>303518</id>
+                                  <scientific_name>Pundamilia nyererei</scientific_name>
+                                  <common_name>Makobe Island cichlid</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPNYP00000031601</accession>
+                                  <location>AFNX01059878.1:5044-11563</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
                               </clade>
@@ -3578,41 +3578,6 @@
                                                         <scientific_name>Panthera</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <confidence type="bootstrap">22</confidence>
-                                                        <taxonomy>
-                                                          <id>9688</id>
-                                                          <scientific_name>Panthera</scientific_name>
-                                                        </taxonomy>
-                                                        <clade branch_length="0">
-                                                          <name>ENSPLOG00000014019</name>
-                                                          <taxonomy>
-                                                            <id>9689</id>
-                                                            <scientific_name>Panthera leo</scientific_name>
-                                                            <common_name>Lion</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPLOP00000019169</accession>
-                                                            <name>NUP98-201</name>
-                                                            <location>D2:57383229-57490106</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <name>ENSPPRG00000014752</name>
-                                                          <taxonomy>
-                                                            <id>9691</id>
-                                                            <scientific_name>Panthera pardus</scientific_name>
-                                                            <common_name>Leopard</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPPRP00000024304</accession>
-                                                            <name>NUP98-201</name>
-                                                            <location>KV860289.1:1592107-1711372</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <confidence type="duplication_confidence_score">1</confidence>
                                                         <taxonomy>
                                                           <id>74533</id>
@@ -3648,6 +3613,41 @@
                                                             <location>KE721746.1:3670843-3693517</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <confidence type="bootstrap">22</confidence>
+                                                        <taxonomy>
+                                                          <id>9688</id>
+                                                          <scientific_name>Panthera</scientific_name>
+                                                        </taxonomy>
+                                                        <clade branch_length="0">
+                                                          <name>ENSPPRG00000014752</name>
+                                                          <taxonomy>
+                                                            <id>9691</id>
+                                                            <scientific_name>Panthera pardus</scientific_name>
+                                                            <common_name>Leopard</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPPRP00000024304</accession>
+                                                            <name>NUP98-201</name>
+                                                            <location>KV860289.1:1592107-1711372</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSPLOG00000014019</name>
+                                                          <taxonomy>
+                                                            <id>9689</id>
+                                                            <scientific_name>Panthera leo</scientific_name>
+                                                            <common_name>Lion</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPLOP00000019169</accession>
+                                                            <name>NUP98-201</name>
+                                                            <location>D2:57383229-57490106</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -3987,42 +3987,6 @@
                                                                   <common_name>Cattle</common_name>
                                                                 </taxonomy>
                                                                 <clade branch_length="0.000411">
-                                                                  <confidence type="bootstrap">60</confidence>
-                                                                  <taxonomy>
-                                                                    <id>9903</id>
-                                                                    <scientific_name>Bos</scientific_name>
-                                                                    <common_name>Cattle</common_name>
-                                                                  </taxonomy>
-                                                                  <clade branch_length="0">
-                                                                    <name>ENSBIXG00005024543</name>
-                                                                    <taxonomy>
-                                                                      <id>30522</id>
-                                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                                                    </taxonomy>
-                                                                    <sequence>
-                                                                      <accession source="Ensembl">ENSBIXP00005021500</accession>
-                                                                      <name>NUP98-201</name>
-                                                                      <location>15:32662236-32749000</location>
-                                                                    </sequence>
-                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                                  </clade>
-                                                                  <clade branch_length="0.000413">
-                                                                    <name>ENSBTAG00000008432</name>
-                                                                    <taxonomy>
-                                                                      <id>9913</id>
-                                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                                      <common_name>Cattle</common_name>
-                                                                    </taxonomy>
-                                                                    <sequence>
-                                                                      <accession source="Ensembl">ENSBTAP00000011092</accession>
-                                                                      <name>NUP98-201</name>
-                                                                      <location>15:51264869-51351803</location>
-                                                                    </sequence>
-                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                                  </clade>
-                                                                </clade>
-                                                                <clade branch_length="0.000411">
                                                                   <confidence type="bootstrap">85</confidence>
                                                                   <taxonomy>
                                                                     <id>9903</id>
@@ -4056,6 +4020,42 @@
                                                                       <location>13:35302764-35393366</location>
                                                                     </sequence>
                                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                                  </clade>
+                                                                </clade>
+                                                                <clade branch_length="0.000411">
+                                                                  <confidence type="bootstrap">60</confidence>
+                                                                  <taxonomy>
+                                                                    <id>9903</id>
+                                                                    <scientific_name>Bos</scientific_name>
+                                                                    <common_name>Cattle</common_name>
+                                                                  </taxonomy>
+                                                                  <clade branch_length="0">
+                                                                    <name>ENSBIXG00005024543</name>
+                                                                    <taxonomy>
+                                                                      <id>30522</id>
+                                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                                                    </taxonomy>
+                                                                    <sequence>
+                                                                      <accession source="Ensembl">ENSBIXP00005021500</accession>
+                                                                      <name>NUP98-201</name>
+                                                                      <location>15:32662236-32749000</location>
+                                                                    </sequence>
+                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                                  </clade>
+                                                                  <clade branch_length="0.000413">
+                                                                    <name>ENSBTAG00000008432</name>
+                                                                    <taxonomy>
+                                                                      <id>9913</id>
+                                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                                      <common_name>Cattle</common_name>
+                                                                    </taxonomy>
+                                                                    <sequence>
+                                                                      <accession source="Ensembl">ENSBTAP00000011092</accession>
+                                                                      <name>NUP98-201</name>
+                                                                      <location>15:51264869-51351803</location>
+                                                                    </sequence>
+                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                                   </clade>
                                                                 </clade>
                                                               </clade>
@@ -4944,19 +4944,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <name>ENSXMAG00000029310</name>
-                <taxonomy>
-                  <id>8083</id>
-                  <scientific_name>Xiphophorus maculatus</scientific_name>
-                  <common_name>Platyfish</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSXMAP00000023550</accession>
-                  <location>11:14717075-14720622</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
-              </clade>
-              <clade branch_length="0">
                 <name>ENSXMAG00000022975</name>
                 <taxonomy>
                   <id>8083</id>
@@ -4966,6 +4953,19 @@
                 <sequence>
                   <accession source="Ensembl">ENSXMAP00000032029</accession>
                   <location>11:14726812-14730683</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
+              </clade>
+              <clade branch_length="0">
+                <name>ENSXMAG00000029310</name>
+                <taxonomy>
+                  <id>8083</id>
+                  <scientific_name>Xiphophorus maculatus</scientific_name>
+                  <common_name>Platyfish</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSXMAP00000023550</accession>
+                  <location>11:14717075-14720622</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
               </clade>

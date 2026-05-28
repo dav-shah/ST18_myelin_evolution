@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -658,6 +658,42 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
+                                                          <confidence type="bootstrap">98</confidence>
+                                                          <taxonomy>
+                                                            <id>9903</id>
+                                                            <scientific_name>Bos</scientific_name>
+                                                            <common_name>Cattle</common_name>
+                                                          </taxonomy>
+                                                          <clade branch_length="0">
+                                                            <name>ENSBTAG00000023840</name>
+                                                            <taxonomy>
+                                                              <id>9913</id>
+                                                              <scientific_name>Bos taurus reference breed</scientific_name>
+                                                              <common_name>Cattle</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBTAP00000032663</accession>
+                                                              <name>ABRAXAS2-201</name>
+                                                              <location>26:44381561-44410582</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSBMUG00000011385</name>
+                                                            <taxonomy>
+                                                              <id>72004</id>
+                                                              <scientific_name>Bos mutus</scientific_name>
+                                                              <common_name>Wild yak</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSBMUP00000014970</accession>
+                                                              <name>ABRAXAS2-201</name>
+                                                              <location>JH882051.1:761521-789292</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
                                                           <taxonomy>
                                                             <id>9903</id>
                                                             <scientific_name>Bos</scientific_name>
@@ -690,42 +726,6 @@
                                                               <location>26:7598612-7627423</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <confidence type="bootstrap">98</confidence>
-                                                          <taxonomy>
-                                                            <id>9903</id>
-                                                            <scientific_name>Bos</scientific_name>
-                                                            <common_name>Cattle</common_name>
-                                                          </taxonomy>
-                                                          <clade branch_length="0">
-                                                            <name>ENSBMUG00000011385</name>
-                                                            <taxonomy>
-                                                              <id>72004</id>
-                                                              <scientific_name>Bos mutus</scientific_name>
-                                                              <common_name>Wild yak</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBMUP00000014970</accession>
-                                                              <name>ABRAXAS2-201</name>
-                                                              <location>JH882051.1:761521-789292</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
-                                                            <name>ENSBTAG00000023840</name>
-                                                            <taxonomy>
-                                                              <id>9913</id>
-                                                              <scientific_name>Bos taurus reference breed</scientific_name>
-                                                              <common_name>Cattle</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSBTAP00000032663</accession>
-                                                              <name>ABRAXAS2-201</name>
-                                                              <location>26:44381561-44410582</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                           </clade>
                                                         </clade>
                                                       </clade>
@@ -1777,20 +1777,6 @@
                                                       <common_name>Macaques</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMNEG00000040445</name>
-                                                      <taxonomy>
-                                                        <id>9545</id>
-                                                        <scientific_name>Macaca nemestrina</scientific_name>
-                                                        <common_name>Pig-tailed macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMNEP00000034509</accession>
-                                                        <name>ABRAXAS2-201</name>
-                                                        <location>KQ004708.1:4094073-4126738</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMFAG00000035172</name>
                                                       <taxonomy>
                                                         <id>9541</id>
@@ -1803,6 +1789,20 @@
                                                         <location>9:122171857-122201900</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMNEG00000040445</name>
+                                                      <taxonomy>
+                                                        <id>9545</id>
+                                                        <scientific_name>Macaca nemestrina</scientific_name>
+                                                        <common_name>Pig-tailed macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMNEP00000034509</accession>
+                                                        <name>ABRAXAS2-201</name>
+                                                        <location>KQ004708.1:4094073-4126738</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.000924">
@@ -5019,6 +5019,19 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <name>ENSCPRG00005015164</name>
+                            <taxonomy>
+                              <id>8502</id>
+                              <scientific_name>Crocodylus porosus</scientific_name>
+                              <common_name>Australian saltwater crocodile</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCPRP00005021815</accession>
+                              <location>MDVP01000066.1:78969030-78976995</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
+                          </clade>
+                          <clade branch_length="0">
                             <name>ENSCPRG00005015159</name>
                             <taxonomy>
                               <id>8502</id>
@@ -5029,19 +5042,6 @@
                               <accession source="Ensembl">ENSCPRP00005021811</accession>
                               <name>ABRAXAS1-201</name>
                               <location>MDVP01000066.1:78957526-78967875</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSCPRG00005015164</name>
-                            <taxonomy>
-                              <id>8502</id>
-                              <scientific_name>Crocodylus porosus</scientific_name>
-                              <common_name>Australian saltwater crocodile</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCPRP00005021815</accession>
-                              <location>MDVP01000066.1:78969030-78976995</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">crocodylus_porosus</property>
                           </clade>
@@ -7364,20 +7364,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00020010484</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020013037</accession>
-                                              <name>ABRAXAS1-201</name>
-                                              <location>QKWQ01002043.1:19370444-19388198</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00845021759</name>
                                             <taxonomy>
                                               <id>9615</id>
@@ -7390,6 +7376,20 @@
                                               <location>32:7320321-7338373</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00020010484</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020013037</accession>
+                                              <name>ABRAXAS1-201</name>
+                                              <location>QKWQ01002043.1:19370444-19388198</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.001793">

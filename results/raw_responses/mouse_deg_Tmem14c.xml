@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -651,6 +651,19 @@
                               <scientific_name>Equus</scientific_name>
                             </taxonomy>
                             <clade branch_length="0.003297">
+                              <name>ENSECAG00000026994</name>
+                              <taxonomy>
+                                <id>9796</id>
+                                <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                <common_name>Horse</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSECAP00000072379</accession>
+                                <location>20:11115929-11124159</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                            </clade>
+                            <clade branch_length="0.003297">
                               <name>ENSEASG00005035461</name>
                               <taxonomy>
                                 <id>9793</id>
@@ -663,19 +676,6 @@
                                 <location>7:6864800-6872391</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                            </clade>
-                            <clade branch_length="0.003297">
-                              <name>ENSECAG00000026994</name>
-                              <taxonomy>
-                                <id>9796</id>
-                                <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                <common_name>Horse</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSECAP00000072379</accession>
-                                <location>20:11115929-11124159</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                             </clade>
                           </clade>
                           <clade branch_length="0.293718">
@@ -1396,20 +1396,6 @@
                                         <common_name>Chimpanzees</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPPAG00000038469</name>
-                                        <taxonomy>
-                                          <id>9597</id>
-                                          <scientific_name>Pan paniscus</scientific_name>
-                                          <common_name>Bonobo</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPPAP00000031047</accession>
-                                          <name>TMEM14C-201</name>
-                                          <location>6:10843062-10851278</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPTRG00000017720</name>
                                         <taxonomy>
                                           <id>9598</id>
@@ -1422,6 +1408,20 @@
                                           <location>6:10801783-10810002</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPPAG00000038469</name>
+                                        <taxonomy>
+                                          <id>9597</id>
+                                          <scientific_name>Pan paniscus</scientific_name>
+                                          <common_name>Bonobo</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPPAP00000031047</accession>
+                                          <name>TMEM14C-201</name>
+                                          <location>6:10843062-10851278</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0">
@@ -1606,20 +1606,6 @@
                                     <scientific_name>Rhinopithecus</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSRBIG00000040680</name>
-                                    <taxonomy>
-                                      <id>61621</id>
-                                      <scientific_name>Rhinopithecus bieti</scientific_name>
-                                      <common_name>Black snub-nosed monkey</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSRBIP00000033886</accession>
-                                      <name>TMEM14C-201</name>
-                                      <location>MCGX01007196.1:3991835-3998300</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSRROG00000037569</name>
                                     <taxonomy>
                                       <id>61622</id>
@@ -1632,6 +1618,20 @@
                                       <location>KN299957.1:2857641-2866418</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSRBIG00000040680</name>
+                                    <taxonomy>
+                                      <id>61621</id>
+                                      <scientific_name>Rhinopithecus bieti</scientific_name>
+                                      <common_name>Black snub-nosed monkey</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSRBIP00000033886</accession>
+                                      <name>TMEM14C-201</name>
+                                      <location>MCGX01007196.1:3991835-3998300</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -3631,20 +3631,6 @@
                                                     <scientific_name>Haplochromini</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSHBUG00000009477</name>
-                                                    <taxonomy>
-                                                      <id>8153</id>
-                                                      <scientific_name>Haplochromis burtoni</scientific_name>
-                                                      <common_name>Burton's mouthbrooder</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSHBUP00000007985</accession>
-                                                      <name>TMEM14C-201</name>
-                                                      <location>JH425387.1:834568-841742</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSACLG00000038526</name>
                                                     <taxonomy>
                                                       <id>8154</id>
@@ -3657,6 +3643,20 @@
                                                       <location>18:9911249-9914571</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSHBUG00000009477</name>
+                                                    <taxonomy>
+                                                      <id>8153</id>
+                                                      <scientific_name>Haplochromis burtoni</scientific_name>
+                                                      <common_name>Burton's mouthbrooder</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSHBUP00000007985</accession>
+                                                      <name>TMEM14C-201</name>
+                                                      <location>JH425387.1:834568-841742</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.003294">
@@ -4678,20 +4678,6 @@
                                             <scientific_name>Haplochromini</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPNYG00000021650</name>
-                                            <taxonomy>
-                                              <id>303518</id>
-                                              <scientific_name>Pundamilia nyererei</scientific_name>
-                                              <common_name>Makobe Island cichlid</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPNYP00000028751</accession>
-                                              <name>tmem14ca-202</name>
-                                              <location>JH419212.1:615748-619729</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSMZEG00005017392</name>
                                             <taxonomy>
                                               <id>106582</id>
@@ -4704,6 +4690,20 @@
                                               <location>LG9:6238592-6242751</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPNYG00000021650</name>
+                                            <taxonomy>
+                                              <id>303518</id>
+                                              <scientific_name>Pundamilia nyererei</scientific_name>
+                                              <common_name>Makobe Island cichlid</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPNYP00000028751</accession>
+                                              <name>tmem14ca-202</name>
+                                              <location>JH419212.1:615748-619729</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.003332">
@@ -6151,6 +6151,38 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <taxonomy>
+                              <id>8602</id>
+                              <scientific_name>Elapidae</scientific_name>
+                            </taxonomy>
+                            <clade branch_length="0.020263">
+                              <name>ENSNNAG00000011834</name>
+                              <taxonomy>
+                                <id>35670</id>
+                                <scientific_name>Naja naja</scientific_name>
+                                <common_name>Indian cobra</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSNNAP00000017656</accession>
+                                <location>3:149982621-149987222</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
+                            </clade>
+                            <clade branch_length="0.088842">
+                              <name>ENSLLTG00000018271</name>
+                              <taxonomy>
+                                <id>8630</id>
+                                <scientific_name>Laticauda laticaudata</scientific_name>
+                                <common_name>Blue-ringed sea krait</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSLLTP00000024934</accession>
+                                <location>BHFT01010839.1:37868-38358</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <confidence type="bootstrap">9</confidence>
                             <taxonomy>
                               <id>8602</id>
@@ -6221,38 +6253,6 @@
                                 <location>3:21445289-21445879</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>8602</id>
-                              <scientific_name>Elapidae</scientific_name>
-                            </taxonomy>
-                            <clade branch_length="0.020263">
-                              <name>ENSNNAG00000011834</name>
-                              <taxonomy>
-                                <id>35670</id>
-                                <scientific_name>Naja naja</scientific_name>
-                                <common_name>Indian cobra</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSNNAP00000017656</accession>
-                                <location>3:149982621-149987222</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                            </clade>
-                            <clade branch_length="0.088842">
-                              <name>ENSLLTG00000018271</name>
-                              <taxonomy>
-                                <id>8630</id>
-                                <scientific_name>Laticauda laticaudata</scientific_name>
-                                <common_name>Blue-ringed sea krait</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSLLTP00000024934</accession>
-                                <location>BHFT01010839.1:37868-38358</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
                             </clade>
                           </clade>
                         </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1577,20 +1577,6 @@
                                                                 <common_name>Cattle</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSBIXG00005025226</name>
-                                                                <taxonomy>
-                                                                  <id>30522</id>
-                                                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                                  <common_name>Hybrid - Bos Indicus</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSBIXP00005041975</accession>
-                                                                  <name>SLC8A2-201</name>
-                                                                  <location>18:11380697-11415483</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSBTAG00000010856</name>
                                                                 <taxonomy>
                                                                   <id>9913</id>
@@ -1603,6 +1589,20 @@
                                                                   <location>18:54412801-54446234</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSBIXG00005025226</name>
+                                                                <taxonomy>
+                                                                  <id>30522</id>
+                                                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                                  <common_name>Hybrid - Bos Indicus</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSBIXP00005041975</accession>
+                                                                  <name>SLC8A2-201</name>
+                                                                  <location>18:11380697-11415483</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0.000455">
@@ -4088,44 +4088,6 @@
                                         <scientific_name>Pseudocrenilabrinae</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <confidence type="duplication_confidence_score">1</confidence>
-                                        <taxonomy>
-                                          <id>32507</id>
-                                          <scientific_name>Neolamprologus brichardi</scientific_name>
-                                          <common_name>Lyretail cichlid</common_name>
-                                        </taxonomy>
-                                        <events>
-                                          <type>speciation_or_duplication</type>
-                                          <duplications>1</duplications>
-                                        </events>
-                                        <clade branch_length="0">
-                                          <name>ENSNBRG00000006487</name>
-                                          <taxonomy>
-                                            <id>32507</id>
-                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                            <common_name>Lyretail cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSNBRP00000008335</accession>
-                                            <location>JH422351.1:2762257-2794709</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSNBRG00000006537</name>
-                                          <taxonomy>
-                                            <id>32507</id>
-                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                            <common_name>Lyretail cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSNBRP00000008364</accession>
-                                            <location>JH422351.1:2814151-2826440</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <confidence type="bootstrap">65</confidence>
                                         <taxonomy>
                                           <id>318546</id>
@@ -4221,6 +4183,44 @@
                                             <location>LG14:36142104-36302063</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oreochromis_niloticus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <confidence type="duplication_confidence_score">1</confidence>
+                                        <taxonomy>
+                                          <id>32507</id>
+                                          <scientific_name>Neolamprologus brichardi</scientific_name>
+                                          <common_name>Lyretail cichlid</common_name>
+                                        </taxonomy>
+                                        <events>
+                                          <type>speciation_or_duplication</type>
+                                          <duplications>1</duplications>
+                                        </events>
+                                        <clade branch_length="0">
+                                          <name>ENSNBRG00000006537</name>
+                                          <taxonomy>
+                                            <id>32507</id>
+                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                            <common_name>Lyretail cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSNBRP00000008364</accession>
+                                            <location>JH422351.1:2814151-2826440</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSNBRG00000006487</name>
+                                          <taxonomy>
+                                            <id>32507</id>
+                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                            <common_name>Lyretail cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSNBRP00000008335</accession>
+                                            <location>JH422351.1:2762257-2794709</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -4811,20 +4811,6 @@
                                                   <scientific_name>Haplochromini</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSMZEG00005023386</name>
-                                                  <taxonomy>
-                                                    <id>106582</id>
-                                                    <scientific_name>Maylandia zebra</scientific_name>
-                                                    <common_name>Zebra mbuna</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMZEP00005031375</accession>
-                                                    <name>slc8a2a-202</name>
-                                                    <location>LG10:2976533-3005316</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSACLG00000003573</name>
                                                   <taxonomy>
                                                     <id>8154</id>
@@ -4837,6 +4823,20 @@
                                                     <location>10:5911496-5940297</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSMZEG00005023386</name>
+                                                  <taxonomy>
+                                                    <id>106582</id>
+                                                    <scientific_name>Maylandia zebra</scientific_name>
+                                                    <common_name>Zebra mbuna</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMZEP00005031375</accession>
+                                                    <name>slc8a2a-202</name>
+                                                    <location>LG10:2976533-3005316</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.002425">

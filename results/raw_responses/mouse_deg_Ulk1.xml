@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -170,6 +170,19 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
+                      <name>ENSCMIG00000014898</name>
+                      <taxonomy>
+                        <id>7868</id>
+                        <scientific_name>Callorhinchus milii</scientific_name>
+                        <common_name>Elephant shark</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSCMIP00000035149</accession>
+                        <location>KI636050.1:558140-561621</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+                    </clade>
+                    <clade branch_length="0">
                       <name>ENSCMIG00000014899</name>
                       <taxonomy>
                         <id>7868</id>
@@ -180,19 +193,6 @@
                         <accession source="Ensembl">ENSCMIP00000035152</accession>
                         <name>ulk1-201</name>
                         <location>KI636050.1:562336-571388</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-                    </clade>
-                    <clade branch_length="0">
-                      <name>ENSCMIG00000014898</name>
-                      <taxonomy>
-                        <id>7868</id>
-                        <scientific_name>Callorhinchus milii</scientific_name>
-                        <common_name>Elephant shark</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSCMIP00000035149</accession>
-                        <location>KI636050.1:558140-561621</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
                     </clade>
@@ -3722,41 +3722,6 @@
                                             <scientific_name>Haplochromini</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <confidence type="bootstrap">84</confidence>
-                                            <taxonomy>
-                                              <id>319058</id>
-                                              <scientific_name>Haplochromini</scientific_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.008987">
-                                              <name>ENSMZEG00005017870</name>
-                                              <taxonomy>
-                                                <id>106582</id>
-                                                <scientific_name>Maylandia zebra</scientific_name>
-                                                <common_name>Zebra mbuna</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMZEP00005023883</accession>
-                                                <name>ULK1-201</name>
-                                                <location>LG7:40941468-40962260</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                            </clade>
-                                            <clade branch_length="0.011908">
-                                              <name>ENSHBUG00000014504</name>
-                                              <taxonomy>
-                                                <id>8153</id>
-                                                <scientific_name>Haplochromis burtoni</scientific_name>
-                                                <common_name>Burton's mouthbrooder</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSHBUP00000012727</accession>
-                                                <name>ulk1b-202</name>
-                                                <location>JH426304.1:34243-55968</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <confidence type="bootstrap">2</confidence>
                                             <taxonomy>
                                               <id>319058</id>
@@ -3789,6 +3754,41 @@
                                                 <location>7:24762388-24788447</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <confidence type="bootstrap">84</confidence>
+                                            <taxonomy>
+                                              <id>319058</id>
+                                              <scientific_name>Haplochromini</scientific_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.008987">
+                                              <name>ENSMZEG00005017870</name>
+                                              <taxonomy>
+                                                <id>106582</id>
+                                                <scientific_name>Maylandia zebra</scientific_name>
+                                                <common_name>Zebra mbuna</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMZEP00005023883</accession>
+                                                <name>ULK1-201</name>
+                                                <location>LG7:40941468-40962260</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                            </clade>
+                                            <clade branch_length="0.011908">
+                                              <name>ENSHBUG00000014504</name>
+                                              <taxonomy>
+                                                <id>8153</id>
+                                                <scientific_name>Haplochromis burtoni</scientific_name>
+                                                <common_name>Burton's mouthbrooder</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSHBUP00000012727</accession>
+                                                <name>ulk1b-202</name>
+                                                <location>JH426304.1:34243-55968</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
                                             </clade>
                                           </clade>
                                         </clade>

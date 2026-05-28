@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -340,6 +340,41 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
+                                  <confidence type="bootstrap">81</confidence>
+                                  <taxonomy>
+                                    <id>504568</id>
+                                    <scientific_name>Salmoninae</scientific_name>
+                                    <common_name>Trouts, salmons &amp; chars</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.207269">
+                                    <name>ENSHHUG00000047693</name>
+                                    <taxonomy>
+                                      <id>62062</id>
+                                      <scientific_name>Hucho hucho</scientific_name>
+                                      <common_name>Huchen</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSHHUP00000082086</accession>
+                                      <location>QNTS01001009.1:215020-441179</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                  </clade>
+                                  <clade branch_length="0.332784">
+                                    <name>ENSSSAG00000068817</name>
+                                    <taxonomy>
+                                      <id>8030</id>
+                                      <scientific_name>Salmo salar</scientific_name>
+                                      <common_name>Atlantic salmon</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSSAP00000085017</accession>
+                                      <name>NAALADL2-201</name>
+                                      <location>23:24861681-25291863</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="bootstrap">12</confidence>
                                   <taxonomy>
                                     <id>504568</id>
@@ -393,41 +428,6 @@
                                       <location>QNTS01002766.1:103065-154243</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="bootstrap">81</confidence>
-                                  <taxonomy>
-                                    <id>504568</id>
-                                    <scientific_name>Salmoninae</scientific_name>
-                                    <common_name>Trouts, salmons &amp; chars</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.207269">
-                                    <name>ENSHHUG00000047693</name>
-                                    <taxonomy>
-                                      <id>62062</id>
-                                      <scientific_name>Hucho hucho</scientific_name>
-                                      <common_name>Huchen</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSHHUP00000082086</accession>
-                                      <location>QNTS01001009.1:215020-441179</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                  </clade>
-                                  <clade branch_length="0.332784">
-                                    <name>ENSSSAG00000068817</name>
-                                    <taxonomy>
-                                      <id>8030</id>
-                                      <scientific_name>Salmo salar</scientific_name>
-                                      <common_name>Atlantic salmon</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSSAP00000085017</accession>
-                                      <name>NAALADL2-201</name>
-                                      <location>23:24861681-25291863</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -9856,19 +9856,6 @@
                     <common_name>Macaques</common_name>
                   </taxonomy>
                   <clade branch_length="0">
-                    <name>ENSMMUG00000058294</name>
-                    <taxonomy>
-                      <id>9544</id>
-                      <scientific_name>Macaca mulatta</scientific_name>
-                      <common_name>Macaque</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSMMUP00000066266</accession>
-                      <location>11:83036155-83036721</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSMFAG00000047713</name>
                     <taxonomy>
                       <id>9541</id>
@@ -9880,6 +9867,19 @@
                       <location>11:82734944-82735510</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSMMUG00000058294</name>
+                    <taxonomy>
+                      <id>9544</id>
+                      <scientific_name>Macaca mulatta</scientific_name>
+                      <common_name>Macaque</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSMMUP00000066266</accession>
+                      <location>11:83036155-83036721</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                   </clade>
                 </clade>
                 <clade branch_length="1.74621">
@@ -10309,20 +10309,6 @@
                                                                   <common_name>Cattle</common_name>
                                                                 </taxonomy>
                                                                 <clade branch_length="0">
-                                                                  <name>ENSBGRG00000020201</name>
-                                                                  <taxonomy>
-                                                                    <id>30521</id>
-                                                                    <scientific_name>Bos grunniens</scientific_name>
-                                                                    <common_name>Domestic yak</common_name>
-                                                                  </taxonomy>
-                                                                  <sequence>
-                                                                    <accession source="Ensembl">ENSBGRP00000032297</accession>
-                                                                    <name>TFR2-201</name>
-                                                                    <location>26:231470-244411</location>
-                                                                  </sequence>
-                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                                </clade>
-                                                                <clade branch_length="0">
                                                                   <name>ENSBMUG00000001365</name>
                                                                   <taxonomy>
                                                                     <id>72004</id>
@@ -10335,6 +10321,20 @@
                                                                     <location>JH880867.1:40715-51999</location>
                                                                   </sequence>
                                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                                </clade>
+                                                                <clade branch_length="0">
+                                                                  <name>ENSBGRG00000020201</name>
+                                                                  <taxonomy>
+                                                                    <id>30521</id>
+                                                                    <scientific_name>Bos grunniens</scientific_name>
+                                                                    <common_name>Domestic yak</common_name>
+                                                                  </taxonomy>
+                                                                  <sequence>
+                                                                    <accession source="Ensembl">ENSBGRP00000032297</accession>
+                                                                    <name>TFR2-201</name>
+                                                                    <location>26:231470-244411</location>
+                                                                  </sequence>
+                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                                 </clade>
                                                               </clade>
                                                             </clade>
@@ -11397,20 +11397,6 @@
                                                     <scientific_name>Rhinopithecus</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSRBIG00000039815</name>
-                                                    <taxonomy>
-                                                      <id>61621</id>
-                                                      <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                      <common_name>Black snub-nosed monkey</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSRBIP00000032008</accession>
-                                                      <name>TFR2-201</name>
-                                                      <location>MCGX01005405.1:337967-349862</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSRROG00000000044</name>
                                                     <taxonomy>
                                                       <id>61622</id>
@@ -11423,6 +11409,20 @@
                                                       <location>KN297815.1:825458-846622</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSRBIG00000039815</name>
+                                                    <taxonomy>
+                                                      <id>61621</id>
+                                                      <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                      <common_name>Black snub-nosed monkey</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSRBIP00000032008</accession>
+                                                      <name>TFR2-201</name>
+                                                      <location>MCGX01005405.1:337967-349862</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -15382,20 +15382,6 @@
                                                         <scientific_name>Rhinopithecus</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0.001284">
-                                                        <name>ENSRBIG00000001069</name>
-                                                        <taxonomy>
-                                                          <id>61621</id>
-                                                          <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                          <common_name>Black snub-nosed monkey</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSRBIP00000000298</accession>
-                                                          <name>FOLH1-202</name>
-                                                          <location>MCGX01006035.1:1771947-1845615</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                                      </clade>
-                                                      <clade branch_length="0.001284">
                                                         <name>ENSRROG00000044665</name>
                                                         <taxonomy>
                                                           <id>61622</id>
@@ -15408,6 +15394,20 @@
                                                           <location>KN298756.1:134012-203646</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                                      </clade>
+                                                      <clade branch_length="0.001284">
+                                                        <name>ENSRBIG00000001069</name>
+                                                        <taxonomy>
+                                                          <id>61621</id>
+                                                          <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                          <common_name>Black snub-nosed monkey</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSRBIP00000000298</accession>
+                                                          <name>FOLH1-202</name>
+                                                          <location>MCGX01006035.1:1771947-1845615</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -16560,19 +16560,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSSHBG00005005233</name>
-                                              <taxonomy>
-                                                <id>2489341</id>
-                                                <scientific_name>Strigops habroptila</scientific_name>
-                                                <common_name>Kakapo</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSSHBP00005006019</accession>
-                                                <location>2:95237854-95246439</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSSHBG00005005219</name>
                                               <taxonomy>
                                                 <id>2489341</id>
@@ -16582,6 +16569,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSSHBP00005006007</accession>
                                                 <location>2:95214113-95236448</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSSHBG00005005233</name>
+                                              <taxonomy>
+                                                <id>2489341</id>
+                                                <scientific_name>Strigops habroptila</scientific_name>
+                                                <common_name>Kakapo</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSSHBP00005006019</accession>
+                                                <location>2:95237854-95246439</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
                                             </clade>
@@ -16708,19 +16708,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSABRG00000022673</name>
-                                              <taxonomy>
-                                                <id>132585</id>
-                                                <scientific_name>Anser brachyrhynchus</scientific_name>
-                                                <common_name>Pink-footed goose</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSABRP00000027235</accession>
-                                                <location>NXHY01000070.1:1478522-1501450</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSABRG00000022672</name>
                                               <taxonomy>
                                                 <id>132585</id>
@@ -16730,6 +16717,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSABRP00000027233</accession>
                                                 <location>NXHY01000070.1:1468586-1476168</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSABRG00000022673</name>
+                                              <taxonomy>
+                                                <id>132585</id>
+                                                <scientific_name>Anser brachyrhynchus</scientific_name>
+                                                <common_name>Pink-footed goose</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSABRP00000027235</accession>
+                                                <location>NXHY01000070.1:1478522-1501450</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
                                             </clade>
@@ -16892,19 +16892,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSCABG00000005709</name>
-                                          <taxonomy>
-                                            <id>106734</id>
-                                            <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                            <common_name>Abingdon island giant tortoise</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCABP00000007549</accession>
-                                            <location>PKMU01008956.1:1278019-1288270</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCABG00000005707</name>
                                           <taxonomy>
                                             <id>106734</id>
@@ -16914,6 +16901,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSCABP00000007547</accession>
                                             <location>PKMU01008956.1:1241003-1277514</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCABG00000005709</name>
+                                          <taxonomy>
+                                            <id>106734</id>
+                                            <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                            <common_name>Abingdon island giant tortoise</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCABP00000007549</accession>
+                                            <location>PKMU01008956.1:1278019-1288270</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                                         </clade>
@@ -17088,19 +17088,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSLLTG00000003132</name>
-                                          <taxonomy>
-                                            <id>8630</id>
-                                            <scientific_name>Laticauda laticaudata</scientific_name>
-                                            <common_name>Blue-ringed sea krait</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSLLTP00000004162</accession>
-                                            <location>BHFT01025723.1:2086-11703</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSLLTG00000003156</name>
                                           <taxonomy>
                                             <id>8630</id>
@@ -17110,6 +17097,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSLLTP00000004201</accession>
                                             <location>BHFT01025723.1:32533-41706</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSLLTG00000003132</name>
+                                          <taxonomy>
+                                            <id>8630</id>
+                                            <scientific_name>Laticauda laticaudata</scientific_name>
+                                            <common_name>Blue-ringed sea krait</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSLLTP00000004162</accession>
+                                            <location>BHFT01025723.1:2086-11703</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
                                         </clade>

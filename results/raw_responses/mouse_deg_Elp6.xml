@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1112,20 +1112,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00845008773</name>
-                                            <taxonomy>
-                                              <id>9615</id>
-                                              <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                              <common_name>Dog</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00845011968</accession>
-                                              <name>ELP6-201</name>
-                                              <location>20:41882149-41893055</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00020014948</name>
                                             <taxonomy>
                                               <id>286419</id>
@@ -1138,6 +1124,20 @@
                                               <location>QKWQ01000751.1:17000249-17010334</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00845008773</name>
+                                            <taxonomy>
+                                              <id>9615</id>
+                                              <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                              <common_name>Dog</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00845011968</accession>
+                                              <name>ELP6-201</name>
+                                              <location>20:41882149-41893055</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.004984">
@@ -4055,6 +4055,63 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
+                              <confidence type="bootstrap">53</confidence>
+                              <taxonomy>
+                                <id>504568</id>
+                                <scientific_name>Salmoninae</scientific_name>
+                                <common_name>Trouts, salmons &amp; chars</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.00482">
+                                <confidence type="bootstrap">98</confidence>
+                                <taxonomy>
+                                  <id>8028</id>
+                                  <scientific_name>Salmo</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0.08602">
+                                  <name>ENSSSAG00000047795</name>
+                                  <taxonomy>
+                                    <id>8030</id>
+                                    <scientific_name>Salmo salar</scientific_name>
+                                    <common_name>Atlantic salmon</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSSAP00000167531</accession>
+                                    <name>ELP6-202</name>
+                                    <location>2:34467169-34477680</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                </clade>
+                                <clade branch_length="0.124893">
+                                  <name>ENSSTUG00000001618</name>
+                                  <taxonomy>
+                                    <id>8032</id>
+                                    <scientific_name>Salmo trutta</scientific_name>
+                                    <common_name>Brown trout</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSTUP00000003229</accession>
+                                    <name>elp6-201</name>
+                                    <location>3:54577703-54581507</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.218206">
+                                <name>ENSOKIG00005028397</name>
+                                <taxonomy>
+                                  <id>8019</id>
+                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                  <common_name>Coho salmon</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOKIP00005066087</accession>
+                                  <name>ELP6-201</name>
+                                  <location>LG13:61320908-61323171</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
                               <confidence type="bootstrap">3</confidence>
                               <taxonomy>
                                 <id>504568</id>
@@ -4130,63 +4187,6 @@
                                   <location>37:21360581-21364003</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="bootstrap">53</confidence>
-                              <taxonomy>
-                                <id>504568</id>
-                                <scientific_name>Salmoninae</scientific_name>
-                                <common_name>Trouts, salmons &amp; chars</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.00482">
-                                <confidence type="bootstrap">98</confidence>
-                                <taxonomy>
-                                  <id>8028</id>
-                                  <scientific_name>Salmo</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0.08602">
-                                  <name>ENSSSAG00000047795</name>
-                                  <taxonomy>
-                                    <id>8030</id>
-                                    <scientific_name>Salmo salar</scientific_name>
-                                    <common_name>Atlantic salmon</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSSAP00000167531</accession>
-                                    <name>ELP6-202</name>
-                                    <location>2:34467169-34477680</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                                </clade>
-                                <clade branch_length="0.124893">
-                                  <name>ENSSTUG00000001618</name>
-                                  <taxonomy>
-                                    <id>8032</id>
-                                    <scientific_name>Salmo trutta</scientific_name>
-                                    <common_name>Brown trout</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSTUP00000003229</accession>
-                                    <name>elp6-201</name>
-                                    <location>3:54577703-54581507</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.218206">
-                                <name>ENSOKIG00005028397</name>
-                                <taxonomy>
-                                  <id>8019</id>
-                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                  <common_name>Coho salmon</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOKIP00005066087</accession>
-                                  <name>ELP6-201</name>
-                                  <location>LG13:61320908-61323171</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                               </clade>
                             </clade>
                           </clade>

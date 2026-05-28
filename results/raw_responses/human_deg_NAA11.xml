@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>1437010</id>
@@ -304,20 +304,6 @@
                     <scientific_name>Rhinopithecus</scientific_name>
                   </taxonomy>
                   <clade branch_length="0">
-                    <name>ENSRBIG00000026628</name>
-                    <taxonomy>
-                      <id>61621</id>
-                      <scientific_name>Rhinopithecus bieti</scientific_name>
-                      <common_name>Black snub-nosed monkey</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSRBIP00000006477</accession>
-                      <name>NAA11-201</name>
-                      <location>MCGX01003624.1:1083833-1084522</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSRROG00000028403</name>
                     <taxonomy>
                       <id>61622</id>
@@ -330,6 +316,20 @@
                       <location>KN294883.1:266063-266752</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSRBIG00000026628</name>
+                    <taxonomy>
+                      <id>61621</id>
+                      <scientific_name>Rhinopithecus bieti</scientific_name>
+                      <common_name>Black snub-nosed monkey</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSRBIP00000006477</accession>
+                      <name>NAA11-201</name>
+                      <location>MCGX01003624.1:1083833-1084522</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                   </clade>
                 </clade>
               </clade>
@@ -612,20 +612,6 @@
                       <scientific_name>Panthera</scientific_name>
                     </taxonomy>
                     <clade branch_length="0.00325">
-                      <name>ENSPPRG00000017693</name>
-                      <taxonomy>
-                        <id>9691</id>
-                        <scientific_name>Panthera pardus</scientific_name>
-                        <common_name>Leopard</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSPPRP00000026756</accession>
-                        <name>NAA11-201</name>
-                        <location>KV860274.1:16603925-16604620</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                    </clade>
-                    <clade branch_length="0.00325">
                       <name>ENSPLOG00000013903</name>
                       <taxonomy>
                         <id>9689</id>
@@ -638,6 +624,20 @@
                         <location>B2:138609727-138610422</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                    </clade>
+                    <clade branch_length="0.00325">
+                      <name>ENSPPRG00000017693</name>
+                      <taxonomy>
+                        <id>9691</id>
+                        <scientific_name>Panthera pardus</scientific_name>
+                        <common_name>Leopard</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSPPRP00000026756</accession>
+                        <name>NAA11-201</name>
+                        <location>KV860274.1:16603925-16604620</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                     </clade>
                   </clade>
                   <clade branch_length="0.001615">
@@ -775,42 +775,6 @@
                             <common_name>Cattle</common_name>
                           </taxonomy>
                           <clade branch_length="0.001613">
-                            <confidence type="bootstrap">100</confidence>
-                            <taxonomy>
-                              <id>9903</id>
-                              <scientific_name>Bos</scientific_name>
-                              <common_name>Cattle</common_name>
-                            </taxonomy>
-                            <clade branch_length="0">
-                              <name>ENSBTAG00000013149</name>
-                              <taxonomy>
-                                <id>9913</id>
-                                <scientific_name>Bos taurus reference breed</scientific_name>
-                                <common_name>Cattle</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSBTAP00000101690</accession>
-                                <name>NAA11-203</name>
-                                <location>6:94022755-94039411</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                            </clade>
-                            <clade branch_length="0">
-                              <name>ENSBIXG00005022145</name>
-                              <taxonomy>
-                                <id>30522</id>
-                                <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                <common_name>Hybrid - Bos Indicus</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSBIXP00005018869</accession>
-                                <name>NAA11-201</name>
-                                <location>6:93600188-93600877</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.001613">
                             <confidence type="bootstrap">86</confidence>
                             <taxonomy>
                               <id>9903</id>
@@ -844,6 +808,42 @@
                                 <location>6:26456114-26456803</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.001613">
+                            <confidence type="bootstrap">100</confidence>
+                            <taxonomy>
+                              <id>9903</id>
+                              <scientific_name>Bos</scientific_name>
+                              <common_name>Cattle</common_name>
+                            </taxonomy>
+                            <clade branch_length="0">
+                              <name>ENSBIXG00005022145</name>
+                              <taxonomy>
+                                <id>30522</id>
+                                <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                <common_name>Hybrid - Bos Indicus</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSBIXP00005018869</accession>
+                                <name>NAA11-201</name>
+                                <location>6:93600188-93600877</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSBTAG00000013149</name>
+                              <taxonomy>
+                                <id>9913</id>
+                                <scientific_name>Bos taurus reference breed</scientific_name>
+                                <common_name>Cattle</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSBTAP00000101690</accession>
+                                <name>NAA11-203</name>
+                                <location>6:94022755-94039411</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                             </clade>
                           </clade>
                         </clade>

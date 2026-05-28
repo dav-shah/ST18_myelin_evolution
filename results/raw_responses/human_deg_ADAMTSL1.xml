@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1148,19 +1148,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <name>ENSLACG00000017500</name>
-                <taxonomy>
-                  <id>7897</id>
-                  <scientific_name>Latimeria chalumnae</scientific_name>
-                  <common_name>Coelacanth</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSLACP00000019905</accession>
-                  <location>JH126657.1:2148094-2279604</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-              </clade>
-              <clade branch_length="0">
                 <name>ENSLACG00000017117</name>
                 <taxonomy>
                   <id>7897</id>
@@ -1170,6 +1157,19 @@
                 <sequence>
                   <accession source="Ensembl">ENSLACP00000019465</accession>
                   <location>JH126657.1:1915211-2139199</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+              </clade>
+              <clade branch_length="0">
+                <name>ENSLACG00000017500</name>
+                <taxonomy>
+                  <id>7897</id>
+                  <scientific_name>Latimeria chalumnae</scientific_name>
+                  <common_name>Coelacanth</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSLACP00000019905</accession>
+                  <location>JH126657.1:2148094-2279604</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
               </clade>
@@ -1334,44 +1334,6 @@
                             <clade branch_length="0">
                               <confidence type="duplication_confidence_score">1</confidence>
                               <taxonomy>
-                                <id>8673</id>
-                                <scientific_name>Pseudonaja textilis</scientific_name>
-                                <common_name>Eastern brown snake</common_name>
-                              </taxonomy>
-                              <events>
-                                <type>speciation_or_duplication</type>
-                                <duplications>1</duplications>
-                              </events>
-                              <clade branch_length="0">
-                                <name>ENSPTXG00000015755</name>
-                                <taxonomy>
-                                  <id>8673</id>
-                                  <scientific_name>Pseudonaja textilis</scientific_name>
-                                  <common_name>Eastern brown snake</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPTXP00000022768</accession>
-                                  <location>ULFR01000106.1:1756688-1887809</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSPTXG00000015756</name>
-                                <taxonomy>
-                                  <id>8673</id>
-                                  <scientific_name>Pseudonaja textilis</scientific_name>
-                                  <common_name>Eastern brown snake</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPTXP00000022771</accession>
-                                  <location>ULFR01000106.1:1931097-1981892</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="duplication_confidence_score">1</confidence>
-                              <taxonomy>
                                 <id>8663</id>
                                 <scientific_name>Notechis scutatus</scientific_name>
                                 <common_name>Mainland tiger snake</common_name>
@@ -1405,6 +1367,44 @@
                                   <location>ULFQ01000130.1:2015630-2069595</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <confidence type="duplication_confidence_score">1</confidence>
+                              <taxonomy>
+                                <id>8673</id>
+                                <scientific_name>Pseudonaja textilis</scientific_name>
+                                <common_name>Eastern brown snake</common_name>
+                              </taxonomy>
+                              <events>
+                                <type>speciation_or_duplication</type>
+                                <duplications>1</duplications>
+                              </events>
+                              <clade branch_length="0">
+                                <name>ENSPTXG00000015756</name>
+                                <taxonomy>
+                                  <id>8673</id>
+                                  <scientific_name>Pseudonaja textilis</scientific_name>
+                                  <common_name>Eastern brown snake</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPTXP00000022771</accession>
+                                  <location>ULFR01000106.1:1931097-1981892</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSPTXG00000015755</name>
+                                <taxonomy>
+                                  <id>8673</id>
+                                  <scientific_name>Pseudonaja textilis</scientific_name>
+                                  <common_name>Eastern brown snake</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPTXP00000022768</accession>
+                                  <location>ULFR01000106.1:1756688-1887809</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                               </clade>
                             </clade>
                           </clade>
@@ -1528,19 +1528,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSAPLG00000006616</name>
-                                <taxonomy>
-                                  <id>8840</id>
-                                  <scientific_name>Anas platyrhynchos platyrhynchos</scientific_name>
-                                  <common_name>Duck</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSAPLP00000029750</accession>
-                                  <location>Z:35090704-35504470</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSAPLG00000006493</name>
                                 <taxonomy>
                                   <id>8840</id>
@@ -1550,6 +1537,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSAPLP00000006089</accession>
                                   <location>Z:35515617-35563575</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSAPLG00000006616</name>
+                                <taxonomy>
+                                  <id>8840</id>
+                                  <scientific_name>Anas platyrhynchos platyrhynchos</scientific_name>
+                                  <common_name>Duck</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSAPLP00000029750</accession>
+                                  <location>Z:35090704-35504470</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
                               </clade>
@@ -1650,19 +1650,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSSHBG00005020084</name>
-                                <taxonomy>
-                                  <id>2489341</id>
-                                  <scientific_name>Strigops habroptila</scientific_name>
-                                  <common_name>Kakapo</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSHBP00005024090</accession>
-                                  <location>3:66934031-67105826</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSSHBG00005020078</name>
                                 <taxonomy>
                                   <id>2489341</id>
@@ -1672,6 +1659,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSSHBP00005024086</accession>
                                   <location>3:66794521-66839801</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSSHBG00005020084</name>
+                                <taxonomy>
+                                  <id>2489341</id>
+                                  <scientific_name>Strigops habroptila</scientific_name>
+                                  <common_name>Kakapo</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSHBP00005024090</accession>
+                                  <location>3:66934031-67105826</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
                               </clade>
@@ -1991,19 +1991,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSSHAG00000012335</name>
-                            <taxonomy>
-                              <id>9305</id>
-                              <scientific_name>Sarcophilus harrisii</scientific_name>
-                              <common_name>Tasmanian devil</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSSHAP00000014445</accession>
-                              <location>1:102179975-102372141</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sarcophilus_harrisii</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSSHAG00000027232</name>
                             <taxonomy>
                               <id>9305</id>
@@ -2013,6 +2000,19 @@
                             <sequence>
                               <accession source="Ensembl">ENSSHAP00000038669</accession>
                               <location>1:101996483-102044214</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sarcophilus_harrisii</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSSHAG00000012335</name>
+                            <taxonomy>
+                              <id>9305</id>
+                              <scientific_name>Sarcophilus harrisii</scientific_name>
+                              <common_name>Tasmanian devil</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSSHAP00000014445</accession>
+                              <location>1:102179975-102372141</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sarcophilus_harrisii</property>
                           </clade>
@@ -2965,19 +2965,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSDORG00000025399</name>
-                                          <taxonomy>
-                                            <id>10020</id>
-                                            <scientific_name>Dipodomys ordii</scientific_name>
-                                            <common_name>Kangaroo rat</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSDORP00000026643</accession>
-                                            <location>KN672399.1:4703769-4795601</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSDORG00000024977</name>
                                           <taxonomy>
                                             <id>10020</id>
@@ -2987,6 +2974,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSDORP00000027408</accession>
                                             <location>KN672399.1:4410410-4616537</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSDORG00000025399</name>
+                                          <taxonomy>
+                                            <id>10020</id>
+                                            <scientific_name>Dipodomys ordii</scientific_name>
+                                            <common_name>Kangaroo rat</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSDORP00000026643</accession>
+                                            <location>KN672399.1:4703769-4795601</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
                                         </clade>
@@ -4122,19 +4122,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSUMAG00000017219</name>
-                                              <taxonomy>
-                                                <id>29073</id>
-                                                <scientific_name>Ursus maritimus</scientific_name>
-                                                <common_name>Polar bear</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSUMAP00000023676</accession>
-                                                <location>KK498587.1:1995486-2114451</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSUMAG00000017257</name>
                                               <taxonomy>
                                                 <id>29073</id>
@@ -4144,6 +4131,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSUMAP00000023735</accession>
                                                 <location>KK498587.1:2240113-2367328</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSUMAG00000017219</name>
+                                              <taxonomy>
+                                                <id>29073</id>
+                                                <scientific_name>Ursus maritimus</scientific_name>
+                                                <common_name>Polar bear</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSUMAP00000023676</accession>
+                                                <location>KK498587.1:1995486-2114451</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                             </clade>

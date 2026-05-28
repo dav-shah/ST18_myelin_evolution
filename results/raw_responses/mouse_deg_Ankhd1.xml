@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -122,6 +122,62 @@
                           <duplications>1</duplications>
                         </events>
                         <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                        <clade branch_length="0">
+                          <taxonomy>
+                            <id>9347</id>
+                            <scientific_name>Eutheria</scientific_name>
+                            <common_name>Placentals</common_name>
+                          </taxonomy>
+                          <clade branch_length="0.008464">
+                            <confidence type="bootstrap">27</confidence>
+                            <taxonomy>
+                              <id>311790</id>
+                              <scientific_name>Afrotheria</scientific_name>
+                              <common_name>African mammals</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.027193">
+                              <name>ENSPCAG00000009242</name>
+                              <taxonomy>
+                                <id>9813</id>
+                                <scientific_name>Procavia capensis</scientific_name>
+                                <common_name>Hyrax</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPCAP00000008713</accession>
+                                <location>GeneScaffold_5170:25528-155833</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">procavia_capensis</property>
+                            </clade>
+                            <clade branch_length="0.059105">
+                              <name>ENSETEG00000010944</name>
+                              <taxonomy>
+                                <id>9371</id>
+                                <scientific_name>Echinops telfairi</scientific_name>
+                                <common_name>Lesser hedgehog tenrec</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSETEP00000008882</accession>
+                                <name>ANKRD17-201</name>
+                                <location>GeneScaffold_5920:87990-173634</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">echinops_telfairi</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.029053">
+                            <name>ENSDNOG00000014851</name>
+                            <taxonomy>
+                              <id>9361</id>
+                              <scientific_name>Dasypus novemcinctus</scientific_name>
+                              <common_name>Armadillo</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSDNOP00000018494</accession>
+                              <name>ANKRD17-201</name>
+                              <location>JH578805.1:101503-253086</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dasypus_novemcinctus</property>
+                          </clade>
+                        </clade>
                         <clade branch_length="0">
                           <taxonomy>
                             <id>9347</id>
@@ -2021,62 +2077,6 @@
                               <location>GeneScaffold_3269:5880-80165</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">choloepus_hoffmanni</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
-                          <taxonomy>
-                            <id>9347</id>
-                            <scientific_name>Eutheria</scientific_name>
-                            <common_name>Placentals</common_name>
-                          </taxonomy>
-                          <clade branch_length="0.008464">
-                            <confidence type="bootstrap">27</confidence>
-                            <taxonomy>
-                              <id>311790</id>
-                              <scientific_name>Afrotheria</scientific_name>
-                              <common_name>African mammals</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.027193">
-                              <name>ENSPCAG00000009242</name>
-                              <taxonomy>
-                                <id>9813</id>
-                                <scientific_name>Procavia capensis</scientific_name>
-                                <common_name>Hyrax</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPCAP00000008713</accession>
-                                <location>GeneScaffold_5170:25528-155833</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">procavia_capensis</property>
-                            </clade>
-                            <clade branch_length="0.059105">
-                              <name>ENSETEG00000010944</name>
-                              <taxonomy>
-                                <id>9371</id>
-                                <scientific_name>Echinops telfairi</scientific_name>
-                                <common_name>Lesser hedgehog tenrec</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSETEP00000008882</accession>
-                                <name>ANKRD17-201</name>
-                                <location>GeneScaffold_5920:87990-173634</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">echinops_telfairi</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.029053">
-                            <name>ENSDNOG00000014851</name>
-                            <taxonomy>
-                              <id>9361</id>
-                              <scientific_name>Dasypus novemcinctus</scientific_name>
-                              <common_name>Armadillo</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSDNOP00000018494</accession>
-                              <name>ANKRD17-201</name>
-                              <location>JH578805.1:101503-253086</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dasypus_novemcinctus</property>
                           </clade>
                         </clade>
                       </clade>
@@ -4895,6 +4895,44 @@
                                           <clade branch_length="0">
                                             <confidence type="duplication_confidence_score">1</confidence>
                                             <taxonomy>
+                                              <id>74533</id>
+                                              <scientific_name>Panthera tigris altaica</scientific_name>
+                                              <common_name>Tiger</common_name>
+                                            </taxonomy>
+                                            <events>
+                                              <type>speciation_or_duplication</type>
+                                              <duplications>1</duplications>
+                                            </events>
+                                            <clade branch_length="0">
+                                              <name>ENSPTIG00000009082</name>
+                                              <taxonomy>
+                                                <id>74533</id>
+                                                <scientific_name>Panthera tigris altaica</scientific_name>
+                                                <common_name>Tiger</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPTIP00000007441</accession>
+                                                <location>KE721701.1:4863125-4875724</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPTIG00000007099</name>
+                                              <taxonomy>
+                                                <id>74533</id>
+                                                <scientific_name>Panthera tigris altaica</scientific_name>
+                                                <common_name>Tiger</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPTIP00000004653</accession>
+                                                <location>KE721701.1:4746436-4818645</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <confidence type="duplication_confidence_score">1</confidence>
+                                            <taxonomy>
                                               <id>9691</id>
                                               <scientific_name>Panthera pardus</scientific_name>
                                               <common_name>Leopard</common_name>
@@ -4929,44 +4967,6 @@
                                                 <location>KV860370.1:3714228-3726830</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="duplication_confidence_score">1</confidence>
-                                            <taxonomy>
-                                              <id>74533</id>
-                                              <scientific_name>Panthera tigris altaica</scientific_name>
-                                              <common_name>Tiger</common_name>
-                                            </taxonomy>
-                                            <events>
-                                              <type>speciation_or_duplication</type>
-                                              <duplications>1</duplications>
-                                            </events>
-                                            <clade branch_length="0">
-                                              <name>ENSPTIG00000007099</name>
-                                              <taxonomy>
-                                                <id>74533</id>
-                                                <scientific_name>Panthera tigris altaica</scientific_name>
-                                                <common_name>Tiger</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPTIP00000004653</accession>
-                                                <location>KE721701.1:4746436-4818645</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSPTIG00000009082</name>
-                                              <taxonomy>
-                                                <id>74533</id>
-                                                <scientific_name>Panthera tigris altaica</scientific_name>
-                                                <common_name>Tiger</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPTIP00000007441</accession>
-                                                <location>KE721701.1:4863125-4875724</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -5195,19 +5195,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSAPLG00000002418</name>
-                                        <taxonomy>
-                                          <id>8840</id>
-                                          <scientific_name>Anas platyrhynchos platyrhynchos</scientific_name>
-                                          <common_name>Duck</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSAPLP00000001902</accession>
-                                          <location>14:8179069-8257284</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSAPLG00000024900</name>
                                         <taxonomy>
                                           <id>8840</id>
@@ -5217,6 +5204,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSAPLP00000032406</accession>
                                           <location>14:8264662-8281858</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSAPLG00000002418</name>
+                                        <taxonomy>
+                                          <id>8840</id>
+                                          <scientific_name>Anas platyrhynchos platyrhynchos</scientific_name>
+                                          <common_name>Duck</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSAPLP00000001902</accession>
+                                          <location>14:8179069-8257284</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
                                       </clade>
@@ -5861,19 +5861,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSAMXG00000039176</name>
-                                      <taxonomy>
-                                        <id>7994</id>
-                                        <scientific_name>Astyanax mexicanus</scientific_name>
-                                        <common_name>Mexican tetra</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSAMXP00000041010</accession>
-                                        <location>14:11546485-11551735</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSAMXG00000042858</name>
                                       <taxonomy>
                                         <id>7994</id>
@@ -5884,6 +5871,19 @@
                                         <accession source="Ensembl">ENSAMXP00000049774</accession>
                                         <name>ankhd1-201</name>
                                         <location>14:11532470-11537026</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSAMXG00000039176</name>
+                                      <taxonomy>
+                                        <id>7994</id>
+                                        <scientific_name>Astyanax mexicanus</scientific_name>
+                                        <common_name>Mexican tetra</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSAMXP00000041010</accession>
+                                        <location>14:11546485-11551735</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
                                     </clade>
@@ -7796,19 +7796,6 @@
             <duplications>1</duplications>
           </events>
           <clade branch_length="0">
-            <name>ENSCING00000006550</name>
-            <taxonomy>
-              <id>7719</id>
-              <scientific_name>Ciona intestinalis</scientific_name>
-              <common_name>C.intestinalis</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSCINP00000013468</accession>
-              <location>9:966036-976286</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
-          </clade>
-          <clade branch_length="0">
             <name>ENSCING00000019538</name>
             <taxonomy>
               <id>7719</id>
@@ -7818,6 +7805,19 @@
             <sequence>
               <accession source="Ensembl">ENSCINP00000036199</accession>
               <location>9:979598-981706</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
+          </clade>
+          <clade branch_length="0">
+            <name>ENSCING00000006550</name>
+            <taxonomy>
+              <id>7719</id>
+              <scientific_name>Ciona intestinalis</scientific_name>
+              <common_name>C.intestinalis</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSCINP00000013468</accession>
+              <location>9:966036-976286</location>
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
           </clade>

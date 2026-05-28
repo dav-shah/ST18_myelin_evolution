@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -995,20 +995,6 @@
                                       <common_name>Gray wolf</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSCAFG00845001778</name>
-                                      <taxonomy>
-                                        <id>9615</id>
-                                        <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                        <common_name>Dog</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCAFP00845002491</accession>
-                                        <name>IFT46-201</name>
-                                        <location>5:15112824-15153379</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSCAFG00020000349</name>
                                       <taxonomy>
                                         <id>286419</id>
@@ -1021,6 +1007,20 @@
                                         <location>QKWQ01001341.1:15157768-15175515</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSCAFG00845001778</name>
+                                      <taxonomy>
+                                        <id>9615</id>
+                                        <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                        <common_name>Dog</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCAFP00845002491</accession>
+                                        <name>IFT46-201</name>
+                                        <location>5:15112824-15153379</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.001197">
@@ -1367,42 +1367,6 @@
                                         <common_name>Cattle</common_name>
                                       </taxonomy>
                                       <clade branch_length="0.001189">
-                                        <confidence type="bootstrap">96</confidence>
-                                        <taxonomy>
-                                          <id>9903</id>
-                                          <scientific_name>Bos</scientific_name>
-                                          <common_name>Cattle</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <name>ENSBGRG00000021052</name>
-                                          <taxonomy>
-                                            <id>30521</id>
-                                            <scientific_name>Bos grunniens</scientific_name>
-                                            <common_name>Domestic yak</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBGRP00000034115</accession>
-                                            <name>IFT46-203</name>
-                                            <location>13:58313851-58328311</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSBMUG00000011920</name>
-                                          <taxonomy>
-                                            <id>72004</id>
-                                            <scientific_name>Bos mutus</scientific_name>
-                                            <common_name>Wild yak</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBMUP00000015714</accession>
-                                            <name>IFT46-201</name>
-                                            <location>JH881271.1:3169446-3181371</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.001189">
                                         <confidence type="bootstrap">36</confidence>
                                         <taxonomy>
                                           <id>9903</id>
@@ -1436,6 +1400,42 @@
                                             <location>15:55081025-55097702</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.001189">
+                                        <confidence type="bootstrap">96</confidence>
+                                        <taxonomy>
+                                          <id>9903</id>
+                                          <scientific_name>Bos</scientific_name>
+                                          <common_name>Cattle</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <name>ENSBGRG00000021052</name>
+                                          <taxonomy>
+                                            <id>30521</id>
+                                            <scientific_name>Bos grunniens</scientific_name>
+                                            <common_name>Domestic yak</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBGRP00000034115</accession>
+                                            <name>IFT46-203</name>
+                                            <location>13:58313851-58328311</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSBMUG00000011920</name>
+                                          <taxonomy>
+                                            <id>72004</id>
+                                            <scientific_name>Bos mutus</scientific_name>
+                                            <common_name>Wild yak</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBMUP00000015714</accession>
+                                            <name>IFT46-201</name>
+                                            <location>JH881271.1:3169446-3181371</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -2623,20 +2623,6 @@
                                         <scientific_name>Rhinopithecus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSRROG00000036612</name>
-                                        <taxonomy>
-                                          <id>61622</id>
-                                          <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                          <common_name>Golden snub-nosed monkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSRROP00000025757</accession>
-                                          <name>IFT46-201</name>
-                                          <location>KN296158.1:1428172-1450618</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSRBIG00000030687</name>
                                         <taxonomy>
                                           <id>61621</id>
@@ -2649,6 +2635,20 @@
                                           <location>MCGX01004854.1:270842-285838</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSRROG00000036612</name>
+                                        <taxonomy>
+                                          <id>61622</id>
+                                          <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                          <common_name>Golden snub-nosed monkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSRROP00000025757</accession>
+                                          <name>IFT46-201</name>
+                                          <location>KN296158.1:1428172-1450618</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                       </clade>
                                     </clade>
                                   </clade>

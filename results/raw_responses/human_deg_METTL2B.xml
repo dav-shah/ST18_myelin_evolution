@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -387,19 +387,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSMMMG00000009369</name>
-                                              <taxonomy>
-                                                <id>9994</id>
-                                                <scientific_name>Marmota marmota marmota</scientific_name>
-                                                <common_name>Alpine marmot</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMMMP00000010518</accession>
-                                                <location>CZRN01000098.1:32586-33948</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMMMG00000009363</name>
                                               <taxonomy>
                                                 <id>9994</id>
@@ -410,6 +397,19 @@
                                                 <accession source="Ensembl">ENSMMMP00000010507</accession>
                                                 <name>Mettl2a-201</name>
                                                 <location>CZRN01000098.1:19507-31591</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMMMG00000009369</name>
+                                              <taxonomy>
+                                                <id>9994</id>
+                                                <scientific_name>Marmota marmota marmota</scientific_name>
+                                                <common_name>Alpine marmot</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMMMP00000010518</accession>
+                                                <location>CZRN01000098.1:32586-33948</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
                                             </clade>
@@ -1196,20 +1196,6 @@
                                                   <common_name>Gray wolf</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSCAFG00845016652</name>
-                                                  <taxonomy>
-                                                    <id>9615</id>
-                                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                    <common_name>Dog</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCAFP00845023201</accession>
-                                                    <name>METTL2A-201</name>
-                                                    <location>9:12308426-12323641</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSCAFG00020026820</name>
                                                   <taxonomy>
                                                     <id>286419</id>
@@ -1222,6 +1208,20 @@
                                                     <location>QKWQ01000317.1:6170882-6184081</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSCAFG00845016652</name>
+                                                  <taxonomy>
+                                                    <id>9615</id>
+                                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                    <common_name>Dog</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCAFP00845023201</accession>
+                                                    <name>METTL2A-201</name>
+                                                    <location>9:12308426-12323641</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -4159,6 +4159,63 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <confidence type="bootstrap">3</confidence>
+                            <taxonomy>
+                              <id>504568</id>
+                              <scientific_name>Salmoninae</scientific_name>
+                              <common_name>Trouts, salmons &amp; chars</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.009929">
+                              <confidence type="bootstrap">93</confidence>
+                              <taxonomy>
+                                <id>8016</id>
+                                <scientific_name>Oncorhynchus</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.006775">
+                                <name>ENSOMYG00000056388</name>
+                                <taxonomy>
+                                  <id>8022</id>
+                                  <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                  <common_name>Rainbow trout</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOMYP00000081283</accession>
+                                  <name>mettl2a-201</name>
+                                  <location>12:69572938-69584882</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                              </clade>
+                              <clade branch_length="0.008559">
+                                <name>ENSOKIG00005023799</name>
+                                <taxonomy>
+                                  <id>8019</id>
+                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                  <common_name>Coho salmon</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOKIP00005055756</accession>
+                                  <name>mettl2a-201</name>
+                                  <location>LG6:69392053-69406015</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.015601">
+                              <name>ENSHHUG00000040609</name>
+                              <taxonomy>
+                                <id>62062</id>
+                                <scientific_name>Hucho hucho</scientific_name>
+                                <common_name>Huchen</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSHHUP00000068899</accession>
+                                <name>mettl2a-201</name>
+                                <location>QNTS01001567.1:173293-179395</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <taxonomy>
                               <id>504568</id>
                               <scientific_name>Salmoninae</scientific_name>
@@ -4231,63 +4288,6 @@
                                 <accession source="Ensembl">ENSHHUP00000044185</accession>
                                 <name>mettl2a-201</name>
                                 <location>QNTS01000780.1:22930-32463</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">3</confidence>
-                            <taxonomy>
-                              <id>504568</id>
-                              <scientific_name>Salmoninae</scientific_name>
-                              <common_name>Trouts, salmons &amp; chars</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.009929">
-                              <confidence type="bootstrap">93</confidence>
-                              <taxonomy>
-                                <id>8016</id>
-                                <scientific_name>Oncorhynchus</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0.006775">
-                                <name>ENSOMYG00000056388</name>
-                                <taxonomy>
-                                  <id>8022</id>
-                                  <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                  <common_name>Rainbow trout</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOMYP00000081283</accession>
-                                  <name>mettl2a-201</name>
-                                  <location>12:69572938-69584882</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                              </clade>
-                              <clade branch_length="0.008559">
-                                <name>ENSOKIG00005023799</name>
-                                <taxonomy>
-                                  <id>8019</id>
-                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                  <common_name>Coho salmon</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOKIP00005055756</accession>
-                                  <name>mettl2a-201</name>
-                                  <location>LG6:69392053-69406015</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.015601">
-                              <name>ENSHHUG00000040609</name>
-                              <taxonomy>
-                                <id>62062</id>
-                                <scientific_name>Hucho hucho</scientific_name>
-                                <common_name>Huchen</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSHHUP00000068899</accession>
-                                <name>mettl2a-201</name>
-                                <location>QNTS01001567.1:173293-179395</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                             </clade>

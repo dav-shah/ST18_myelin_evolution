@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -359,20 +359,6 @@
                                       <common_name>Gray wolf</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSCAFG00020012890</name>
-                                      <taxonomy>
-                                        <id>286419</id>
-                                        <scientific_name>Canis lupus dingo</scientific_name>
-                                        <common_name>Dingo</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCAFP00020016063</accession>
-                                        <name>PEBP4-201</name>
-                                        <location>QKWQ01001821.1:34519301-34766400</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSCAFG00845018869</name>
                                       <taxonomy>
                                         <id>9615</id>
@@ -385,6 +371,20 @@
                                         <location>25:34535120-34784085</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSCAFG00020012890</name>
+                                      <taxonomy>
+                                        <id>286419</id>
+                                        <scientific_name>Canis lupus dingo</scientific_name>
+                                        <common_name>Dingo</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCAFP00020016063</accession>
+                                        <name>PEBP4-201</name>
+                                        <location>QKWQ01001821.1:34519301-34766400</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.060419">
@@ -599,6 +599,41 @@
                                           <common_name>Cattle</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <taxonomy>
+                                            <id>9903</id>
+                                            <scientific_name>Bos</scientific_name>
+                                            <common_name>Cattle</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.048607">
+                                            <name>ENSBGRG00000013188</name>
+                                            <taxonomy>
+                                              <id>30521</id>
+                                              <scientific_name>Bos grunniens</scientific_name>
+                                              <common_name>Domestic yak</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSBGRP00000020920</accession>
+                                              <name>PEBP4-202</name>
+                                              <location>7:4950733-5227330</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                          </clade>
+                                          <clade branch_length="0.16187">
+                                            <name>ENSBIXG00005026205</name>
+                                            <taxonomy>
+                                              <id>30522</id>
+                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                              <common_name>Hybrid - Bos Indicus</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSBIXP00005023470</accession>
+                                              <name>PEBP4-201</name>
+                                              <location>8:69747953-69971429</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">82</confidence>
                                           <taxonomy>
                                             <id>9903</id>
@@ -632,41 +667,6 @@
                                               <location>JH881078.1:1584133-1809728</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <taxonomy>
-                                            <id>9903</id>
-                                            <scientific_name>Bos</scientific_name>
-                                            <common_name>Cattle</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.048607">
-                                            <name>ENSBGRG00000013188</name>
-                                            <taxonomy>
-                                              <id>30521</id>
-                                              <scientific_name>Bos grunniens</scientific_name>
-                                              <common_name>Domestic yak</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSBGRP00000020920</accession>
-                                              <name>PEBP4-202</name>
-                                              <location>7:4950733-5227330</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                          </clade>
-                                          <clade branch_length="0.16187">
-                                            <name>ENSBIXG00005026205</name>
-                                            <taxonomy>
-                                              <id>30522</id>
-                                              <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                              <common_name>Hybrid - Bos Indicus</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSBIXP00005023470</accession>
-                                              <name>PEBP4-201</name>
-                                              <location>8:69747953-69971429</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                           </clade>
                                         </clade>
                                       </clade>

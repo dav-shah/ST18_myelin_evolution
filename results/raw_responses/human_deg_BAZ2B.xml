@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -197,6 +197,42 @@
                                   <common_name>Turkeys</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <confidence type="bootstrap">7</confidence>
+                                  <taxonomy>
+                                    <id>9005</id>
+                                    <scientific_name>Phasianidae</scientific_name>
+                                    <common_name>Turkeys</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.014802">
+                                    <name>ENSGALG00010010965</name>
+                                    <taxonomy>
+                                      <id>9031</id>
+                                      <scientific_name>Gallus gallus reference breed</scientific_name>
+                                      <common_name>Chicken</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSGALP00010014894</accession>
+                                      <name>BAZ2B-204</name>
+                                      <location>7:36165488-36273093</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gallus_gallus</property>
+                                  </clade>
+                                  <clade branch_length="0.022171">
+                                    <name>ENSCJPG00005020810</name>
+                                    <taxonomy>
+                                      <id>93934</id>
+                                      <scientific_name>Coturnix japonica</scientific_name>
+                                      <common_name>Japanese quail</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCJPP00005026966</accession>
+                                      <name>BAZ2B-201</name>
+                                      <location>7:33312787-33356726</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="duplication_confidence_score">1</confidence>
                                   <taxonomy>
                                     <id>9103</id>
@@ -232,42 +268,6 @@
                                       <location>7:28151036-28169685</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="bootstrap">7</confidence>
-                                  <taxonomy>
-                                    <id>9005</id>
-                                    <scientific_name>Phasianidae</scientific_name>
-                                    <common_name>Turkeys</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.014802">
-                                    <name>ENSGALG00010010965</name>
-                                    <taxonomy>
-                                      <id>9031</id>
-                                      <scientific_name>Gallus gallus reference breed</scientific_name>
-                                      <common_name>Chicken</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSGALP00010014894</accession>
-                                      <name>BAZ2B-204</name>
-                                      <location>7:36165488-36273093</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gallus_gallus</property>
-                                  </clade>
-                                  <clade branch_length="0.022171">
-                                    <name>ENSCJPG00005020810</name>
-                                    <taxonomy>
-                                      <id>93934</id>
-                                      <scientific_name>Coturnix japonica</scientific_name>
-                                      <common_name>Japanese quail</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCJPP00005026966</accession>
-                                      <name>BAZ2B-201</name>
-                                      <location>7:33312787-33356726</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -329,19 +329,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSSCAG00000004552</name>
-                                            <taxonomy>
-                                              <id>9135</id>
-                                              <scientific_name>Serinus canaria</scientific_name>
-                                              <common_name>Common canary</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSSCAP00000005745</accession>
-                                              <location>HG009217.1:111223-170274</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSSCAG00000004560</name>
                                             <taxonomy>
                                               <id>9135</id>
@@ -351,6 +338,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSSCAP00000005763</accession>
                                               <location>HG009217.1:176187-186327</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSSCAG00000004552</name>
+                                            <taxonomy>
+                                              <id>9135</id>
+                                              <scientific_name>Serinus canaria</scientific_name>
+                                              <common_name>Common canary</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSSCAP00000005745</accession>
+                                              <location>HG009217.1:111223-170274</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                                           </clade>
@@ -1322,19 +1322,6 @@
                                                       <duplications>1</duplications>
                                                     </events>
                                                     <clade branch_length="0">
-                                                      <name>ENSMAUG00000007486</name>
-                                                      <taxonomy>
-                                                        <id>10036</id>
-                                                        <scientific_name>Mesocricetus auratus</scientific_name>
-                                                        <common_name>Golden Hamster</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMAUP00000005425</accession>
-                                                        <location>KB708143.1:20171245-20173574</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMAUG00000008617</name>
                                                       <taxonomy>
                                                         <id>10036</id>
@@ -1344,6 +1331,19 @@
                                                       <sequence>
                                                         <accession source="Ensembl">ENSMAUP00000006772</accession>
                                                         <location>KB708143.1:20236738-20277754</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMAUG00000007486</name>
+                                                      <taxonomy>
+                                                        <id>10036</id>
+                                                        <scientific_name>Mesocricetus auratus</scientific_name>
+                                                        <common_name>Golden Hamster</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMAUP00000005425</accession>
+                                                        <location>KB708143.1:20171245-20173574</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
                                                     </clade>
@@ -2742,6 +2742,19 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
+                                                <name>ENSCHIG00000017676</name>
+                                                <taxonomy>
+                                                  <id>9925</id>
+                                                  <scientific_name>Capra hircus reference breed</scientific_name>
+                                                  <common_name>Goat</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCHIP00000018093</accession>
+                                                  <location>2:99137095-99162492</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <name>ENSCHIG00000022217</name>
                                                 <taxonomy>
                                                   <id>9925</id>
@@ -2752,19 +2765,6 @@
                                                   <accession source="Ensembl">ENSCHIP00000025480</accession>
                                                   <name>BAZ2B-203</name>
                                                   <location>2:99177034-99461964</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSCHIG00000017676</name>
-                                                <taxonomy>
-                                                  <id>9925</id>
-                                                  <scientific_name>Capra hircus reference breed</scientific_name>
-                                                  <common_name>Goat</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCHIP00000018093</accession>
-                                                  <location>2:99137095-99162492</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
                                               </clade>
@@ -3315,19 +3315,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSAMXG00000039313</name>
-                                  <taxonomy>
-                                    <id>7994</id>
-                                    <scientific_name>Astyanax mexicanus</scientific_name>
-                                    <common_name>Mexican tetra</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSAMXP00000041031</accession>
-                                    <location>19:394670-405362</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSAMXG00000009943</name>
                                   <taxonomy>
                                     <id>7994</id>
@@ -3337,6 +3324,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSAMXP00000010217</accession>
                                     <location>19:378618-383521</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSAMXG00000039313</name>
+                                  <taxonomy>
+                                    <id>7994</id>
+                                    <scientific_name>Astyanax mexicanus</scientific_name>
+                                    <common_name>Mexican tetra</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSAMXP00000041031</accession>
+                                    <location>19:394670-405362</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
                                 </clade>
@@ -3549,6 +3549,19 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
+                                      <name>ENSMMDG00005009895</name>
+                                      <taxonomy>
+                                        <id>586833</id>
+                                        <scientific_name>Myripristis murdjan</scientific_name>
+                                        <common_name>Pinecone soldierfish</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMMDP00005020048</accession>
+                                        <location>3:11184261-11192571</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <name>ENSMMDG00005009862</name>
                                       <taxonomy>
                                         <id>586833</id>
@@ -3559,19 +3572,6 @@
                                         <accession source="Ensembl">ENSMMDP00005020033</accession>
                                         <name>baz2ba-201</name>
                                         <location>3:11162995-11182813</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <name>ENSMMDG00005009895</name>
-                                      <taxonomy>
-                                        <id>586833</id>
-                                        <scientific_name>Myripristis murdjan</scientific_name>
-                                        <common_name>Pinecone soldierfish</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMMDP00005020048</accession>
-                                        <location>3:11184261-11192571</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
                                     </clade>
@@ -3849,6 +3849,19 @@
                                                               <duplications>1</duplications>
                                                             </events>
                                                             <clade branch_length="0">
+                                                              <name>ENSPLAG00000014848</name>
+                                                              <taxonomy>
+                                                                <id>48699</id>
+                                                                <scientific_name>Poecilia latipinna</scientific_name>
+                                                                <common_name>Sailfin molly</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSPLAP00000026772</accession>
+                                                                <location>KQ545856.1:80599-83476</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
                                                               <name>ENSPLAG00000014786</name>
                                                               <taxonomy>
                                                                 <id>48699</id>
@@ -3859,19 +3872,6 @@
                                                                 <accession source="Ensembl">ENSPLAP00000011104</accession>
                                                                 <name>BAZ2B-203</name>
                                                                 <location>KQ545856.1:86271-118432</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
-                                                              <name>ENSPLAG00000014848</name>
-                                                              <taxonomy>
-                                                                <id>48699</id>
-                                                                <scientific_name>Poecilia latipinna</scientific_name>
-                                                                <common_name>Sailfin molly</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSPLAP00000026772</accession>
-                                                                <location>KQ545856.1:80599-83476</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                                             </clade>
@@ -4083,19 +4083,6 @@
                                                   <duplications>1</duplications>
                                                 </events>
                                                 <clade branch_length="0">
-                                                  <name>ENSACIG00000000119</name>
-                                                  <taxonomy>
-                                                    <id>61819</id>
-                                                    <scientific_name>Amphilophus citrinellus</scientific_name>
-                                                    <common_name>Midas cichlid</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSACIP00000000156</accession>
-                                                    <location>CCOE01000003.1:187633-195893</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSACIG00000000120</name>
                                                   <taxonomy>
                                                     <id>61819</id>
@@ -4105,6 +4092,19 @@
                                                   <sequence>
                                                     <accession source="Ensembl">ENSACIP00000000157</accession>
                                                     <location>CCOE01000003.1:208841-212718</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSACIG00000000119</name>
+                                                  <taxonomy>
+                                                    <id>61819</id>
+                                                    <scientific_name>Amphilophus citrinellus</scientific_name>
+                                                    <common_name>Midas cichlid</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSACIP00000000156</accession>
+                                                    <location>CCOE01000003.1:187633-195893</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                                 </clade>
@@ -4215,44 +4215,6 @@
                                                       <clade branch_length="0">
                                                         <confidence type="duplication_confidence_score">1</confidence>
                                                         <taxonomy>
-                                                          <id>303518</id>
-                                                          <scientific_name>Pundamilia nyererei</scientific_name>
-                                                          <common_name>Makobe Island cichlid</common_name>
-                                                        </taxonomy>
-                                                        <events>
-                                                          <type>speciation_or_duplication</type>
-                                                          <duplications>1</duplications>
-                                                        </events>
-                                                        <clade branch_length="0">
-                                                          <name>ENSPNYG00000000981</name>
-                                                          <taxonomy>
-                                                            <id>303518</id>
-                                                            <scientific_name>Pundamilia nyererei</scientific_name>
-                                                            <common_name>Makobe Island cichlid</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPNYP00000001261</accession>
-                                                            <location>JH419216.1:678558-682831</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <name>ENSPNYG00000000926</name>
-                                                          <taxonomy>
-                                                            <id>303518</id>
-                                                            <scientific_name>Pundamilia nyererei</scientific_name>
-                                                            <common_name>Makobe Island cichlid</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPNYP00000001176</accession>
-                                                            <location>JH419216.1:653958-667308</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <confidence type="duplication_confidence_score">1</confidence>
-                                                        <taxonomy>
                                                           <id>106582</id>
                                                           <scientific_name>Maylandia zebra</scientific_name>
                                                           <common_name>Zebra mbuna</common_name>
@@ -4261,6 +4223,19 @@
                                                           <type>speciation_or_duplication</type>
                                                           <duplications>1</duplications>
                                                         </events>
+                                                        <clade branch_length="0">
+                                                          <name>ENSMZEG00005005386</name>
+                                                          <taxonomy>
+                                                            <id>106582</id>
+                                                            <scientific_name>Maylandia zebra</scientific_name>
+                                                            <common_name>Zebra mbuna</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMZEP00005007007</accession>
+                                                            <location>LG1:25634422-25638711</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                        </clade>
                                                         <clade branch_length="0">
                                                           <name>ENSMZEG00005005412</name>
                                                           <taxonomy>
@@ -4274,18 +4249,43 @@
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                         </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <confidence type="duplication_confidence_score">1</confidence>
+                                                        <taxonomy>
+                                                          <id>303518</id>
+                                                          <scientific_name>Pundamilia nyererei</scientific_name>
+                                                          <common_name>Makobe Island cichlid</common_name>
+                                                        </taxonomy>
+                                                        <events>
+                                                          <type>speciation_or_duplication</type>
+                                                          <duplications>1</duplications>
+                                                        </events>
                                                         <clade branch_length="0">
-                                                          <name>ENSMZEG00005005386</name>
+                                                          <name>ENSPNYG00000000926</name>
                                                           <taxonomy>
-                                                            <id>106582</id>
-                                                            <scientific_name>Maylandia zebra</scientific_name>
-                                                            <common_name>Zebra mbuna</common_name>
+                                                            <id>303518</id>
+                                                            <scientific_name>Pundamilia nyererei</scientific_name>
+                                                            <common_name>Makobe Island cichlid</common_name>
                                                           </taxonomy>
                                                           <sequence>
-                                                            <accession source="Ensembl">ENSMZEP00005007007</accession>
-                                                            <location>LG1:25634422-25638711</location>
+                                                            <accession source="Ensembl">ENSPNYP00000001176</accession>
+                                                            <location>JH419216.1:653958-667308</location>
                                                           </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSPNYG00000000981</name>
+                                                          <taxonomy>
+                                                            <id>303518</id>
+                                                            <scientific_name>Pundamilia nyererei</scientific_name>
+                                                            <common_name>Makobe Island cichlid</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPNYP00000001261</accession>
+                                                            <location>JH419216.1:678558-682831</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -5687,19 +5687,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSSLDG00000016673</name>
-                                        <taxonomy>
-                                          <id>1841481</id>
-                                          <scientific_name>Seriola lalandi dorsalis</scientific_name>
-                                          <common_name>Yellowtail amberjack</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSLDP00000021336</accession>
-                                          <location>PEQF01098758.1:622958-625653</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSSLDG00000016625</name>
                                         <taxonomy>
                                           <id>1841481</id>
@@ -5710,6 +5697,19 @@
                                           <accession source="Ensembl">ENSSLDP00000021304</accession>
                                           <name>BAZ2B-201</name>
                                           <location>PEQF01098758.1:603620-624007</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSSLDG00000016673</name>
+                                        <taxonomy>
+                                          <id>1841481</id>
+                                          <scientific_name>Seriola lalandi dorsalis</scientific_name>
+                                          <common_name>Yellowtail amberjack</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSLDP00000021336</accession>
+                                          <location>PEQF01098758.1:622958-625653</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
                                       </clade>
@@ -5726,6 +5726,19 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <name>ENSSDUG00000018710</name>
+                                        <taxonomy>
+                                          <id>41447</id>
+                                          <scientific_name>Seriola dumerili</scientific_name>
+                                          <common_name>Greater amberjack</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSDUP00000025809</accession>
+                                          <location>BDQW01000052.1:10680083-10682767</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <name>ENSSDUG00000018735</name>
                                         <taxonomy>
                                           <id>41447</id>
@@ -5736,19 +5749,6 @@
                                           <accession source="Ensembl">ENSSDUP00000025851</accession>
                                           <name>BAZ2B-201</name>
                                           <location>BDQW01000052.1:10681738-10702213</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSSDUG00000018710</name>
-                                        <taxonomy>
-                                          <id>41447</id>
-                                          <scientific_name>Seriola dumerili</scientific_name>
-                                          <common_name>Greater amberjack</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSDUP00000025809</accession>
-                                          <location>BDQW01000052.1:10680083-10682767</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
                                       </clade>
@@ -5965,6 +5965,19 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <name>ENSAPEG00000017722</name>
+                                        <taxonomy>
+                                          <id>161767</id>
+                                          <scientific_name>Amphiprion percula</scientific_name>
+                                          <common_name>Orange clownfish</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSAPEP00000024925</accession>
+                                          <location>12:27251883-27254559</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <name>ENSAPEG00000017792</name>
                                         <taxonomy>
                                           <id>161767</id>
@@ -5975,19 +5988,6 @@
                                           <accession source="Ensembl">ENSAPEP00000025667</accession>
                                           <name>BAZ2B-201</name>
                                           <location>12:27254936-27273826</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSAPEG00000017722</name>
-                                        <taxonomy>
-                                          <id>161767</id>
-                                          <scientific_name>Amphiprion percula</scientific_name>
-                                          <common_name>Orange clownfish</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSAPEP00000024925</accession>
-                                          <location>12:27251883-27254559</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
                                       </clade>
@@ -6041,6 +6041,19 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
+                                    <name>ENSACIG00000021645</name>
+                                    <taxonomy>
+                                      <id>61819</id>
+                                      <scientific_name>Amphilophus citrinellus</scientific_name>
+                                      <common_name>Midas cichlid</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSACIP00000027943</accession>
+                                      <location>CCOE01001704.1:682890-685636</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
+                                  </clade>
+                                  <clade branch_length="0">
                                     <name>ENSACIG00000021572</name>
                                     <taxonomy>
                                       <id>61819</id>
@@ -6051,19 +6064,6 @@
                                       <accession source="Ensembl">ENSACIP00000027918</accession>
                                       <name>BAZ2B-201</name>
                                       <location>CCOE01001704.1:661238-680252</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <name>ENSACIG00000021645</name>
-                                    <taxonomy>
-                                      <id>61819</id>
-                                      <scientific_name>Amphilophus citrinellus</scientific_name>
-                                      <common_name>Midas cichlid</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSACIP00000027943</accession>
-                                      <location>CCOE01001704.1:682890-685636</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                   </clade>
@@ -6104,19 +6104,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSPNYG00000002520</name>
-                                            <taxonomy>
-                                              <id>303518</id>
-                                              <scientific_name>Pundamilia nyererei</scientific_name>
-                                              <common_name>Makobe Island cichlid</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPNYP00000003253</accession>
-                                              <location>JH419214.1:3261237-3263674</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPNYG00000002561</name>
                                             <taxonomy>
                                               <id>303518</id>
@@ -6126,6 +6113,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSPNYP00000003350</accession>
                                               <location>JH419214.1:3266307-3286399</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPNYG00000002520</name>
+                                            <taxonomy>
+                                              <id>303518</id>
+                                              <scientific_name>Pundamilia nyererei</scientific_name>
+                                              <common_name>Makobe Island cichlid</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPNYP00000003253</accession>
+                                              <location>JH419214.1:3261237-3263674</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
                                           </clade>
@@ -6148,6 +6148,19 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
+                                              <name>ENSMZEG00005007519</name>
+                                              <taxonomy>
+                                                <id>106582</id>
+                                                <scientific_name>Maylandia zebra</scientific_name>
+                                                <common_name>Zebra mbuna</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMZEP00005009927</accession>
+                                                <location>LG16:19128497-19130968</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <name>ENSMZEG00005007380</name>
                                               <taxonomy>
                                                 <id>106582</id>
@@ -6158,19 +6171,6 @@
                                                 <accession source="Ensembl">ENSMZEP00005009858</accession>
                                                 <name>BAZ2B-201</name>
                                                 <location>LG16:19103756-19125857</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSMZEG00005007519</name>
-                                              <taxonomy>
-                                                <id>106582</id>
-                                                <scientific_name>Maylandia zebra</scientific_name>
-                                                <common_name>Zebra mbuna</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMZEP00005009927</accession>
-                                                <location>LG16:19128497-19130968</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                             </clade>
@@ -6302,19 +6302,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSFHEG00000022475</name>
-                                      <taxonomy>
-                                        <id>8078</id>
-                                        <scientific_name>Fundulus heteroclitus</scientific_name>
-                                        <common_name>Mummichog</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSFHEP00000034646</accession>
-                                        <location>KN811424.1:572859-578758</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSFHEG00000022500</name>
                                       <taxonomy>
                                         <id>8078</id>
@@ -6324,6 +6311,19 @@
                                       <sequence>
                                         <accession source="Ensembl">ENSFHEP00000020576</accession>
                                         <location>KN811424.1:533265-562653</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSFHEG00000022475</name>
+                                      <taxonomy>
+                                        <id>8078</id>
+                                        <scientific_name>Fundulus heteroclitus</scientific_name>
+                                        <common_name>Mummichog</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSFHEP00000034646</accession>
+                                        <location>KN811424.1:572859-578758</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
                                     </clade>
@@ -6424,19 +6424,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSOJAG00000019699</name>
-                                    <taxonomy>
-                                      <id>123683</id>
-                                      <scientific_name>Oryzias javanicus</scientific_name>
-                                      <common_name>Javanese ricefish</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSOJAP00000039933</accession>
-                                      <location>21:12943603-12944281</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_javanicus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSOJAG00000019684</name>
                                     <taxonomy>
                                       <id>123683</id>
@@ -6446,6 +6433,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSOJAP00000039888</accession>
                                       <location>21:12915782-12938578</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_javanicus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSOJAG00000019699</name>
+                                    <taxonomy>
+                                      <id>123683</id>
+                                      <scientific_name>Oryzias javanicus</scientific_name>
+                                      <common_name>Javanese ricefish</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSOJAP00000039933</accession>
+                                      <location>21:12943603-12944281</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_javanicus</property>
                                   </clade>

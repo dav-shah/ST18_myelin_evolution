@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1078,6 +1078,59 @@
                         <scientific_name>Eutheria</scientific_name>
                         <common_name>Placentals</common_name>
                       </taxonomy>
+                      <clade branch_length="0.016123">
+                        <taxonomy>
+                          <id>314145</id>
+                          <scientific_name>Laurasiatheria</scientific_name>
+                          <common_name>Laurasiatherian mammals</common_name>
+                        </taxonomy>
+                        <clade branch_length="0.068563">
+                          <name>ENSMLUG00000004877</name>
+                          <taxonomy>
+                            <id>59463</id>
+                            <scientific_name>Myotis lucifugus</scientific_name>
+                            <common_name>Microbat</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSMLUP00000004445</accession>
+                            <location>GL429770:17872368-17874920</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
+                        </clade>
+                        <clade branch_length="0.144822">
+                          <name>ENSCHIG00000024380</name>
+                          <taxonomy>
+                            <id>9925</id>
+                            <scientific_name>Capra hircus reference breed</scientific_name>
+                            <common_name>Goat</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSCHIP00000029131</accession>
+                            <location>2:29628714-29647928</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0.090842">
+                        <name>ENSLAFG00000030116</name>
+                        <taxonomy>
+                          <id>9785</id>
+                          <scientific_name>Loxodonta africana</scientific_name>
+                          <common_name>Elephant</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSLAFP00000024902</accession>
+                          <location>scaffold_3:8861592-8864259</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
+                      </clade>
+                    </clade>
+                    <clade branch_length="0">
+                      <taxonomy>
+                        <id>9347</id>
+                        <scientific_name>Eutheria</scientific_name>
+                        <common_name>Placentals</common_name>
+                      </taxonomy>
                       <clade branch_length="0.003533">
                         <taxonomy>
                           <id>314145</id>
@@ -1832,59 +1885,6 @@
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dasypus_novemcinctus</property>
                         </clade>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0">
-                      <taxonomy>
-                        <id>9347</id>
-                        <scientific_name>Eutheria</scientific_name>
-                        <common_name>Placentals</common_name>
-                      </taxonomy>
-                      <clade branch_length="0.016123">
-                        <taxonomy>
-                          <id>314145</id>
-                          <scientific_name>Laurasiatheria</scientific_name>
-                          <common_name>Laurasiatherian mammals</common_name>
-                        </taxonomy>
-                        <clade branch_length="0.068563">
-                          <name>ENSMLUG00000004877</name>
-                          <taxonomy>
-                            <id>59463</id>
-                            <scientific_name>Myotis lucifugus</scientific_name>
-                            <common_name>Microbat</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSMLUP00000004445</accession>
-                            <location>GL429770:17872368-17874920</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                        </clade>
-                        <clade branch_length="0.144822">
-                          <name>ENSCHIG00000024380</name>
-                          <taxonomy>
-                            <id>9925</id>
-                            <scientific_name>Capra hircus reference breed</scientific_name>
-                            <common_name>Goat</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSCHIP00000029131</accession>
-                            <location>2:29628714-29647928</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">capra_hircus</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0.090842">
-                        <name>ENSLAFG00000030116</name>
-                        <taxonomy>
-                          <id>9785</id>
-                          <scientific_name>Loxodonta africana</scientific_name>
-                          <common_name>Elephant</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSLAFP00000024902</accession>
-                          <location>scaffold_3:8861592-8864259</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
                       </clade>
                     </clade>
                   </clade>
@@ -4451,20 +4451,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00020013744</name>
-                                                <taxonomy>
-                                                  <id>286419</id>
-                                                  <scientific_name>Canis lupus dingo</scientific_name>
-                                                  <common_name>Dingo</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00020017277</accession>
-                                                  <name>FYCO1-203</name>
-                                                  <location>QKWQ01000751.1:15818623-15880968</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00845012228</name>
                                                 <taxonomy>
                                                   <id>9615</id>
@@ -4477,6 +4463,20 @@
                                                   <location>20:43003044-43074828</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00020013744</name>
+                                                <taxonomy>
+                                                  <id>286419</id>
+                                                  <scientific_name>Canis lupus dingo</scientific_name>
+                                                  <common_name>Dingo</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00020017277</accession>
+                                                  <name>FYCO1-203</name>
+                                                  <location>QKWQ01000751.1:15818623-15880968</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.0084">
@@ -6341,6 +6341,19 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
+                                              <name>ENSNBRG00000008914</name>
+                                              <taxonomy>
+                                                <id>32507</id>
+                                                <scientific_name>Neolamprologus brichardi</scientific_name>
+                                                <common_name>Lyretail cichlid</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSNBRP00000011454</accession>
+                                                <location>JH422296.1:1257315-1261534</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <name>ENSNBRG00000008939</name>
                                               <taxonomy>
                                                 <id>32507</id>
@@ -6351,19 +6364,6 @@
                                                 <accession source="Ensembl">ENSNBRP00000011471</accession>
                                                 <name>fyco1b-201</name>
                                                 <location>JH422296.1:1266685-1282174</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSNBRG00000008914</name>
-                                              <taxonomy>
-                                                <id>32507</id>
-                                                <scientific_name>Neolamprologus brichardi</scientific_name>
-                                                <common_name>Lyretail cichlid</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSNBRP00000011454</accession>
-                                                <location>JH422296.1:1257315-1261534</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
                                             </clade>
@@ -6627,6 +6627,19 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
+                                                    <name>ENSXCOG00000017148</name>
+                                                    <taxonomy>
+                                                      <id>32473</id>
+                                                      <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                      <common_name>Monterrey platyfish</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSXCOP00000022946</accession>
+                                                      <location>KQ557221.1:19979739-19982278</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
                                                     <name>ENSXCOG00000017146</name>
                                                     <taxonomy>
                                                       <id>32473</id>
@@ -6637,19 +6650,6 @@
                                                       <accession source="Ensembl">ENSXCOP00000022942</accession>
                                                       <name>fyco1b-201</name>
                                                       <location>KQ557221.1:19965785-19974101</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSXCOG00000017148</name>
-                                                    <taxonomy>
-                                                      <id>32473</id>
-                                                      <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                      <common_name>Monterrey platyfish</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSXCOP00000022946</accession>
-                                                      <location>KQ557221.1:19979739-19982278</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
                                                   </clade>
@@ -7932,19 +7932,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSACIG00000013942</name>
-                                          <taxonomy>
-                                            <id>61819</id>
-                                            <scientific_name>Amphilophus citrinellus</scientific_name>
-                                            <common_name>Midas cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSACIP00000017892</accession>
-                                            <location>CCOE01001008.1:877003-883481</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSACIG00000013972</name>
                                           <taxonomy>
                                             <id>61819</id>
@@ -7954,6 +7941,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSACIP00000017909</accession>
                                             <location>CCOE01001008.1:888524-890225</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSACIG00000013942</name>
+                                          <taxonomy>
+                                            <id>61819</id>
+                                            <scientific_name>Amphilophus citrinellus</scientific_name>
+                                            <common_name>Midas cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSACIP00000017892</accession>
+                                            <location>CCOE01001008.1:877003-883481</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                         </clade>
@@ -8357,19 +8357,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSHHUG00000048294</name>
-                                  <taxonomy>
-                                    <id>62062</id>
-                                    <scientific_name>Hucho hucho</scientific_name>
-                                    <common_name>Huchen</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSHHUP00000083168</accession>
-                                    <location>QNTS01000542.1:251323-270574</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSHHUG00000048295</name>
                                   <taxonomy>
                                     <id>62062</id>
@@ -8380,6 +8367,19 @@
                                     <accession source="Ensembl">ENSHHUP00000083173</accession>
                                     <name>FYCO1-201</name>
                                     <location>QNTS01000542.1:270811-306005</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSHHUG00000048294</name>
+                                  <taxonomy>
+                                    <id>62062</id>
+                                    <scientific_name>Hucho hucho</scientific_name>
+                                    <common_name>Huchen</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSHHUP00000083168</accession>
+                                    <location>QNTS01000542.1:251323-270574</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                 </clade>

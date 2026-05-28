@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -1157,20 +1157,6 @@
                                                               <duplications>1</duplications>
                                                             </events>
                                                             <clade branch_length="0">
-                                                              <name>ENSACLG00000022888</name>
-                                                              <taxonomy>
-                                                                <id>8154</id>
-                                                                <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                                <common_name>Eastern happy</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSACLP00000033827</accession>
-                                                                <name>cab39l1-201</name>
-                                                                <location>2:21648971-21655492</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSACLG00000038150</name>
                                                               <taxonomy>
                                                                 <id>8154</id>
@@ -1181,6 +1167,20 @@
                                                                 <accession source="Ensembl">ENSACLP00000033803</accession>
                                                                 <name>cab39l1-201</name>
                                                                 <location>2:21361323-21368614</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSACLG00000022888</name>
+                                                              <taxonomy>
+                                                                <id>8154</id>
+                                                                <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                                <common_name>Eastern happy</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSACLP00000033827</accession>
+                                                                <name>cab39l1-201</name>
+                                                                <location>2:21648971-21655492</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                             </clade>
@@ -3506,42 +3506,6 @@
                                               <common_name>Turkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <confidence type="bootstrap">97</confidence>
-                                              <taxonomy>
-                                                <id>9005</id>
-                                                <scientific_name>Phasianidae</scientific_name>
-                                                <common_name>Turkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.011693">
-                                                <name>ENSGALG00010004043</name>
-                                                <taxonomy>
-                                                  <id>9031</id>
-                                                  <scientific_name>Gallus gallus reference breed</scientific_name>
-                                                  <common_name>Chicken</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSGALP00010005515</accession>
-                                                  <name>CAB39L-204</name>
-                                                  <location>1:169020275-169086923</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gallus_gallus</property>
-                                              </clade>
-                                              <clade branch_length="0.021023">
-                                                <name>ENSCJPG00005019787</name>
-                                                <taxonomy>
-                                                  <id>93934</id>
-                                                  <scientific_name>Coturnix japonica</scientific_name>
-                                                  <common_name>Japanese quail</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCJPP00005025183</accession>
-                                                  <name>CAB39L-201</name>
-                                                  <location>1:151354215-151411767</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <confidence type="duplication_confidence_score">1</confidence>
                                               <taxonomy>
                                                 <id>9103</id>
@@ -3577,6 +3541,42 @@
                                                   <location>1:161797458-161798200</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">97</confidence>
+                                              <taxonomy>
+                                                <id>9005</id>
+                                                <scientific_name>Phasianidae</scientific_name>
+                                                <common_name>Turkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.011693">
+                                                <name>ENSGALG00010004043</name>
+                                                <taxonomy>
+                                                  <id>9031</id>
+                                                  <scientific_name>Gallus gallus reference breed</scientific_name>
+                                                  <common_name>Chicken</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSGALP00010005515</accession>
+                                                  <name>CAB39L-204</name>
+                                                  <location>1:169020275-169086923</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gallus_gallus</property>
+                                              </clade>
+                                              <clade branch_length="0.021023">
+                                                <name>ENSCJPG00005019787</name>
+                                                <taxonomy>
+                                                  <id>93934</id>
+                                                  <scientific_name>Coturnix japonica</scientific_name>
+                                                  <common_name>Japanese quail</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCJPP00005025183</accession>
+                                                  <name>CAB39L-201</name>
+                                                  <location>1:151354215-151411767</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -4701,20 +4701,6 @@
                                                                       <common_name>Cattle</common_name>
                                                                     </taxonomy>
                                                                     <clade branch_length="0">
-                                                                      <name>ENSBTAG00000034222</name>
-                                                                      <taxonomy>
-                                                                        <id>9913</id>
-                                                                        <scientific_name>Bos taurus reference breed</scientific_name>
-                                                                        <common_name>Cattle</common_name>
-                                                                      </taxonomy>
-                                                                      <sequence>
-                                                                        <accession source="Ensembl">ENSBTAP00000037730</accession>
-                                                                        <name>CAB39L-204</name>
-                                                                        <location>12:18898030-19012389</location>
-                                                                      </sequence>
-                                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                                    </clade>
-                                                                    <clade branch_length="0">
                                                                       <name>ENSBIXG00005020883</name>
                                                                       <taxonomy>
                                                                         <id>30522</id>
@@ -4727,6 +4713,20 @@
                                                                         <location>12:18725739-18818840</location>
                                                                       </sequence>
                                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                                    </clade>
+                                                                    <clade branch_length="0">
+                                                                      <name>ENSBTAG00000034222</name>
+                                                                      <taxonomy>
+                                                                        <id>9913</id>
+                                                                        <scientific_name>Bos taurus reference breed</scientific_name>
+                                                                        <common_name>Cattle</common_name>
+                                                                      </taxonomy>
+                                                                      <sequence>
+                                                                        <accession source="Ensembl">ENSBTAP00000037730</accession>
+                                                                        <name>CAB39L-204</name>
+                                                                        <location>12:18898030-19012389</location>
+                                                                      </sequence>
+                                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                                     </clade>
                                                                   </clade>
                                                                 </clade>
@@ -9470,20 +9470,6 @@
                                                                 <common_name>Cattle</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSBMUG00000026071</name>
-                                                                <taxonomy>
-                                                                  <id>72004</id>
-                                                                  <scientific_name>Bos mutus</scientific_name>
-                                                                  <common_name>Wild yak</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSBMUP00000035026</accession>
-                                                                  <name>CAB39-201</name>
-                                                                  <location>JH880294.1:800159-854853</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSBGRG00000007648</name>
                                                                 <taxonomy>
                                                                   <id>30521</id>
@@ -9496,6 +9482,20 @@
                                                                   <location>2:19731818-19897661</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSBMUG00000026071</name>
+                                                                <taxonomy>
+                                                                  <id>72004</id>
+                                                                  <scientific_name>Bos mutus</scientific_name>
+                                                                  <common_name>Wild yak</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSBMUP00000035026</accession>
+                                                                  <name>CAB39-201</name>
+                                                                  <location>JH880294.1:800159-854853</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0.002397">

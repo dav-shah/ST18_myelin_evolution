@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -1010,20 +1010,6 @@
                                               <common_name>Chimpanzees</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPTRG00000021800</name>
-                                              <taxonomy>
-                                                <id>9598</id>
-                                                <scientific_name>Pan troglodytes</scientific_name>
-                                                <common_name>Chimpanzee</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPTRP00000037400</accession>
-                                                <name>TSPAN7-201</name>
-                                                <location>X:38646092-38773022</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPPAG00000011857</name>
                                               <taxonomy>
                                                 <id>9597</id>
@@ -1036,6 +1022,20 @@
                                                 <location>X:38714162-38841328</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPTRG00000021800</name>
+                                              <taxonomy>
+                                                <id>9598</id>
+                                                <scientific_name>Pan troglodytes</scientific_name>
+                                                <common_name>Chimpanzee</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPTRP00000037400</accession>
+                                                <name>TSPAN7-201</name>
+                                                <location>X:38646092-38773022</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0">
@@ -2233,6 +2233,108 @@
                             <scientific_name>Laurasiatheria</scientific_name>
                             <common_name>Laurasiatherian mammals</common_name>
                           </taxonomy>
+                          <clade branch_length="0.008823">
+                            <confidence type="bootstrap">6</confidence>
+                            <taxonomy>
+                              <id>314145</id>
+                              <scientific_name>Laurasiatheria</scientific_name>
+                              <common_name>Laurasiatherian mammals</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.039398">
+                              <confidence type="bootstrap">85</confidence>
+                              <confidence type="duplication_confidence_score">1</confidence>
+                              <taxonomy>
+                                <id>9365</id>
+                                <scientific_name>Erinaceus europaeus</scientific_name>
+                                <common_name>Hedgehog</common_name>
+                              </taxonomy>
+                              <events>
+                                <type>speciation_or_duplication</type>
+                                <duplications>1</duplications>
+                              </events>
+                              <clade branch_length="0">
+                                <name>ENSEEUG00000003309</name>
+                                <taxonomy>
+                                  <id>9365</id>
+                                  <scientific_name>Erinaceus europaeus</scientific_name>
+                                  <common_name>Hedgehog</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSEEUP00000003021</accession>
+                                  <location>GeneScaffold_5537:29685-181209</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+                              </clade>
+                              <clade branch_length="0.000419">
+                                <name>ENSEEUG00000011310</name>
+                                <taxonomy>
+                                  <id>9365</id>
+                                  <scientific_name>Erinaceus europaeus</scientific_name>
+                                  <common_name>Hedgehog</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSEEUP00000010300</accession>
+                                  <location>scaffold_364109:50306-58210</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.036196">
+                              <name>ENSPVAG00000016851</name>
+                              <taxonomy>
+                                <id>132908</id>
+                                <scientific_name>Pteropus vampyrus</scientific_name>
+                                <common_name>Megabat</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPVAP00000015895</accession>
+                                <name>TSPAN7-201</name>
+                                <location>scaffold_754:61719-185816</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.019356">
+                            <confidence type="bootstrap">61</confidence>
+                            <taxonomy>
+                              <id>9789</id>
+                              <scientific_name>Equus</scientific_name>
+                            </taxonomy>
+                            <clade branch_length="0">
+                              <name>ENSEASG00005027817</name>
+                              <taxonomy>
+                                <id>9793</id>
+                                <scientific_name>Equus asinus reference breed</scientific_name>
+                                <common_name>Donkey</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSEASP00005016796</accession>
+                                <location>X:29625495-29751393</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                            </clade>
+                            <clade branch_length="0.002962">
+                              <name>ENSECAG00000016573</name>
+                              <taxonomy>
+                                <id>9796</id>
+                                <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                <common_name>Horse</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSECAP00000014321</accession>
+                                <name>TSPAN7-201</name>
+                                <location>X:32446629-32574979</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                            </clade>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
+                          <taxonomy>
+                            <id>314145</id>
+                            <scientific_name>Laurasiatheria</scientific_name>
+                            <common_name>Laurasiatherian mammals</common_name>
+                          </taxonomy>
                           <clade branch_length="0.005862">
                             <taxonomy>
                               <id>314145</id>
@@ -2520,108 +2622,6 @@
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
                           </clade>
                         </clade>
-                        <clade branch_length="0">
-                          <taxonomy>
-                            <id>314145</id>
-                            <scientific_name>Laurasiatheria</scientific_name>
-                            <common_name>Laurasiatherian mammals</common_name>
-                          </taxonomy>
-                          <clade branch_length="0.008823">
-                            <confidence type="bootstrap">6</confidence>
-                            <taxonomy>
-                              <id>314145</id>
-                              <scientific_name>Laurasiatheria</scientific_name>
-                              <common_name>Laurasiatherian mammals</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.039398">
-                              <confidence type="bootstrap">85</confidence>
-                              <confidence type="duplication_confidence_score">1</confidence>
-                              <taxonomy>
-                                <id>9365</id>
-                                <scientific_name>Erinaceus europaeus</scientific_name>
-                                <common_name>Hedgehog</common_name>
-                              </taxonomy>
-                              <events>
-                                <type>speciation_or_duplication</type>
-                                <duplications>1</duplications>
-                              </events>
-                              <clade branch_length="0">
-                                <name>ENSEEUG00000003309</name>
-                                <taxonomy>
-                                  <id>9365</id>
-                                  <scientific_name>Erinaceus europaeus</scientific_name>
-                                  <common_name>Hedgehog</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSEEUP00000003021</accession>
-                                  <location>GeneScaffold_5537:29685-181209</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-                              </clade>
-                              <clade branch_length="0.000419">
-                                <name>ENSEEUG00000011310</name>
-                                <taxonomy>
-                                  <id>9365</id>
-                                  <scientific_name>Erinaceus europaeus</scientific_name>
-                                  <common_name>Hedgehog</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSEEUP00000010300</accession>
-                                  <location>scaffold_364109:50306-58210</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.036196">
-                              <name>ENSPVAG00000016851</name>
-                              <taxonomy>
-                                <id>132908</id>
-                                <scientific_name>Pteropus vampyrus</scientific_name>
-                                <common_name>Megabat</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPVAP00000015895</accession>
-                                <name>TSPAN7-201</name>
-                                <location>scaffold_754:61719-185816</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.019356">
-                            <confidence type="bootstrap">61</confidence>
-                            <taxonomy>
-                              <id>9789</id>
-                              <scientific_name>Equus</scientific_name>
-                            </taxonomy>
-                            <clade branch_length="0">
-                              <name>ENSEASG00005027817</name>
-                              <taxonomy>
-                                <id>9793</id>
-                                <scientific_name>Equus asinus reference breed</scientific_name>
-                                <common_name>Donkey</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSEASP00005016796</accession>
-                                <location>X:29625495-29751393</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                            </clade>
-                            <clade branch_length="0.002962">
-                              <name>ENSECAG00000016573</name>
-                              <taxonomy>
-                                <id>9796</id>
-                                <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                <common_name>Horse</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSECAP00000014321</accession>
-                                <name>TSPAN7-201</name>
-                                <location>X:32446629-32574979</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                            </clade>
-                          </clade>
-                        </clade>
                       </clade>
                       <clade branch_length="0.016796">
                         <taxonomy>
@@ -2823,20 +2823,6 @@
                                             <common_name>Cattle</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSBGRG00000021078</name>
-                                            <taxonomy>
-                                              <id>30521</id>
-                                              <scientific_name>Bos grunniens</scientific_name>
-                                              <common_name>Domestic yak</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSBGRP00000033685</accession>
-                                              <name>TSPAN7-202</name>
-                                              <location>X:113788801-113928572</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSBMUG00000010880</name>
                                             <taxonomy>
                                               <id>72004</id>
@@ -2849,6 +2835,20 @@
                                               <location>JH880514.1:1519973-1651351</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSBGRG00000021078</name>
+                                            <taxonomy>
+                                              <id>30521</id>
+                                              <scientific_name>Bos grunniens</scientific_name>
+                                              <common_name>Domestic yak</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSBGRP00000033685</accession>
+                                              <name>TSPAN7-202</name>
+                                              <location>X:113788801-113928572</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0">

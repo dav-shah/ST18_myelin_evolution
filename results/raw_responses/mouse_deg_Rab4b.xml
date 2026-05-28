@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -2476,20 +2476,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBMUG00000022931</name>
-                                                      <taxonomy>
-                                                        <id>72004</id>
-                                                        <scientific_name>Bos mutus</scientific_name>
-                                                        <common_name>Wild yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMUP00000030684</accession>
-                                                        <name>RAB4B-202</name>
-                                                        <location>JH880628.1:432791-442139</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBGRG00000015520</name>
                                                       <taxonomy>
                                                         <id>30521</id>
@@ -2502,6 +2488,20 @@
                                                         <location>20:66016926-66023649</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBMUG00000022931</name>
+                                                      <taxonomy>
+                                                        <id>72004</id>
+                                                        <scientific_name>Bos mutus</scientific_name>
+                                                        <common_name>Wild yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMUP00000030684</accession>
+                                                        <name>RAB4B-202</name>
+                                                        <location>JH880628.1:432791-442139</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.001962">
@@ -3073,41 +3073,6 @@
                                             <common_name>Old World monkeys</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.003968">
-                                              <name>ENSPANG00000012031</name>
-                                              <taxonomy>
-                                                <id>9555</id>
-                                                <scientific_name>Papio anubis</scientific_name>
-                                                <common_name>Olive baboon</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPANP00000007215</accession>
-                                                <name>RAB4B-201</name>
-                                                <location>20:15753077-15782059</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                            </clade>
-                                            <clade branch_length="0.00597">
-                                              <name>ENSCSAG00000003639</name>
-                                              <taxonomy>
-                                                <id>60711</id>
-                                                <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                <common_name>Vervet-AGM</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCSAP00000014416</accession>
-                                                <name>RAB4B-201</name>
-                                                <location>6:35231490-35251111</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <confidence type="bootstrap">4</confidence>
                                             <taxonomy>
                                               <id>9528</id>
@@ -3210,6 +3175,41 @@
                                                 <location>KQ010951.1:1022782-1040339</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.003968">
+                                              <name>ENSPANG00000012031</name>
+                                              <taxonomy>
+                                                <id>9555</id>
+                                                <scientific_name>Papio anubis</scientific_name>
+                                                <common_name>Olive baboon</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPANP00000007215</accession>
+                                                <name>RAB4B-201</name>
+                                                <location>20:15753077-15782059</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                            </clade>
+                                            <clade branch_length="0.00597">
+                                              <name>ENSCSAG00000003639</name>
+                                              <taxonomy>
+                                                <id>60711</id>
+                                                <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                <common_name>Vervet-AGM</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCSAP00000014416</accession>
+                                                <name>RAB4B-201</name>
+                                                <location>6:35231490-35251111</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                             </clade>
                                           </clade>
                                         </clade>

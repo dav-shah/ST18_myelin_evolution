@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0132</confidence>
       <taxonomy>
@@ -1290,20 +1290,6 @@
                                   <scientific_name>Panthera</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSPLOG00000007337</name>
-                                  <taxonomy>
-                                    <id>9689</id>
-                                    <scientific_name>Panthera leo</scientific_name>
-                                    <common_name>Lion</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPLOP00000009935</accession>
-                                    <name>ADRB1-201</name>
-                                    <location>D3:15539239-15540669</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSPPRG00000015122</name>
                                   <taxonomy>
                                     <id>9691</id>
@@ -1316,6 +1302,20 @@
                                     <location>KV860305.1:16393449-16394867</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPLOG00000007337</name>
+                                  <taxonomy>
+                                    <id>9689</id>
+                                    <scientific_name>Panthera leo</scientific_name>
+                                    <common_name>Lion</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPLOP00000009935</accession>
+                                    <name>ADRB1-201</name>
+                                    <location>D3:15539239-15540669</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0.00095">
@@ -1854,6 +1854,41 @@
                               </events>
                               <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                               <clade branch_length="0">
+                                <confidence type="bootstrap">99</confidence>
+                                <taxonomy>
+                                  <id>9526</id>
+                                  <scientific_name>Catarrhini</scientific_name>
+                                  <common_name>Apes and Old World monkeys</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.006943">
+                                  <name>ENSGGOG00000022596</name>
+                                  <taxonomy>
+                                    <id>9595</id>
+                                    <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                    <common_name>Gorilla</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSGGOP00000026339</accession>
+                                    <location>10:128976409-128977843</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                </clade>
+                                <clade branch_length="0.171793">
+                                  <name>ENSRBIG00000033158</name>
+                                  <taxonomy>
+                                    <id>61621</id>
+                                    <scientific_name>Rhinopithecus bieti</scientific_name>
+                                    <common_name>Black snub-nosed monkey</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSRBIP00000018348</accession>
+                                    <name>ADRB1-201</name>
+                                    <location>MCGX01007787.1:1345804-1347260</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
                                 <confidence type="bootstrap">78</confidence>
                                 <taxonomy>
                                   <id>9526</id>
@@ -2041,41 +2076,6 @@
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                   </clade>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="bootstrap">99</confidence>
-                                <taxonomy>
-                                  <id>9526</id>
-                                  <scientific_name>Catarrhini</scientific_name>
-                                  <common_name>Apes and Old World monkeys</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.006943">
-                                  <name>ENSGGOG00000022596</name>
-                                  <taxonomy>
-                                    <id>9595</id>
-                                    <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                    <common_name>Gorilla</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSGGOP00000026339</accession>
-                                    <location>10:128976409-128977843</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                </clade>
-                                <clade branch_length="0.171793">
-                                  <name>ENSRBIG00000033158</name>
-                                  <taxonomy>
-                                    <id>61621</id>
-                                    <scientific_name>Rhinopithecus bieti</scientific_name>
-                                    <common_name>Black snub-nosed monkey</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSRBIP00000018348</accession>
-                                    <name>ADRB1-201</name>
-                                    <location>MCGX01007787.1:1345804-1347260</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                 </clade>
                               </clade>
                             </clade>

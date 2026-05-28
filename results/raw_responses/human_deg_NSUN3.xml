@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -71,6 +71,19 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
+                      <name>ENSEBUG00000002365</name>
+                      <taxonomy>
+                        <id>7764</id>
+                        <scientific_name>Eptatretus burgeri</scientific_name>
+                        <common_name>Hagfish</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSEBUP00000003214</accession>
+                        <location>FYBX02009719.1:328371-337969</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+                    </clade>
+                    <clade branch_length="0">
                       <name>ENSEBUG00000006751</name>
                       <taxonomy>
                         <id>7764</id>
@@ -81,19 +94,6 @@
                         <accession source="Ensembl">ENSEBUP00000010521</accession>
                         <name>nsun2-201</name>
                         <location>FYBX02009719.1:387088-513265</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
-                    </clade>
-                    <clade branch_length="0">
-                      <name>ENSEBUG00000002365</name>
-                      <taxonomy>
-                        <id>7764</id>
-                        <scientific_name>Eptatretus burgeri</scientific_name>
-                        <common_name>Hagfish</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSEBUP00000003214</accession>
-                        <location>FYBX02009719.1:328371-337969</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
                     </clade>
@@ -629,20 +629,6 @@
                                                             <scientific_name>Haplochromini</scientific_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSMZEG00005000101</name>
-                                                            <taxonomy>
-                                                              <id>106582</id>
-                                                              <scientific_name>Maylandia zebra</scientific_name>
-                                                              <common_name>Zebra mbuna</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMZEP00005000064</accession>
-                                                              <name>nsun2-201</name>
-                                                              <location>LG22:31459663-31475553</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSACLG00000014258</name>
                                                             <taxonomy>
                                                               <id>8154</id>
@@ -655,6 +641,20 @@
                                                               <location>22:30490069-30504962</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSMZEG00005000101</name>
+                                                            <taxonomy>
+                                                              <id>106582</id>
+                                                              <scientific_name>Maylandia zebra</scientific_name>
+                                                              <common_name>Zebra mbuna</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMZEP00005000064</accession>
+                                                              <name>nsun2-201</name>
+                                                              <location>LG22:31459663-31475553</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.001241">
@@ -832,20 +832,6 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
-                                                    <name>ENSBSLG00000007146</name>
-                                                    <taxonomy>
-                                                      <id>158456</id>
-                                                      <scientific_name>Betta splendens</scientific_name>
-                                                      <common_name>Siamese fighting fish</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBSLP00000015061</accession>
-                                                      <name>nsun2-203</name>
-                                                      <location>11:5600624-5673012</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">betta_splendens</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSBSLG00000008246</name>
                                                     <taxonomy>
                                                       <id>158456</id>
@@ -856,6 +842,20 @@
                                                       <accession source="Ensembl">ENSBSLP00000016280</accession>
                                                       <name>nsun2-201</name>
                                                       <location>11:5665010-5673012</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">betta_splendens</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBSLG00000007146</name>
+                                                    <taxonomy>
+                                                      <id>158456</id>
+                                                      <scientific_name>Betta splendens</scientific_name>
+                                                      <common_name>Siamese fighting fish</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBSLP00000015061</accession>
+                                                      <name>nsun2-203</name>
+                                                      <location>11:5600624-5673012</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">betta_splendens</property>
                                                   </clade>
@@ -2832,20 +2832,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRBIG00000035794</name>
-                                              <taxonomy>
-                                                <id>61621</id>
-                                                <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                <common_name>Black snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRBIP00000023757</accession>
-                                                <name>NSUN2-201</name>
-                                                <location>MCGX01023360.1:1331843-1365865</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRROG00000035277</name>
                                               <taxonomy>
                                                 <id>61622</id>
@@ -2858,6 +2844,20 @@
                                                 <location>KN297530.1:4704185-4737646</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRBIG00000035794</name>
+                                              <taxonomy>
+                                                <id>61621</id>
+                                                <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                <common_name>Black snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRBIP00000023757</accession>
+                                                <name>NSUN2-201</name>
+                                                <location>MCGX01023360.1:1331843-1365865</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -5502,20 +5502,6 @@
                                                           <common_name>Chimpanzees</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSPPAG00000029174</name>
-                                                          <taxonomy>
-                                                            <id>9597</id>
-                                                            <scientific_name>Pan paniscus</scientific_name>
-                                                            <common_name>Bonobo</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPPAP00000011947</accession>
-                                                            <name>NSUN3-201</name>
-                                                            <location>3:97807732-97878472</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSPTRG00000015132</name>
                                                           <taxonomy>
                                                             <id>9598</id>
@@ -5528,6 +5514,20 @@
                                                             <location>3:96551002-96621058</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSPPAG00000029174</name>
+                                                          <taxonomy>
+                                                            <id>9597</id>
+                                                            <scientific_name>Pan paniscus</scientific_name>
+                                                            <common_name>Bonobo</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPPAP00000011947</accession>
+                                                            <name>NSUN3-201</name>
+                                                            <location>3:97807732-97878472</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.006532">
@@ -5650,41 +5650,6 @@
                                                         <scientific_name>Cercopithecinae</scientific_name>
                                                         <common_name>Old World monkeys</common_name>
                                                       </taxonomy>
-                                                      <clade branch_length="0.005198">
-                                                        <name>ENSPANG00000014749</name>
-                                                        <taxonomy>
-                                                          <id>9555</id>
-                                                          <scientific_name>Papio anubis</scientific_name>
-                                                          <common_name>Olive baboon</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPANP00000005679</accession>
-                                                          <name>NSUN3-201</name>
-                                                          <location>2:14357289-14418561</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                      </clade>
-                                                      <clade branch_length="0.005205">
-                                                        <name>ENSCATG00000032928</name>
-                                                        <taxonomy>
-                                                          <id>9531</id>
-                                                          <scientific_name>Cercocebus atys</scientific_name>
-                                                          <common_name>Sooty mangabey</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSCATP00000018125</accession>
-                                                          <name>NSUN3-201</name>
-                                                          <location>KQ012730.1:5174438-5235828</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <taxonomy>
-                                                        <id>9528</id>
-                                                        <scientific_name>Cercopithecinae</scientific_name>
-                                                        <common_name>Old World monkeys</common_name>
-                                                      </taxonomy>
                                                       <clade branch_length="0">
                                                         <taxonomy>
                                                           <id>9539</id>
@@ -5754,6 +5719,41 @@
                                                           <location>KN973829.1:3060174-3121902</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <taxonomy>
+                                                        <id>9528</id>
+                                                        <scientific_name>Cercopithecinae</scientific_name>
+                                                        <common_name>Old World monkeys</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0.005198">
+                                                        <name>ENSPANG00000014749</name>
+                                                        <taxonomy>
+                                                          <id>9555</id>
+                                                          <scientific_name>Papio anubis</scientific_name>
+                                                          <common_name>Olive baboon</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPANP00000005679</accession>
+                                                          <name>NSUN3-201</name>
+                                                          <location>2:14357289-14418561</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                      </clade>
+                                                      <clade branch_length="0.005205">
+                                                        <name>ENSCATG00000032928</name>
+                                                        <taxonomy>
+                                                          <id>9531</id>
+                                                          <scientific_name>Cercocebus atys</scientific_name>
+                                                          <common_name>Sooty mangabey</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSCATP00000018125</accession>
+                                                          <name>NSUN3-201</name>
+                                                          <location>KQ012730.1:5174438-5235828</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -6907,20 +6907,6 @@
                                                     <scientific_name>Panthera</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSPLOG00000012279</name>
-                                                    <taxonomy>
-                                                      <id>9689</id>
-                                                      <scientific_name>Panthera leo</scientific_name>
-                                                      <common_name>Lion</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPLOP00000016741</accession>
-                                                      <name>NSUN3-201</name>
-                                                      <location>D1:114474836-114532937</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPPRG00000022388</name>
                                                     <taxonomy>
                                                       <id>9691</id>
@@ -6933,6 +6919,20 @@
                                                       <location>KV860400.1:3928032-3988976</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPLOG00000012279</name>
+                                                    <taxonomy>
+                                                      <id>9689</id>
+                                                      <scientific_name>Panthera leo</scientific_name>
+                                                      <common_name>Lion</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPLOP00000016741</accession>
+                                                      <name>NSUN3-201</name>
+                                                      <location>D1:114474836-114532937</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.001297">
@@ -7459,20 +7459,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSIPUG00015023981</name>
-                                    <taxonomy>
-                                      <id>7998</id>
-                                      <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
-                                      <common_name>Channel catfish</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSIPUP00015052353</accession>
-                                      <name>NSUN3-201</name>
-                                      <location>26:15254894-15262353</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSIPUG00015000527</name>
                                     <taxonomy>
                                       <id>7998</id>
@@ -7483,6 +7469,20 @@
                                       <accession source="Ensembl">ENSIPUP00015000874</accession>
                                       <name>NSUN3-201</name>
                                       <location>PKUT01000116.1:12426-19734</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSIPUG00015023981</name>
+                                    <taxonomy>
+                                      <id>7998</id>
+                                      <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
+                                      <common_name>Channel catfish</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSIPUP00015052353</accession>
+                                      <name>NSUN3-201</name>
+                                      <location>26:15254894-15262353</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
                                   </clade>
@@ -8402,20 +8402,6 @@
                                                 <scientific_name>Amphiprion</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0.001259">
-                                                <name>ENSAPEG00000019993</name>
-                                                <taxonomy>
-                                                  <id>161767</id>
-                                                  <scientific_name>Amphiprion percula</scientific_name>
-                                                  <common_name>Orange clownfish</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSAPEP00000028144</accession>
-                                                  <name>nsun3-201</name>
-                                                  <location>1:37565654-37573125</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                                              </clade>
-                                              <clade branch_length="0.001259">
                                                 <name>ENSAOCG00000003616</name>
                                                 <taxonomy>
                                                   <id>80972</id>
@@ -8428,6 +8414,20 @@
                                                   <location>1:8002280-8009056</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_ocellaris</property>
+                                              </clade>
+                                              <clade branch_length="0.001259">
+                                                <name>ENSAPEG00000019993</name>
+                                                <taxonomy>
+                                                  <id>161767</id>
+                                                  <scientific_name>Amphiprion percula</scientific_name>
+                                                  <common_name>Orange clownfish</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSAPEP00000028144</accession>
+                                                  <name>nsun3-201</name>
+                                                  <location>1:37565654-37573125</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.029388">
@@ -9999,20 +9999,6 @@
                                                           <scientific_name>Monodontidae</scientific_name>
                                                         </taxonomy>
                                                         <clade branch_length="0.001261">
-                                                          <name>ENSDLEG00000014317</name>
-                                                          <taxonomy>
-                                                            <id>9749</id>
-                                                            <scientific_name>Delphinapterus leucas</scientific_name>
-                                                            <common_name>Beluga whale</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSDLEP00000019642</accession>
-                                                            <name>NSUN4-201</name>
-                                                            <location>ML702084.1:14416542-14451005</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                        </clade>
-                                                        <clade branch_length="0.001261">
                                                           <name>ENSMMNG00015018308</name>
                                                           <taxonomy>
                                                             <id>40151</id>
@@ -10025,6 +10011,20 @@
                                                             <location>SIHG01006960.1:142870948-142904882</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                        </clade>
+                                                        <clade branch_length="0.001261">
+                                                          <name>ENSDLEG00000014317</name>
+                                                          <taxonomy>
+                                                            <id>9749</id>
+                                                            <scientific_name>Delphinapterus leucas</scientific_name>
+                                                            <common_name>Beluga whale</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSDLEP00000019642</accession>
+                                                            <name>NSUN4-201</name>
+                                                            <location>ML702084.1:14416542-14451005</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.003794">
@@ -10485,20 +10485,6 @@
                                                 <scientific_name>Panthera</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPLOG00000007546</name>
-                                                <taxonomy>
-                                                  <id>9689</id>
-                                                  <scientific_name>Panthera leo</scientific_name>
-                                                  <common_name>Lion</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPLOP00000010259</accession>
-                                                  <name>NSUN4-201</name>
-                                                  <location>C2:181717957-181732747</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPTIG00000007969</name>
                                                 <taxonomy>
                                                   <id>74533</id>
@@ -10511,6 +10497,20 @@
                                                   <location>KE721694.1:7286576-7303718</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPLOG00000007546</name>
+                                                <taxonomy>
+                                                  <id>9689</id>
+                                                  <scientific_name>Panthera leo</scientific_name>
+                                                  <common_name>Lion</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPLOP00000010259</accession>
+                                                  <name>NSUN4-201</name>
+                                                  <location>C2:181717957-181732747</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.001262">

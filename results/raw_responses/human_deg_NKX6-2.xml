@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -329,20 +329,6 @@
                                     <scientific_name>Oncorhynchus</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSOTSG00005026580</name>
-                                    <taxonomy>
-                                      <id>74940</id>
-                                      <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                      <common_name>Chinook salmon</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSOTSP00005054870</accession>
-                                      <name>nkx6.2-201</name>
-                                      <location>LG01:53123330-53125889</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSOKIG00005006572</name>
                                     <taxonomy>
                                       <id>8019</id>
@@ -355,6 +341,20 @@
                                       <location>LG11:44950723-44953003</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSOTSG00005026580</name>
+                                    <taxonomy>
+                                      <id>74940</id>
+                                      <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                      <common_name>Chinook salmon</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSOTSP00005054870</accession>
+                                      <name>nkx6.2-201</name>
+                                      <location>LG01:53123330-53125889</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.002921">
@@ -2514,63 +2514,6 @@
                               </events>
                               <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                               <clade branch_length="0">
-                                <confidence type="bootstrap">3</confidence>
-                                <taxonomy>
-                                  <id>91561</id>
-                                  <scientific_name>Artiodactyla</scientific_name>
-                                  <common_name>Cetaceans and Even-toed ungulates</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.017886">
-                                  <confidence type="bootstrap">99</confidence>
-                                  <taxonomy>
-                                    <id>35497</id>
-                                    <scientific_name>Suina</scientific_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.011385">
-                                    <name>ENSSSCG00000036098</name>
-                                    <taxonomy>
-                                      <id>9823</id>
-                                      <scientific_name>Sus scrofa reference breed</scientific_name>
-                                      <common_name>Pig</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSSCP00000058686</accession>
-                                      <name>NKX6-2-201</name>
-                                      <location>14:140897874-140899155</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sus_scrofa</property>
-                                  </clade>
-                                  <clade branch_length="0.018248">
-                                    <name>ENSCWAG00000019262</name>
-                                    <taxonomy>
-                                      <id>51154</id>
-                                      <scientific_name>Catagonus wagneri</scientific_name>
-                                      <common_name>Chacoan peccary</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCWAP00000025375</accession>
-                                      <name>NKX6-2-201</name>
-                                      <location>PVHT021183706.1:206626-207781</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.047839">
-                                  <name>ENSCDRG00005002826</name>
-                                  <taxonomy>
-                                    <id>9838</id>
-                                    <scientific_name>Camelus dromedarius</scientific_name>
-                                    <common_name>Arabian camel</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCDRP00005004024</accession>
-                                    <name>NKX6-2-201</name>
-                                    <location>11:906367-907866</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
                                 <confidence type="bootstrap">2</confidence>
                                 <taxonomy>
                                   <id>314145</id>
@@ -2842,6 +2785,63 @@
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
                                   </clade>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <confidence type="bootstrap">3</confidence>
+                                <taxonomy>
+                                  <id>91561</id>
+                                  <scientific_name>Artiodactyla</scientific_name>
+                                  <common_name>Cetaceans and Even-toed ungulates</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.017886">
+                                  <confidence type="bootstrap">99</confidence>
+                                  <taxonomy>
+                                    <id>35497</id>
+                                    <scientific_name>Suina</scientific_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.011385">
+                                    <name>ENSSSCG00000036098</name>
+                                    <taxonomy>
+                                      <id>9823</id>
+                                      <scientific_name>Sus scrofa reference breed</scientific_name>
+                                      <common_name>Pig</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSSCP00000058686</accession>
+                                      <name>NKX6-2-201</name>
+                                      <location>14:140897874-140899155</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sus_scrofa</property>
+                                  </clade>
+                                  <clade branch_length="0.018248">
+                                    <name>ENSCWAG00000019262</name>
+                                    <taxonomy>
+                                      <id>51154</id>
+                                      <scientific_name>Catagonus wagneri</scientific_name>
+                                      <common_name>Chacoan peccary</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCWAP00000025375</accession>
+                                      <name>NKX6-2-201</name>
+                                      <location>PVHT021183706.1:206626-207781</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.047839">
+                                  <name>ENSCDRG00005002826</name>
+                                  <taxonomy>
+                                    <id>9838</id>
+                                    <scientific_name>Camelus dromedarius</scientific_name>
+                                    <common_name>Arabian camel</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCDRP00005004024</accession>
+                                    <name>NKX6-2-201</name>
+                                    <location>11:906367-907866</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -3343,20 +3343,6 @@
                                                     <scientific_name>Mus</scientific_name>
                                                   </taxonomy>
                                                   <clade branch_length="0.001545">
-                                                    <name>ENSMUSG00000041309</name>
-                                                    <taxonomy>
-                                                      <id>10090</id>
-                                                      <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                      <common_name>Mouse</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMUSP00000101701</accession>
-                                                      <name>Nkx6-2-202</name>
-                                                      <location>7:139159292-139162713</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                                  </clade>
-                                                  <clade branch_length="0.001545">
                                                     <name>ENSMSPG00010041695</name>
                                                     <taxonomy>
                                                       <id>10096</id>
@@ -3369,6 +3355,20 @@
                                                       <location>7:127247939-127249871</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                                  </clade>
+                                                  <clade branch_length="0.001545">
+                                                    <name>ENSMUSG00000041309</name>
+                                                    <taxonomy>
+                                                      <id>10090</id>
+                                                      <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                      <common_name>Mouse</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMUSP00000101701</accession>
+                                                      <name>Nkx6-2-202</name>
+                                                      <location>7:139159292-139162713</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.003091">

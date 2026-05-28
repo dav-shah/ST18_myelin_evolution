@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -43,19 +43,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <name>ENSLACG00000015110</name>
-                <taxonomy>
-                  <id>7897</id>
-                  <scientific_name>Latimeria chalumnae</scientific_name>
-                  <common_name>Coelacanth</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSLACP00000017148</accession>
-                  <location>JH126884.1:1175574-1199410</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-              </clade>
-              <clade branch_length="0">
                 <name>ENSLACG00000015415</name>
                 <taxonomy>
                   <id>7897</id>
@@ -65,6 +52,19 @@
                 <sequence>
                   <accession source="Ensembl">ENSLACP00000017503</accession>
                   <location>JH126884.1:1254647-1315959</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+              </clade>
+              <clade branch_length="0">
+                <name>ENSLACG00000015110</name>
+                <taxonomy>
+                  <id>7897</id>
+                  <scientific_name>Latimeria chalumnae</scientific_name>
+                  <common_name>Coelacanth</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSLACP00000017148</accession>
+                  <location>JH126884.1:1175574-1199410</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
               </clade>
@@ -171,6 +171,44 @@
                                   <common_name>Turkeys</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <confidence type="duplication_confidence_score">1</confidence>
+                                  <taxonomy>
+                                    <id>9103</id>
+                                    <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                    <common_name>Turkey</common_name>
+                                  </taxonomy>
+                                  <events>
+                                    <type>speciation_or_duplication</type>
+                                    <duplications>1</duplications>
+                                  </events>
+                                  <clade branch_length="0">
+                                    <name>ENSMGAG00000020009</name>
+                                    <taxonomy>
+                                      <id>9103</id>
+                                      <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                      <common_name>Turkey</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSMGAP00000028456</accession>
+                                      <location>Z:55868720-55952780</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSMGAG00000017132</name>
+                                    <taxonomy>
+                                      <id>9103</id>
+                                      <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                      <common_name>Turkey</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSMGAP00000018196</accession>
+                                      <location>Z:55939520-56013050</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="bootstrap">99</confidence>
                                   <taxonomy>
                                     <id>9005</id>
@@ -204,44 +242,6 @@
                                       <location>Z:55942593-56055360</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="duplication_confidence_score">1</confidence>
-                                  <taxonomy>
-                                    <id>9103</id>
-                                    <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                    <common_name>Turkey</common_name>
-                                  </taxonomy>
-                                  <events>
-                                    <type>speciation_or_duplication</type>
-                                    <duplications>1</duplications>
-                                  </events>
-                                  <clade branch_length="0">
-                                    <name>ENSMGAG00000017132</name>
-                                    <taxonomy>
-                                      <id>9103</id>
-                                      <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                      <common_name>Turkey</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSMGAP00000018196</accession>
-                                      <location>Z:55939520-56013050</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <name>ENSMGAG00000020009</name>
-                                    <taxonomy>
-                                      <id>9103</id>
-                                      <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                      <common_name>Turkey</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSMGAP00000028456</accession>
-                                      <location>Z:55868720-55952780</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -465,19 +465,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSTMTG00000012578</name>
-                              <taxonomy>
-                                <id>2587831</id>
-                                <scientific_name>Terrapene triunguis</scientific_name>
-                                <common_name>Three-toed box turtle</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSTMTP00000017141</accession>
-                                <location>PRFB02000070.1:44901714-44933860</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSTMTG00000012555</name>
                               <taxonomy>
                                 <id>2587831</id>
@@ -487,6 +474,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSTMTP00000017107</accession>
                                 <location>PRFB02000070.1:44812205-44852229</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSTMTG00000012578</name>
+                              <taxonomy>
+                                <id>2587831</id>
+                                <scientific_name>Terrapene triunguis</scientific_name>
+                                <common_name>Three-toed box turtle</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSTMTP00000017141</accession>
+                                <location>PRFB02000070.1:44901714-44933860</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
                             </clade>
@@ -525,19 +525,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSCABG00000014079</name>
-                              <taxonomy>
-                                <id>106734</id>
-                                <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                <common_name>Abingdon island giant tortoise</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSCABP00000019062</accession>
-                                <location>PKMU01006944.1:622776-658326</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSCABG00000014074</name>
                               <taxonomy>
                                 <id>106734</id>
@@ -547,6 +534,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSCABP00000019056</accession>
                                 <location>PKMU01006944.1:529033-572179</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSCABG00000014079</name>
+                              <taxonomy>
+                                <id>106734</id>
+                                <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                <common_name>Abingdon island giant tortoise</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSCABP00000019062</accession>
+                                <location>PKMU01006944.1:622776-658326</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                             </clade>
@@ -563,19 +563,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSGEVG00005010286</name>
-                              <taxonomy>
-                                <id>1825980</id>
-                                <scientific_name>Gopherus evgoodei</scientific_name>
-                                <common_name>Goodes thornscrub tortoise</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSGEVP00005014488</accession>
-                                <location>6:83295041-83335197</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSGEVG00005010195</name>
                               <taxonomy>
                                 <id>1825980</id>
@@ -585,6 +572,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSGEVP00005014407</accession>
                                 <location>6:83217081-83250083</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSGEVG00005010286</name>
+                              <taxonomy>
+                                <id>1825980</id>
+                                <scientific_name>Gopherus evgoodei</scientific_name>
+                                <common_name>Goodes thornscrub tortoise</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSGEVP00005014488</accession>
+                                <location>6:83295041-83335197</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
                             </clade>
@@ -1477,20 +1477,6 @@
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
                                               <clade branch_length="0.000606">
-                                                <name>ENSMLEG00000035624</name>
-                                                <taxonomy>
-                                                  <id>9568</id>
-                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                  <common_name>Drill</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMLEP00000022892</accession>
-                                                  <name>VCAN-201</name>
-                                                  <location>KN977400.1:999099-1118951</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                              </clade>
-                                              <clade branch_length="0.000606">
                                                 <name>ENSCATG00000033955</name>
                                                 <taxonomy>
                                                   <id>9531</id>
@@ -1503,6 +1489,20 @@
                                                   <location>KQ011124.1:13283061-13394435</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                              </clade>
+                                              <clade branch_length="0.000606">
+                                                <name>ENSMLEG00000035624</name>
+                                                <taxonomy>
+                                                  <id>9568</id>
+                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                  <common_name>Drill</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMLEP00000022892</accession>
+                                                  <name>VCAN-201</name>
+                                                  <location>KN977400.1:999099-1118951</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.003542">
@@ -2702,20 +2702,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00020003203</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020003855</accession>
-                                              <name>VCAN-203</name>
-                                              <location>QKWQ01000898.1:68512448-68609878</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00845020098</name>
                                             <taxonomy>
                                               <id>9615</id>
@@ -2728,6 +2714,20 @@
                                               <location>3:24026612-24144477</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00020003203</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020003855</accession>
+                                              <name>VCAN-203</name>
+                                              <location>QKWQ01000898.1:68512448-68609878</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.003988">
@@ -3279,20 +3279,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSGMOG00000016422</name>
-                              <taxonomy>
-                                <id>8049</id>
-                                <scientific_name>Gadus morhua</scientific_name>
-                                <common_name>Atlantic cod</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSGMOP00000040398</accession>
-                                <name>vcana-201</name>
-                                <location>6:11470941-11476277</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gadus_morhua</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSGMOG00000028069</name>
                               <taxonomy>
                                 <id>8049</id>
@@ -3303,6 +3289,20 @@
                                 <accession source="Ensembl">ENSGMOP00000034048</accession>
                                 <name>vcana-201</name>
                                 <location>6:11508780-11532288</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gadus_morhua</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSGMOG00000016422</name>
+                              <taxonomy>
+                                <id>8049</id>
+                                <scientific_name>Gadus morhua</scientific_name>
+                                <common_name>Atlantic cod</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSGMOP00000040398</accession>
+                                <name>vcana-201</name>
+                                <location>6:11470941-11476277</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gadus_morhua</property>
                             </clade>
@@ -3451,6 +3451,45 @@
                                           <scientific_name>Haplochromini</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <confidence type="duplication_confidence_score">1</confidence>
+                                          <taxonomy>
+                                            <id>8154</id>
+                                            <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                            <common_name>Eastern happy</common_name>
+                                          </taxonomy>
+                                          <events>
+                                            <type>speciation_or_duplication</type>
+                                            <duplications>1</duplications>
+                                          </events>
+                                          <clade branch_length="0">
+                                            <name>ENSACLG00000004939</name>
+                                            <taxonomy>
+                                              <id>8154</id>
+                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                              <common_name>Eastern happy</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSACLP00000007290</accession>
+                                              <name>vcana-201</name>
+                                              <location>12:20090832-20095559</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSACLG00000032309</name>
+                                            <taxonomy>
+                                              <id>8154</id>
+                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                              <common_name>Eastern happy</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSACLP00000086128</accession>
+                                              <location>12:20115916-20125806</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">91</confidence>
                                           <taxonomy>
                                             <id>319058</id>
@@ -3504,45 +3543,6 @@
                                               <location>JH419211.1:6189015-6237669</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="duplication_confidence_score">1</confidence>
-                                          <taxonomy>
-                                            <id>8154</id>
-                                            <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                            <common_name>Eastern happy</common_name>
-                                          </taxonomy>
-                                          <events>
-                                            <type>speciation_or_duplication</type>
-                                            <duplications>1</duplications>
-                                          </events>
-                                          <clade branch_length="0">
-                                            <name>ENSACLG00000032309</name>
-                                            <taxonomy>
-                                              <id>8154</id>
-                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                              <common_name>Eastern happy</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSACLP00000086128</accession>
-                                              <location>12:20115916-20125806</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSACLG00000004939</name>
-                                            <taxonomy>
-                                              <id>8154</id>
-                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                              <common_name>Eastern happy</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSACLP00000007290</accession>
-                                              <name>vcana-201</name>
-                                              <location>12:20090832-20095559</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -4596,20 +4596,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSHHUG00000044312</name>
-                                  <taxonomy>
-                                    <id>62062</id>
-                                    <scientific_name>Hucho hucho</scientific_name>
-                                    <common_name>Huchen</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSHHUP00000075664</accession>
-                                    <name>vcana-201</name>
-                                    <location>QNTS01004548.1:53782-60382</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSHHUG00000044306</name>
                                   <taxonomy>
                                     <id>62062</id>
@@ -4620,6 +4606,20 @@
                                     <accession source="Ensembl">ENSHHUP00000075650</accession>
                                     <name>vcana-201</name>
                                     <location>QNTS01004548.1:9902-20359</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSHHUG00000044312</name>
+                                  <taxonomy>
+                                    <id>62062</id>
+                                    <scientific_name>Hucho hucho</scientific_name>
+                                    <common_name>Huchen</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSHHUP00000075664</accession>
+                                    <name>vcana-201</name>
+                                    <location>QNTS01004548.1:53782-60382</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                 </clade>
@@ -4642,20 +4642,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSSTUG00000004059</name>
-                                    <taxonomy>
-                                      <id>8032</id>
-                                      <scientific_name>Salmo trutta</scientific_name>
-                                      <common_name>Brown trout</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSTUP00000008255</accession>
-                                      <name>vcana-201</name>
-                                      <location>9:4993777-4999768</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSSTUG00000004076</name>
                                     <taxonomy>
                                       <id>8032</id>
@@ -4666,6 +4652,20 @@
                                       <accession source="Ensembl">ENSSTUP00000008276</accession>
                                       <name>vcana-201</name>
                                       <location>9:5024549-5046937</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSSTUG00000004059</name>
+                                    <taxonomy>
+                                      <id>8032</id>
+                                      <scientific_name>Salmo trutta</scientific_name>
+                                      <common_name>Brown trout</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSTUP00000008255</accession>
+                                      <name>vcana-201</name>
+                                      <location>9:4993777-4999768</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
                                   </clade>
@@ -5051,19 +5051,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSPKIG00000013902</name>
-                        <taxonomy>
-                          <id>1676925</id>
-                          <scientific_name>Paramormyrops kingsleyae</scientific_name>
-                          <common_name>Paramormyrops kingsleyae</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSPKIP00000034649</accession>
-                          <location>PGUA01000203.1:199063-200869</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">paramormyrops_kingsleyae</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSPKIG00000013920</name>
                         <taxonomy>
                           <id>1676925</id>
@@ -5074,6 +5061,19 @@
                           <accession source="Ensembl">ENSPKIP00000034681</accession>
                           <name>vcana-201</name>
                           <location>PGUA01000203.1:226482-237437</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">paramormyrops_kingsleyae</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSPKIG00000013902</name>
+                        <taxonomy>
+                          <id>1676925</id>
+                          <scientific_name>Paramormyrops kingsleyae</scientific_name>
+                          <common_name>Paramormyrops kingsleyae</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSPKIP00000034649</accession>
+                          <location>PGUA01000203.1:199063-200869</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">paramormyrops_kingsleyae</property>
                       </clade>
@@ -5974,19 +5974,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSCLMG00005001771</name>
-                                            <taxonomy>
-                                              <id>8103</id>
-                                              <scientific_name>Cyclopterus lumpus</scientific_name>
-                                              <common_name>Lumpfish</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCLMP00005003001</accession>
-                                              <location>12:3349141-3356971</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCLMG00005001776</name>
                                             <taxonomy>
                                               <id>8103</id>
@@ -5996,6 +5983,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSCLMP00005003007</accession>
                                               <location>12:3369331-3373853</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCLMG00005001771</name>
+                                            <taxonomy>
+                                              <id>8103</id>
+                                              <scientific_name>Cyclopterus lumpus</scientific_name>
+                                              <common_name>Lumpfish</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCLMP00005003001</accession>
+                                              <location>12:3349141-3356971</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
                                           </clade>
@@ -6070,19 +6070,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSSPAG00000019287</name>
-                                        <taxonomy>
-                                          <id>144197</id>
-                                          <scientific_name>Stegastes partitus</scientific_name>
-                                          <common_name>Bicolor damselfish</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSPAP00000025518</accession>
-                                          <location>KK581348.1:109240-113504</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSSPAG00000019271</name>
                                         <taxonomy>
                                           <id>144197</id>
@@ -6092,6 +6079,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSSPAP00000025505</accession>
                                           <location>KK581348.1:89129-94225</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSSPAG00000019287</name>
+                                        <taxonomy>
+                                          <id>144197</id>
+                                          <scientific_name>Stegastes partitus</scientific_name>
+                                          <common_name>Bicolor damselfish</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSPAP00000025518</accession>
+                                          <location>KK581348.1:109240-113504</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
                                       </clade>

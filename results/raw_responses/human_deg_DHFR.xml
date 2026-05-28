@@ -265,19 +265,6 @@
                                           <common_name>Cattle</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSBMUG00000002842</name>
-                                          <taxonomy>
-                                            <id>72004</id>
-                                            <scientific_name>Bos mutus</scientific_name>
-                                            <common_name>Wild yak</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBMUP00000003604</accession>
-                                            <location>JH882317.1:3207347-3221359</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSBGRG00000001908</name>
                                           <taxonomy>
                                             <id>30521</id>
@@ -289,6 +276,19 @@
                                             <location>8:87977651-87994842</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSBMUG00000002842</name>
+                                          <taxonomy>
+                                            <id>72004</id>
+                                            <scientific_name>Bos mutus</scientific_name>
+                                            <common_name>Wild yak</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBMUP00000003604</accession>
+                                            <location>JH882317.1:3207347-3221359</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.005248">
@@ -872,19 +872,6 @@
                               <scientific_name>Ursus</scientific_name>
                             </taxonomy>
                             <clade branch_length="0">
-                              <name>ENSUAMG00000018372</name>
-                              <taxonomy>
-                                <id>9643</id>
-                                <scientific_name>Ursus americanus</scientific_name>
-                                <common_name>American black bear</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSUAMP00000023441</accession>
-                                <location>LZNR01010491.1:79489-95683</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSUMAG00000002915</name>
                               <taxonomy>
                                 <id>29073</id>
@@ -897,6 +884,19 @@
                                 <location>KK499404.1:1922686-1938916</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSUAMG00000018372</name>
+                              <taxonomy>
+                                <id>9643</id>
+                                <scientific_name>Ursus americanus</scientific_name>
+                                <common_name>American black bear</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSUAMP00000023441</accession>
+                                <location>LZNR01010491.1:79489-95683</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                             </clade>
                           </clade>
                           <clade branch_length="0.003478">
@@ -1249,20 +1249,6 @@
                           <scientific_name>Panthera</scientific_name>
                         </taxonomy>
                         <clade branch_length="0">
-                          <name>ENSPPRG00000015793</name>
-                          <taxonomy>
-                            <id>9691</id>
-                            <scientific_name>Panthera pardus</scientific_name>
-                            <common_name>Leopard</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSPPRP00000025516</accession>
-                            <name>DHFR-202</name>
-                            <location>KV860312.1:9942216-9964508</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSPLOG00000000207</name>
                           <taxonomy>
                             <id>9689</id>
@@ -1275,6 +1261,20 @@
                             <location>A1:94324346-94342518</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSPPRG00000015793</name>
+                          <taxonomy>
+                            <id>9691</id>
+                            <scientific_name>Panthera pardus</scientific_name>
+                            <common_name>Leopard</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSPPRP00000025516</accession>
+                            <name>DHFR-202</name>
+                            <location>KV860312.1:9942216-9964508</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                         </clade>
                       </clade>
                       <clade branch_length="0.005233">
@@ -2356,6 +2356,45 @@
                                   <common_name>Macaques</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <confidence type="bootstrap">18</confidence>
+                                  <confidence type="duplication_confidence_score">1</confidence>
+                                  <taxonomy>
+                                    <id>9545</id>
+                                    <scientific_name>Macaca nemestrina</scientific_name>
+                                    <common_name>Pig-tailed macaque</common_name>
+                                  </taxonomy>
+                                  <events>
+                                    <type>speciation_or_duplication</type>
+                                    <duplications>1</duplications>
+                                  </events>
+                                  <clade branch_length="0.00174">
+                                    <name>ENSMNEG00000033103</name>
+                                    <taxonomy>
+                                      <id>9545</id>
+                                      <scientific_name>Macaca nemestrina</scientific_name>
+                                      <common_name>Pig-tailed macaque</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSMNEP00000018367</accession>
+                                      <location>KQ009049.1:7209987-7234409</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                  </clade>
+                                  <clade branch_length="0.003484">
+                                    <name>ENSMNEG00000011783</name>
+                                    <taxonomy>
+                                      <id>9545</id>
+                                      <scientific_name>Macaca nemestrina</scientific_name>
+                                      <common_name>Pig-tailed macaque</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSMNEP00000002533</accession>
+                                      <location>KQ004775.1:4274946-4275509</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <taxonomy>
                                     <id>9539</id>
                                     <scientific_name>Macaca</scientific_name>
@@ -2413,45 +2452,6 @@
                                       <location>6:76363766-76390742</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="bootstrap">18</confidence>
-                                  <confidence type="duplication_confidence_score">1</confidence>
-                                  <taxonomy>
-                                    <id>9545</id>
-                                    <scientific_name>Macaca nemestrina</scientific_name>
-                                    <common_name>Pig-tailed macaque</common_name>
-                                  </taxonomy>
-                                  <events>
-                                    <type>speciation_or_duplication</type>
-                                    <duplications>1</duplications>
-                                  </events>
-                                  <clade branch_length="0.00174">
-                                    <name>ENSMNEG00000033103</name>
-                                    <taxonomy>
-                                      <id>9545</id>
-                                      <scientific_name>Macaca nemestrina</scientific_name>
-                                      <common_name>Pig-tailed macaque</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSMNEP00000018367</accession>
-                                      <location>KQ009049.1:7209987-7234409</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                  </clade>
-                                  <clade branch_length="0.003484">
-                                    <name>ENSMNEG00000011783</name>
-                                    <taxonomy>
-                                      <id>9545</id>
-                                      <scientific_name>Macaca nemestrina</scientific_name>
-                                      <common_name>Pig-tailed macaque</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSMNEP00000002533</accession>
-                                      <location>KQ004775.1:4274946-4275509</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -2780,20 +2780,6 @@
                                     <common_name>Chimpanzees</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSPPAG00000027338</name>
-                                    <taxonomy>
-                                      <id>9597</id>
-                                      <scientific_name>Pan paniscus</scientific_name>
-                                      <common_name>Bonobo</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPPAP00000008203</accession>
-                                      <name>DHFR-201</name>
-                                      <location>5:34938548-34967003</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSPTRG00000017042</name>
                                     <taxonomy>
                                       <id>9598</id>
@@ -2806,6 +2792,20 @@
                                       <location>5:35057976-35086747</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSPPAG00000027338</name>
+                                    <taxonomy>
+                                      <id>9597</id>
+                                      <scientific_name>Pan paniscus</scientific_name>
+                                      <common_name>Bonobo</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPPAP00000008203</accession>
+                                      <name>DHFR-201</name>
+                                      <location>5:34938548-34967003</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.003483">

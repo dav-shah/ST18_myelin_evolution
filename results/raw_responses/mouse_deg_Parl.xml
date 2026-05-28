@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -3425,19 +3425,6 @@
                                                         <scientific_name>Panthera</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSPLOG00000012396</name>
-                                                        <taxonomy>
-                                                          <id>9689</id>
-                                                          <scientific_name>Panthera leo</scientific_name>
-                                                          <common_name>Lion</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPLOP00000016988</accession>
-                                                          <location>D1:82063367-82113760</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPPRG00000010103</name>
                                                         <taxonomy>
                                                           <id>9691</id>
@@ -3450,6 +3437,19 @@
                                                           <location>KV860313.1:12300614-12363488</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPLOG00000012396</name>
+                                                        <taxonomy>
+                                                          <id>9689</id>
+                                                          <scientific_name>Panthera leo</scientific_name>
+                                                          <common_name>Lion</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPLOP00000016988</accession>
+                                                          <location>D1:82063367-82113760</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.000584">
@@ -3591,6 +3591,46 @@
                                                     <common_name>Whales &amp; dolphins</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
+                                                    <confidence type="bootstrap">1</confidence>
+                                                    <confidence type="duplication_confidence_score">1</confidence>
+                                                    <taxonomy>
+                                                      <id>9771</id>
+                                                      <scientific_name>Balaenoptera musculus</scientific_name>
+                                                      <common_name>Blue whale</common_name>
+                                                    </taxonomy>
+                                                    <events>
+                                                      <type>speciation_or_duplication</type>
+                                                      <duplications>1</duplications>
+                                                    </events>
+                                                    <clade branch_length="0.008837">
+                                                      <name>ENSBMSG00010006580</name>
+                                                      <taxonomy>
+                                                        <id>9771</id>
+                                                        <scientific_name>Balaenoptera musculus</scientific_name>
+                                                        <common_name>Blue whale</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMSP00010008955</accession>
+                                                        <name>PARL-201</name>
+                                                        <location>4:61503337-61567388</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                                                    </clade>
+                                                    <clade branch_length="0.018918">
+                                                      <name>ENSBMSG00010017471</name>
+                                                      <taxonomy>
+                                                        <id>9771</id>
+                                                        <scientific_name>Balaenoptera musculus</scientific_name>
+                                                        <common_name>Blue whale</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMSP00010024021</accession>
+                                                        <location>3:13943758-13945108</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
                                                     <confidence type="bootstrap">39</confidence>
                                                     <taxonomy>
                                                       <id>9722</id>
@@ -3689,46 +3729,6 @@
                                                         <location>1:76661095-76718712</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <confidence type="bootstrap">1</confidence>
-                                                    <confidence type="duplication_confidence_score">1</confidence>
-                                                    <taxonomy>
-                                                      <id>9771</id>
-                                                      <scientific_name>Balaenoptera musculus</scientific_name>
-                                                      <common_name>Blue whale</common_name>
-                                                    </taxonomy>
-                                                    <events>
-                                                      <type>speciation_or_duplication</type>
-                                                      <duplications>1</duplications>
-                                                    </events>
-                                                    <clade branch_length="0.008837">
-                                                      <name>ENSBMSG00010006580</name>
-                                                      <taxonomy>
-                                                        <id>9771</id>
-                                                        <scientific_name>Balaenoptera musculus</scientific_name>
-                                                        <common_name>Blue whale</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMSP00010008955</accession>
-                                                        <name>PARL-201</name>
-                                                        <location>4:61503337-61567388</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
-                                                    </clade>
-                                                    <clade branch_length="0.018918">
-                                                      <name>ENSBMSG00010017471</name>
-                                                      <taxonomy>
-                                                        <id>9771</id>
-                                                        <scientific_name>Balaenoptera musculus</scientific_name>
-                                                        <common_name>Blue whale</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMSP00010024021</accession>
-                                                        <location>3:13943758-13945108</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>
@@ -5693,20 +5693,6 @@
                                           <scientific_name>Acanthophiinae</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPTXG00000018042</name>
-                                          <taxonomy>
-                                            <id>8673</id>
-                                            <scientific_name>Pseudonaja textilis</scientific_name>
-                                            <common_name>Eastern brown snake</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPTXP00000025985</accession>
-                                            <name>PARL-201</name>
-                                            <location>ULFR01000017.1:2444302-2456810</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSNSUG00000010889</name>
                                           <taxonomy>
                                             <id>8663</id>
@@ -5719,6 +5705,20 @@
                                             <location>ULFQ01000001.1:18039020-18051533</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPTXG00000018042</name>
+                                          <taxonomy>
+                                            <id>8673</id>
+                                            <scientific_name>Pseudonaja textilis</scientific_name>
+                                            <common_name>Eastern brown snake</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPTXP00000025985</accession>
+                                            <name>PARL-201</name>
+                                            <location>ULFR01000017.1:2444302-2456810</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.005898">

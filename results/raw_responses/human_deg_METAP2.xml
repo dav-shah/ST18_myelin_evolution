@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -32,19 +32,6 @@
             <duplications>1</duplications>
           </events>
           <clade branch_length="0">
-            <name>ENSMOCG00000013555</name>
-            <taxonomy>
-              <id>79684</id>
-              <scientific_name>Microtus ochrogaster</scientific_name>
-              <common_name>Prairie vole</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSMOCP00000013899</accession>
-              <location>24:28427219-28431455</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microtus_ochrogaster</property>
-          </clade>
-          <clade branch_length="0">
             <name>ENSMOCG00000020971</name>
             <taxonomy>
               <id>79684</id>
@@ -54,6 +41,19 @@
             <sequence>
               <accession source="Ensembl">ENSMOCP00000024613</accession>
               <location>24:28400712-28419951</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microtus_ochrogaster</property>
+          </clade>
+          <clade branch_length="0">
+            <name>ENSMOCG00000013555</name>
+            <taxonomy>
+              <id>79684</id>
+              <scientific_name>Microtus ochrogaster</scientific_name>
+              <common_name>Prairie vole</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSMOCP00000013899</accession>
+              <location>24:28427219-28431455</location>
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microtus_ochrogaster</property>
           </clade>
@@ -340,20 +340,6 @@
                                           <common_name>Macaques</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSMFAG00000039915</name>
-                                          <taxonomy>
-                                            <id>9541</id>
-                                            <scientific_name>Macaca fascicularis</scientific_name>
-                                            <common_name>Crab-eating macaque</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMFAP00000042463</accession>
-                                            <name>METAP2-202</name>
-                                            <location>11:94905466-94948532</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSMNEG00000035522</name>
                                           <taxonomy>
                                             <id>9545</id>
@@ -366,6 +352,20 @@
                                             <location>KQ009458.1:5191182-5235784</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSMFAG00000039915</name>
+                                          <taxonomy>
+                                            <id>9541</id>
+                                            <scientific_name>Macaca fascicularis</scientific_name>
+                                            <common_name>Crab-eating macaque</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMFAP00000042463</accession>
+                                            <name>METAP2-202</name>
+                                            <location>11:94905466-94948532</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.000828">
@@ -906,154 +906,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <confidence type="duplication_confidence_score">0</confidence>
-                        <taxonomy>
-                          <id>314146</id>
-                          <scientific_name>Euarchontoglires</scientific_name>
-                          <common_name>Primates and Rodents</common_name>
-                        </taxonomy>
-                        <events>
-                          <type>speciation_or_duplication</type>
-                          <duplications>1</duplications>
-                        </events>
-                        <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                        <clade branch_length="0.004307">
-                          <confidence type="duplication_confidence_score">0.2</confidence>
-                          <taxonomy>
-                            <id>314146</id>
-                            <scientific_name>Euarchontoglires</scientific_name>
-                            <common_name>Primates and Rodents</common_name>
-                          </taxonomy>
-                          <events>
-                            <type>speciation_or_duplication</type>
-                            <duplications>1</duplications>
-                          </events>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>9443</id>
-                              <scientific_name>Primates</scientific_name>
-                              <common_name>Primates</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.006735">
-                              <taxonomy>
-                                <id>314293</id>
-                                <scientific_name>Simiiformes</scientific_name>
-                                <common_name>Simians</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.052307">
-                                <confidence type="bootstrap">97</confidence>
-                                <taxonomy>
-                                  <id>9479</id>
-                                  <scientific_name>Platyrrhini</scientific_name>
-                                  <common_name>New World monkeys</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.092838">
-                                  <name>ENSANAG00000036362</name>
-                                  <taxonomy>
-                                    <id>37293</id>
-                                    <scientific_name>Aotus nancymaae</scientific_name>
-                                    <common_name>Ma's night monkey</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSANAP00000037753</accession>
-                                    <location>KZ198947.1:4741964-4743345</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                </clade>
-                                <clade branch_length="0.117072">
-                                  <name>ENSCCAG00000030526</name>
-                                  <taxonomy>
-                                    <id>2715852</id>
-                                    <scientific_name>Cebus imitator</scientific_name>
-                                    <common_name>Panamanian white-faced capuchin</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCCAP00000025482</accession>
-                                    <location>KV389550.1:2836860-2837969</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.060524">
-                                <name>ENSRBIG00000039415</name>
-                                <taxonomy>
-                                  <id>61621</id>
-                                  <scientific_name>Rhinopithecus bieti</scientific_name>
-                                  <common_name>Black snub-nosed monkey</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSRBIP00000031153</accession>
-                                  <name>METAP2-201</name>
-                                  <location>MCGX01020904.1:842828-884543</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.049578">
-                              <name>ENSOGAG00000027570</name>
-                              <taxonomy>
-                                <id>30611</id>
-                                <scientific_name>Otolemur garnettii</scientific_name>
-                                <common_name>Bushbaby</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOGAP00000016449</accession>
-                                <name>METAP2-201</name>
-                                <location>GL873591.1:6604959-6606387</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.069555">
-                            <confidence type="bootstrap">32</confidence>
-                            <taxonomy>
-                              <id>314146</id>
-                              <scientific_name>Euarchontoglires</scientific_name>
-                              <common_name>Primates and Rodents</common_name>
-                            </taxonomy>
-                            <clade branch_length="0">
-                              <name>ENSMAUG00000014524</name>
-                              <taxonomy>
-                                <id>10036</id>
-                                <scientific_name>Mesocricetus auratus</scientific_name>
-                                <common_name>Golden Hamster</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMAUP00000014894</accession>
-                                <location>KB708138.1:7302482-7326873</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
-                            </clade>
-                            <clade branch_length="0.132187">
-                              <name>ENSOGAG00000029518</name>
-                              <taxonomy>
-                                <id>30611</id>
-                                <scientific_name>Otolemur garnettii</scientific_name>
-                                <common_name>Bushbaby</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOGAP00000019889</accession>
-                                <location>GL873608.1:207330-208422</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
-                            </clade>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0.160449">
-                          <name>ENSMSIG00000024284</name>
-                          <taxonomy>
-                            <id>10103</id>
-                            <scientific_name>Mus spicilegus</scientific_name>
-                            <common_name>Steppe mouse</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSMSIP00000028915</accession>
-                            <location>QGOO01037476.1:3545176-3546756</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0">
                         <taxonomy>
                           <id>314146</id>
                           <scientific_name>Euarchontoglires</scientific_name>
@@ -1485,6 +1337,154 @@
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
                             </clade>
                           </clade>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0">
+                        <confidence type="duplication_confidence_score">0</confidence>
+                        <taxonomy>
+                          <id>314146</id>
+                          <scientific_name>Euarchontoglires</scientific_name>
+                          <common_name>Primates and Rodents</common_name>
+                        </taxonomy>
+                        <events>
+                          <type>speciation_or_duplication</type>
+                          <duplications>1</duplications>
+                        </events>
+                        <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                        <clade branch_length="0.004307">
+                          <confidence type="duplication_confidence_score">0.2</confidence>
+                          <taxonomy>
+                            <id>314146</id>
+                            <scientific_name>Euarchontoglires</scientific_name>
+                            <common_name>Primates and Rodents</common_name>
+                          </taxonomy>
+                          <events>
+                            <type>speciation_or_duplication</type>
+                            <duplications>1</duplications>
+                          </events>
+                          <clade branch_length="0">
+                            <taxonomy>
+                              <id>9443</id>
+                              <scientific_name>Primates</scientific_name>
+                              <common_name>Primates</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.006735">
+                              <taxonomy>
+                                <id>314293</id>
+                                <scientific_name>Simiiformes</scientific_name>
+                                <common_name>Simians</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.052307">
+                                <confidence type="bootstrap">97</confidence>
+                                <taxonomy>
+                                  <id>9479</id>
+                                  <scientific_name>Platyrrhini</scientific_name>
+                                  <common_name>New World monkeys</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.092838">
+                                  <name>ENSANAG00000036362</name>
+                                  <taxonomy>
+                                    <id>37293</id>
+                                    <scientific_name>Aotus nancymaae</scientific_name>
+                                    <common_name>Ma's night monkey</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSANAP00000037753</accession>
+                                    <location>KZ198947.1:4741964-4743345</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                </clade>
+                                <clade branch_length="0.117072">
+                                  <name>ENSCCAG00000030526</name>
+                                  <taxonomy>
+                                    <id>2715852</id>
+                                    <scientific_name>Cebus imitator</scientific_name>
+                                    <common_name>Panamanian white-faced capuchin</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCCAP00000025482</accession>
+                                    <location>KV389550.1:2836860-2837969</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.060524">
+                                <name>ENSRBIG00000039415</name>
+                                <taxonomy>
+                                  <id>61621</id>
+                                  <scientific_name>Rhinopithecus bieti</scientific_name>
+                                  <common_name>Black snub-nosed monkey</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSRBIP00000031153</accession>
+                                  <name>METAP2-201</name>
+                                  <location>MCGX01020904.1:842828-884543</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.049578">
+                              <name>ENSOGAG00000027570</name>
+                              <taxonomy>
+                                <id>30611</id>
+                                <scientific_name>Otolemur garnettii</scientific_name>
+                                <common_name>Bushbaby</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOGAP00000016449</accession>
+                                <name>METAP2-201</name>
+                                <location>GL873591.1:6604959-6606387</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.069555">
+                            <confidence type="bootstrap">32</confidence>
+                            <taxonomy>
+                              <id>314146</id>
+                              <scientific_name>Euarchontoglires</scientific_name>
+                              <common_name>Primates and Rodents</common_name>
+                            </taxonomy>
+                            <clade branch_length="0">
+                              <name>ENSMAUG00000014524</name>
+                              <taxonomy>
+                                <id>10036</id>
+                                <scientific_name>Mesocricetus auratus</scientific_name>
+                                <common_name>Golden Hamster</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMAUP00000014894</accession>
+                                <location>KB708138.1:7302482-7326873</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
+                            </clade>
+                            <clade branch_length="0.132187">
+                              <name>ENSOGAG00000029518</name>
+                              <taxonomy>
+                                <id>30611</id>
+                                <scientific_name>Otolemur garnettii</scientific_name>
+                                <common_name>Bushbaby</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOGAP00000019889</accession>
+                                <location>GL873608.1:207330-208422</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
+                            </clade>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0.160449">
+                          <name>ENSMSIG00000024284</name>
+                          <taxonomy>
+                            <id>10103</id>
+                            <scientific_name>Mus spicilegus</scientific_name>
+                            <common_name>Steppe mouse</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSMSIP00000028915</accession>
+                            <location>QGOO01037476.1:3545176-3546756</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                         </clade>
                       </clade>
                     </clade>

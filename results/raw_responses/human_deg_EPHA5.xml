@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -46,6 +46,19 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
+                <name>ENSLACG00000011636</name>
+                <taxonomy>
+                  <id>7897</id>
+                  <scientific_name>Latimeria chalumnae</scientific_name>
+                  <common_name>Coelacanth</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSLACP00000013215</accession>
+                  <location>JH127191.1:621476-622186</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+              </clade>
+              <clade branch_length="0">
                 <name>ENSLACG00000012783</name>
                 <taxonomy>
                   <id>7897</id>
@@ -56,19 +69,6 @@
                   <accession source="Ensembl">ENSLACP00000014525</accession>
                   <name>EPHA5-201</name>
                   <location>JH127191.1:763794-938542</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-              </clade>
-              <clade branch_length="0">
-                <name>ENSLACG00000011636</name>
-                <taxonomy>
-                  <id>7897</id>
-                  <scientific_name>Latimeria chalumnae</scientific_name>
-                  <common_name>Coelacanth</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSLACP00000013215</accession>
-                  <location>JH127191.1:621476-622186</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
               </clade>
@@ -1878,19 +1878,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSPPAG00000042334</name>
-                                          <taxonomy>
-                                            <id>9597</id>
-                                            <scientific_name>Pan paniscus</scientific_name>
-                                            <common_name>Bonobo</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPPAP00000039228</accession>
-                                            <location>4:64767937-64836304</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPPAG00000035923</name>
                                           <taxonomy>
                                             <id>9597</id>
@@ -1900,6 +1887,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSPPAP00000025592</accession>
                                             <location>4:65069580-65105098</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPPAG00000042334</name>
+                                          <taxonomy>
+                                            <id>9597</id>
+                                            <scientific_name>Pan paniscus</scientific_name>
+                                            <common_name>Bonobo</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPPAP00000039228</accession>
+                                            <location>4:64767937-64836304</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                         </clade>
@@ -2610,20 +2610,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00020027199</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020035106</accession>
-                                              <name>EPHA5-205</name>
-                                              <location>QKWQ01000010.1:6952806-7294319</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00845006153</name>
                                             <taxonomy>
                                               <id>9615</id>
@@ -2636,6 +2622,20 @@
                                               <location>13:56671834-57016808</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00020027199</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020035106</accession>
+                                              <name>EPHA5-205</name>
+                                              <location>QKWQ01000010.1:6952806-7294319</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.00176">
@@ -2674,20 +2674,6 @@
                                             <scientific_name>Panthera</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0.000417">
-                                            <name>ENSPLOG00000008963</name>
-                                            <taxonomy>
-                                              <id>9689</id>
-                                              <scientific_name>Panthera leo</scientific_name>
-                                              <common_name>Lion</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPLOP00000013062</accession>
-                                              <name>EPHA5-201</name>
-                                              <location>B2:168501129-168845612</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                          </clade>
-                                          <clade branch_length="0.000417">
                                             <name>ENSPPRG00000003915</name>
                                             <taxonomy>
                                               <id>9691</id>
@@ -2700,6 +2686,20 @@
                                               <location>KV860274.1:28298993-28644637</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                          <clade branch_length="0.000417">
+                                            <name>ENSPLOG00000008963</name>
+                                            <taxonomy>
+                                              <id>9689</id>
+                                              <scientific_name>Panthera leo</scientific_name>
+                                              <common_name>Lion</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPLOP00000013062</accession>
+                                              <name>EPHA5-201</name>
+                                              <location>B2:168501129-168845612</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.000852">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -102,40 +102,6 @@
                             </events>
                             <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                             <clade branch_length="0">
-                              <confidence type="bootstrap">26</confidence>
-                              <taxonomy>
-                                <id>1549675</id>
-                                <scientific_name>Galloanserae</scientific_name>
-                                <common_name>Fowls</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.03551">
-                                <name>ENSAPLG00000010638</name>
-                                <taxonomy>
-                                  <id>8840</id>
-                                  <scientific_name>Anas platyrhynchos platyrhynchos</scientific_name>
-                                  <common_name>Duck</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSAPLP00000010357</accession>
-                                  <location>PEDO01010553.1:472-2765</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
-                              </clade>
-                              <clade branch_length="0.043679">
-                                <name>ENSMGAG00000015232</name>
-                                <taxonomy>
-                                  <id>9103</id>
-                                  <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                  <common_name>Turkey</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSMGAP00000016162</accession>
-                                  <location>1:187044680-187047839</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
                               <confidence type="bootstrap">1</confidence>
                               <taxonomy>
                                 <id>1549675</id>
@@ -191,6 +157,40 @@
                                   <location>NXHY01000437.1:199209-212916</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <confidence type="bootstrap">26</confidence>
+                              <taxonomy>
+                                <id>1549675</id>
+                                <scientific_name>Galloanserae</scientific_name>
+                                <common_name>Fowls</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.03551">
+                                <name>ENSAPLG00000010638</name>
+                                <taxonomy>
+                                  <id>8840</id>
+                                  <scientific_name>Anas platyrhynchos platyrhynchos</scientific_name>
+                                  <common_name>Duck</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSAPLP00000010357</accession>
+                                  <location>PEDO01010553.1:472-2765</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
+                              </clade>
+                              <clade branch_length="0.043679">
+                                <name>ENSMGAG00000015232</name>
+                                <taxonomy>
+                                  <id>9103</id>
+                                  <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                  <common_name>Turkey</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSMGAP00000016162</accession>
+                                  <location>1:187044680-187047839</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                               </clade>
                             </clade>
                           </clade>
@@ -428,19 +428,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSGEVG00005001886</name>
-                          <taxonomy>
-                            <id>1825980</id>
-                            <scientific_name>Gopherus evgoodei</scientific_name>
-                            <common_name>Goodes thornscrub tortoise</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSGEVP00005002512</accession>
-                            <location>1:15607648-15615177</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSGEVG00005001874</name>
                           <taxonomy>
                             <id>1825980</id>
@@ -450,6 +437,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSGEVP00005002491</accession>
                             <location>1:15593870-15594824</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSGEVG00005001886</name>
+                          <taxonomy>
+                            <id>1825980</id>
+                            <scientific_name>Gopherus evgoodei</scientific_name>
+                            <common_name>Goodes thornscrub tortoise</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSGEVP00005002512</accession>
+                            <location>1:15607648-15615177</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
                         </clade>
@@ -488,19 +488,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSTMTG00000016360</name>
-                          <taxonomy>
-                            <id>2587831</id>
-                            <scientific_name>Terrapene triunguis</scientific_name>
-                            <common_name>Three-toed box turtle</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSTMTP00000022390</accession>
-                            <location>PRFB02000098.1:8795495-8803500</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSTMTG00000016349</name>
                           <taxonomy>
                             <id>2587831</id>
@@ -510,6 +497,19 @@
                           <sequence>
                             <accession source="Ensembl">ENSTMTP00000022366</accession>
                             <location>PRFB02000098.1:8776080-8777035</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSTMTG00000016360</name>
+                          <taxonomy>
+                            <id>2587831</id>
+                            <scientific_name>Terrapene triunguis</scientific_name>
+                            <common_name>Three-toed box turtle</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSTMTP00000022390</accession>
+                            <location>PRFB02000098.1:8795495-8803500</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
                         </clade>
@@ -549,19 +549,6 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
-                      <name>ENSSPUG00000006408</name>
-                      <taxonomy>
-                        <id>8508</id>
-                        <scientific_name>Sphenodon punctatus</scientific_name>
-                        <common_name>Tuatara</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSSPUP00000008269</accession>
-                        <location>QEPC01004713.1:942802-952916</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                    </clade>
-                    <clade branch_length="0">
                       <name>ENSSPUG00000006397</name>
                       <taxonomy>
                         <id>8508</id>
@@ -571,6 +558,19 @@
                       <sequence>
                         <accession source="Ensembl">ENSSPUP00000008249</accession>
                         <location>QEPC01004713.1:918948-922110</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                    </clade>
+                    <clade branch_length="0">
+                      <name>ENSSPUG00000006408</name>
+                      <taxonomy>
+                        <id>8508</id>
+                        <scientific_name>Sphenodon punctatus</scientific_name>
+                        <common_name>Tuatara</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSSPUP00000008269</accession>
+                        <location>QEPC01004713.1:942802-952916</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                     </clade>
@@ -1378,20 +1378,6 @@
                                               <common_name>Chimpanzees</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPTRG00000004128</name>
-                                              <taxonomy>
-                                                <id>9598</id>
-                                                <scientific_name>Pan troglodytes</scientific_name>
-                                                <common_name>Chimpanzee</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPTRP00000007098</accession>
-                                                <name>ANKRD42-204</name>
-                                                <location>11:83323697-83387721</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPPAG00000030979</name>
                                               <taxonomy>
                                                 <id>9597</id>
@@ -1404,6 +1390,20 @@
                                                 <location>11:81868855-81932583</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPTRG00000004128</name>
+                                              <taxonomy>
+                                                <id>9598</id>
+                                                <scientific_name>Pan troglodytes</scientific_name>
+                                                <common_name>Chimpanzee</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPTRP00000007098</accession>
+                                                <name>ANKRD42-204</name>
+                                                <location>11:83323697-83387721</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.001963">
@@ -1480,41 +1480,6 @@
                                         <common_name>Old World monkeys</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <confidence type="bootstrap">51</confidence>
-                                        <taxonomy>
-                                          <id>542827</id>
-                                          <scientific_name>Rhinopithecus</scientific_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <name>ENSRBIG00000044043</name>
-                                          <taxonomy>
-                                            <id>61621</id>
-                                            <scientific_name>Rhinopithecus bieti</scientific_name>
-                                            <common_name>Black snub-nosed monkey</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSRBIP00000041420</accession>
-                                            <name>ANKRD42-202</name>
-                                            <location>MCGX01003384.1:746732-811077</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSRROG00000014557</name>
-                                          <taxonomy>
-                                            <id>61622</id>
-                                            <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                            <common_name>Golden snub-nosed monkey</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSRROP00000003712</accession>
-                                            <name>ANKRD42-201</name>
-                                            <location>KN295406.1:95082-164670</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <taxonomy>
                                           <id>9528</id>
                                           <scientific_name>Cercopithecinae</scientific_name>
@@ -1554,20 +1519,6 @@
                                                     <common_name>Macaques</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSMNEG00000044572</name>
-                                                    <taxonomy>
-                                                      <id>9545</id>
-                                                      <scientific_name>Macaca nemestrina</scientific_name>
-                                                      <common_name>Pig-tailed macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMNEP00000043910</accession>
-                                                      <name>ANKRD42-203</name>
-                                                      <location>KQ007637.1:14625989-14696628</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSMMUG00000005031</name>
                                                     <taxonomy>
                                                       <id>9544</id>
@@ -1580,6 +1531,20 @@
                                                       <location>14:76343856-76439361</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSMNEG00000044572</name>
+                                                    <taxonomy>
+                                                      <id>9545</id>
+                                                      <scientific_name>Macaca nemestrina</scientific_name>
+                                                      <common_name>Pig-tailed macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMNEP00000043910</accession>
+                                                      <name>ANKRD42-203</name>
+                                                      <location>KQ007637.1:14625989-14696628</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0">
@@ -1655,6 +1620,41 @@
                                             <location>1:74389237-74444831</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <confidence type="bootstrap">51</confidence>
+                                        <taxonomy>
+                                          <id>542827</id>
+                                          <scientific_name>Rhinopithecus</scientific_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <name>ENSRBIG00000044043</name>
+                                          <taxonomy>
+                                            <id>61621</id>
+                                            <scientific_name>Rhinopithecus bieti</scientific_name>
+                                            <common_name>Black snub-nosed monkey</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSRBIP00000041420</accession>
+                                            <name>ANKRD42-202</name>
+                                            <location>MCGX01003384.1:746732-811077</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSRROG00000014557</name>
+                                          <taxonomy>
+                                            <id>61622</id>
+                                            <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                            <common_name>Golden snub-nosed monkey</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSRROP00000003712</accession>
+                                            <name>ANKRD42-201</name>
+                                            <location>KN295406.1:95082-164670</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -2198,20 +2198,6 @@
                                                     <common_name>Cattle</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSBTAG00000001391</name>
-                                                    <taxonomy>
-                                                      <id>9913</id>
-                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBTAP00000086893</accession>
-                                                      <name>ANKRD42-202</name>
-                                                      <location>29:12411684-12472797</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSBIXG00005019460</name>
                                                     <taxonomy>
                                                       <id>30522</id>
@@ -2224,6 +2210,20 @@
                                                       <location>29:38712429-38772238</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBTAG00000001391</name>
+                                                    <taxonomy>
+                                                      <id>9913</id>
+                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBTAP00000086893</accession>
+                                                      <name>ANKRD42-202</name>
+                                                      <location>29:12411684-12472797</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.003937">
@@ -2494,20 +2494,6 @@
                                           <common_name>Gray wolf</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSCAFG00020017853</name>
-                                          <taxonomy>
-                                            <id>286419</id>
-                                            <scientific_name>Canis lupus dingo</scientific_name>
-                                            <common_name>Dingo</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCAFP00020022630</accession>
-                                            <name>ANKRD42-201</name>
-                                            <location>QKWQ01001483.1:11875862-11945043</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCAFG00845011790</name>
                                           <taxonomy>
                                             <id>9615</id>
@@ -2520,6 +2506,20 @@
                                             <location>21:16114429-16184510</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCAFG00020017853</name>
+                                          <taxonomy>
+                                            <id>286419</id>
+                                            <scientific_name>Canis lupus dingo</scientific_name>
+                                            <common_name>Dingo</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCAFP00020022630</accession>
+                                            <name>ANKRD42-201</name>
+                                            <location>QKWQ01001483.1:11875862-11945043</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.001926">
@@ -2609,20 +2609,6 @@
                                         <scientific_name>Panthera</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPLOG00000020576</name>
-                                        <taxonomy>
-                                          <id>9689</id>
-                                          <scientific_name>Panthera leo</scientific_name>
-                                          <common_name>Lion</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPLOP00000028191</accession>
-                                          <name>ANKRD42-201</name>
-                                          <location>D2:46867565-46939809</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPPRG00000024421</name>
                                         <taxonomy>
                                           <id>9691</id>
@@ -2635,6 +2621,20 @@
                                           <location>KV860289.1:12800230-12875266</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPLOG00000020576</name>
+                                        <taxonomy>
+                                          <id>9689</id>
+                                          <scientific_name>Panthera leo</scientific_name>
+                                          <common_name>Lion</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPLOP00000028191</accession>
+                                          <name>ANKRD42-201</name>
+                                          <location>D2:46867565-46939809</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.001985">
@@ -4904,20 +4904,6 @@
                                                 <common_name>Chimpanzees</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPTRG00000016651</name>
-                                                <taxonomy>
-                                                  <id>9598</id>
-                                                  <scientific_name>Pan troglodytes</scientific_name>
-                                                  <common_name>Chimpanzee</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPTRP00000028552</accession>
-                                                  <name>ANKRD37-201</name>
-                                                  <location>4:189720017-189723775</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPPAG00000034201</name>
                                                 <taxonomy>
                                                   <id>9597</id>
@@ -4930,6 +4916,20 @@
                                                   <location>4:189776184-189780053</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPTRG00000016651</name>
+                                                <taxonomy>
+                                                  <id>9598</id>
+                                                  <scientific_name>Pan troglodytes</scientific_name>
+                                                  <common_name>Chimpanzee</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPTRP00000028552</accession>
+                                                  <name>ANKRD37-201</name>
+                                                  <location>4:189720017-189723775</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.004054">

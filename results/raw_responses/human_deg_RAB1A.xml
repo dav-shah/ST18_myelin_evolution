@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1354,6 +1354,41 @@
                         <scientific_name>Episquamata</scientific_name>
                       </taxonomy>
                       <clade branch_length="0">
+                        <confidence type="bootstrap">20</confidence>
+                        <taxonomy>
+                          <id>1329976</id>
+                          <scientific_name>Laterata</scientific_name>
+                        </taxonomy>
+                        <clade branch_length="0.034178">
+                          <name>ENSPMRG00000002764</name>
+                          <taxonomy>
+                            <id>64176</id>
+                            <scientific_name>Podarcis muralis</scientific_name>
+                            <common_name>Common wall lizard</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSPMRP00000004046</accession>
+                            <name>RAB1A-201</name>
+                            <location>3:5979783-5992782</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">podarcis_muralis</property>
+                        </clade>
+                        <clade branch_length="0.048564">
+                          <name>ENSSMRG00000005319</name>
+                          <taxonomy>
+                            <id>96440</id>
+                            <scientific_name>Salvator merianae</scientific_name>
+                            <common_name>Argentine black and white tegu</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSSMRP00000006548</accession>
+                            <name>RAB1A-201</name>
+                            <location>QVOM01000055.1:3322816-3346184</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salvator_merianae</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0">
                         <confidence type="bootstrap">7</confidence>
                         <taxonomy>
                           <id>1329911</id>
@@ -1449,41 +1484,6 @@
                             <location>1:124446256-124491199</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anolis_carolinensis</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0">
-                        <confidence type="bootstrap">20</confidence>
-                        <taxonomy>
-                          <id>1329976</id>
-                          <scientific_name>Laterata</scientific_name>
-                        </taxonomy>
-                        <clade branch_length="0.034178">
-                          <name>ENSPMRG00000002764</name>
-                          <taxonomy>
-                            <id>64176</id>
-                            <scientific_name>Podarcis muralis</scientific_name>
-                            <common_name>Common wall lizard</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSPMRP00000004046</accession>
-                            <name>RAB1A-201</name>
-                            <location>3:5979783-5992782</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">podarcis_muralis</property>
-                        </clade>
-                        <clade branch_length="0.048564">
-                          <name>ENSSMRG00000005319</name>
-                          <taxonomy>
-                            <id>96440</id>
-                            <scientific_name>Salvator merianae</scientific_name>
-                            <common_name>Argentine black and white tegu</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSSMRP00000006548</accession>
-                            <name>RAB1A-201</name>
-                            <location>QVOM01000055.1:3322816-3346184</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salvator_merianae</property>
                         </clade>
                       </clade>
                     </clade>
@@ -2694,19 +2694,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRROG00000031865</name>
-                                              <taxonomy>
-                                                <id>61622</id>
-                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                <common_name>Golden snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRROP00000015361</accession>
-                                                <location>KN299592.1:1275327-1280647</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRBIG00000039266</name>
                                               <taxonomy>
                                                 <id>61621</id>
@@ -2718,6 +2705,19 @@
                                                 <location>MCGX01002358.1:1282452-1285144</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRROG00000031865</name>
+                                              <taxonomy>
+                                                <id>61622</id>
+                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                <common_name>Golden snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRROP00000015361</accession>
+                                                <location>KN299592.1:1275327-1280647</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -2890,216 +2890,6 @@
                                   <scientific_name>Laurasiatheria</scientific_name>
                                   <common_name>Laurasiatherian mammals</common_name>
                                 </taxonomy>
-                                <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>314145</id>
-                                    <scientific_name>Laurasiatheria</scientific_name>
-                                    <common_name>Laurasiatherian mammals</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.00239">
-                                    <confidence type="bootstrap">1</confidence>
-                                    <taxonomy>
-                                      <id>314145</id>
-                                      <scientific_name>Laurasiatheria</scientific_name>
-                                      <common_name>Laurasiatherian mammals</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.003393">
-                                      <confidence type="bootstrap">18</confidence>
-                                      <taxonomy>
-                                        <id>33554</id>
-                                        <scientific_name>Carnivora</scientific_name>
-                                        <common_name>Carnivores</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.003701">
-                                        <confidence type="bootstrap">48</confidence>
-                                        <taxonomy>
-                                          <id>9681</id>
-                                          <scientific_name>Felidae</scientific_name>
-                                          <common_name>Cat family</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">69</confidence>
-                                          <taxonomy>
-                                            <id>9688</id>
-                                            <scientific_name>Panthera</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSPPRG00000025077</name>
-                                            <taxonomy>
-                                              <id>9691</id>
-                                              <scientific_name>Panthera pardus</scientific_name>
-                                              <common_name>Leopard</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPRP00000000041</accession>
-                                              <name>RAB1A-201</name>
-                                              <location>KV860272.1:24826397-24858752</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                          </clade>
-                                          <clade branch_length="0.004604">
-                                            <name>ENSPLOG00000015420</name>
-                                            <taxonomy>
-                                              <id>9689</id>
-                                              <scientific_name>Panthera leo</scientific_name>
-                                              <common_name>Lion</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPLOP00000021107</accession>
-                                              <name>RAB1A-202</name>
-                                              <location>B1:56719327-56749022</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.004607">
-                                          <name>ENSFCTG00005023462</name>
-                                          <taxonomy>
-                                            <id>9685</id>
-                                            <scientific_name>Felis catus reference breed</scientific_name>
-                                            <common_name>Domestic cat</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSFCTP00005048360</accession>
-                                            <name>RAB1A-207</name>
-                                            <location>A3:82605585-82649377</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.00453">
-                                        <confidence type="bootstrap">4</confidence>
-                                        <taxonomy>
-                                          <id>379584</id>
-                                          <scientific_name>Caniformia</scientific_name>
-                                          <common_name>Caniforms</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.003323">
-                                          <confidence type="bootstrap">9</confidence>
-                                          <taxonomy>
-                                            <id>379584</id>
-                                            <scientific_name>Caniformia</scientific_name>
-                                            <common_name>Caniforms</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.004668">
-                                            <name>ENSMPUG00000006139</name>
-                                            <taxonomy>
-                                              <id>9669</id>
-                                              <scientific_name>Mustela putorius furo</scientific_name>
-                                              <common_name>Ferret</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMPUP00000006087</accession>
-                                              <name>RAB1A-201</name>
-                                              <location>GL896905.1:7719606-7748359</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
-                                          </clade>
-                                          <clade branch_length="0.014036">
-                                            <name>ENSAMEG00000026261</name>
-                                            <taxonomy>
-                                              <id>9646</id>
-                                              <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
-                                              <common_name>Giant panda</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSAMEP00000043130</accession>
-                                              <name>RAB1A-201</name>
-                                              <location>4:88462197-88490623</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.003581">
-                                          <confidence type="bootstrap">72</confidence>
-                                          <taxonomy>
-                                            <id>9608</id>
-                                            <scientific_name>Canidae</scientific_name>
-                                            <common_name>Dog, coyote, wolf, fox</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSVVUG00000027588</name>
-                                            <taxonomy>
-                                              <id>9627</id>
-                                              <scientific_name>Vulpes vulpes</scientific_name>
-                                              <common_name>Red fox</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSVVUP00000038686</accession>
-                                              <name>RAB1A-201</name>
-                                              <location>NBDQ01000142.1:146827-172958</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
-                                          </clade>
-                                          <clade branch_length="0.002298">
-                                            <name>ENSCAFG00020026971</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020034813</accession>
-                                              <name>RAB1A-201</name>
-                                              <location>QKWQ01001844.1:49669714-49696626</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                        </clade>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.04195">
-                                      <name>ENSSARG00000000382</name>
-                                      <taxonomy>
-                                        <id>42254</id>
-                                        <scientific_name>Sorex araneus</scientific_name>
-                                        <common_name>Shrew</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSARP00000000341</accession>
-                                        <name>RAB1A-201</name>
-                                        <location>GeneScaffold_3414:51413-82415</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.006866">
-                                    <confidence type="bootstrap">23</confidence>
-                                    <taxonomy>
-                                      <id>9397</id>
-                                      <scientific_name>Chiroptera</scientific_name>
-                                      <common_name>Bats</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.016625">
-                                      <name>ENSRFEG00010007659</name>
-                                      <taxonomy>
-                                        <id>59479</id>
-                                        <scientific_name>Rhinolophus ferrumequinum</scientific_name>
-                                        <common_name>Greater horseshoe bat</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSRFEP00010011336</accession>
-                                        <name>RAB1A-201</name>
-                                        <location>13:24942812-24970148</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
-                                    </clade>
-                                    <clade branch_length="0.018933">
-                                      <name>ENSMLUG00000009489</name>
-                                      <taxonomy>
-                                        <id>59463</id>
-                                        <scientific_name>Myotis lucifugus</scientific_name>
-                                        <common_name>Microbat</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMLUP00000022804</accession>
-                                        <name>RAB1A-201</name>
-                                        <location>GL429773:299394-334642</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                                    </clade>
-                                  </clade>
-                                </clade>
                                 <clade branch_length="0">
                                   <taxonomy>
                                     <id>91561</id>
@@ -3413,6 +3203,216 @@
                                     </clade>
                                   </clade>
                                 </clade>
+                                <clade branch_length="0">
+                                  <taxonomy>
+                                    <id>314145</id>
+                                    <scientific_name>Laurasiatheria</scientific_name>
+                                    <common_name>Laurasiatherian mammals</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.00239">
+                                    <confidence type="bootstrap">1</confidence>
+                                    <taxonomy>
+                                      <id>314145</id>
+                                      <scientific_name>Laurasiatheria</scientific_name>
+                                      <common_name>Laurasiatherian mammals</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.003393">
+                                      <confidence type="bootstrap">18</confidence>
+                                      <taxonomy>
+                                        <id>33554</id>
+                                        <scientific_name>Carnivora</scientific_name>
+                                        <common_name>Carnivores</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.003701">
+                                        <confidence type="bootstrap">48</confidence>
+                                        <taxonomy>
+                                          <id>9681</id>
+                                          <scientific_name>Felidae</scientific_name>
+                                          <common_name>Cat family</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <confidence type="bootstrap">69</confidence>
+                                          <taxonomy>
+                                            <id>9688</id>
+                                            <scientific_name>Panthera</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSPPRG00000025077</name>
+                                            <taxonomy>
+                                              <id>9691</id>
+                                              <scientific_name>Panthera pardus</scientific_name>
+                                              <common_name>Leopard</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPRP00000000041</accession>
+                                              <name>RAB1A-201</name>
+                                              <location>KV860272.1:24826397-24858752</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                          <clade branch_length="0.004604">
+                                            <name>ENSPLOG00000015420</name>
+                                            <taxonomy>
+                                              <id>9689</id>
+                                              <scientific_name>Panthera leo</scientific_name>
+                                              <common_name>Lion</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPLOP00000021107</accession>
+                                              <name>RAB1A-202</name>
+                                              <location>B1:56719327-56749022</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.004607">
+                                          <name>ENSFCTG00005023462</name>
+                                          <taxonomy>
+                                            <id>9685</id>
+                                            <scientific_name>Felis catus reference breed</scientific_name>
+                                            <common_name>Domestic cat</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSFCTP00005048360</accession>
+                                            <name>RAB1A-207</name>
+                                            <location>A3:82605585-82649377</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.00453">
+                                        <confidence type="bootstrap">4</confidence>
+                                        <taxonomy>
+                                          <id>379584</id>
+                                          <scientific_name>Caniformia</scientific_name>
+                                          <common_name>Caniforms</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.003323">
+                                          <confidence type="bootstrap">9</confidence>
+                                          <taxonomy>
+                                            <id>379584</id>
+                                            <scientific_name>Caniformia</scientific_name>
+                                            <common_name>Caniforms</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.004668">
+                                            <name>ENSMPUG00000006139</name>
+                                            <taxonomy>
+                                              <id>9669</id>
+                                              <scientific_name>Mustela putorius furo</scientific_name>
+                                              <common_name>Ferret</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMPUP00000006087</accession>
+                                              <name>RAB1A-201</name>
+                                              <location>GL896905.1:7719606-7748359</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mustela_putorius_furo</property>
+                                          </clade>
+                                          <clade branch_length="0.014036">
+                                            <name>ENSAMEG00000026261</name>
+                                            <taxonomy>
+                                              <id>9646</id>
+                                              <scientific_name>Ailuropoda melanoleuca reference isolate</scientific_name>
+                                              <common_name>Giant panda</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSAMEP00000043130</accession>
+                                              <name>RAB1A-201</name>
+                                              <location>4:88462197-88490623</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.003581">
+                                          <confidence type="bootstrap">72</confidence>
+                                          <taxonomy>
+                                            <id>9608</id>
+                                            <scientific_name>Canidae</scientific_name>
+                                            <common_name>Dog, coyote, wolf, fox</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSVVUG00000027588</name>
+                                            <taxonomy>
+                                              <id>9627</id>
+                                              <scientific_name>Vulpes vulpes</scientific_name>
+                                              <common_name>Red fox</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSVVUP00000038686</accession>
+                                              <name>RAB1A-201</name>
+                                              <location>NBDQ01000142.1:146827-172958</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
+                                          </clade>
+                                          <clade branch_length="0.002298">
+                                            <name>ENSCAFG00020026971</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020034813</accession>
+                                              <name>RAB1A-201</name>
+                                              <location>QKWQ01001844.1:49669714-49696626</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                          </clade>
+                                        </clade>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.04195">
+                                      <name>ENSSARG00000000382</name>
+                                      <taxonomy>
+                                        <id>42254</id>
+                                        <scientific_name>Sorex araneus</scientific_name>
+                                        <common_name>Shrew</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSARP00000000341</accession>
+                                        <name>RAB1A-201</name>
+                                        <location>GeneScaffold_3414:51413-82415</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.006866">
+                                    <confidence type="bootstrap">23</confidence>
+                                    <taxonomy>
+                                      <id>9397</id>
+                                      <scientific_name>Chiroptera</scientific_name>
+                                      <common_name>Bats</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.016625">
+                                      <name>ENSRFEG00010007659</name>
+                                      <taxonomy>
+                                        <id>59479</id>
+                                        <scientific_name>Rhinolophus ferrumequinum</scientific_name>
+                                        <common_name>Greater horseshoe bat</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSRFEP00010011336</accession>
+                                        <name>RAB1A-201</name>
+                                        <location>13:24942812-24970148</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinolophus_ferrumequinum</property>
+                                    </clade>
+                                    <clade branch_length="0.018933">
+                                      <name>ENSMLUG00000009489</name>
+                                      <taxonomy>
+                                        <id>59463</id>
+                                        <scientific_name>Myotis lucifugus</scientific_name>
+                                        <common_name>Microbat</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMLUP00000022804</accession>
+                                        <name>RAB1A-201</name>
+                                        <location>GL429773:299394-334642</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
+                                    </clade>
+                                  </clade>
+                                </clade>
                               </clade>
                               <clade branch_length="0.001388">
                                 <taxonomy>
@@ -3690,20 +3690,6 @@
                                                   <common_name>Chimpanzees</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPTRG00000011989</name>
-                                                  <taxonomy>
-                                                    <id>9598</id>
-                                                    <scientific_name>Pan troglodytes</scientific_name>
-                                                    <common_name>Chimpanzee</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPTRP00000020588</accession>
-                                                    <name>RAB1A-202</name>
-                                                    <location>2A:66458513-66501586</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPPAG00000030253</name>
                                                   <taxonomy>
                                                     <id>9597</id>
@@ -3716,6 +3702,20 @@
                                                     <location>2A:66274809-66318290</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPTRG00000011989</name>
+                                                  <taxonomy>
+                                                    <id>9598</id>
+                                                    <scientific_name>Pan troglodytes</scientific_name>
+                                                    <common_name>Chimpanzee</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPTRP00000020588</accession>
+                                                    <name>RAB1A-202</name>
+                                                    <location>2A:66458513-66501586</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0">
@@ -3975,19 +3975,6 @@
                                             <scientific_name>Rhinopithecus</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSRBIG00000034734</name>
-                                            <taxonomy>
-                                              <id>61621</id>
-                                              <scientific_name>Rhinopithecus bieti</scientific_name>
-                                              <common_name>Black snub-nosed monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSRBIP00000021522</accession>
-                                              <location>MCGX01001776.1:836050-837307</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSRROG00000041477</name>
                                             <taxonomy>
                                               <id>61622</id>
@@ -3999,6 +3986,19 @@
                                               <location>KN298129.1:1097400-1098383</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSRBIG00000034734</name>
+                                            <taxonomy>
+                                              <id>61621</id>
+                                              <scientific_name>Rhinopithecus bieti</scientific_name>
+                                              <common_name>Black snub-nosed monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSRBIP00000021522</accession>
+                                              <location>MCGX01001776.1:836050-837307</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                           </clade>
                                         </clade>
                                       </clade>

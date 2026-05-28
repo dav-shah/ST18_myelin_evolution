@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1700,20 +1700,6 @@
                                             <scientific_name>Panthera</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPLOG00000006562</name>
-                                            <taxonomy>
-                                              <id>9689</id>
-                                              <scientific_name>Panthera leo</scientific_name>
-                                              <common_name>Lion</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPLOP00000008929</accession>
-                                              <name>SRL-201</name>
-                                              <location>F1:2412727-2447202</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPPRG00000010274</name>
                                             <taxonomy>
                                               <id>9691</id>
@@ -1726,6 +1712,20 @@
                                               <location>KV860325.1:2856746-2896925</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPLOG00000006562</name>
+                                            <taxonomy>
+                                              <id>9689</id>
+                                              <scientific_name>Panthera leo</scientific_name>
+                                              <common_name>Lion</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPLOP00000008929</accession>
+                                              <name>SRL-201</name>
+                                              <location>F1:2412727-2447202</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.000114">
@@ -3973,41 +3973,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <confidence type="bootstrap">2</confidence>
-                                    <taxonomy>
-                                      <id>8016</id>
-                                      <scientific_name>Oncorhynchus</scientific_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.001689">
-                                      <name>ENSOMYG00000006662</name>
-                                      <taxonomy>
-                                        <id>8022</id>
-                                        <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                        <common_name>Rainbow trout</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSOMYP00000013421</accession>
-                                        <name>srl-201</name>
-                                        <location>13:59483077-59517862</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                    </clade>
-                                    <clade branch_length="0.005282">
-                                      <name>ENSOKIG00005047493</name>
-                                      <taxonomy>
-                                        <id>8019</id>
-                                        <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                        <common_name>Coho salmon</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSOKIP00005108406</accession>
-                                        <name>srl-201</name>
-                                        <location>ML762283.1:5913785-5961520</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <taxonomy>
                                       <id>8016</id>
                                       <scientific_name>Oncorhynchus</scientific_name>
@@ -4060,6 +4025,41 @@
                                         <location>12:88931725-88963749</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">2</confidence>
+                                    <taxonomy>
+                                      <id>8016</id>
+                                      <scientific_name>Oncorhynchus</scientific_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.001689">
+                                      <name>ENSOMYG00000006662</name>
+                                      <taxonomy>
+                                        <id>8022</id>
+                                        <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                        <common_name>Rainbow trout</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSOMYP00000013421</accession>
+                                        <name>srl-201</name>
+                                        <location>13:59483077-59517862</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                    </clade>
+                                    <clade branch_length="0.005282">
+                                      <name>ENSOKIG00005047493</name>
+                                      <taxonomy>
+                                        <id>8019</id>
+                                        <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                        <common_name>Coho salmon</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSOKIP00005108406</accession>
+                                        <name>srl-201</name>
+                                        <location>ML762283.1:5913785-5961520</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                                     </clade>
                                   </clade>
                                 </clade>

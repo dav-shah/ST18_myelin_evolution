@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -181,6 +181,19 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
+                      <name>ENSMMDG00005022029</name>
+                      <taxonomy>
+                        <id>586833</id>
+                        <scientific_name>Myripristis murdjan</scientific_name>
+                        <common_name>Pinecone soldierfish</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSMMDP00005048448</accession>
+                        <location>20:6086394-6087837</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
+                    </clade>
+                    <clade branch_length="0">
                       <name>ENSMMDG00005022031</name>
                       <taxonomy>
                         <id>586833</id>
@@ -191,19 +204,6 @@
                         <accession source="Ensembl">ENSMMDP00005048452</accession>
                         <name>ptchd1-201</name>
                         <location>20:6096894-6099887</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
-                    </clade>
-                    <clade branch_length="0">
-                      <name>ENSMMDG00005022029</name>
-                      <taxonomy>
-                        <id>586833</id>
-                        <scientific_name>Myripristis murdjan</scientific_name>
-                        <common_name>Pinecone soldierfish</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSMMDP00005048448</accession>
-                        <location>20:6086394-6087837</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
                     </clade>
@@ -284,19 +284,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSHCOG00000011148</name>
-                              <taxonomy>
-                                <id>109280</id>
-                                <scientific_name>Hippocampus comes</scientific_name>
-                                <common_name>Tiger tail seahorse</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSHCOP00000008826</accession>
-                                <location>KV880229.1:499724-503536</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSHCOG00000011139</name>
                               <taxonomy>
                                 <id>109280</id>
@@ -307,6 +294,19 @@
                                 <accession source="Ensembl">ENSHCOP00000008808</accession>
                                 <name>PTCHD1-201</name>
                                 <location>KV880229.1:504749-506961</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSHCOG00000011148</name>
+                              <taxonomy>
+                                <id>109280</id>
+                                <scientific_name>Hippocampus comes</scientific_name>
+                                <common_name>Tiger tail seahorse</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSHCOP00000008826</accession>
+                                <location>KV880229.1:499724-503536</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
                             </clade>
@@ -345,6 +345,45 @@
                             <scientific_name>Percomorphaceae</scientific_name>
                             <common_name>Teleost fishes</common_name>
                           </taxonomy>
+                          <clade branch_length="0">
+                            <confidence type="duplication_confidence_score">1</confidence>
+                            <taxonomy>
+                              <id>41447</id>
+                              <scientific_name>Seriola dumerili</scientific_name>
+                              <common_name>Greater amberjack</common_name>
+                            </taxonomy>
+                            <events>
+                              <type>speciation_or_duplication</type>
+                              <duplications>1</duplications>
+                            </events>
+                            <clade branch_length="0">
+                              <name>ENSSDUG00000012161</name>
+                              <taxonomy>
+                                <id>41447</id>
+                                <scientific_name>Seriola dumerili</scientific_name>
+                                <common_name>Greater amberjack</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSDUP00000016640</accession>
+                                <location>BDQW01001124.1:4910924-4911695</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSSDUG00000012151</name>
+                              <taxonomy>
+                                <id>41447</id>
+                                <scientific_name>Seriola dumerili</scientific_name>
+                                <common_name>Greater amberjack</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSDUP00000016625</accession>
+                                <name>PTCHD1-201</name>
+                                <location>BDQW01001124.1:4901043-4903188</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
+                            </clade>
+                          </clade>
                           <clade branch_length="0">
                             <taxonomy>
                               <id>1489872</id>
@@ -394,6 +433,19 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <name>ENSKMAG00000021613</name>
+                                          <taxonomy>
+                                            <id>37003</id>
+                                            <scientific_name>Kryptolebias marmoratus</scientific_name>
+                                            <common_name>Mangrove rivulus</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSKMAP00000029153</accession>
+                                            <location>LWHD01000028.1:359094-365564</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <name>ENSKMAG00000021617</name>
                                           <taxonomy>
                                             <id>37003</id>
@@ -404,19 +456,6 @@
                                             <accession source="Ensembl">ENSKMAP00000029158</accession>
                                             <name>ptchd1-201</name>
                                             <location>LWHD01000028.1:369123-373027</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSKMAG00000021613</name>
-                                          <taxonomy>
-                                            <id>37003</id>
-                                            <scientific_name>Kryptolebias marmoratus</scientific_name>
-                                            <common_name>Mangrove rivulus</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSKMAP00000029153</accession>
-                                            <location>LWHD01000028.1:359094-365564</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
                                         </clade>
@@ -998,45 +1037,6 @@
                               </clade>
                             </clade>
                           </clade>
-                          <clade branch_length="0">
-                            <confidence type="duplication_confidence_score">1</confidence>
-                            <taxonomy>
-                              <id>41447</id>
-                              <scientific_name>Seriola dumerili</scientific_name>
-                              <common_name>Greater amberjack</common_name>
-                            </taxonomy>
-                            <events>
-                              <type>speciation_or_duplication</type>
-                              <duplications>1</duplications>
-                            </events>
-                            <clade branch_length="0">
-                              <name>ENSSDUG00000012161</name>
-                              <taxonomy>
-                                <id>41447</id>
-                                <scientific_name>Seriola dumerili</scientific_name>
-                                <common_name>Greater amberjack</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSDUP00000016640</accession>
-                                <location>BDQW01001124.1:4910924-4911695</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
-                            </clade>
-                            <clade branch_length="0">
-                              <name>ENSSDUG00000012151</name>
-                              <taxonomy>
-                                <id>41447</id>
-                                <scientific_name>Seriola dumerili</scientific_name>
-                                <common_name>Greater amberjack</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSDUP00000016625</accession>
-                                <name>PTCHD1-201</name>
-                                <location>BDQW01001124.1:4901043-4903188</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
-                            </clade>
-                          </clade>
                         </clade>
                         <clade branch_length="0">
                           <taxonomy>
@@ -1087,6 +1087,19 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <name>ENSCGOG00000018493</name>
+                                        <taxonomy>
+                                          <id>56716</id>
+                                          <scientific_name>Cottoperca gobio</scientific_name>
+                                          <common_name>Channel bull blenny</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCGOP00000040580</accession>
+                                          <location>20:7087658-7088032</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <name>ENSCGOG00000018498</name>
                                         <taxonomy>
                                           <id>56716</id>
@@ -1097,19 +1110,6 @@
                                           <accession source="Ensembl">ENSCGOP00000040586</accession>
                                           <name>ptchd1-201</name>
                                           <location>20:7097206-7099752</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSCGOG00000018493</name>
-                                        <taxonomy>
-                                          <id>56716</id>
-                                          <scientific_name>Cottoperca gobio</scientific_name>
-                                          <common_name>Channel bull blenny</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCGOP00000040580</accession>
-                                          <location>20:7087658-7088032</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
                                       </clade>
@@ -1848,6 +1848,19 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
+                          <name>ENSEEEG00000028347</name>
+                          <taxonomy>
+                            <id>8005</id>
+                            <scientific_name>Electrophorus electricus reference strain</scientific_name>
+                            <common_name>Electric eel</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSEEEP00000057205</accession>
+                            <location>5:2267611-2268838</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">electrophorus_electricus</property>
+                        </clade>
+                        <clade branch_length="0">
                           <name>ENSEEEG00000016834</name>
                           <taxonomy>
                             <id>8005</id>
@@ -1858,19 +1871,6 @@
                             <accession source="Ensembl">ENSEEEP00000063070</accession>
                             <name>PTCHD1-201</name>
                             <location>5:2264061-2265686</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">electrophorus_electricus</property>
-                        </clade>
-                        <clade branch_length="0">
-                          <name>ENSEEEG00000028347</name>
-                          <taxonomy>
-                            <id>8005</id>
-                            <scientific_name>Electrophorus electricus reference strain</scientific_name>
-                            <common_name>Electric eel</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSEEEP00000057205</accession>
-                            <location>5:2267611-2268838</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">electrophorus_electricus</property>
                         </clade>
@@ -1918,19 +1918,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSIPUG00015016098</name>
-                            <taxonomy>
-                              <id>7998</id>
-                              <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
-                              <common_name>Channel catfish</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSIPUP00015031621</accession>
-                              <location>23:9184057-9187896</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSIPUG00015031740</name>
                             <taxonomy>
                               <id>7998</id>
@@ -1941,6 +1928,19 @@
                               <accession source="Ensembl">ENSIPUP00015072614</accession>
                               <name>PTCHD1-201</name>
                               <location>23:9138615-9140240</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSIPUG00015016098</name>
+                            <taxonomy>
+                              <id>7998</id>
+                              <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
+                              <common_name>Channel catfish</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSIPUP00015031621</accession>
+                              <location>23:9184057-9187896</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
                           </clade>
@@ -3108,20 +3108,6 @@
                                                             <scientific_name>Monodontidae</scientific_name>
                                                           </taxonomy>
                                                           <clade branch_length="0.000926">
-                                                            <name>ENSMMNG00015013178</name>
-                                                            <taxonomy>
-                                                              <id>40151</id>
-                                                              <scientific_name>Monodon monoceros</scientific_name>
-                                                              <common_name>Narwhal</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMMNP00015017882</accession>
-                                                              <name>PTCHD1-201</name>
-                                                              <location>SIHG01006965.1:20469356-20519029</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                                          </clade>
-                                                          <clade branch_length="0.000926">
                                                             <name>ENSDLEG00000003624</name>
                                                             <taxonomy>
                                                               <id>9749</id>
@@ -3134,6 +3120,20 @@
                                                               <location>ML702051.1:8024734-8074432</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                                          </clade>
+                                                          <clade branch_length="0.000926">
+                                                            <name>ENSMMNG00015013178</name>
+                                                            <taxonomy>
+                                                              <id>40151</id>
+                                                              <scientific_name>Monodon monoceros</scientific_name>
+                                                              <common_name>Narwhal</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMMNP00015017882</accession>
+                                                              <name>PTCHD1-201</name>
+                                                              <location>SIHG01006965.1:20469356-20519029</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.001853">
@@ -4843,19 +4843,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSGEVG00005003120</name>
-                                  <taxonomy>
-                                    <id>1825980</id>
-                                    <scientific_name>Gopherus evgoodei</scientific_name>
-                                    <common_name>Goodes thornscrub tortoise</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSGEVP00005004344</accession>
-                                    <location>1:143761797-143777803</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSGEVG00005003126</name>
                                   <taxonomy>
                                     <id>1825980</id>
@@ -4865,6 +4852,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSGEVP00005004351</accession>
                                     <location>1:143803407-143805035</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSGEVG00005003120</name>
+                                  <taxonomy>
+                                    <id>1825980</id>
+                                    <scientific_name>Gopherus evgoodei</scientific_name>
+                                    <common_name>Goodes thornscrub tortoise</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSGEVP00005004344</accession>
+                                    <location>1:143761797-143777803</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
                                 </clade>
@@ -4890,6 +4890,45 @@
                                 <scientific_name>Sauria</scientific_name>
                                 <common_name>Reptiles and birds</common_name>
                               </taxonomy>
+                              <clade branch_length="0">
+                                <confidence type="duplication_confidence_score">1</confidence>
+                                <taxonomy>
+                                  <id>8508</id>
+                                  <scientific_name>Sphenodon punctatus</scientific_name>
+                                  <common_name>Tuatara</common_name>
+                                </taxonomy>
+                                <events>
+                                  <type>speciation_or_duplication</type>
+                                  <duplications>1</duplications>
+                                </events>
+                                <clade branch_length="0">
+                                  <name>ENSSPUG00000018750</name>
+                                  <taxonomy>
+                                    <id>8508</id>
+                                    <scientific_name>Sphenodon punctatus</scientific_name>
+                                    <common_name>Tuatara</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSPUP00000024473</accession>
+                                    <location>QEPC01001478.1:10033570-10038711</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSSPUG00000018753</name>
+                                  <taxonomy>
+                                    <id>8508</id>
+                                    <scientific_name>Sphenodon punctatus</scientific_name>
+                                    <common_name>Tuatara</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSPUP00000024476</accession>
+                                    <name>PTCHD1-201</name>
+                                    <location>QEPC01001478.1:10092502-10094130</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                                </clade>
+                              </clade>
                               <clade branch_length="0">
                                 <taxonomy>
                                   <id>8464</id>
@@ -5043,45 +5082,6 @@
                                     <location>JH205658.1:364960-400140</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pelodiscus_sinensis</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <confidence type="duplication_confidence_score">1</confidence>
-                                <taxonomy>
-                                  <id>8508</id>
-                                  <scientific_name>Sphenodon punctatus</scientific_name>
-                                  <common_name>Tuatara</common_name>
-                                </taxonomy>
-                                <events>
-                                  <type>speciation_or_duplication</type>
-                                  <duplications>1</duplications>
-                                </events>
-                                <clade branch_length="0">
-                                  <name>ENSSPUG00000018750</name>
-                                  <taxonomy>
-                                    <id>8508</id>
-                                    <scientific_name>Sphenodon punctatus</scientific_name>
-                                    <common_name>Tuatara</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSPUP00000024473</accession>
-                                    <location>QEPC01001478.1:10033570-10038711</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                                </clade>
-                                <clade branch_length="0">
-                                  <name>ENSSPUG00000018753</name>
-                                  <taxonomy>
-                                    <id>8508</id>
-                                    <scientific_name>Sphenodon punctatus</scientific_name>
-                                    <common_name>Tuatara</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSPUP00000024476</accession>
-                                    <name>PTCHD1-201</name>
-                                    <location>QEPC01001478.1:10092502-10094130</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                                 </clade>
                               </clade>
                             </clade>

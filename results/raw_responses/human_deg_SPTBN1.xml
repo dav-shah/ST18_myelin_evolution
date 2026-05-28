@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -265,6 +265,19 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
+                                            <name>ENSHCOG00000019415</name>
+                                            <taxonomy>
+                                              <id>109280</id>
+                                              <scientific_name>Hippocampus comes</scientific_name>
+                                              <common_name>Tiger tail seahorse</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSHCOP00000015746</accession>
+                                              <location>KV880528.1:1914097-1915960</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <name>ENSHCOG00000019522</name>
                                             <taxonomy>
                                               <id>109280</id>
@@ -275,19 +288,6 @@
                                               <accession source="Ensembl">ENSHCOP00000027532</accession>
                                               <name>SPTBN1-201</name>
                                               <location>KV880528.1:1879314-1909707</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSHCOG00000019415</name>
-                                            <taxonomy>
-                                              <id>109280</id>
-                                              <scientific_name>Hippocampus comes</scientific_name>
-                                              <common_name>Tiger tail seahorse</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSHCOP00000015746</accession>
-                                              <location>KV880528.1:1914097-1915960</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
                                           </clade>
@@ -386,6 +386,65 @@
                                                       </events>
                                                       <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                                       <clade branch_length="0">
+                                                        <confidence type="bootstrap">7</confidence>
+                                                        <taxonomy>
+                                                          <id>586240</id>
+                                                          <scientific_name>Poeciliinae</scientific_name>
+                                                          <common_name>Live-bearing aquarium fishes</common_name>
+                                                        </taxonomy>
+                                                        <clade branch_length="0">
+                                                          <confidence type="duplication_confidence_score">1</confidence>
+                                                          <taxonomy>
+                                                            <id>32473</id>
+                                                            <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                            <common_name>Monterrey platyfish</common_name>
+                                                          </taxonomy>
+                                                          <events>
+                                                            <type>speciation_or_duplication</type>
+                                                            <duplications>1</duplications>
+                                                          </events>
+                                                          <clade branch_length="0">
+                                                            <name>ENSXCOG00000003459</name>
+                                                            <taxonomy>
+                                                              <id>32473</id>
+                                                              <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                              <common_name>Monterrey platyfish</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSXCOP00000004380</accession>
+                                                              <location>KQ557215.1:134276-136397</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSXCOG00000003456</name>
+                                                            <taxonomy>
+                                                              <id>32473</id>
+                                                              <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                              <common_name>Monterrey platyfish</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSXCOP00000004378</accession>
+                                                              <location>KQ557215.1:115739-119096</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                                          </clade>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSPLAG00000004057</name>
+                                                          <taxonomy>
+                                                            <id>48699</id>
+                                                            <scientific_name>Poecilia latipinna</scientific_name>
+                                                            <common_name>Sailfin molly</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSPLAP00000002720</accession>
+                                                            <location>KQ548452.1:6815-9080</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
                                                         <taxonomy>
                                                           <id>586240</id>
                                                           <scientific_name>Poeciliinae</scientific_name>
@@ -396,45 +455,6 @@
                                                             <id>8080</id>
                                                             <scientific_name>Poecilia</scientific_name>
                                                           </taxonomy>
-                                                          <clade branch_length="0">
-                                                            <confidence type="duplication_confidence_score">1</confidence>
-                                                            <taxonomy>
-                                                              <id>48698</id>
-                                                              <scientific_name>Poecilia formosa</scientific_name>
-                                                              <common_name>Amazon molly</common_name>
-                                                            </taxonomy>
-                                                            <events>
-                                                              <type>speciation_or_duplication</type>
-                                                              <duplications>1</duplications>
-                                                            </events>
-                                                            <clade branch_length="0">
-                                                              <name>ENSPFOG00000013417</name>
-                                                              <taxonomy>
-                                                                <id>48698</id>
-                                                                <scientific_name>Poecilia formosa</scientific_name>
-                                                                <common_name>Amazon molly</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSPFOP00000013817</accession>
-                                                                <location>KI520032.1:443800-450328</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
-                                                              <name>ENSPFOG00000023466</name>
-                                                              <taxonomy>
-                                                                <id>48698</id>
-                                                                <scientific_name>Poecilia formosa</scientific_name>
-                                                                <common_name>Amazon molly</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSPFOP00000030588</accession>
-                                                                <name>SPTBN1-201</name>
-                                                                <location>KI520032.1:407989-435401</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                                            </clade>
-                                                          </clade>
                                                           <clade branch_length="0">
                                                             <confidence type="duplication_confidence_score">1</confidence>
                                                             <taxonomy>
@@ -498,6 +518,45 @@
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
                                                             </clade>
                                                           </clade>
+                                                          <clade branch_length="0">
+                                                            <confidence type="duplication_confidence_score">1</confidence>
+                                                            <taxonomy>
+                                                              <id>48698</id>
+                                                              <scientific_name>Poecilia formosa</scientific_name>
+                                                              <common_name>Amazon molly</common_name>
+                                                            </taxonomy>
+                                                            <events>
+                                                              <type>speciation_or_duplication</type>
+                                                              <duplications>1</duplications>
+                                                            </events>
+                                                            <clade branch_length="0">
+                                                              <name>ENSPFOG00000023466</name>
+                                                              <taxonomy>
+                                                                <id>48698</id>
+                                                                <scientific_name>Poecilia formosa</scientific_name>
+                                                                <common_name>Amazon molly</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSPFOP00000030588</accession>
+                                                                <name>SPTBN1-201</name>
+                                                                <location>KI520032.1:407989-435401</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSPFOG00000013417</name>
+                                                              <taxonomy>
+                                                                <id>48698</id>
+                                                                <scientific_name>Poecilia formosa</scientific_name>
+                                                                <common_name>Amazon molly</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSPFOP00000013817</accession>
+                                                                <location>KI520032.1:443800-450328</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                                            </clade>
+                                                          </clade>
                                                         </clade>
                                                         <clade branch_length="0.038328">
                                                           <name>ENSXMAG00000018802</name>
@@ -512,65 +571,6 @@
                                                             <location>22:2723532-2781202</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <confidence type="bootstrap">7</confidence>
-                                                        <taxonomy>
-                                                          <id>586240</id>
-                                                          <scientific_name>Poeciliinae</scientific_name>
-                                                          <common_name>Live-bearing aquarium fishes</common_name>
-                                                        </taxonomy>
-                                                        <clade branch_length="0">
-                                                          <confidence type="duplication_confidence_score">1</confidence>
-                                                          <taxonomy>
-                                                            <id>32473</id>
-                                                            <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                            <common_name>Monterrey platyfish</common_name>
-                                                          </taxonomy>
-                                                          <events>
-                                                            <type>speciation_or_duplication</type>
-                                                            <duplications>1</duplications>
-                                                          </events>
-                                                          <clade branch_length="0">
-                                                            <name>ENSXCOG00000003456</name>
-                                                            <taxonomy>
-                                                              <id>32473</id>
-                                                              <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                              <common_name>Monterrey platyfish</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSXCOP00000004378</accession>
-                                                              <location>KQ557215.1:115739-119096</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
-                                                            <name>ENSXCOG00000003459</name>
-                                                            <taxonomy>
-                                                              <id>32473</id>
-                                                              <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                              <common_name>Monterrey platyfish</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSXCOP00000004380</accession>
-                                                              <location>KQ557215.1:134276-136397</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                                          </clade>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <name>ENSPLAG00000004057</name>
-                                                          <taxonomy>
-                                                            <id>48699</id>
-                                                            <scientific_name>Poecilia latipinna</scientific_name>
-                                                            <common_name>Sailfin molly</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSPLAP00000002720</accession>
-                                                            <location>KQ548452.1:6815-9080</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -841,19 +841,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSACIG00000012451</name>
-                                                        <taxonomy>
-                                                          <id>61819</id>
-                                                          <scientific_name>Amphilophus citrinellus</scientific_name>
-                                                          <common_name>Midas cichlid</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSACIP00000016029</accession>
-                                                          <location>CCOE01000443.1:1180997-1183346</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSACIG00000012356</name>
                                                         <taxonomy>
                                                           <id>61819</id>
@@ -864,6 +851,19 @@
                                                           <accession source="Ensembl">ENSACIP00000016009</accession>
                                                           <name>SPTBN1-201</name>
                                                           <location>CCOE01000443.1:1105990-1173879</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSACIG00000012451</name>
+                                                        <taxonomy>
+                                                          <id>61819</id>
+                                                          <scientific_name>Amphilophus citrinellus</scientific_name>
+                                                          <common_name>Midas cichlid</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSACIP00000016029</accession>
+                                                          <location>CCOE01000443.1:1180997-1183346</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                                       </clade>
@@ -902,6 +902,19 @@
                                                                 <duplications>1</duplications>
                                                               </events>
                                                               <clade branch_length="0">
+                                                                <name>ENSHBUG00000003460</name>
+                                                                <taxonomy>
+                                                                  <id>8153</id>
+                                                                  <scientific_name>Haplochromis burtoni</scientific_name>
+                                                                  <common_name>Burton's mouthbrooder</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSHBUP00000022918</accession>
+                                                                  <location>JH425789.1:116808-127245</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
                                                                 <name>ENSHBUG00000003534</name>
                                                                 <taxonomy>
                                                                   <id>8153</id>
@@ -912,19 +925,6 @@
                                                                   <accession source="Ensembl">ENSHBUP00000022928</accession>
                                                                   <name>SPTBN1-201</name>
                                                                   <location>JH425789.1:82903-110914</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
-                                                                <name>ENSHBUG00000003460</name>
-                                                                <taxonomy>
-                                                                  <id>8153</id>
-                                                                  <scientific_name>Haplochromis burtoni</scientific_name>
-                                                                  <common_name>Burton's mouthbrooder</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSHBUP00000022918</accession>
-                                                                  <location>JH425789.1:116808-127245</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
                                                               </clade>
@@ -941,19 +941,6 @@
                                                                 <duplications>1</duplications>
                                                               </events>
                                                               <clade branch_length="0">
-                                                                <name>ENSMZEG00005002638</name>
-                                                                <taxonomy>
-                                                                  <id>106582</id>
-                                                                  <scientific_name>Maylandia zebra</scientific_name>
-                                                                  <common_name>Zebra mbuna</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMZEP00005003407</accession>
-                                                                  <location>LG13:394587-397015</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSMZEG00005002647</name>
                                                                 <taxonomy>
                                                                   <id>106582</id>
@@ -964,6 +951,19 @@
                                                                   <accession source="Ensembl">ENSMZEP00005003522</accession>
                                                                   <name>SPTBN1-201</name>
                                                                   <location>LG13:403213-432415</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSMZEG00005002638</name>
+                                                                <taxonomy>
+                                                                  <id>106582</id>
+                                                                  <scientific_name>Maylandia zebra</scientific_name>
+                                                                  <common_name>Zebra mbuna</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMZEP00005003407</accession>
+                                                                  <location>LG13:394587-397015</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                               </clade>
@@ -1255,6 +1255,19 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
+                                                    <name>ENSLBEG00000000839</name>
+                                                    <taxonomy>
+                                                      <id>56723</id>
+                                                      <scientific_name>Labrus bergylta</scientific_name>
+                                                      <common_name>Ballan wrasse</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSLBEP00000001062</accession>
+                                                      <location>FKLU01000019.1:1716632-1718208</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
                                                     <name>ENSLBEG00000000867</name>
                                                     <taxonomy>
                                                       <id>56723</id>
@@ -1265,19 +1278,6 @@
                                                       <accession source="Ensembl">ENSLBEP00000001258</accession>
                                                       <name>SPTBN1-201</name>
                                                       <location>FKLU01000019.1:1724596-1791257</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSLBEG00000000839</name>
-                                                    <taxonomy>
-                                                      <id>56723</id>
-                                                      <scientific_name>Labrus bergylta</scientific_name>
-                                                      <common_name>Ballan wrasse</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSLBEP00000001062</accession>
-                                                      <location>FKLU01000019.1:1716632-1718208</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
                                                   </clade>
@@ -2086,19 +2086,6 @@
                                                             <duplications>1</duplications>
                                                           </events>
                                                           <clade branch_length="0">
-                                                            <name>ENSFHEG00000006367</name>
-                                                            <taxonomy>
-                                                              <id>8078</id>
-                                                              <scientific_name>Fundulus heteroclitus</scientific_name>
-                                                              <common_name>Mummichog</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSFHEP00000005405</accession>
-                                                              <location>KN806034.1:104000-105446</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSFHEG00000006409</name>
                                                             <taxonomy>
                                                               <id>8078</id>
@@ -2109,6 +2096,19 @@
                                                               <accession source="Ensembl">ENSFHEP00000005460</accession>
                                                               <name>SPTBN1-202</name>
                                                               <location>KN806034.1:71360-103483</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSFHEG00000006367</name>
+                                                            <taxonomy>
+                                                              <id>8078</id>
+                                                              <scientific_name>Fundulus heteroclitus</scientific_name>
+                                                              <common_name>Mummichog</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSFHEP00000005405</accession>
+                                                              <location>KN806034.1:104000-105446</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
                                                           </clade>
@@ -2158,19 +2158,6 @@
                                                                       <duplications>1</duplications>
                                                                     </events>
                                                                     <clade branch_length="0">
-                                                                      <name>ENSPLAG00000021707</name>
-                                                                      <taxonomy>
-                                                                        <id>48699</id>
-                                                                        <scientific_name>Poecilia latipinna</scientific_name>
-                                                                        <common_name>Sailfin molly</common_name>
-                                                                      </taxonomy>
-                                                                      <sequence>
-                                                                        <accession source="Ensembl">ENSPLAP00000017356</accession>
-                                                                        <location>KQ547516.1:99923-100998</location>
-                                                                      </sequence>
-                                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                                                    </clade>
-                                                                    <clade branch_length="0">
                                                                       <name>ENSPLAG00000021773</name>
                                                                       <taxonomy>
                                                                         <id>48699</id>
@@ -2180,6 +2167,19 @@
                                                                       <sequence>
                                                                         <accession source="Ensembl">ENSPLAP00000017389</accession>
                                                                         <location>KQ547516.1:75923-87765</location>
+                                                                      </sequence>
+                                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                                                    </clade>
+                                                                    <clade branch_length="0">
+                                                                      <name>ENSPLAG00000021707</name>
+                                                                      <taxonomy>
+                                                                        <id>48699</id>
+                                                                        <scientific_name>Poecilia latipinna</scientific_name>
+                                                                        <common_name>Sailfin molly</common_name>
+                                                                      </taxonomy>
+                                                                      <sequence>
+                                                                        <accession source="Ensembl">ENSPLAP00000017356</accession>
+                                                                        <location>KQ547516.1:99923-100998</location>
                                                                       </sequence>
                                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                                                     </clade>
@@ -2378,19 +2378,6 @@
                                                           <duplications>1</duplications>
                                                         </events>
                                                         <clade branch_length="0">
-                                                          <name>ENSNBRG00000020826</name>
-                                                          <taxonomy>
-                                                            <id>32507</id>
-                                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                                            <common_name>Lyretail cichlid</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSNBRP00000027280</accession>
-                                                            <location>JH422437.1:935090-939580</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSNBRG00000020839</name>
                                                           <taxonomy>
                                                             <id>32507</id>
@@ -2400,6 +2387,19 @@
                                                           <sequence>
                                                             <accession source="Ensembl">ENSNBRP00000027308</accession>
                                                             <location>JH422437.1:941991-949495</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSNBRG00000020826</name>
+                                                          <taxonomy>
+                                                            <id>32507</id>
+                                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                                            <common_name>Lyretail cichlid</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSNBRP00000027280</accession>
+                                                            <location>JH422437.1:935090-939580</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
                                                         </clade>
@@ -2440,19 +2440,6 @@
                                                                   <duplications>1</duplications>
                                                                 </events>
                                                                 <clade branch_length="0">
-                                                                  <name>ENSMZEG00005015098</name>
-                                                                  <taxonomy>
-                                                                    <id>106582</id>
-                                                                    <scientific_name>Maylandia zebra</scientific_name>
-                                                                    <common_name>Zebra mbuna</common_name>
-                                                                  </taxonomy>
-                                                                  <sequence>
-                                                                    <accession source="Ensembl">ENSMZEP00005020122</accession>
-                                                                    <location>LG6:39189951-39192464</location>
-                                                                  </sequence>
-                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                                                </clade>
-                                                                <clade branch_length="0">
                                                                   <name>ENSMZEG00005015109</name>
                                                                   <taxonomy>
                                                                     <id>106582</id>
@@ -2463,6 +2450,19 @@
                                                                     <accession source="Ensembl">ENSMZEP00005020156</accession>
                                                                     <name>SPTBN1-201</name>
                                                                     <location>LG6:39192789-39217163</location>
+                                                                  </sequence>
+                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                                </clade>
+                                                                <clade branch_length="0">
+                                                                  <name>ENSMZEG00005015098</name>
+                                                                  <taxonomy>
+                                                                    <id>106582</id>
+                                                                    <scientific_name>Maylandia zebra</scientific_name>
+                                                                    <common_name>Zebra mbuna</common_name>
+                                                                  </taxonomy>
+                                                                  <sequence>
+                                                                    <accession source="Ensembl">ENSMZEP00005020122</accession>
+                                                                    <location>LG6:39189951-39192464</location>
                                                                   </sequence>
                                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                                                 </clade>
@@ -2676,44 +2676,6 @@
                                                       <clade branch_length="0">
                                                         <confidence type="duplication_confidence_score">1</confidence>
                                                         <taxonomy>
-                                                          <id>32473</id>
-                                                          <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                          <common_name>Monterrey platyfish</common_name>
-                                                        </taxonomy>
-                                                        <events>
-                                                          <type>speciation_or_duplication</type>
-                                                          <duplications>1</duplications>
-                                                        </events>
-                                                        <clade branch_length="0">
-                                                          <name>ENSXCOG00000010296</name>
-                                                          <taxonomy>
-                                                            <id>32473</id>
-                                                            <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                            <common_name>Monterrey platyfish</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSXCOP00000013599</accession>
-                                                            <location>KQ557220.1:1681556-1683721</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
-                                                          <name>ENSXCOG00000010299</name>
-                                                          <taxonomy>
-                                                            <id>32473</id>
-                                                            <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                            <common_name>Monterrey platyfish</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSXCOP00000013601</accession>
-                                                            <location>KQ557220.1:1692997-1694928</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <confidence type="duplication_confidence_score">1</confidence>
-                                                        <taxonomy>
                                                           <id>1841481</id>
                                                           <scientific_name>Seriola lalandi dorsalis</scientific_name>
                                                           <common_name>Yellowtail amberjack</common_name>
@@ -2722,6 +2684,19 @@
                                                           <type>speciation_or_duplication</type>
                                                           <duplications>1</duplications>
                                                         </events>
+                                                        <clade branch_length="0">
+                                                          <name>ENSSLDG00000011682</name>
+                                                          <taxonomy>
+                                                            <id>1841481</id>
+                                                            <scientific_name>Seriola lalandi dorsalis</scientific_name>
+                                                            <common_name>Yellowtail amberjack</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSSLDP00000014621</accession>
+                                                            <location>PEQF01098107.1:20870-29056</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                                        </clade>
                                                         <clade branch_length="0">
                                                           <name>ENSSLDG00000011707</name>
                                                           <taxonomy>
@@ -2735,18 +2710,43 @@
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
                                                         </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <confidence type="duplication_confidence_score">1</confidence>
+                                                        <taxonomy>
+                                                          <id>32473</id>
+                                                          <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                          <common_name>Monterrey platyfish</common_name>
+                                                        </taxonomy>
+                                                        <events>
+                                                          <type>speciation_or_duplication</type>
+                                                          <duplications>1</duplications>
+                                                        </events>
                                                         <clade branch_length="0">
-                                                          <name>ENSSLDG00000011682</name>
+                                                          <name>ENSXCOG00000010299</name>
                                                           <taxonomy>
-                                                            <id>1841481</id>
-                                                            <scientific_name>Seriola lalandi dorsalis</scientific_name>
-                                                            <common_name>Yellowtail amberjack</common_name>
+                                                            <id>32473</id>
+                                                            <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                            <common_name>Monterrey platyfish</common_name>
                                                           </taxonomy>
                                                           <sequence>
-                                                            <accession source="Ensembl">ENSSLDP00000014621</accession>
-                                                            <location>PEQF01098107.1:20870-29056</location>
+                                                            <accession source="Ensembl">ENSXCOP00000013601</accession>
+                                                            <location>KQ557220.1:1692997-1694928</location>
                                                           </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSXCOG00000010296</name>
+                                                          <taxonomy>
+                                                            <id>32473</id>
+                                                            <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                            <common_name>Monterrey platyfish</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSXCOP00000013599</accession>
+                                                            <location>KQ557220.1:1681556-1683721</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -3118,19 +3118,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSSLDG00000012856</name>
-                                                        <taxonomy>
-                                                          <id>1841481</id>
-                                                          <scientific_name>Seriola lalandi dorsalis</scientific_name>
-                                                          <common_name>Yellowtail amberjack</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSSLDP00000016208</accession>
-                                                          <location>PEQF01099383.1:294725-296526</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSSLDG00000012799</name>
                                                         <taxonomy>
                                                           <id>1841481</id>
@@ -3141,6 +3128,19 @@
                                                           <accession source="Ensembl">ENSSLDP00000016180</accession>
                                                           <name>SPTBN1-201</name>
                                                           <location>PEQF01099383.1:273972-293909</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSSLDG00000012856</name>
+                                                        <taxonomy>
+                                                          <id>1841481</id>
+                                                          <scientific_name>Seriola lalandi dorsalis</scientific_name>
+                                                          <common_name>Yellowtail amberjack</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSSLDP00000016208</accession>
+                                                          <location>PEQF01099383.1:294725-296526</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
                                                       </clade>

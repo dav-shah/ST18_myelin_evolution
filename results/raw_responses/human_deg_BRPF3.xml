@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -87,19 +87,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSJJAG00000000522</name>
-                            <taxonomy>
-                              <id>51337</id>
-                              <scientific_name>Jaculus jaculus</scientific_name>
-                              <common_name>Lesser Egyptian jerboa</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSJJAP00000000632</accession>
-                              <location>JH725437.1:75062328-75073291</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">jaculus_jaculus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSJJAG00000018307</name>
                             <taxonomy>
                               <id>51337</id>
@@ -110,6 +97,19 @@
                               <accession source="Ensembl">ENSJJAP00000016470</accession>
                               <name>Brpf3-201</name>
                               <location>JH725437.1:75040402-75073291</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">jaculus_jaculus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSJJAG00000000522</name>
+                            <taxonomy>
+                              <id>51337</id>
+                              <scientific_name>Jaculus jaculus</scientific_name>
+                              <common_name>Lesser Egyptian jerboa</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSJJAP00000000632</accession>
+                              <location>JH725437.1:75062328-75073291</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">jaculus_jaculus</property>
                           </clade>
@@ -342,19 +342,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSDORG00000004827</name>
-                                        <taxonomy>
-                                          <id>10020</id>
-                                          <scientific_name>Dipodomys ordii</scientific_name>
-                                          <common_name>Kangaroo rat</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSDORP00000004516</accession>
-                                          <location>KN672466.1:2633304-2667061</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSDORG00000024626</name>
                                         <taxonomy>
                                           <id>10020</id>
@@ -364,6 +351,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSDORP00000026110</accession>
                                           <location>KN672466.1:2655709-2667061</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSDORG00000004827</name>
+                                        <taxonomy>
+                                          <id>10020</id>
+                                          <scientific_name>Dipodomys ordii</scientific_name>
+                                          <common_name>Kangaroo rat</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSDORP00000004516</accession>
+                                          <location>KN672466.1:2633304-2667061</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dipodomys_ordii</property>
                                       </clade>
@@ -1253,20 +1253,6 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0.00034">
-                                                          <name>ENSBTAG00000013316</name>
-                                                          <taxonomy>
-                                                            <id>9913</id>
-                                                            <scientific_name>Bos taurus reference breed</scientific_name>
-                                                            <common_name>Cattle</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBTAP00000017711</accession>
-                                                            <name>BRPF3-203</name>
-                                                            <location>23:10118562-10154265</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                        </clade>
-                                                        <clade branch_length="0.00034">
                                                           <name>ENSBIXG00005011188</name>
                                                           <taxonomy>
                                                             <id>30522</id>
@@ -1279,6 +1265,20 @@
                                                             <location>23:11169455-11205183</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                        </clade>
+                                                        <clade branch_length="0.00034">
+                                                          <name>ENSBTAG00000013316</name>
+                                                          <taxonomy>
+                                                            <id>9913</id>
+                                                            <scientific_name>Bos taurus reference breed</scientific_name>
+                                                            <common_name>Cattle</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBTAP00000017711</accession>
+                                                            <name>BRPF3-203</name>
+                                                            <location>23:10118562-10154265</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.001359">
@@ -2310,19 +2310,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSPCIG00000032311</name>
-                                <taxonomy>
-                                  <id>38626</id>
-                                  <scientific_name>Phascolarctos cinereus</scientific_name>
-                                  <common_name>Koala</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPCIP00000044025</accession>
-                                  <location>MSTS01000077.1:8328664-8336830</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSPCIG00000021314</name>
                                 <taxonomy>
                                   <id>38626</id>
@@ -2332,6 +2319,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSPCIP00000028542</accession>
                                   <location>MSTS01000077.1:8351237-8360594</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSPCIG00000032311</name>
+                                <taxonomy>
+                                  <id>38626</id>
+                                  <scientific_name>Phascolarctos cinereus</scientific_name>
+                                  <common_name>Koala</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPCIP00000044025</accession>
+                                  <location>MSTS01000077.1:8328664-8336830</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
                               </clade>
@@ -2891,19 +2891,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSNNAG00000010485</name>
-                              <taxonomy>
-                                <id>35670</id>
-                                <scientific_name>Naja naja</scientific_name>
-                                <common_name>Indian cobra</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSNNAP00000015558</accession>
-                                <location>3:57347983-57382095</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSNNAG00000010449</name>
                               <taxonomy>
                                 <id>35670</id>
@@ -2913,6 +2900,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSNNAP00000015474</accession>
                                 <location>3:57330062-57346431</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSNNAG00000010485</name>
+                              <taxonomy>
+                                <id>35670</id>
+                                <scientific_name>Naja naja</scientific_name>
+                                <common_name>Indian cobra</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSNNAP00000015558</accession>
+                                <location>3:57347983-57382095</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
                             </clade>
@@ -3013,6 +3013,63 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
+                                    <name>ENSNSUG00000001456</name>
+                                    <taxonomy>
+                                      <id>8663</id>
+                                      <scientific_name>Notechis scutatus</scientific_name>
+                                      <common_name>Mainland tiger snake</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSNSUP00000001716</accession>
+                                      <location>ULFQ01000098.1:2942217-2961751</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSNSUG00000001465</name>
+                                    <taxonomy>
+                                      <id>8663</id>
+                                      <scientific_name>Notechis scutatus</scientific_name>
+                                      <common_name>Mainland tiger snake</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSNSUP00000001722</accession>
+                                      <location>ULFQ01000098.1:2962279-2966768</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.005775">
+                                  <name>ENSPTXG00000019178</name>
+                                  <taxonomy>
+                                    <id>8673</id>
+                                    <scientific_name>Pseudonaja textilis</scientific_name>
+                                    <common_name>Eastern brown snake</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPTXP00000027873</accession>
+                                    <location>ULFR01000089.1:2009099-2033675</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <taxonomy>
+                                  <id>42167</id>
+                                  <scientific_name>Acanthophiinae</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0">
+                                  <confidence type="duplication_confidence_score">1</confidence>
+                                  <taxonomy>
+                                    <id>8663</id>
+                                    <scientific_name>Notechis scutatus</scientific_name>
+                                    <common_name>Mainland tiger snake</common_name>
+                                  </taxonomy>
+                                  <events>
+                                    <type>speciation_or_duplication</type>
+                                    <duplications>1</duplications>
+                                  </events>
+                                  <clade branch_length="0">
                                     <name>ENSNSUG00000014579</name>
                                     <taxonomy>
                                       <id>8663</id>
@@ -3049,63 +3106,6 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSPTXP00000010950</accession>
                                     <location>ULFR01000103.1:1423330-1450022</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <taxonomy>
-                                  <id>42167</id>
-                                  <scientific_name>Acanthophiinae</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0">
-                                  <confidence type="duplication_confidence_score">1</confidence>
-                                  <taxonomy>
-                                    <id>8663</id>
-                                    <scientific_name>Notechis scutatus</scientific_name>
-                                    <common_name>Mainland tiger snake</common_name>
-                                  </taxonomy>
-                                  <events>
-                                    <type>speciation_or_duplication</type>
-                                    <duplications>1</duplications>
-                                  </events>
-                                  <clade branch_length="0">
-                                    <name>ENSNSUG00000001465</name>
-                                    <taxonomy>
-                                      <id>8663</id>
-                                      <scientific_name>Notechis scutatus</scientific_name>
-                                      <common_name>Mainland tiger snake</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSNSUP00000001722</accession>
-                                      <location>ULFQ01000098.1:2962279-2966768</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <name>ENSNSUG00000001456</name>
-                                    <taxonomy>
-                                      <id>8663</id>
-                                      <scientific_name>Notechis scutatus</scientific_name>
-                                      <common_name>Mainland tiger snake</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSNSUP00000001716</accession>
-                                      <location>ULFQ01000098.1:2942217-2961751</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.005775">
-                                  <name>ENSPTXG00000019178</name>
-                                  <taxonomy>
-                                    <id>8673</id>
-                                    <scientific_name>Pseudonaja textilis</scientific_name>
-                                    <common_name>Eastern brown snake</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPTXP00000027873</accession>
-                                    <location>ULFR01000089.1:2009099-2033675</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                                 </clade>

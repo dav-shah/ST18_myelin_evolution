@@ -1,13 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
         <scientific_name>Bilateria</scientific_name>
         <common_name>Bilateral animals</common_name>
       </taxonomy>
+      <clade branch_length="0">
+        <confidence type="bootstrap">12</confidence>
+        <taxonomy>
+          <id>1206794</id>
+          <scientific_name>Ecdysozoa</scientific_name>
+          <common_name>Arthropods and nematodes</common_name>
+        </taxonomy>
+        <clade branch_length="0.369886">
+          <name>FBgn0034350</name>
+          <taxonomy>
+            <id>7227</id>
+            <scientific_name>Drosophila melanogaster</scientific_name>
+            <common_name>Drosophila melanogaster - (Fruit fly)</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">FBpp0289083</accession>
+            <name>Lamtor2-RB</name>
+            <location>2R:18446548-18449420</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">drosophila_melanogaster</property>
+        </clade>
+        <clade branch_length="1.66718">
+          <name>WBGene00022402</name>
+          <taxonomy>
+            <id>6239</id>
+            <scientific_name>Caenorhabditis elegans strain N2</scientific_name>
+            <common_name>Caenorhabditis elegans (Nematode, N2)</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">Y97E10AR.7.1</accession>
+            <name>lmtr-2-201</name>
+            <location>V:8010491-8011106</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">caenorhabditis_elegans</property>
+        </clade>
+      </clade>
       <clade branch_length="0">
         <confidence type="bootstrap">10</confidence>
         <taxonomy>
@@ -826,20 +862,6 @@
                                                         <common_name>Cattle</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSBTAG00000011754</name>
-                                                        <taxonomy>
-                                                          <id>9913</id>
-                                                          <scientific_name>Bos taurus reference breed</scientific_name>
-                                                          <common_name>Cattle</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBTAP00000045185</accession>
-                                                          <name>LAMTOR2-202</name>
-                                                          <location>3:14708877-14712267</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSBIXG00005013118</name>
                                                         <taxonomy>
                                                           <id>30522</id>
@@ -852,6 +874,20 @@
                                                           <location>3:14711588-14714726</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBTAG00000011754</name>
+                                                        <taxonomy>
+                                                          <id>9913</id>
+                                                          <scientific_name>Bos taurus reference breed</scientific_name>
+                                                          <common_name>Cattle</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBTAP00000045185</accession>
+                                                          <name>LAMTOR2-202</name>
+                                                          <location>3:14708877-14712267</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.003252">
@@ -1147,20 +1183,6 @@
                                                   <scientific_name>Mus</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSMUSG00000028062</name>
-                                                  <taxonomy>
-                                                    <id>10090</id>
-                                                    <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                    <common_name>Mouse</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMUSP00000029698</accession>
-                                                    <name>Lamtor2-201</name>
-                                                    <location>3:88457126-88460381</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSMSIG00000029190</name>
                                                   <taxonomy>
                                                     <id>10103</id>
@@ -1173,6 +1195,20 @@
                                                     <location>QGOO01036553.1:200150-203302</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSMUSG00000028062</name>
+                                                  <taxonomy>
+                                                    <id>10090</id>
+                                                    <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                    <common_name>Mouse</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMUSP00000029698</accession>
+                                                    <name>Lamtor2-201</name>
+                                                    <location>3:88457126-88460381</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.003242">
@@ -1624,20 +1660,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSPTRG00000001445</name>
-                                                        <taxonomy>
-                                                          <id>9598</id>
-                                                          <scientific_name>Pan troglodytes</scientific_name>
-                                                          <common_name>Chimpanzee</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTRP00000002442</accession>
-                                                          <name>LAMTOR2-201</name>
-                                                          <location>1:134170138-134173912</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPTRG00000048190</name>
                                                         <taxonomy>
                                                           <id>9598</id>
@@ -1648,6 +1670,20 @@
                                                           <accession source="Ensembl">ENSPTRP00000079066</accession>
                                                           <name>LAMTOR2-201</name>
                                                           <location>AACZ04025354.1:14526-18300</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPTRG00000001445</name>
+                                                        <taxonomy>
+                                                          <id>9598</id>
+                                                          <scientific_name>Pan troglodytes</scientific_name>
+                                                          <common_name>Chimpanzee</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTRP00000002442</accession>
+                                                          <name>LAMTOR2-201</name>
+                                                          <location>1:134170138-134173912</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                       </clade>
@@ -2342,20 +2378,6 @@
                                                 <scientific_name>Panthera</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSPPRG00000007518</name>
-                                                <taxonomy>
-                                                  <id>9691</id>
-                                                  <scientific_name>Panthera pardus</scientific_name>
-                                                  <common_name>Leopard</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPPRP00000014707</accession>
-                                                  <name>LAMTOR2-203</name>
-                                                  <location>KV860410.1:2217998-2220894</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSPLOG00000007417</name>
                                                 <taxonomy>
                                                   <id>9689</id>
@@ -2368,6 +2390,20 @@
                                                   <location>VOCV01000250.1:800953-803604</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPPRG00000007518</name>
+                                                <taxonomy>
+                                                  <id>9691</id>
+                                                  <scientific_name>Panthera pardus</scientific_name>
+                                                  <common_name>Leopard</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPPRP00000014707</accession>
+                                                  <name>LAMTOR2-203</name>
+                                                  <location>KV860410.1:2217998-2220894</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.074266">
@@ -4029,20 +4065,6 @@
                                               <scientific_name>Amphiprion</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSAPEG00000022080</name>
-                                              <taxonomy>
-                                                <id>161767</id>
-                                                <scientific_name>Amphiprion percula</scientific_name>
-                                                <common_name>Orange clownfish</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSAPEP00000031077</accession>
-                                                <name>lamtor2-201</name>
-                                                <location>7:12110712-12125557</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSAOCG00000015735</name>
                                               <taxonomy>
                                                 <id>80972</id>
@@ -4055,6 +4077,20 @@
                                                 <location>9:12552534-12563794</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_ocellaris</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSAPEG00000022080</name>
+                                              <taxonomy>
+                                                <id>161767</id>
+                                                <scientific_name>Amphiprion percula</scientific_name>
+                                                <common_name>Orange clownfish</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSAPEP00000031077</accession>
+                                                <name>lamtor2-201</name>
+                                                <location>7:12110712-12125557</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -4461,42 +4497,6 @@
             <location>3:2075117-2075500</location>
           </sequence>
           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
-        </clade>
-      </clade>
-      <clade branch_length="0">
-        <confidence type="bootstrap">12</confidence>
-        <taxonomy>
-          <id>1206794</id>
-          <scientific_name>Ecdysozoa</scientific_name>
-          <common_name>Arthropods and nematodes</common_name>
-        </taxonomy>
-        <clade branch_length="0.369886">
-          <name>FBgn0034350</name>
-          <taxonomy>
-            <id>7227</id>
-            <scientific_name>Drosophila melanogaster</scientific_name>
-            <common_name>Drosophila melanogaster - (Fruit fly)</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">FBpp0289083</accession>
-            <name>Lamtor2-RB</name>
-            <location>2R:18446548-18449420</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">drosophila_melanogaster</property>
-        </clade>
-        <clade branch_length="1.66718">
-          <name>WBGene00022402</name>
-          <taxonomy>
-            <id>6239</id>
-            <scientific_name>Caenorhabditis elegans strain N2</scientific_name>
-            <common_name>Caenorhabditis elegans (Nematode, N2)</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">Y97E10AR.7.1</accession>
-            <name>lmtr-2-201</name>
-            <location>V:8010491-8011106</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">caenorhabditis_elegans</property>
         </clade>
       </clade>
     </clade>

@@ -1,13 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
         <scientific_name>Gnathostomata</scientific_name>
         <common_name>Jawed vertebrates</common_name>
       </taxonomy>
+      <clade branch_length="0">
+        <confidence type="duplication_confidence_score">1</confidence>
+        <taxonomy>
+          <id>7868</id>
+          <scientific_name>Callorhinchus milii</scientific_name>
+          <common_name>Elephant shark</common_name>
+        </taxonomy>
+        <events>
+          <type>speciation_or_duplication</type>
+          <duplications>1</duplications>
+        </events>
+        <clade branch_length="0">
+          <name>ENSCMIG00000010834</name>
+          <taxonomy>
+            <id>7868</id>
+            <scientific_name>Callorhinchus milii</scientific_name>
+            <common_name>Elephant shark</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSCMIP00000024433</accession>
+            <location>KI635960.1:2549957-2550547</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+        </clade>
+        <clade branch_length="0">
+          <name>ENSCMIG00000010836</name>
+          <taxonomy>
+            <id>7868</id>
+            <scientific_name>Callorhinchus milii</scientific_name>
+            <common_name>Elephant shark</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSCMIP00000024438</accession>
+            <name>ptchd4-201</name>
+            <location>KI635960.1:2600951-2602561</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+        </clade>
+      </clade>
       <clade branch_length="0">
         <confidence type="bootstrap">24</confidence>
         <taxonomy>
@@ -69,19 +108,6 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
-                      <name>ENSOANG00000008282</name>
-                      <taxonomy>
-                        <id>9258</id>
-                        <scientific_name>Ornithorhynchus anatinus</scientific_name>
-                        <common_name>Platypus</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSOANP00000013165</accession>
-                        <location>9:35426368-35428011</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ornithorhynchus_anatinus</property>
-                    </clade>
-                    <clade branch_length="0">
                       <name>ENSOANG00000039315</name>
                       <taxonomy>
                         <id>9258</id>
@@ -91,6 +117,19 @@
                       <sequence>
                         <accession source="Ensembl">ENSOANP00000041171</accession>
                         <location>9:35310267-35311836</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ornithorhynchus_anatinus</property>
+                    </clade>
+                    <clade branch_length="0">
+                      <name>ENSOANG00000008282</name>
+                      <taxonomy>
+                        <id>9258</id>
+                        <scientific_name>Ornithorhynchus anatinus</scientific_name>
+                        <common_name>Platypus</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSOANP00000013165</accession>
+                        <location>9:35426368-35428011</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ornithorhynchus_anatinus</property>
                     </clade>
@@ -2504,44 +2543,6 @@
                             <clade branch_length="0">
                               <confidence type="duplication_confidence_score">1</confidence>
                               <taxonomy>
-                                <id>38626</id>
-                                <scientific_name>Phascolarctos cinereus</scientific_name>
-                                <common_name>Koala</common_name>
-                              </taxonomy>
-                              <events>
-                                <type>speciation_or_duplication</type>
-                                <duplications>1</duplications>
-                              </events>
-                              <clade branch_length="0">
-                                <name>ENSPCIG00000012630</name>
-                                <taxonomy>
-                                  <id>38626</id>
-                                  <scientific_name>Phascolarctos cinereus</scientific_name>
-                                  <common_name>Koala</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPCIP00000016324</accession>
-                                  <location>MSTS01000055.1:8848347-8927378</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSPCIG00000012631</name>
-                                <taxonomy>
-                                  <id>38626</id>
-                                  <scientific_name>Phascolarctos cinereus</scientific_name>
-                                  <common_name>Koala</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPCIP00000016327</accession>
-                                  <location>MSTS01000055.1:9140433-9142040</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="duplication_confidence_score">1</confidence>
-                              <taxonomy>
                                 <id>29139</id>
                                 <scientific_name>Vombatus ursinus</scientific_name>
                                 <common_name>Common wombat</common_name>
@@ -2550,6 +2551,19 @@
                                 <type>speciation_or_duplication</type>
                                 <duplications>1</duplications>
                               </events>
+                              <clade branch_length="0">
+                                <name>ENSVURG00010003918</name>
+                                <taxonomy>
+                                  <id>29139</id>
+                                  <scientific_name>Vombatus ursinus</scientific_name>
+                                  <common_name>Common wombat</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSVURP00010004960</accession>
+                                  <location>UNPS02014826.1:4316312-4400963</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                              </clade>
                               <clade branch_length="0">
                                 <name>ENSVURG00010003932</name>
                                 <taxonomy>
@@ -2563,18 +2577,43 @@
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                               </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <confidence type="duplication_confidence_score">1</confidence>
+                              <taxonomy>
+                                <id>38626</id>
+                                <scientific_name>Phascolarctos cinereus</scientific_name>
+                                <common_name>Koala</common_name>
+                              </taxonomy>
+                              <events>
+                                <type>speciation_or_duplication</type>
+                                <duplications>1</duplications>
+                              </events>
                               <clade branch_length="0">
-                                <name>ENSVURG00010003918</name>
+                                <name>ENSPCIG00000012631</name>
                                 <taxonomy>
-                                  <id>29139</id>
-                                  <scientific_name>Vombatus ursinus</scientific_name>
-                                  <common_name>Common wombat</common_name>
+                                  <id>38626</id>
+                                  <scientific_name>Phascolarctos cinereus</scientific_name>
+                                  <common_name>Koala</common_name>
                                 </taxonomy>
                                 <sequence>
-                                  <accession source="Ensembl">ENSVURP00010004960</accession>
-                                  <location>UNPS02014826.1:4316312-4400963</location>
+                                  <accession source="Ensembl">ENSPCIP00000016327</accession>
+                                  <location>MSTS01000055.1:9140433-9142040</location>
                                 </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSPCIG00000012630</name>
+                                <taxonomy>
+                                  <id>38626</id>
+                                  <scientific_name>Phascolarctos cinereus</scientific_name>
+                                  <common_name>Koala</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPCIP00000016324</accession>
+                                  <location>MSTS01000055.1:8848347-8927378</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phascolarctos_cinereus</property>
                               </clade>
                             </clade>
                           </clade>
@@ -3455,20 +3494,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSTNIG00000000828</name>
-                                          <taxonomy>
-                                            <id>99883</id>
-                                            <scientific_name>Tetraodon nigroviridis</scientific_name>
-                                            <common_name>Tetraodon</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSTNIP00000001414</accession>
-                                            <name>ptchd4-202</name>
-                                            <location>14:895330-901999</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSTNIG00000019184</name>
                                           <taxonomy>
                                             <id>99883</id>
@@ -3479,6 +3504,20 @@
                                             <accession source="Ensembl">ENSTNIP00000022381</accession>
                                             <name>ptchd4-201</name>
                                             <location>14:911715-913295</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSTNIG00000000828</name>
+                                          <taxonomy>
+                                            <id>99883</id>
+                                            <scientific_name>Tetraodon nigroviridis</scientific_name>
+                                            <common_name>Tetraodon</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSTNIP00000001414</accession>
+                                            <name>ptchd4-202</name>
+                                            <location>14:895330-901999</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
                                         </clade>
@@ -3672,6 +3711,46 @@
                                             <clade branch_length="0">
                                               <confidence type="duplication_confidence_score">1</confidence>
                                               <taxonomy>
+                                                <id>52904</id>
+                                                <scientific_name>Scophthalmus maximus</scientific_name>
+                                                <common_name>Turbot</common_name>
+                                              </taxonomy>
+                                              <events>
+                                                <type>speciation_or_duplication</type>
+                                                <duplications>1</duplications>
+                                              </events>
+                                              <clade branch_length="0">
+                                                <name>ENSSMAG00000032095</name>
+                                                <taxonomy>
+                                                  <id>52904</id>
+                                                  <scientific_name>Scophthalmus maximus</scientific_name>
+                                                  <common_name>Turbot</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSSMAP00000055115</accession>
+                                                  <name>ptchd4-201</name>
+                                                  <location>20:4155329-4166159</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSSMAG00000001141</name>
+                                                <taxonomy>
+                                                  <id>52904</id>
+                                                  <scientific_name>Scophthalmus maximus</scientific_name>
+                                                  <common_name>Turbot</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSSMAP00000001813</accession>
+                                                  <name>ptchd4-201</name>
+                                                  <location>20:4183205-4184853</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="duplication_confidence_score">1</confidence>
+                                              <taxonomy>
                                                 <id>244447</id>
                                                 <scientific_name>Cynoglossus semilaevis</scientific_name>
                                                 <common_name>Tongue sole</common_name>
@@ -3707,46 +3786,6 @@
                                                   <location>KI934273.1:262230-263873</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <confidence type="duplication_confidence_score">1</confidence>
-                                              <taxonomy>
-                                                <id>52904</id>
-                                                <scientific_name>Scophthalmus maximus</scientific_name>
-                                                <common_name>Turbot</common_name>
-                                              </taxonomy>
-                                              <events>
-                                                <type>speciation_or_duplication</type>
-                                                <duplications>1</duplications>
-                                              </events>
-                                              <clade branch_length="0">
-                                                <name>ENSSMAG00000001141</name>
-                                                <taxonomy>
-                                                  <id>52904</id>
-                                                  <scientific_name>Scophthalmus maximus</scientific_name>
-                                                  <common_name>Turbot</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSSMAP00000001813</accession>
-                                                  <name>ptchd4-201</name>
-                                                  <location>20:4183205-4184853</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSSMAG00000032095</name>
-                                                <taxonomy>
-                                                  <id>52904</id>
-                                                  <scientific_name>Scophthalmus maximus</scientific_name>
-                                                  <common_name>Turbot</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSSMAP00000055115</accession>
-                                                  <name>ptchd4-201</name>
-                                                  <location>20:4155329-4166159</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scophthalmus_maximus</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -3983,19 +4022,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSACLG00000017753</name>
-                                                        <taxonomy>
-                                                          <id>8154</id>
-                                                          <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                          <common_name>Eastern happy</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSACLP00000026100</accession>
-                                                          <location>15:27712557-27714275</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSACLG00000038570</name>
                                                         <taxonomy>
                                                           <id>8154</id>
@@ -4006,6 +4032,19 @@
                                                           <accession source="Ensembl">ENSACLP00000085032</accession>
                                                           <name>HAGH-201</name>
                                                           <location>15:27643376-27644383</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSACLG00000017753</name>
+                                                        <taxonomy>
+                                                          <id>8154</id>
+                                                          <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                          <common_name>Eastern happy</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSACLP00000026100</accession>
+                                                          <location>15:27712557-27714275</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                       </clade>
@@ -4216,19 +4255,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSSLUG00000015789</name>
-                                            <taxonomy>
-                                              <id>283035</id>
-                                              <scientific_name>Sander lucioperca</scientific_name>
-                                              <common_name>Pike-perch</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSSLUP00000035416</accession>
-                                              <location>VTTG01000156.1:289523-290409</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSSLUG00000015786</name>
                                             <taxonomy>
                                               <id>283035</id>
@@ -4239,6 +4265,19 @@
                                               <accession source="Ensembl">ENSSLUP00000035398</accession>
                                               <name>ptchd4-201</name>
                                               <location>VTTG01000156.1:220462-222745</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSSLUG00000015789</name>
+                                            <taxonomy>
+                                              <id>283035</id>
+                                              <scientific_name>Sander lucioperca</scientific_name>
+                                              <common_name>Pike-perch</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSSLUP00000035416</accession>
+                                              <location>VTTG01000156.1:289523-290409</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
                                           </clade>
@@ -4255,6 +4294,19 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
+                                            <name>ENSCGOG00000007686</name>
+                                            <taxonomy>
+                                              <id>56716</id>
+                                              <scientific_name>Cottoperca gobio</scientific_name>
+                                              <common_name>Channel bull blenny</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCGOP00000015946</accession>
+                                              <location>24:18230529-18231384</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <name>ENSCGOG00000007689</name>
                                             <taxonomy>
                                               <id>56716</id>
@@ -4265,19 +4317,6 @@
                                               <accession source="Ensembl">ENSCGOP00000015950</accession>
                                               <name>ptchd4-201</name>
                                               <location>24:18265744-18268017</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSCGOG00000007686</name>
-                                            <taxonomy>
-                                              <id>56716</id>
-                                              <scientific_name>Cottoperca gobio</scientific_name>
-                                              <common_name>Channel bull blenny</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCGOP00000015946</accession>
-                                              <location>24:18230529-18231384</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cottoperca_gobio</property>
                                           </clade>
@@ -5137,19 +5176,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSPNAG00000033679</name>
-                              <taxonomy>
-                                <id>42514</id>
-                                <scientific_name>Pygocentrus nattereri reference strain</scientific_name>
-                                <common_name>Red-bellied piranha</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPNAP00000044554</accession>
-                                <location>4:22011606-22013183</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pygocentrus_nattereri</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSPNAG00000022350</name>
                               <taxonomy>
                                 <id>42514</id>
@@ -5160,6 +5186,19 @@
                                 <accession source="Ensembl">ENSPNAP00000016229</accession>
                                 <name>PTCHD4-201</name>
                                 <location>4:21974570-21976201</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pygocentrus_nattereri</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSPNAG00000033679</name>
+                              <taxonomy>
+                                <id>42514</id>
+                                <scientific_name>Pygocentrus nattereri reference strain</scientific_name>
+                                <common_name>Red-bellied piranha</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPNAP00000044554</accession>
+                                <location>4:22011606-22013183</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pygocentrus_nattereri</property>
                             </clade>
@@ -5383,20 +5422,6 @@
                     <duplications>1</duplications>
                   </events>
                   <clade branch_length="0">
-                    <name>ENSSFOG00015021631</name>
-                    <taxonomy>
-                      <id>113540</id>
-                      <scientific_name>Scleropages formosus</scientific_name>
-                      <common_name>Asian bonytongue</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSSFOP00015033902</accession>
-                      <name>ptchd4-201</name>
-                      <location>1:48341829-48343454</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scleropages_formosus</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSSFOG00015021633</name>
                     <taxonomy>
                       <id>113540</id>
@@ -5407,6 +5432,20 @@
                       <accession source="Ensembl">ENSSFOP00015033909</accession>
                       <name>ptchd4-201</name>
                       <location>1:48325812-48334309</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scleropages_formosus</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSSFOG00015021631</name>
+                    <taxonomy>
+                      <id>113540</id>
+                      <scientific_name>Scleropages formosus</scientific_name>
+                      <common_name>Asian bonytongue</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSSFOP00015033902</accession>
+                      <name>ptchd4-201</name>
+                      <location>1:48341829-48343454</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scleropages_formosus</property>
                   </clade>
@@ -5456,45 +5495,6 @@
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erpetoichthys_calabaricus</property>
           </clade>
-        </clade>
-      </clade>
-      <clade branch_length="0">
-        <confidence type="duplication_confidence_score">1</confidence>
-        <taxonomy>
-          <id>7868</id>
-          <scientific_name>Callorhinchus milii</scientific_name>
-          <common_name>Elephant shark</common_name>
-        </taxonomy>
-        <events>
-          <type>speciation_or_duplication</type>
-          <duplications>1</duplications>
-        </events>
-        <clade branch_length="0">
-          <name>ENSCMIG00000010834</name>
-          <taxonomy>
-            <id>7868</id>
-            <scientific_name>Callorhinchus milii</scientific_name>
-            <common_name>Elephant shark</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSCMIP00000024433</accession>
-            <location>KI635960.1:2549957-2550547</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-        </clade>
-        <clade branch_length="0">
-          <name>ENSCMIG00000010836</name>
-          <taxonomy>
-            <id>7868</id>
-            <scientific_name>Callorhinchus milii</scientific_name>
-            <common_name>Elephant shark</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSCMIP00000024438</accession>
-            <name>ptchd4-201</name>
-            <location>KI635960.1:2600951-2602561</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
         </clade>
       </clade>
     </clade>

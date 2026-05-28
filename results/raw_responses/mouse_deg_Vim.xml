@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0104</confidence>
       <taxonomy>
@@ -1277,20 +1277,6 @@
                                                   <common_name>Old World monkeys</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSCATG00000019472</name>
-                                                  <taxonomy>
-                                                    <id>9531</id>
-                                                    <scientific_name>Cercocebus atys</scientific_name>
-                                                    <common_name>Sooty mangabey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCATP00000006248</accession>
-                                                    <name>VIM-201</name>
-                                                    <location>KQ012752.1:9908152-9918983</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPANG00000008760</name>
                                                   <taxonomy>
                                                     <id>9555</id>
@@ -1303,6 +1289,20 @@
                                                     <location>11:108808522-108816697</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSCATG00000019472</name>
+                                                  <taxonomy>
+                                                    <id>9531</id>
+                                                    <scientific_name>Cercocebus atys</scientific_name>
+                                                    <common_name>Sooty mangabey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCATP00000006248</accession>
+                                                    <name>VIM-201</name>
+                                                    <location>KQ012752.1:9908152-9918983</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.000797">
@@ -1443,64 +1443,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                                      <clade branch_length="0">
-                                        <confidence type="bootstrap">10</confidence>
-                                        <taxonomy>
-                                          <id>207598</id>
-                                          <scientific_name>Homininae</scientific_name>
-                                          <common_name>Hominines</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.003991">
-                                          <confidence type="bootstrap">92</confidence>
-                                          <taxonomy>
-                                            <id>9596</id>
-                                            <scientific_name>Pan</scientific_name>
-                                            <common_name>Chimpanzees</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSPPAG00000040061</name>
-                                            <taxonomy>
-                                              <id>9597</id>
-                                              <scientific_name>Pan paniscus</scientific_name>
-                                              <common_name>Bonobo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPAP00000034442</accession>
-                                              <name>VIM-201</name>
-                                              <location>10:17818285-17826642</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                          </clade>
-                                          <clade branch_length="0.000796">
-                                            <name>ENSPTRG00000002328</name>
-                                            <taxonomy>
-                                              <id>9598</id>
-                                              <scientific_name>Pan troglodytes</scientific_name>
-                                              <common_name>Chimpanzee</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPTRP00000003945</accession>
-                                              <name>VIM-201</name>
-                                              <location>10:18023629-18031955</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.000796">
-                                          <name>ENSG00000026025</name>
-                                          <taxonomy>
-                                            <id>9606</id>
-                                            <scientific_name>Homo sapiens</scientific_name>
-                                            <common_name>Human</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSP00000446007</accession>
-                                            <name>VIM-209</name>
-                                            <location>10:17228241-17237593</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                        </clade>
-                                      </clade>
                                       <clade branch_length="0">
                                         <confidence type="duplication_confidence_score">0</confidence>
                                         <taxonomy>
@@ -1656,6 +1598,64 @@
                                             <location>LNAT02066418.1:227-1081</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ailuropoda_melanoleuca</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <confidence type="bootstrap">10</confidence>
+                                        <taxonomy>
+                                          <id>207598</id>
+                                          <scientific_name>Homininae</scientific_name>
+                                          <common_name>Hominines</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.003991">
+                                          <confidence type="bootstrap">92</confidence>
+                                          <taxonomy>
+                                            <id>9596</id>
+                                            <scientific_name>Pan</scientific_name>
+                                            <common_name>Chimpanzees</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSPPAG00000040061</name>
+                                            <taxonomy>
+                                              <id>9597</id>
+                                              <scientific_name>Pan paniscus</scientific_name>
+                                              <common_name>Bonobo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPAP00000034442</accession>
+                                              <name>VIM-201</name>
+                                              <location>10:17818285-17826642</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                          </clade>
+                                          <clade branch_length="0.000796">
+                                            <name>ENSPTRG00000002328</name>
+                                            <taxonomy>
+                                              <id>9598</id>
+                                              <scientific_name>Pan troglodytes</scientific_name>
+                                              <common_name>Chimpanzee</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPTRP00000003945</accession>
+                                              <name>VIM-201</name>
+                                              <location>10:18023629-18031955</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.000796">
+                                          <name>ENSG00000026025</name>
+                                          <taxonomy>
+                                            <id>9606</id>
+                                            <scientific_name>Homo sapiens</scientific_name>
+                                            <common_name>Human</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSP00000446007</accession>
+                                            <name>VIM-209</name>
+                                            <location>10:17228241-17237593</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
                                         </clade>
                                       </clade>
                                     </clade>

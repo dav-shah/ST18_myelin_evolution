@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -499,20 +499,6 @@
                                             <scientific_name>Haplochromini</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSMZEG00005014824</name>
-                                            <taxonomy>
-                                              <id>106582</id>
-                                              <scientific_name>Maylandia zebra</scientific_name>
-                                              <common_name>Zebra mbuna</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMZEP00005019763</accession>
-                                              <name>ap5s1-201</name>
-                                              <location>AGTA05000083.1:403912-411018</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSACLG00000036475</name>
                                             <taxonomy>
                                               <id>8154</id>
@@ -525,6 +511,20 @@
                                               <location>19:4090968-4099172</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSMZEG00005014824</name>
+                                            <taxonomy>
+                                              <id>106582</id>
+                                              <scientific_name>Maylandia zebra</scientific_name>
+                                              <common_name>Zebra mbuna</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMZEP00005019763</accession>
+                                              <name>ap5s1-201</name>
+                                              <location>AGTA05000083.1:403912-411018</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0">
@@ -2537,42 +2537,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <confidence type="bootstrap">41</confidence>
-                                                      <taxonomy>
-                                                        <id>9903</id>
-                                                        <scientific_name>Bos</scientific_name>
-                                                        <common_name>Cattle</common_name>
-                                                      </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBMUG00000021190</name>
-                                                        <taxonomy>
-                                                          <id>72004</id>
-                                                          <scientific_name>Bos mutus</scientific_name>
-                                                          <common_name>Wild yak</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBMUP00000028275</accession>
-                                                          <name>AP5S1-201</name>
-                                                          <location>JH880965.1:1202982-1207423</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <name>ENSBIXG00005014519</name>
-                                                        <taxonomy>
-                                                          <id>30522</id>
-                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                          <common_name>Hybrid - Bos Indicus</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBIXP00005009686</accession>
-                                                          <name>AP5S1-201</name>
-                                                          <location>13:31990922-31995216</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                      </clade>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <confidence type="bootstrap">15</confidence>
                                                       <taxonomy>
                                                         <id>9903</id>
@@ -2606,6 +2570,42 @@
                                                           <location>12:43940767-43944383</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                      </clade>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <confidence type="bootstrap">41</confidence>
+                                                      <taxonomy>
+                                                        <id>9903</id>
+                                                        <scientific_name>Bos</scientific_name>
+                                                        <common_name>Cattle</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBIXG00005014519</name>
+                                                        <taxonomy>
+                                                          <id>30522</id>
+                                                          <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                          <common_name>Hybrid - Bos Indicus</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBIXP00005009686</accession>
+                                                          <name>AP5S1-201</name>
+                                                          <location>13:31990922-31995216</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBMUG00000021190</name>
+                                                        <taxonomy>
+                                                          <id>72004</id>
+                                                          <scientific_name>Bos mutus</scientific_name>
+                                                          <common_name>Wild yak</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBMUP00000028275</accession>
+                                                          <name>AP5S1-201</name>
+                                                          <location>JH880965.1:1202982-1207423</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -3057,20 +3057,6 @@
                                                         <common_name>Macaques</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSMFAG00000042735</name>
-                                                        <taxonomy>
-                                                          <id>9541</id>
-                                                          <scientific_name>Macaca fascicularis</scientific_name>
-                                                          <common_name>Crab-eating macaque</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMFAP00000009753</accession>
-                                                          <name>AP5S1-201</name>
-                                                          <location>10:60010187-60016339</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSMMUG00000057292</name>
                                                         <taxonomy>
                                                           <id>9544</id>
@@ -3083,6 +3069,20 @@
                                                           <location>10:62659024-62665224</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSMFAG00000042735</name>
+                                                        <taxonomy>
+                                                          <id>9541</id>
+                                                          <scientific_name>Macaca fascicularis</scientific_name>
+                                                          <common_name>Crab-eating macaque</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMFAP00000009753</accession>
+                                                          <name>AP5S1-201</name>
+                                                          <location>10:60010187-60016339</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.001161">

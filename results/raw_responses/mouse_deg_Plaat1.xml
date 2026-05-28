@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -264,20 +264,6 @@
                                               <common_name>Cattle</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSBMUG00000010761</name>
-                                              <taxonomy>
-                                                <id>72004</id>
-                                                <scientific_name>Bos mutus</scientific_name>
-                                                <common_name>Wild yak</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSBMUP00000014139</accession>
-                                                <name>PLAAT1-202</name>
-                                                <location>JH882113.1:21-21179</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSBGRG00000000331</name>
                                               <taxonomy>
                                                 <id>30521</id>
@@ -290,6 +276,20 @@
                                                 <location>1:80549841-80628588</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSBMUG00000010761</name>
+                                              <taxonomy>
+                                                <id>72004</id>
+                                                <scientific_name>Bos mutus</scientific_name>
+                                                <common_name>Wild yak</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSBMUP00000014139</accession>
+                                                <name>PLAAT1-202</name>
+                                                <location>JH882113.1:21-21179</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.004769">
@@ -622,20 +622,6 @@
                                     <common_name>Gray wolf</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSCAFG00020020183</name>
-                                    <taxonomy>
-                                      <id>286419</id>
-                                      <scientific_name>Canis lupus dingo</scientific_name>
-                                      <common_name>Dingo</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCAFP00020025628</accession>
-                                      <name>PLAAT1-201</name>
-                                      <location>QKWQ01001902.1:4771378-4789557</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSCAFG00845025371</name>
                                     <taxonomy>
                                       <id>9615</id>
@@ -648,6 +634,20 @@
                                       <location>34:24708647-24729271</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSCAFG00020020183</name>
+                                    <taxonomy>
+                                      <id>286419</id>
+                                      <scientific_name>Canis lupus dingo</scientific_name>
+                                      <common_name>Dingo</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCAFP00020025628</accession>
+                                      <name>PLAAT1-201</name>
+                                      <location>QKWQ01001902.1:4771378-4789557</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.002391">
@@ -832,19 +832,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSFCTG00005025292</name>
-                                  <taxonomy>
-                                    <id>9685</id>
-                                    <scientific_name>Felis catus reference breed</scientific_name>
-                                    <common_name>Domestic cat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSFCTP00005050948</accession>
-                                    <location>C2:75031170-75073610</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSFCTG00005003364</name>
                                   <taxonomy>
                                     <id>9685</id>
@@ -855,6 +842,19 @@
                                     <accession source="Ensembl">ENSFCTP00005005416</accession>
                                     <name>PLAAT1-203</name>
                                     <location>JAFEKA010000058.1:204877-247963</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSFCTG00005025292</name>
+                                  <taxonomy>
+                                    <id>9685</id>
+                                    <scientific_name>Felis catus reference breed</scientific_name>
+                                    <common_name>Domestic cat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSFCTP00005050948</accession>
+                                    <location>C2:75031170-75073610</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
                                 </clade>
@@ -1351,20 +1351,6 @@
                                               <scientific_name>Mus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSMUSG00000022525</name>
-                                              <taxonomy>
-                                                <id>10090</id>
-                                                <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                <common_name>Mouse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMUSP00000087257</accession>
-                                                <name>Plaat1-201</name>
-                                                <location>16:29028447-29049283</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMSPG00010016278</name>
                                               <taxonomy>
                                                 <id>10096</id>
@@ -1377,6 +1363,20 @@
                                                 <location>16:25905891-25926858</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMUSG00000022525</name>
+                                              <taxonomy>
+                                                <id>10090</id>
+                                                <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                <common_name>Mouse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMUSP00000087257</accession>
+                                                <name>Plaat1-201</name>
+                                                <location>16:29028447-29049283</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.002381">
@@ -1677,6 +1677,19 @@
                                         <common_name>Chimpanzees</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
+                                        <name>ENSPPAG00000032718</name>
+                                        <taxonomy>
+                                          <id>9597</id>
+                                          <scientific_name>Pan paniscus</scientific_name>
+                                          <common_name>Bonobo</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPPAP00000019097</accession>
+                                          <location>3:200855093-200885563</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <name>ENSPTRG00000015748</name>
                                         <taxonomy>
                                           <id>9598</id>
@@ -1689,19 +1702,6 @@
                                           <location>3:197550014-197579748</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSPPAG00000032718</name>
-                                        <taxonomy>
-                                          <id>9597</id>
-                                          <scientific_name>Pan paniscus</scientific_name>
-                                          <common_name>Bonobo</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPPAP00000019097</accession>
-                                          <location>3:200855093-200885563</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0">
@@ -1807,20 +1807,6 @@
                                           <common_name>Macaques</common_name>
                                         </taxonomy>
                                         <clade branch_length="0.002382">
-                                          <name>ENSMNEG00000030309</name>
-                                          <taxonomy>
-                                            <id>9545</id>
-                                            <scientific_name>Macaca nemestrina</scientific_name>
-                                            <common_name>Pig-tailed macaque</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMNEP00000011975</accession>
-                                            <name>PLAAT1-201</name>
-                                            <location>KQ008139.1:4838527-4875749</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                        </clade>
-                                        <clade branch_length="0.002382">
                                           <name>ENSMFAG00000039474</name>
                                           <taxonomy>
                                             <id>9541</id>
@@ -1833,6 +1819,20 @@
                                             <location>2:4810299-4834036</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                        </clade>
+                                        <clade branch_length="0.002382">
+                                          <name>ENSMNEG00000030309</name>
+                                          <taxonomy>
+                                            <id>9545</id>
+                                            <scientific_name>Macaca nemestrina</scientific_name>
+                                            <common_name>Pig-tailed macaque</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMNEP00000011975</accession>
+                                            <name>PLAAT1-201</name>
+                                            <location>KQ008139.1:4838527-4875749</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.002382">
@@ -2841,85 +2841,6 @@
                                     <common_name>Teleost fishes</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <confidence type="bootstrap">5</confidence>
-                                    <taxonomy>
-                                      <id>1489922</id>
-                                      <scientific_name>Eupercaria</scientific_name>
-                                      <common_name>Teleost fishes</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.007262">
-                                      <confidence type="bootstrap">30</confidence>
-                                      <taxonomy>
-                                        <id>8111</id>
-                                        <scientific_name>Perciformes</scientific_name>
-                                        <common_name>Perches and others</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.022465">
-                                        <name>ENSCLMG00005022349</name>
-                                        <taxonomy>
-                                          <id>8103</id>
-                                          <scientific_name>Cyclopterus lumpus</scientific_name>
-                                          <common_name>Lumpfish</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCLMP00005048979</accession>
-                                          <name>plaat1-201</name>
-                                          <location>4:17902996-17904632</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
-                                      </clade>
-                                      <clade branch_length="0.032125">
-                                        <name>ENSSLUG00000000941</name>
-                                        <taxonomy>
-                                          <id>283035</id>
-                                          <scientific_name>Sander lucioperca</scientific_name>
-                                          <common_name>Pike-perch</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSLUP00000002025</accession>
-                                          <name>plaat1-201</name>
-                                          <location>VTTG01000021.1:3784095-3786460</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.011517">
-                                      <confidence type="bootstrap">25</confidence>
-                                      <taxonomy>
-                                        <id>1489922</id>
-                                        <scientific_name>Eupercaria</scientific_name>
-                                        <common_name>Teleost fishes</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.025884">
-                                        <name>ENSDLAG00005026042</name>
-                                        <taxonomy>
-                                          <id>13489</id>
-                                          <scientific_name>Dicentrarchus labrax</scientific_name>
-                                          <common_name>European seabass</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSDLAP00005062486</accession>
-                                          <location>CAJNNU010000018.1:15022108-15027201</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
-                                      </clade>
-                                      <clade branch_length="0.037153">
-                                        <name>ENSSAUG00010008482</name>
-                                        <taxonomy>
-                                          <id>8175</id>
-                                          <scientific_name>Sparus aurata</scientific_name>
-                                          <common_name>Gilthead seabream</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSAUP00010018807</accession>
-                                          <name>plaat1-201</name>
-                                          <location>11:17019526-17024432</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sparus_aurata</property>
-                                      </clade>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <taxonomy>
                                       <id>1489908</id>
                                       <scientific_name>Ovalentaria</scientific_name>
@@ -3141,6 +3062,85 @@
                                           <location>KK580975.1:173607-178755</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
+                                      </clade>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">5</confidence>
+                                    <taxonomy>
+                                      <id>1489922</id>
+                                      <scientific_name>Eupercaria</scientific_name>
+                                      <common_name>Teleost fishes</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.007262">
+                                      <confidence type="bootstrap">30</confidence>
+                                      <taxonomy>
+                                        <id>8111</id>
+                                        <scientific_name>Perciformes</scientific_name>
+                                        <common_name>Perches and others</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.022465">
+                                        <name>ENSCLMG00005022349</name>
+                                        <taxonomy>
+                                          <id>8103</id>
+                                          <scientific_name>Cyclopterus lumpus</scientific_name>
+                                          <common_name>Lumpfish</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCLMP00005048979</accession>
+                                          <name>plaat1-201</name>
+                                          <location>4:17902996-17904632</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
+                                      </clade>
+                                      <clade branch_length="0.032125">
+                                        <name>ENSSLUG00000000941</name>
+                                        <taxonomy>
+                                          <id>283035</id>
+                                          <scientific_name>Sander lucioperca</scientific_name>
+                                          <common_name>Pike-perch</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSLUP00000002025</accession>
+                                          <name>plaat1-201</name>
+                                          <location>VTTG01000021.1:3784095-3786460</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sander_lucioperca</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.011517">
+                                      <confidence type="bootstrap">25</confidence>
+                                      <taxonomy>
+                                        <id>1489922</id>
+                                        <scientific_name>Eupercaria</scientific_name>
+                                        <common_name>Teleost fishes</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.025884">
+                                        <name>ENSDLAG00005026042</name>
+                                        <taxonomy>
+                                          <id>13489</id>
+                                          <scientific_name>Dicentrarchus labrax</scientific_name>
+                                          <common_name>European seabass</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSDLAP00005062486</accession>
+                                          <location>CAJNNU010000018.1:15022108-15027201</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
+                                      </clade>
+                                      <clade branch_length="0.037153">
+                                        <name>ENSSAUG00010008482</name>
+                                        <taxonomy>
+                                          <id>8175</id>
+                                          <scientific_name>Sparus aurata</scientific_name>
+                                          <common_name>Gilthead seabream</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSAUP00010018807</accession>
+                                          <name>plaat1-201</name>
+                                          <location>11:17019526-17024432</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sparus_aurata</property>
                                       </clade>
                                     </clade>
                                   </clade>

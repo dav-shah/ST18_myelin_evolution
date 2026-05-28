@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1545,6 +1545,40 @@
                               <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                               <clade branch_length="0">
                                 <taxonomy>
+                                  <id>7776</id>
+                                  <scientific_name>Gnathostomata</scientific_name>
+                                  <common_name>Jawed vertebrates</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.403754">
+                                  <name>ENSCMIG00000003565</name>
+                                  <taxonomy>
+                                    <id>7868</id>
+                                    <scientific_name>Callorhinchus milii</scientific_name>
+                                    <common_name>Elephant shark</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCMIP00000006192</accession>
+                                    <name>nlgn4xa-201</name>
+                                    <location>AAVX02055202.1:332-1394</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+                                </clade>
+                                <clade branch_length="0.508781">
+                                  <name>ENSIPUG00015015640</name>
+                                  <taxonomy>
+                                    <id>7998</id>
+                                    <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
+                                    <common_name>Channel catfish</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSIPUP00015030405</accession>
+                                    <location>26:14764646-14766030</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <taxonomy>
                                   <id>1489908</id>
                                   <scientific_name>Ovalentaria</scientific_name>
                                   <common_name>Teleost fishes</common_name>
@@ -1721,40 +1755,6 @@
                                     <location>JH427618.1:772-3114</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <taxonomy>
-                                  <id>7776</id>
-                                  <scientific_name>Gnathostomata</scientific_name>
-                                  <common_name>Jawed vertebrates</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.403754">
-                                  <name>ENSCMIG00000003565</name>
-                                  <taxonomy>
-                                    <id>7868</id>
-                                    <scientific_name>Callorhinchus milii</scientific_name>
-                                    <common_name>Elephant shark</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCMIP00000006192</accession>
-                                    <name>nlgn4xa-201</name>
-                                    <location>AAVX02055202.1:332-1394</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-                                </clade>
-                                <clade branch_length="0.508781">
-                                  <name>ENSIPUG00015015640</name>
-                                  <taxonomy>
-                                    <id>7998</id>
-                                    <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
-                                    <common_name>Channel catfish</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSIPUP00015030405</accession>
-                                    <location>26:14764646-14766030</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -3852,20 +3852,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00845024690</name>
-                                                <taxonomy>
-                                                  <id>9615</id>
-                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                  <common_name>Dog</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00845034233</accession>
-                                                  <name>NLGN4X-202</name>
-                                                  <location>X:3338619-3633298</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00020001786</name>
                                                 <taxonomy>
                                                   <id>286419</id>
@@ -3878,6 +3864,20 @@
                                                   <location>QKWQ01001345.1:3291500-3514779</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00845024690</name>
+                                                <taxonomy>
+                                                  <id>9615</id>
+                                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                  <common_name>Dog</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00845034233</accession>
+                                                  <name>NLGN4X-202</name>
+                                                  <location>X:3338619-3633298</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.003447">
@@ -5019,19 +5019,6 @@
                                     <scientific_name>Haplochromini</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSACLG00000017506</name>
-                                    <taxonomy>
-                                      <id>8154</id>
-                                      <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                      <common_name>Eastern happy</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSACLP00000025740</accession>
-                                      <location>16:22164107-22184596</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSMZEG00005009686</name>
                                     <taxonomy>
                                       <id>106582</id>
@@ -5043,6 +5030,19 @@
                                       <location>LG16:21263029-21282258</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSACLG00000017506</name>
+                                    <taxonomy>
+                                      <id>8154</id>
+                                      <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                      <common_name>Eastern happy</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSACLP00000025740</accession>
+                                      <location>16:22164107-22184596</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.00384">
@@ -5605,19 +5605,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSPLAG00000008361</name>
-                                          <taxonomy>
-                                            <id>48699</id>
-                                            <scientific_name>Poecilia latipinna</scientific_name>
-                                            <common_name>Sailfin molly</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPLAP00000006251</accession>
-                                            <location>LMXD01039829.1:2390-14076</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPLAG00000008477</name>
                                           <taxonomy>
                                             <id>48699</id>
@@ -5627,6 +5614,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSPLAP00000023251</accession>
                                             <location>LMXD01039816.1:4670-16356</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPLAG00000008361</name>
+                                          <taxonomy>
+                                            <id>48699</id>
+                                            <scientific_name>Poecilia latipinna</scientific_name>
+                                            <common_name>Sailfin molly</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPLAP00000006251</accession>
+                                            <location>LMXD01039829.1:2390-14076</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                         </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -999,20 +999,6 @@
                                                 <scientific_name>Mus</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0.00095">
-                                                <name>ENSMUSG00000036599</name>
-                                                <taxonomy>
-                                                  <id>10090</id>
-                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                  <common_name>Mouse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMUSP00000041663</accession>
-                                                  <name>Chst12-201</name>
-                                                  <location>5:140491305-140511479</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                              </clade>
-                                              <clade branch_length="0.00095">
                                                 <name>ENSMSIG00000029863</name>
                                                 <taxonomy>
                                                   <id>10103</id>
@@ -1025,6 +1011,20 @@
                                                   <location>QGOO01037470.1:4674776-4676035</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                              </clade>
+                                              <clade branch_length="0.00095">
+                                                <name>ENSMUSG00000036599</name>
+                                                <taxonomy>
+                                                  <id>10090</id>
+                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                  <common_name>Mouse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMUSP00000041663</accession>
+                                                  <name>Chst12-201</name>
+                                                  <location>5:140491305-140511479</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.003804">
@@ -6200,6 +6200,41 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
+                            <confidence type="bootstrap">1</confidence>
+                            <taxonomy>
+                              <id>8016</id>
+                              <scientific_name>Oncorhynchus</scientific_name>
+                            </taxonomy>
+                            <clade branch_length="0">
+                              <name>ENSOKIG00005027271</name>
+                              <taxonomy>
+                                <id>8019</id>
+                                <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                <common_name>Coho salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOKIP00005063580</accession>
+                                <name>CHST12-201</name>
+                                <location>MPKV02001189.1:197525-219211</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                            </clade>
+                            <clade branch_length="0.002849">
+                              <name>ENSOTSG00005054208</name>
+                              <taxonomy>
+                                <id>74940</id>
+                                <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                <common_name>Chinook salmon</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSOTSP00005143362</accession>
+                                <name>chst12a-201</name>
+                                <location>JAEPEU010001981.1:147438-159238</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <taxonomy>
                               <id>8016</id>
                               <scientific_name>Oncorhynchus</scientific_name>
@@ -6256,41 +6291,6 @@
                                 <accession source="Ensembl">ENSOTSP00005065887</accession>
                                 <name>chst12a-201</name>
                                 <location>JAEPEU010005997.1:27205-40798</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">1</confidence>
-                            <taxonomy>
-                              <id>8016</id>
-                              <scientific_name>Oncorhynchus</scientific_name>
-                            </taxonomy>
-                            <clade branch_length="0">
-                              <name>ENSOKIG00005027271</name>
-                              <taxonomy>
-                                <id>8019</id>
-                                <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                <common_name>Coho salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOKIP00005063580</accession>
-                                <name>CHST12-201</name>
-                                <location>MPKV02001189.1:197525-219211</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                            </clade>
-                            <clade branch_length="0.002849">
-                              <name>ENSOTSG00005054208</name>
-                              <taxonomy>
-                                <id>74940</id>
-                                <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                <common_name>Chinook salmon</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSOTSP00005143362</accession>
-                                <name>chst12a-201</name>
-                                <location>JAEPEU010001981.1:147438-159238</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
                             </clade>
@@ -6405,20 +6405,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSSTUG00000042363</name>
-                            <taxonomy>
-                              <id>8032</id>
-                              <scientific_name>Salmo trutta</scientific_name>
-                              <common_name>Brown trout</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSSTUP00000094598</accession>
-                              <name>CHST12-201</name>
-                              <location>CAAJIE010000975.1:185990-203187</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSSTUG00000042349</name>
                             <taxonomy>
                               <id>8032</id>
@@ -6429,6 +6415,20 @@
                               <accession source="Ensembl">ENSSTUP00000094578</accession>
                               <name>CHST12-201</name>
                               <location>CAAJIE010000975.1:55041-81803</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSSTUG00000042363</name>
+                            <taxonomy>
+                              <id>8032</id>
+                              <scientific_name>Salmo trutta</scientific_name>
+                              <common_name>Brown trout</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSSTUP00000094598</accession>
+                              <name>CHST12-201</name>
+                              <location>CAAJIE010000975.1:185990-203187</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
                           </clade>

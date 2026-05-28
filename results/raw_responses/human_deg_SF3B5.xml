@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -132,20 +132,6 @@
                           <duplications>1</duplications>
                         </events>
                         <clade branch_length="0">
-                          <name>ENSHCOG00000016802</name>
-                          <taxonomy>
-                            <id>109280</id>
-                            <scientific_name>Hippocampus comes</scientific_name>
-                            <common_name>Tiger tail seahorse</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSHCOP00000026132</accession>
-                            <name>sf3b5-201</name>
-                            <location>KV880528.1:3411512-3411772</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
-                        </clade>
-                        <clade branch_length="0">
                           <name>ENSHCOG00000009115</name>
                           <taxonomy>
                             <id>109280</id>
@@ -156,6 +142,20 @@
                             <accession source="Ensembl">ENSHCOP00000007180</accession>
                             <name>sf3b5-201</name>
                             <location>LVHJ01055520.1:33-293</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
+                        </clade>
+                        <clade branch_length="0">
+                          <name>ENSHCOG00000016802</name>
+                          <taxonomy>
+                            <id>109280</id>
+                            <scientific_name>Hippocampus comes</scientific_name>
+                            <common_name>Tiger tail seahorse</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSHCOP00000026132</accession>
+                            <name>sf3b5-201</name>
+                            <location>KV880528.1:3411512-3411772</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
                         </clade>
@@ -482,6 +482,41 @@
                                       <common_name>Perching birds</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
+                                      <confidence type="bootstrap">6</confidence>
+                                      <taxonomy>
+                                        <id>175121</id>
+                                        <scientific_name>Passeroidea</scientific_name>
+                                      </taxonomy>
+                                      <clade branch_length="0">
+                                        <name>ENSTGUG00000010810</name>
+                                        <taxonomy>
+                                          <id>59729</id>
+                                          <scientific_name>Taeniopygia guttata</scientific_name>
+                                          <common_name>Zebra finch</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSTGUP00000011140</accession>
+                                          <name>SF3B5-201</name>
+                                          <location>3:64712830-64713090</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
+                                      </clade>
+                                      <clade branch_length="0.005694">
+                                        <name>ENSSCAG00000002853</name>
+                                        <taxonomy>
+                                          <id>9135</id>
+                                          <scientific_name>Serinus canaria</scientific_name>
+                                          <common_name>Common canary</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSCAP00000003396</accession>
+                                          <name>SF3B5-201</name>
+                                          <location>HG009229.1:1371041-1371301</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <confidence type="bootstrap">10</confidence>
                                       <taxonomy>
                                         <id>9126</id>
@@ -515,41 +550,6 @@
                                           <location>3:49735929-49736189</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ficedula_albicollis</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <confidence type="bootstrap">6</confidence>
-                                      <taxonomy>
-                                        <id>175121</id>
-                                        <scientific_name>Passeroidea</scientific_name>
-                                      </taxonomy>
-                                      <clade branch_length="0">
-                                        <name>ENSTGUG00000010810</name>
-                                        <taxonomy>
-                                          <id>59729</id>
-                                          <scientific_name>Taeniopygia guttata</scientific_name>
-                                          <common_name>Zebra finch</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSTGUP00000011140</accession>
-                                          <name>SF3B5-201</name>
-                                          <location>3:64712830-64713090</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
-                                      </clade>
-                                      <clade branch_length="0.005694">
-                                        <name>ENSSCAG00000002853</name>
-                                        <taxonomy>
-                                          <id>9135</id>
-                                          <scientific_name>Serinus canaria</scientific_name>
-                                          <common_name>Common canary</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSCAP00000003396</accession>
-                                          <name>SF3B5-201</name>
-                                          <location>HG009229.1:1371041-1371301</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -871,20 +871,6 @@
                                         <scientific_name>Mus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSMSIG00000015532</name>
-                                        <taxonomy>
-                                          <id>10103</id>
-                                          <scientific_name>Mus spicilegus</scientific_name>
-                                          <common_name>Steppe mouse</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMSIP00000018195</accession>
-                                          <name>Sf3b5-201</name>
-                                          <location>QGOO01037375.1:996750-997010</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSMSPG00010010788</name>
                                         <taxonomy>
                                           <id>10096</id>
@@ -897,6 +883,20 @@
                                           <location>10:10141687-10142786</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSMSIG00000015532</name>
+                                        <taxonomy>
+                                          <id>10103</id>
+                                          <scientific_name>Mus spicilegus</scientific_name>
+                                          <common_name>Steppe mouse</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMSIP00000018195</accession>
+                                          <name>Sf3b5-201</name>
+                                          <location>QGOO01037375.1:996750-997010</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -1109,20 +1109,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSSHAG00000027051</name>
-                                    <taxonomy>
-                                      <id>9305</id>
-                                      <scientific_name>Sarcophilus harrisii</scientific_name>
-                                      <common_name>Tasmanian devil</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSHAP00000035568</accession>
-                                      <name>SF3B5-201</name>
-                                      <location>4:149538288-149538545</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sarcophilus_harrisii</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSSHAG00000029932</name>
                                     <taxonomy>
                                       <id>9305</id>
@@ -1133,6 +1119,20 @@
                                       <accession source="Ensembl">ENSSHAP00000028768</accession>
                                       <name>SF3B5-201</name>
                                       <location>4:149527109-149527369</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sarcophilus_harrisii</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSSHAG00000027051</name>
+                                    <taxonomy>
+                                      <id>9305</id>
+                                      <scientific_name>Sarcophilus harrisii</scientific_name>
+                                      <common_name>Tasmanian devil</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSHAP00000035568</accession>
+                                      <name>SF3B5-201</name>
+                                      <location>4:149538288-149538545</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sarcophilus_harrisii</property>
                                   </clade>
@@ -1476,20 +1476,6 @@
                                                         <common_name>Gray wolf</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSCAFG00845012827</name>
-                                                        <taxonomy>
-                                                          <id>9615</id>
-                                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                          <common_name>Dog</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSCAFP00845017877</accession>
-                                                          <name>SF3B5-201</name>
-                                                          <location>1:35739640-35739900</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSCAFG00020000873</name>
                                                         <taxonomy>
                                                           <id>286419</id>
@@ -1502,6 +1488,20 @@
                                                           <location>QKWQ01000848.1:35851904-35852164</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSCAFG00845012827</name>
+                                                        <taxonomy>
+                                                          <id>9615</id>
+                                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                          <common_name>Dog</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSCAFP00845017877</accession>
+                                                          <name>SF3B5-201</name>
+                                                          <location>1:35739640-35739900</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0">
@@ -1575,20 +1575,6 @@
                                                           <scientific_name>Ursus</scientific_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSUMAG00000005448</name>
-                                                          <taxonomy>
-                                                            <id>29073</id>
-                                                            <scientific_name>Ursus maritimus</scientific_name>
-                                                            <common_name>Polar bear</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSUMAP00000007005</accession>
-                                                            <name>SF3B5-201</name>
-                                                            <location>KK498616.1:7258503-7258763</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSUAMG00000027296</name>
                                                           <taxonomy>
                                                             <id>9643</id>
@@ -1601,6 +1587,20 @@
                                                             <location>LZNR01002728.1:355214-355474</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSUMAG00000005448</name>
+                                                          <taxonomy>
+                                                            <id>29073</id>
+                                                            <scientific_name>Ursus maritimus</scientific_name>
+                                                            <common_name>Polar bear</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSUMAP00000007005</accession>
+                                                            <name>SF3B5-201</name>
+                                                            <location>KK498616.1:7258503-7258763</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.011124">
@@ -1763,20 +1763,6 @@
                                                                     <common_name>Cattle</common_name>
                                                                   </taxonomy>
                                                                   <clade branch_length="0">
-                                                                    <name>ENSBTAG00000073224</name>
-                                                                    <taxonomy>
-                                                                      <id>9913</id>
-                                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                                      <common_name>Cattle</common_name>
-                                                                    </taxonomy>
-                                                                    <sequence>
-                                                                      <accession source="Ensembl">ENSBTAP00000105346</accession>
-                                                                      <name>SF3B5-201</name>
-                                                                      <location>9:81491291-81491963</location>
-                                                                    </sequence>
-                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                                  </clade>
-                                                                  <clade branch_length="0">
                                                                     <name>ENSBIXG00005024351</name>
                                                                     <taxonomy>
                                                                       <id>30522</id>
@@ -1789,6 +1775,20 @@
                                                                       <location>9:81500356-81501065</location>
                                                                     </sequence>
                                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                                  </clade>
+                                                                  <clade branch_length="0">
+                                                                    <name>ENSBTAG00000073224</name>
+                                                                    <taxonomy>
+                                                                      <id>9913</id>
+                                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                                      <common_name>Cattle</common_name>
+                                                                    </taxonomy>
+                                                                    <sequence>
+                                                                      <accession source="Ensembl">ENSBTAP00000105346</accession>
+                                                                      <name>SF3B5-201</name>
+                                                                      <location>9:81491291-81491963</location>
+                                                                    </sequence>
+                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                                   </clade>
                                                                 </clade>
                                                                 <clade branch_length="0">
@@ -1958,20 +1958,6 @@
                                                           <scientific_name>Monodontidae</scientific_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSDLEG00000019242</name>
-                                                          <taxonomy>
-                                                            <id>9749</id>
-                                                            <scientific_name>Delphinapterus leucas</scientific_name>
-                                                            <common_name>Beluga whale</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSDLEP00000026600</accession>
-                                                            <name>SF3B5-201</name>
-                                                            <location>ML702090.1:50477319-50477579</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSMMNG00015004839</name>
                                                           <taxonomy>
                                                             <id>40151</id>
@@ -1984,6 +1970,20 @@
                                                             <location>SIHG01006957.1:68203667-68203927</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSDLEG00000019242</name>
+                                                          <taxonomy>
+                                                            <id>9749</id>
+                                                            <scientific_name>Delphinapterus leucas</scientific_name>
+                                                            <common_name>Beluga whale</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSDLEP00000026600</accession>
+                                                            <name>SF3B5-201</name>
+                                                            <location>ML702090.1:50477319-50477579</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0">
@@ -2662,20 +2662,6 @@
                                                           <scientific_name>Marmotini</scientific_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSSTOG00000003347</name>
-                                                          <taxonomy>
-                                                            <id>43179</id>
-                                                            <scientific_name>Ictidomys tridecemlineatus</scientific_name>
-                                                            <common_name>Squirrel</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSSTOP00000002988</accession>
-                                                            <name>SF3B5-201</name>
-                                                            <location>JH393435.1:2151153-2151413</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSMMMG00000001182</name>
                                                           <taxonomy>
                                                             <id>9994</id>
@@ -2688,6 +2674,20 @@
                                                             <location>CZRN01000003.1:59284623-59284883</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSSTOG00000003347</name>
+                                                          <taxonomy>
+                                                            <id>43179</id>
+                                                            <scientific_name>Ictidomys tridecemlineatus</scientific_name>
+                                                            <common_name>Squirrel</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSSTOP00000002988</accession>
+                                                            <name>SF3B5-201</name>
+                                                            <location>JH393435.1:2151153-2151413</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0">
@@ -3301,20 +3301,6 @@
                                                       <scientific_name>Poecilia</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSPLAG00000008412</name>
-                                                      <taxonomy>
-                                                        <id>48699</id>
-                                                        <scientific_name>Poecilia latipinna</scientific_name>
-                                                        <common_name>Sailfin molly</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSPLAP00000023224</accession>
-                                                        <name>sf3b5-201</name>
-                                                        <location>KQ545749.1:288089-288349</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSPFOG00000019994</name>
                                                       <taxonomy>
                                                         <id>48698</id>
@@ -3327,6 +3313,20 @@
                                                         <location>KI520049.1:350149-350406</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSPLAG00000008412</name>
+                                                      <taxonomy>
+                                                        <id>48699</id>
+                                                        <scientific_name>Poecilia latipinna</scientific_name>
+                                                        <common_name>Sailfin molly</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSPLAP00000023224</accession>
+                                                        <name>sf3b5-201</name>
+                                                        <location>KQ545749.1:288089-288349</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.006182">
@@ -3444,20 +3444,6 @@
                                                 <scientific_name>Oryzias</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSOSIG00000023454</name>
-                                                <taxonomy>
-                                                  <id>183150</id>
-                                                  <scientific_name>Oryzias sinensis</scientific_name>
-                                                  <common_name>Chinese medaka</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSOSIP00000050256</accession>
-                                                  <name>sf3b5-201</name>
-                                                  <location>VHIC01000678.1:2075161-2075421</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSORLG00000004925</name>
                                                 <taxonomy>
                                                   <id>8090</id>
@@ -3470,6 +3456,20 @@
                                                   <location>15:17222126-17222386</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSOSIG00000023454</name>
+                                                <taxonomy>
+                                                  <id>183150</id>
+                                                  <scientific_name>Oryzias sinensis</scientific_name>
+                                                  <common_name>Chinese medaka</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSOSIP00000050256</accession>
+                                                  <name>sf3b5-201</name>
+                                                  <location>VHIC01000678.1:2075161-2075421</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_sinensis</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.016662">
@@ -3523,20 +3523,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSSPAG00000017371</name>
-                                            <taxonomy>
-                                              <id>144197</id>
-                                              <scientific_name>Stegastes partitus</scientific_name>
-                                              <common_name>Bicolor damselfish</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSSPAP00000022987</accession>
-                                              <name>sf3b5-201</name>
-                                              <location>KK580436.1:512177-512437</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSSPAG00000009244</name>
                                             <taxonomy>
                                               <id>144197</id>
@@ -3547,6 +3533,20 @@
                                               <accession source="Ensembl">ENSSPAP00000012166</accession>
                                               <name>sf3b5-201</name>
                                               <location>KK582230.1:7169-7429</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSSPAG00000017371</name>
+                                            <taxonomy>
+                                              <id>144197</id>
+                                              <scientific_name>Stegastes partitus</scientific_name>
+                                              <common_name>Bicolor damselfish</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSSPAP00000022987</accession>
+                                              <name>sf3b5-201</name>
+                                              <location>KK580436.1:512177-512437</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">stegastes_partitus</property>
                                           </clade>
@@ -4165,6 +4165,40 @@
                                   </taxonomy>
                                   <clade branch_length="0">
                                     <taxonomy>
+                                      <id>8028</id>
+                                      <scientific_name>Salmo</scientific_name>
+                                    </taxonomy>
+                                    <clade branch_length="0">
+                                      <name>ENSSSAG00000072617</name>
+                                      <taxonomy>
+                                        <id>8030</id>
+                                        <scientific_name>Salmo salar</scientific_name>
+                                        <common_name>Atlantic salmon</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSSAP00000133073</accession>
+                                        <name>sf3b5-205</name>
+                                        <location>28:20155164-20162182</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSSTUG00000001628</name>
+                                      <taxonomy>
+                                        <id>8032</id>
+                                        <scientific_name>Salmo trutta</scientific_name>
+                                        <common_name>Brown trout</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSTUP00000003254</accession>
+                                        <name>sf3b5-201</name>
+                                        <location>10:26944502-26944762</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <taxonomy>
                                       <id>8016</id>
                                       <scientific_name>Oncorhynchus</scientific_name>
                                     </taxonomy>
@@ -4215,40 +4249,6 @@
                                         <location>20:27381992-27384601</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <taxonomy>
-                                      <id>8028</id>
-                                      <scientific_name>Salmo</scientific_name>
-                                    </taxonomy>
-                                    <clade branch_length="0">
-                                      <name>ENSSTUG00000001628</name>
-                                      <taxonomy>
-                                        <id>8032</id>
-                                        <scientific_name>Salmo trutta</scientific_name>
-                                        <common_name>Brown trout</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSTUP00000003254</accession>
-                                        <name>sf3b5-201</name>
-                                        <location>10:26944502-26944762</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <name>ENSSSAG00000072617</name>
-                                      <taxonomy>
-                                        <id>8030</id>
-                                        <scientific_name>Salmo salar</scientific_name>
-                                        <common_name>Atlantic salmon</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSSAP00000133073</accession>
-                                        <name>sf3b5-205</name>
-                                        <location>28:20155164-20162182</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                     </clade>
                                   </clade>
                                 </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -3273,20 +3273,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRBIG00000012271</name>
-                                              <taxonomy>
-                                                <id>61621</id>
-                                                <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                <common_name>Black snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRBIP00000002563</accession>
-                                                <name>PFDN6-202</name>
-                                                <location>MCGX01006596.1:165522-172827</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRROG00000043403</name>
                                               <taxonomy>
                                                 <id>61622</id>
@@ -3300,6 +3286,20 @@
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                             </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRBIG00000012271</name>
+                                              <taxonomy>
+                                                <id>61621</id>
+                                                <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                <common_name>Black snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRBIP00000002563</accession>
+                                                <name>PFDN6-202</name>
+                                                <location>MCGX01006596.1:165522-172827</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                            </clade>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -3309,44 +3309,6 @@
                                           <scientific_name>Platyrrhini</scientific_name>
                                           <common_name>New World monkeys</common_name>
                                         </taxonomy>
-                                        <clade branch_length="0">
-                                          <confidence type="duplication_confidence_score">1</confidence>
-                                          <taxonomy>
-                                            <id>37293</id>
-                                            <scientific_name>Aotus nancymaae</scientific_name>
-                                            <common_name>Ma's night monkey</common_name>
-                                          </taxonomy>
-                                          <events>
-                                            <type>speciation_or_duplication</type>
-                                            <duplications>1</duplications>
-                                          </events>
-                                          <clade branch_length="0.002895">
-                                            <name>ENSANAG00000024231</name>
-                                            <taxonomy>
-                                              <id>37293</id>
-                                              <scientific_name>Aotus nancymaae</scientific_name>
-                                              <common_name>Ma's night monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSANAP00000012598</accession>
-                                              <location>KZ204192.1:203967-210947</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                          </clade>
-                                          <clade branch_length="0.022376">
-                                            <name>ENSANAG00000034923</name>
-                                            <taxonomy>
-                                              <id>37293</id>
-                                              <scientific_name>Aotus nancymaae</scientific_name>
-                                              <common_name>Ma's night monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSANAP00000034661</accession>
-                                              <location>KZ208815.1:4930678-4931063</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                          </clade>
-                                        </clade>
                                         <clade branch_length="0">
                                           <confidence type="bootstrap">1</confidence>
                                           <taxonomy>
@@ -3401,6 +3363,44 @@
                                               <location>4:37622224-37629640</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <confidence type="duplication_confidence_score">1</confidence>
+                                          <taxonomy>
+                                            <id>37293</id>
+                                            <scientific_name>Aotus nancymaae</scientific_name>
+                                            <common_name>Ma's night monkey</common_name>
+                                          </taxonomy>
+                                          <events>
+                                            <type>speciation_or_duplication</type>
+                                            <duplications>1</duplications>
+                                          </events>
+                                          <clade branch_length="0.002895">
+                                            <name>ENSANAG00000024231</name>
+                                            <taxonomy>
+                                              <id>37293</id>
+                                              <scientific_name>Aotus nancymaae</scientific_name>
+                                              <common_name>Ma's night monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSANAP00000012598</accession>
+                                              <location>KZ204192.1:203967-210947</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                          </clade>
+                                          <clade branch_length="0.022376">
+                                            <name>ENSANAG00000034923</name>
+                                            <taxonomy>
+                                              <id>37293</id>
+                                              <scientific_name>Aotus nancymaae</scientific_name>
+                                              <common_name>Ma's night monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSANAP00000034661</accession>
+                                              <location>KZ208815.1:4930678-4931063</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -4165,19 +4165,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSOPRG00000000888</name>
-                                          <taxonomy>
-                                            <id>9978</id>
-                                            <scientific_name>Ochotona princeps</scientific_name>
-                                            <common_name>Pika</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSOPRP00000000807</accession>
-                                            <location>scaffold_87160:4241-4630</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ochotona_princeps</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSOPRG00000000983</name>
                                           <taxonomy>
                                             <id>9978</id>
@@ -4187,6 +4174,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSOPRP00000000900</accession>
                                             <location>GeneScaffold_3847:194794-195673</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ochotona_princeps</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSOPRG00000000888</name>
+                                          <taxonomy>
+                                            <id>9978</id>
+                                            <scientific_name>Ochotona princeps</scientific_name>
+                                            <common_name>Pika</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSOPRP00000000807</accession>
+                                            <location>scaffold_87160:4241-4630</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ochotona_princeps</property>
                                         </clade>

@@ -1,13 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
         <scientific_name>Chordata</scientific_name>
         <common_name>Chordates</common_name>
       </taxonomy>
+      <clade branch_length="0">
+        <taxonomy>
+          <id>7718</id>
+          <scientific_name>Ciona</scientific_name>
+          <common_name>Ciona sea squirts</common_name>
+        </taxonomy>
+        <clade branch_length="0.379934">
+          <confidence type="bootstrap">17</confidence>
+          <confidence type="duplication_confidence_score">1</confidence>
+          <taxonomy>
+            <id>7719</id>
+            <scientific_name>Ciona intestinalis</scientific_name>
+            <common_name>C.intestinalis</common_name>
+          </taxonomy>
+          <events>
+            <type>speciation_or_duplication</type>
+            <duplications>1</duplications>
+          </events>
+          <clade branch_length="1.38739">
+            <name>ENSCING00000019771</name>
+            <taxonomy>
+              <id>7719</id>
+              <scientific_name>Ciona intestinalis</scientific_name>
+              <common_name>C.intestinalis</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSCINP00000034168</accession>
+              <location>2:3131308-3132291</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
+          </clade>
+          <clade branch_length="1.75566">
+            <name>ENSCING00000024103</name>
+            <taxonomy>
+              <id>7719</id>
+              <scientific_name>Ciona intestinalis</scientific_name>
+              <common_name>C.intestinalis</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSCINP00000031538</accession>
+              <location>2:3203735-3205827</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
+          </clade>
+        </clade>
+        <clade branch_length="1.2244">
+          <name>ENSCSAVG00000000879</name>
+          <taxonomy>
+            <id>51511</id>
+            <scientific_name>Ciona savignyi</scientific_name>
+            <common_name>C.savignyi</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSCSAVP00000001539</accession>
+            <location>reftig_85:133209-140089</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_savignyi</property>
+        </clade>
+      </clade>
       <clade branch_length="0">
         <taxonomy>
           <id>7742</id>
@@ -2392,20 +2451,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00020025117</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020032253</accession>
-                                              <name>USPL1-201</name>
-                                              <location>QKWQ01001821.1:9394060-9427497</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00845021869</name>
                                             <taxonomy>
                                               <id>9615</id>
@@ -2418,6 +2463,20 @@
                                               <location>25:9509061-9542397</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00020025117</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020032253</accession>
+                                              <name>USPL1-201</name>
+                                              <location>QKWQ01001821.1:9394060-9427497</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.002095">
@@ -4397,65 +4456,6 @@
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
           </clade>
-        </clade>
-      </clade>
-      <clade branch_length="0">
-        <taxonomy>
-          <id>7718</id>
-          <scientific_name>Ciona</scientific_name>
-          <common_name>Ciona sea squirts</common_name>
-        </taxonomy>
-        <clade branch_length="0.379934">
-          <confidence type="bootstrap">17</confidence>
-          <confidence type="duplication_confidence_score">1</confidence>
-          <taxonomy>
-            <id>7719</id>
-            <scientific_name>Ciona intestinalis</scientific_name>
-            <common_name>C.intestinalis</common_name>
-          </taxonomy>
-          <events>
-            <type>speciation_or_duplication</type>
-            <duplications>1</duplications>
-          </events>
-          <clade branch_length="1.38739">
-            <name>ENSCING00000019771</name>
-            <taxonomy>
-              <id>7719</id>
-              <scientific_name>Ciona intestinalis</scientific_name>
-              <common_name>C.intestinalis</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSCINP00000034168</accession>
-              <location>2:3131308-3132291</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
-          </clade>
-          <clade branch_length="1.75566">
-            <name>ENSCING00000024103</name>
-            <taxonomy>
-              <id>7719</id>
-              <scientific_name>Ciona intestinalis</scientific_name>
-              <common_name>C.intestinalis</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSCINP00000031538</accession>
-              <location>2:3203735-3205827</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
-          </clade>
-        </clade>
-        <clade branch_length="1.2244">
-          <name>ENSCSAVG00000000879</name>
-          <taxonomy>
-            <id>51511</id>
-            <scientific_name>Ciona savignyi</scientific_name>
-            <common_name>C.savignyi</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSCSAVP00000001539</accession>
-            <location>reftig_85:133209-140089</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_savignyi</property>
         </clade>
       </clade>
     </clade>

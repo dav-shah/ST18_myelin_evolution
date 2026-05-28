@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9482</confidence>
       <taxonomy>
@@ -918,6 +918,42 @@
                                             <common_name>Old World monkeys</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
+                                            <confidence type="bootstrap">1</confidence>
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.000645">
+                                              <name>ENSCATG00000042198</name>
+                                              <taxonomy>
+                                                <id>9531</id>
+                                                <scientific_name>Cercocebus atys</scientific_name>
+                                                <common_name>Sooty mangabey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCATP00000039081</accession>
+                                                <name>CCSER2-202</name>
+                                                <location>KQ010396.1:2726004-2913584</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                            </clade>
+                                            <clade branch_length="0.001936">
+                                              <name>ENSMLEG00000000588</name>
+                                              <taxonomy>
+                                                <id>9568</id>
+                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                <common_name>Drill</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMLEP00000000290</accession>
+                                                <name>CCSER2-204</name>
+                                                <location>KN973069.1:371649-515079</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">22</confidence>
                                             <taxonomy>
                                               <id>9539</id>
@@ -973,42 +1009,6 @@
                                                 <location>KQ005791.1:2774838-2966261</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="bootstrap">1</confidence>
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.000645">
-                                              <name>ENSCATG00000042198</name>
-                                              <taxonomy>
-                                                <id>9531</id>
-                                                <scientific_name>Cercocebus atys</scientific_name>
-                                                <common_name>Sooty mangabey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCATP00000039081</accession>
-                                                <name>CCSER2-202</name>
-                                                <location>KQ010396.1:2726004-2913584</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                            </clade>
-                                            <clade branch_length="0.001936">
-                                              <name>ENSMLEG00000000588</name>
-                                              <taxonomy>
-                                                <id>9568</id>
-                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                <common_name>Drill</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMLEP00000000290</accession>
-                                                <name>CCSER2-204</name>
-                                                <location>KN973069.1:371649-515079</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -1442,20 +1442,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBIXG00005030954</name>
-                                                      <taxonomy>
-                                                        <id>30522</id>
-                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                        <common_name>Hybrid - Bos Indicus</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBIXP00005045963</accession>
-                                                        <name>CCSER2-205</name>
-                                                        <location>28:39282633-39441297</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBTAG00000017611</name>
                                                       <taxonomy>
                                                         <id>9913</id>
@@ -1468,6 +1454,20 @@
                                                         <location>28:39271744-39430377</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBIXG00005030954</name>
+                                                      <taxonomy>
+                                                        <id>30522</id>
+                                                        <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                        <common_name>Hybrid - Bos Indicus</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBIXP00005045963</accession>
+                                                        <name>CCSER2-205</name>
+                                                        <location>28:39282633-39441297</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.001289">
@@ -1851,20 +1851,6 @@
                                         <scientific_name>Panthera</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPTIG00000018603</name>
-                                        <taxonomy>
-                                          <id>74533</id>
-                                          <scientific_name>Panthera tigris altaica</scientific_name>
-                                          <common_name>Tiger</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPTIP00000021444</accession>
-                                          <name>CCSER2-202</name>
-                                          <location>KE722025.1:1200270-1339288</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPLOG00000007805</name>
                                         <taxonomy>
                                           <id>9689</id>
@@ -1877,6 +1863,20 @@
                                           <location>D3:42776204-42911671</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPTIG00000018603</name>
+                                        <taxonomy>
+                                          <id>74533</id>
+                                          <scientific_name>Panthera tigris altaica</scientific_name>
+                                          <common_name>Tiger</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPTIP00000021444</accession>
+                                          <name>CCSER2-202</name>
+                                          <location>KE722025.1:1200270-1339288</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0">
@@ -6705,19 +6705,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSCSAG00000004212</name>
-                                            <taxonomy>
-                                              <id>60711</id>
-                                              <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                              <common_name>Vervet-AGM</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCSAP00000000567</accession>
-                                              <location>7:38946805-39253199</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCSAG00000004217</name>
                                             <taxonomy>
                                               <id>60711</id>
@@ -6727,6 +6714,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSCSAP00000000572</accession>
                                               <location>7:38645324-38790477</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCSAG00000004212</name>
+                                            <taxonomy>
+                                              <id>60711</id>
+                                              <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                              <common_name>Vervet-AGM</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCSAP00000000567</accession>
+                                              <location>7:38946805-39253199</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                           </clade>

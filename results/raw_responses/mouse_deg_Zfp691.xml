@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>40674</id>
@@ -21,6 +21,42 @@
           <duplications>1</duplications>
         </events>
         <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+        <clade branch_length="0">
+          <confidence type="bootstrap">5</confidence>
+          <taxonomy>
+            <id>9347</id>
+            <scientific_name>Eutheria</scientific_name>
+            <common_name>Placentals</common_name>
+          </taxonomy>
+          <clade branch_length="0.130218">
+            <name>ENSEEUG00000006451</name>
+            <taxonomy>
+              <id>9365</id>
+              <scientific_name>Erinaceus europaeus</scientific_name>
+              <common_name>Hedgehog</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSEEUP00000005875</accession>
+              <name>ZNF691-201</name>
+              <location>GeneScaffold_6134:10069-13922</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+          </clade>
+          <clade branch_length="0.157459">
+            <name>ENSETEG00000001173</name>
+            <taxonomy>
+              <id>9371</id>
+              <scientific_name>Echinops telfairi</scientific_name>
+              <common_name>Lesser hedgehog tenrec</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSETEP00000000948</accession>
+              <name>ZNF691-201</name>
+              <location>GeneScaffold_8974:115401-131754</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">echinops_telfairi</property>
+          </clade>
+        </clade>
         <clade branch_length="0">
           <taxonomy>
             <id>9347</id>
@@ -120,42 +156,6 @@
                                     <common_name>Hominines</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <confidence type="bootstrap">36</confidence>
-                                    <taxonomy>
-                                      <id>9596</id>
-                                      <scientific_name>Pan</scientific_name>
-                                      <common_name>Chimpanzees</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0">
-                                      <name>ENSPTRG00000000622</name>
-                                      <taxonomy>
-                                        <id>9598</id>
-                                        <scientific_name>Pan troglodytes</scientific_name>
-                                        <common_name>Chimpanzee</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPTRP00000070949</accession>
-                                        <name>ZNF691-201</name>
-                                        <location>1:42297476-42303292</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                    </clade>
-                                    <clade branch_length="0.001373">
-                                      <name>ENSPPAG00000044114</name>
-                                      <taxonomy>
-                                        <id>9597</id>
-                                        <scientific_name>Pan paniscus</scientific_name>
-                                        <common_name>Bonobo</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPPAP00000043156</accession>
-                                        <name>ZNF691-201</name>
-                                        <location>1:43526359-43527485</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <confidence type="bootstrap">3</confidence>
                                     <taxonomy>
                                       <id>207598</id>
@@ -189,6 +189,42 @@
                                         <location>1:42846573-42852477</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">36</confidence>
+                                    <taxonomy>
+                                      <id>9596</id>
+                                      <scientific_name>Pan</scientific_name>
+                                      <common_name>Chimpanzees</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0">
+                                      <name>ENSPTRG00000000622</name>
+                                      <taxonomy>
+                                        <id>9598</id>
+                                        <scientific_name>Pan troglodytes</scientific_name>
+                                        <common_name>Chimpanzee</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPTRP00000070949</accession>
+                                        <name>ZNF691-201</name>
+                                        <location>1:42297476-42303292</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                    </clade>
+                                    <clade branch_length="0.001373">
+                                      <name>ENSPPAG00000044114</name>
+                                      <taxonomy>
+                                        <id>9597</id>
+                                        <scientific_name>Pan paniscus</scientific_name>
+                                        <common_name>Bonobo</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPPAP00000043156</accession>
+                                        <name>ZNF691-201</name>
+                                        <location>1:43526359-43527485</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                     </clade>
                                   </clade>
                                 </clade>
@@ -250,6 +286,42 @@
                                       <common_name>Old World monkeys</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
+                                      <confidence type="bootstrap">8</confidence>
+                                      <taxonomy>
+                                        <id>9528</id>
+                                        <scientific_name>Cercopithecinae</scientific_name>
+                                        <common_name>Old World monkeys</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.001374">
+                                        <name>ENSMLEG00000032883</name>
+                                        <taxonomy>
+                                          <id>9568</id>
+                                          <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                          <common_name>Drill</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMLEP00000017370</accession>
+                                          <name>ZNF691-201</name>
+                                          <location>KN978952.1:2033426-2045825</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                      </clade>
+                                      <clade branch_length="0.001374">
+                                        <name>ENSCATG00000015841</name>
+                                        <taxonomy>
+                                          <id>9531</id>
+                                          <scientific_name>Cercocebus atys</scientific_name>
+                                          <common_name>Sooty mangabey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCATP00000004570</accession>
+                                          <name>ZNF691-201</name>
+                                          <location>KQ010561.1:4184670-4190529</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <confidence type="bootstrap">29</confidence>
                                       <taxonomy>
                                         <id>9539</id>
@@ -305,42 +377,6 @@
                                           <location>KQ005701.1:22600989-22603133</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <confidence type="bootstrap">8</confidence>
-                                      <taxonomy>
-                                        <id>9528</id>
-                                        <scientific_name>Cercopithecinae</scientific_name>
-                                        <common_name>Old World monkeys</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.001374">
-                                        <name>ENSCATG00000015841</name>
-                                        <taxonomy>
-                                          <id>9531</id>
-                                          <scientific_name>Cercocebus atys</scientific_name>
-                                          <common_name>Sooty mangabey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCATP00000004570</accession>
-                                          <name>ZNF691-201</name>
-                                          <location>KQ010561.1:4184670-4190529</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                      </clade>
-                                      <clade branch_length="0.001374">
-                                        <name>ENSMLEG00000032883</name>
-                                        <taxonomy>
-                                          <id>9568</id>
-                                          <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                          <common_name>Drill</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMLEP00000017370</accession>
-                                          <name>ZNF691-201</name>
-                                          <location>KN978952.1:2033426-2045825</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -1659,20 +1695,6 @@
                                     <common_name>Cattle</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSBMUG00000006983</name>
-                                    <taxonomy>
-                                      <id>72004</id>
-                                      <scientific_name>Bos mutus</scientific_name>
-                                      <common_name>Wild yak</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSBMUP00000008954</accession>
-                                      <name>ZNF691-201</name>
-                                      <location>JH881775.1:265650-266766</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSBGRG00000011897</name>
                                     <taxonomy>
                                       <id>30521</id>
@@ -1685,6 +1707,20 @@
                                       <location>3:112676319-112680815</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSBMUG00000006983</name>
+                                    <taxonomy>
+                                      <id>72004</id>
+                                      <scientific_name>Bos mutus</scientific_name>
+                                      <common_name>Wild yak</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSBMUP00000008954</accession>
+                                      <name>ZNF691-201</name>
+                                      <location>JH881775.1:265650-266766</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.004399">
@@ -1908,42 +1944,6 @@
               <location>scaffold_34:22382406-22383239</location>
             </sequence>
             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
-          </clade>
-        </clade>
-        <clade branch_length="0">
-          <confidence type="bootstrap">5</confidence>
-          <taxonomy>
-            <id>9347</id>
-            <scientific_name>Eutheria</scientific_name>
-            <common_name>Placentals</common_name>
-          </taxonomy>
-          <clade branch_length="0.130218">
-            <name>ENSEEUG00000006451</name>
-            <taxonomy>
-              <id>9365</id>
-              <scientific_name>Erinaceus europaeus</scientific_name>
-              <common_name>Hedgehog</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSEEUP00000005875</accession>
-              <name>ZNF691-201</name>
-              <location>GeneScaffold_6134:10069-13922</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-          </clade>
-          <clade branch_length="0.157459">
-            <name>ENSETEG00000001173</name>
-            <taxonomy>
-              <id>9371</id>
-              <scientific_name>Echinops telfairi</scientific_name>
-              <common_name>Lesser hedgehog tenrec</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSETEP00000000948</accession>
-              <name>ZNF691-201</name>
-              <location>GeneScaffold_8974:115401-131754</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">echinops_telfairi</property>
           </clade>
         </clade>
       </clade>

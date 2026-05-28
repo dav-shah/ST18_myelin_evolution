@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -884,20 +884,6 @@
                                             <common_name>Gray wolf</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSCAFG00020002286</name>
-                                            <taxonomy>
-                                              <id>286419</id>
-                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                              <common_name>Dingo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCAFP00020002703</accession>
-                                              <name>MAT2B-202</name>
-                                              <location>QKWQ01001938.1:19266474-19282691</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSCAFG00845000389</name>
                                             <taxonomy>
                                               <id>9615</id>
@@ -910,6 +896,20 @@
                                               <location>4:48137166-48156900</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSCAFG00020002286</name>
+                                            <taxonomy>
+                                              <id>286419</id>
+                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                              <common_name>Dingo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCAFP00020002703</accession>
+                                              <name>MAT2B-202</name>
+                                              <location>QKWQ01001938.1:19266474-19282691</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.028042">
@@ -1414,6 +1414,91 @@
                           <duplications>1</duplications>
                         </events>
                         <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                        <clade branch_length="0">
+                          <confidence type="duplication_confidence_score">0</confidence>
+                          <taxonomy>
+                            <id>9347</id>
+                            <scientific_name>Eutheria</scientific_name>
+                            <common_name>Placentals</common_name>
+                          </taxonomy>
+                          <events>
+                            <type>speciation_or_duplication</type>
+                            <duplications>1</duplications>
+                          </events>
+                          <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                          <clade branch_length="0.030927">
+                            <confidence type="bootstrap">1</confidence>
+                            <taxonomy>
+                              <id>9347</id>
+                              <scientific_name>Eutheria</scientific_name>
+                              <common_name>Placentals</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.029021">
+                              <confidence type="bootstrap">1</confidence>
+                              <taxonomy>
+                                <id>314145</id>
+                                <scientific_name>Laurasiatheria</scientific_name>
+                                <common_name>Laurasiatherian mammals</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.082056">
+                                <name>ENSUAMG00000005561</name>
+                                <taxonomy>
+                                  <id>9643</id>
+                                  <scientific_name>Ursus americanus</scientific_name>
+                                  <common_name>American black bear</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSUAMP00000006314</accession>
+                                  <name>MAT2B-201</name>
+                                  <location>LZNR01031404.1:11180-26208</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                              </clade>
+                              <clade branch_length="0.22884">
+                                <name>ENSEEUG00000014234</name>
+                                <taxonomy>
+                                  <id>9365</id>
+                                  <scientific_name>Erinaceus europaeus</scientific_name>
+                                  <common_name>Hedgehog</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSEEUP00000012977</accession>
+                                  <name>MAT2B-201</name>
+                                  <location>scaffold_308347:672-4390</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.102204">
+                              <name>ENSLAFG00000017579</name>
+                              <taxonomy>
+                                <id>9785</id>
+                                <scientific_name>Loxodonta africana</scientific_name>
+                                <common_name>Elephant</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSLAFP00000019417</accession>
+                                <name>MAT2B-201</name>
+                                <location>scaffold_1:85419588-85432780</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0.040633">
+                            <name>ENSCCAG00000032943</name>
+                            <taxonomy>
+                              <id>2715852</id>
+                              <scientific_name>Cebus imitator</scientific_name>
+                              <common_name>Panamanian white-faced capuchin</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCCAP00000029811</accession>
+                              <name>MAT2B-201</name>
+                              <location>KV389512.1:1323396-1336056</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
+                          </clade>
+                        </clade>
                         <clade branch_length="0">
                           <taxonomy>
                             <id>9347</id>
@@ -2910,91 +2995,6 @@
                               <location>GeneScaffold_286:4314-11962</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">procavia_capensis</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
-                          <confidence type="duplication_confidence_score">0</confidence>
-                          <taxonomy>
-                            <id>9347</id>
-                            <scientific_name>Eutheria</scientific_name>
-                            <common_name>Placentals</common_name>
-                          </taxonomy>
-                          <events>
-                            <type>speciation_or_duplication</type>
-                            <duplications>1</duplications>
-                          </events>
-                          <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                          <clade branch_length="0.030927">
-                            <confidence type="bootstrap">1</confidence>
-                            <taxonomy>
-                              <id>9347</id>
-                              <scientific_name>Eutheria</scientific_name>
-                              <common_name>Placentals</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.029021">
-                              <confidence type="bootstrap">1</confidence>
-                              <taxonomy>
-                                <id>314145</id>
-                                <scientific_name>Laurasiatheria</scientific_name>
-                                <common_name>Laurasiatherian mammals</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.082056">
-                                <name>ENSUAMG00000005561</name>
-                                <taxonomy>
-                                  <id>9643</id>
-                                  <scientific_name>Ursus americanus</scientific_name>
-                                  <common_name>American black bear</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSUAMP00000006314</accession>
-                                  <name>MAT2B-201</name>
-                                  <location>LZNR01031404.1:11180-26208</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                              </clade>
-                              <clade branch_length="0.22884">
-                                <name>ENSEEUG00000014234</name>
-                                <taxonomy>
-                                  <id>9365</id>
-                                  <scientific_name>Erinaceus europaeus</scientific_name>
-                                  <common_name>Hedgehog</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSEEUP00000012977</accession>
-                                  <name>MAT2B-201</name>
-                                  <location>scaffold_308347:672-4390</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.102204">
-                              <name>ENSLAFG00000017579</name>
-                              <taxonomy>
-                                <id>9785</id>
-                                <scientific_name>Loxodonta africana</scientific_name>
-                                <common_name>Elephant</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSLAFP00000019417</accession>
-                                <name>MAT2B-201</name>
-                                <location>scaffold_1:85419588-85432780</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">loxodonta_africana</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0.040633">
-                            <name>ENSCCAG00000032943</name>
-                            <taxonomy>
-                              <id>2715852</id>
-                              <scientific_name>Cebus imitator</scientific_name>
-                              <common_name>Panamanian white-faced capuchin</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCCAP00000029811</accession>
-                              <name>MAT2B-201</name>
-                              <location>KV389512.1:1323396-1336056</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
                           </clade>
                         </clade>
                       </clade>

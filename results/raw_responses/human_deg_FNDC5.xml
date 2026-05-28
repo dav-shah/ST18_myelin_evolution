@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.4897</confidence>
       <taxonomy>
@@ -4940,20 +4940,6 @@
                                                   <common_name>Macaques</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSMNEG00000036562</name>
-                                                  <taxonomy>
-                                                    <id>9545</id>
-                                                    <scientific_name>Macaca nemestrina</scientific_name>
-                                                    <common_name>Pig-tailed macaque</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSMNEP00000026266</accession>
-                                                    <name>FNDC5-201</name>
-                                                    <location>KQ005701.1:12001504-12010011</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSMFAG00000033251</name>
                                                   <taxonomy>
                                                     <id>9541</id>
@@ -4966,6 +4952,20 @@
                                                     <location>1:191658011-191666626</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSMNEG00000036562</name>
+                                                  <taxonomy>
+                                                    <id>9545</id>
+                                                    <scientific_name>Macaca nemestrina</scientific_name>
+                                                    <common_name>Pig-tailed macaque</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSMNEP00000026266</accession>
+                                                    <name>FNDC5-201</name>
+                                                    <location>KQ005701.1:12001504-12010011</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.002406">
@@ -5312,42 +5312,6 @@
                                           <common_name>Tooth whales</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <confidence type="bootstrap">13</confidence>
-                                          <taxonomy>
-                                            <id>9722</id>
-                                            <scientific_name>Odontoceti</scientific_name>
-                                            <common_name>Tooth whales</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.005194">
-                                            <name>ENSTTRG00000014999</name>
-                                            <taxonomy>
-                                              <id>9739</id>
-                                              <scientific_name>Tursiops truncatus</scientific_name>
-                                              <common_name>Dolphin</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSTTRP00000014217</accession>
-                                              <name>FNDC5-201</name>
-                                              <location>GeneScaffold_2186:244659-250529</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
-                                          </clade>
-                                          <clade branch_length="0.013644">
-                                            <name>ENSPCTG00005000274</name>
-                                            <taxonomy>
-                                              <id>9755</id>
-                                              <scientific_name>Physeter macrocephalus</scientific_name>
-                                              <common_name>Sperm whale</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPCTP00005000328</accession>
-                                              <name>FNDC5-201</name>
-                                              <location>3:10005463-10008360</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <confidence type="bootstrap">27</confidence>
                                           <taxonomy>
                                             <id>9722</id>
@@ -5402,6 +5366,42 @@
                                               <location>1:26187458-26192926</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <confidence type="bootstrap">13</confidence>
+                                          <taxonomy>
+                                            <id>9722</id>
+                                            <scientific_name>Odontoceti</scientific_name>
+                                            <common_name>Tooth whales</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.005194">
+                                            <name>ENSTTRG00000014999</name>
+                                            <taxonomy>
+                                              <id>9739</id>
+                                              <scientific_name>Tursiops truncatus</scientific_name>
+                                              <common_name>Dolphin</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSTTRP00000014217</accession>
+                                              <name>FNDC5-201</name>
+                                              <location>GeneScaffold_2186:244659-250529</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
+                                          </clade>
+                                          <clade branch_length="0.013644">
+                                            <name>ENSPCTG00005000274</name>
+                                            <taxonomy>
+                                              <id>9755</id>
+                                              <scientific_name>Physeter macrocephalus</scientific_name>
+                                              <common_name>Sperm whale</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPCTP00005000328</accession>
+                                              <name>FNDC5-201</name>
+                                              <location>3:10005463-10008360</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -5879,20 +5879,6 @@
                                         <scientific_name>Ursus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSUMAG00000008305</name>
-                                        <taxonomy>
-                                          <id>29073</id>
-                                          <scientific_name>Ursus maritimus</scientific_name>
-                                          <common_name>Polar bear</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSUMAP00000011021</accession>
-                                          <name>FNDC5-201</name>
-                                          <location>KK498615.1:5558403-5563449</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSUAMG00000000312</name>
                                         <taxonomy>
                                           <id>9643</id>
@@ -5905,6 +5891,20 @@
                                           <location>LZNR01002772.1:27677-30389</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSUMAG00000008305</name>
+                                        <taxonomy>
+                                          <id>29073</id>
+                                          <scientific_name>Ursus maritimus</scientific_name>
+                                          <common_name>Polar bear</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSUMAP00000011021</accession>
+                                          <name>FNDC5-201</name>
+                                          <location>KK498615.1:5558403-5563449</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.013839">
@@ -5938,20 +5938,6 @@
                                       <common_name>Gray wolf</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSCAFG00020025383</name>
-                                      <taxonomy>
-                                        <id>286419</id>
-                                        <scientific_name>Canis lupus dingo</scientific_name>
-                                        <common_name>Dingo</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCAFP00020032580</accession>
-                                        <name>FNDC5-201</name>
-                                        <location>QKWQ01000243.1:15627241-15632541</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSCAFG00845005330</name>
                                       <taxonomy>
                                         <id>9615</id>
@@ -5964,6 +5950,20 @@
                                         <location>2:69050613-69057703</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSCAFG00020025383</name>
+                                      <taxonomy>
+                                        <id>286419</id>
+                                        <scientific_name>Canis lupus dingo</scientific_name>
+                                        <common_name>Dingo</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCAFP00020032580</accession>
+                                        <name>FNDC5-201</name>
+                                        <location>QKWQ01000243.1:15627241-15632541</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.013288">
@@ -6002,20 +6002,6 @@
                                       <scientific_name>Panthera</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPLOG00000005480</name>
-                                      <taxonomy>
-                                        <id>9689</id>
-                                        <scientific_name>Panthera leo</scientific_name>
-                                        <common_name>Lion</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPLOP00000007510</accession>
-                                        <name>FNDC5-201</name>
-                                        <location>C2:191607450-191612880</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPPRG00000023557</name>
                                       <taxonomy>
                                         <id>9691</id>
@@ -6028,6 +6014,20 @@
                                         <location>KV860399.1:2198537-2201365</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPLOG00000005480</name>
+                                      <taxonomy>
+                                        <id>9689</id>
+                                        <scientific_name>Panthera leo</scientific_name>
+                                        <common_name>Lion</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPLOP00000007510</accession>
+                                        <name>FNDC5-201</name>
+                                        <location>C2:191607450-191612880</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.002549">
@@ -7109,6 +7109,63 @@
                                         <common_name>Teleost fishes</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
+                                        <confidence type="bootstrap">34</confidence>
+                                        <taxonomy>
+                                          <id>1489922</id>
+                                          <scientific_name>Eupercaria</scientific_name>
+                                          <common_name>Teleost fishes</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.002362">
+                                          <confidence type="bootstrap">61</confidence>
+                                          <taxonomy>
+                                            <id>1489923</id>
+                                            <scientific_name>Eupercaria incertae sedis</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.018462">
+                                            <name>ENSDLAG00005030085</name>
+                                            <taxonomy>
+                                              <id>13489</id>
+                                              <scientific_name>Dicentrarchus labrax</scientific_name>
+                                              <common_name>European seabass</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSDLAP00005067808</accession>
+                                              <name>fndc5a-201</name>
+                                              <location>CAJNNU010000003.1:8340963-8380197</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
+                                          </clade>
+                                          <clade branch_length="0.024564">
+                                            <name>ENSLCRG00005016906</name>
+                                            <taxonomy>
+                                              <id>215358</id>
+                                              <scientific_name>Larimichthys crocea</scientific_name>
+                                              <common_name>Large yellow croaker</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSLCRP00005044148</accession>
+                                              <name>fndc5a-201</name>
+                                              <location>XXIV:15682067-15715310</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.037548">
+                                          <name>ENSSAUG00010015834</name>
+                                          <taxonomy>
+                                            <id>8175</id>
+                                            <scientific_name>Sparus aurata</scientific_name>
+                                            <common_name>Gilthead seabream</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSSAUP00010037464</accession>
+                                            <name>fndc5a-201</name>
+                                            <location>16:19515089-19542859</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sparus_aurata</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <taxonomy>
                                           <id>1489922</id>
                                           <scientific_name>Eupercaria</scientific_name>
@@ -7275,63 +7332,6 @@
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
                                           </clade>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <confidence type="bootstrap">34</confidence>
-                                        <taxonomy>
-                                          <id>1489922</id>
-                                          <scientific_name>Eupercaria</scientific_name>
-                                          <common_name>Teleost fishes</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.002362">
-                                          <confidence type="bootstrap">61</confidence>
-                                          <taxonomy>
-                                            <id>1489923</id>
-                                            <scientific_name>Eupercaria incertae sedis</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.018462">
-                                            <name>ENSDLAG00005030085</name>
-                                            <taxonomy>
-                                              <id>13489</id>
-                                              <scientific_name>Dicentrarchus labrax</scientific_name>
-                                              <common_name>European seabass</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSDLAP00005067808</accession>
-                                              <name>fndc5a-201</name>
-                                              <location>CAJNNU010000003.1:8340963-8380197</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dicentrarchus_labrax</property>
-                                          </clade>
-                                          <clade branch_length="0.024564">
-                                            <name>ENSLCRG00005016906</name>
-                                            <taxonomy>
-                                              <id>215358</id>
-                                              <scientific_name>Larimichthys crocea</scientific_name>
-                                              <common_name>Large yellow croaker</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSLCRP00005044148</accession>
-                                              <name>fndc5a-201</name>
-                                              <location>XXIV:15682067-15715310</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">larimichthys_crocea</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.037548">
-                                          <name>ENSSAUG00010015834</name>
-                                          <taxonomy>
-                                            <id>8175</id>
-                                            <scientific_name>Sparus aurata</scientific_name>
-                                            <common_name>Gilthead seabream</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSSAUP00010037464</accession>
-                                            <name>fndc5a-201</name>
-                                            <location>16:19515089-19542859</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sparus_aurata</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -9918,20 +9918,6 @@
                                     <scientific_name>Marmotini</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSUPAG00010005951</name>
-                                    <taxonomy>
-                                      <id>9999</id>
-                                      <scientific_name>Urocitellus parryii</scientific_name>
-                                      <common_name>Arctic ground squirrel</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSUPAP00010007412</accession>
-                                      <name>FNDC4-201</name>
-                                      <location>QVIC01000001.1:6979143-6982232</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSMMMG00000020411</name>
                                     <taxonomy>
                                       <id>9994</id>
@@ -9944,6 +9930,20 @@
                                       <location>CZRN01000007.1:39891991-39893953</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSUPAG00010005951</name>
+                                    <taxonomy>
+                                      <id>9999</id>
+                                      <scientific_name>Urocitellus parryii</scientific_name>
+                                      <common_name>Arctic ground squirrel</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSUPAP00010007412</accession>
+                                      <name>FNDC4-201</name>
+                                      <location>QVIC01000001.1:6979143-6982232</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.004943">
@@ -10249,20 +10249,6 @@
                                         <scientific_name>Ursus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSUMAG00000020290</name>
-                                        <taxonomy>
-                                          <id>29073</id>
-                                          <scientific_name>Ursus maritimus</scientific_name>
-                                          <common_name>Polar bear</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSUMAP00000027931</accession>
-                                          <name>FNDC4-202</name>
-                                          <location>KK498653.1:56126254-56128857</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSUAMG00000007188</name>
                                         <taxonomy>
                                           <id>9643</id>
@@ -10275,6 +10261,20 @@
                                           <location>LZNR01000235.1:784035-787151</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSUMAG00000020290</name>
+                                        <taxonomy>
+                                          <id>29073</id>
+                                          <scientific_name>Ursus maritimus</scientific_name>
+                                          <common_name>Polar bear</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSUMAP00000027931</accession>
+                                          <name>FNDC4-202</name>
+                                          <location>KK498653.1:56126254-56128857</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.062712">
@@ -11171,20 +11171,6 @@
                                                     <common_name>Macaques</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSMFAG00000000221</name>
-                                                    <taxonomy>
-                                                      <id>9541</id>
-                                                      <scientific_name>Macaca fascicularis</scientific_name>
-                                                      <common_name>Crab-eating macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMFAP00000044953</accession>
-                                                      <name>FNDC4-201</name>
-                                                      <location>13:80767008-80770394</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSMMUG00000005101</name>
                                                     <taxonomy>
                                                       <id>9544</id>
@@ -11197,6 +11183,20 @@
                                                       <location>13:81456027-81461840</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSMFAG00000000221</name>
+                                                    <taxonomy>
+                                                      <id>9541</id>
+                                                      <scientific_name>Macaca fascicularis</scientific_name>
+                                                      <common_name>Crab-eating macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMFAP00000044953</accession>
+                                                      <name>FNDC4-201</name>
+                                                      <location>13:80767008-80770394</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.002452">

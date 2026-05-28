@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -954,6 +954,40 @@
                                           </events>
                                           <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                           <clade branch_length="0">
+                                            <confidence type="bootstrap">79</confidence>
+                                            <taxonomy>
+                                              <id>207598</id>
+                                              <scientific_name>Homininae</scientific_name>
+                                              <common_name>Hominines</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.001834">
+                                              <name>ENSPPAG00000042791</name>
+                                              <taxonomy>
+                                                <id>9597</id>
+                                                <scientific_name>Pan paniscus</scientific_name>
+                                                <common_name>Bonobo</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPPAP00000040278</accession>
+                                                <location>2A:97736428-97753254</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                            </clade>
+                                            <clade branch_length="0.079973">
+                                              <name>ENSGGOG00000010143</name>
+                                              <taxonomy>
+                                                <id>9595</id>
+                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                <common_name>Gorilla</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSGGOP00000042661</accession>
+                                                <location>2A:1924992-1943009</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">72</confidence>
                                             <taxonomy>
                                               <id>207598</id>
@@ -987,40 +1021,6 @@
                                                 <location>2A:95944260-95963444</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="bootstrap">79</confidence>
-                                            <taxonomy>
-                                              <id>207598</id>
-                                              <scientific_name>Homininae</scientific_name>
-                                              <common_name>Hominines</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.001834">
-                                              <name>ENSPPAG00000042791</name>
-                                              <taxonomy>
-                                                <id>9597</id>
-                                                <scientific_name>Pan paniscus</scientific_name>
-                                                <common_name>Bonobo</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPPAP00000040278</accession>
-                                                <location>2A:97736428-97753254</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                            </clade>
-                                            <clade branch_length="0.079973">
-                                              <name>ENSGGOG00000010143</name>
-                                              <taxonomy>
-                                                <id>9595</id>
-                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                <common_name>Gorilla</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSGGOP00000042661</accession>
-                                                <location>2A:1924992-1943009</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -1960,20 +1960,6 @@
                     <duplications>1</duplications>
                   </events>
                   <clade branch_length="0">
-                    <name>ENSSFOG00015024513</name>
-                    <taxonomy>
-                      <id>113540</id>
-                      <scientific_name>Scleropages formosus</scientific_name>
-                      <common_name>Asian bonytongue</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSSFOP00015057560</accession>
-                      <name>CNNM3-201</name>
-                      <location>CAAHFQ010000029.1:16718-24488</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scleropages_formosus</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSSFOG00015031216</name>
                     <taxonomy>
                       <id>113540</id>
@@ -1984,6 +1970,20 @@
                       <accession source="Ensembl">ENSSFOP00015054978</accession>
                       <name>CNNM3-202</name>
                       <location>6:35174401-35182759</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scleropages_formosus</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSSFOG00015024513</name>
+                    <taxonomy>
+                      <id>113540</id>
+                      <scientific_name>Scleropages formosus</scientific_name>
+                      <common_name>Asian bonytongue</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSSFOP00015057560</accession>
+                      <name>CNNM3-201</name>
+                      <location>CAAHFQ010000029.1:16718-24488</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">scleropages_formosus</property>
                   </clade>

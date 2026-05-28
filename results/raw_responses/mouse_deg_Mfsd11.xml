@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -915,20 +915,6 @@
                                                                 <common_name>Macaques</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSMMUG00000022414</name>
-                                                                <taxonomy>
-                                                                  <id>9544</id>
-                                                                  <scientific_name>Macaca mulatta</scientific_name>
-                                                                  <common_name>Macaque</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMMUP00000066022</accession>
-                                                                  <name>MFSD11-202</name>
-                                                                  <location>16:73139026-73179731</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSMFAG00000034595</name>
                                                                 <taxonomy>
                                                                   <id>9541</id>
@@ -941,6 +927,20 @@
                                                                   <location>16:72559368-72598318</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSMMUG00000022414</name>
+                                                                <taxonomy>
+                                                                  <id>9544</id>
+                                                                  <scientific_name>Macaca mulatta</scientific_name>
+                                                                  <common_name>Macaque</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMMUP00000066022</accession>
+                                                                  <name>MFSD11-202</name>
+                                                                  <location>16:73139026-73179731</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0.000842">
@@ -6300,45 +6300,6 @@
                             <common_name>Trouts, salmons &amp; chars</common_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <confidence type="bootstrap">5</confidence>
-                            <confidence type="duplication_confidence_score">1</confidence>
-                            <taxonomy>
-                              <id>62062</id>
-                              <scientific_name>Hucho hucho</scientific_name>
-                              <common_name>Huchen</common_name>
-                            </taxonomy>
-                            <events>
-                              <type>speciation_or_duplication</type>
-                              <duplications>1</duplications>
-                            </events>
-                            <clade branch_length="0.011166">
-                              <name>ENSHHUG00000013129</name>
-                              <taxonomy>
-                                <id>62062</id>
-                                <scientific_name>Hucho hucho</scientific_name>
-                                <common_name>Huchen</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSHHUP00000020929</accession>
-                                <location>QNTS01000431.1:345500-359858</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                            </clade>
-                            <clade branch_length="0.018947">
-                              <name>ENSHHUG00000029495</name>
-                              <taxonomy>
-                                <id>62062</id>
-                                <scientific_name>Hucho hucho</scientific_name>
-                                <common_name>Huchen</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSHHUP00000048678</accession>
-                                <location>QNTS01000200.1:719230-728108</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
                             <confidence type="duplication_confidence_score">1</confidence>
                             <taxonomy>
                               <id>504568</id>
@@ -6560,6 +6521,45 @@
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
                                 </clade>
                               </clade>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
+                            <confidence type="bootstrap">5</confidence>
+                            <confidence type="duplication_confidence_score">1</confidence>
+                            <taxonomy>
+                              <id>62062</id>
+                              <scientific_name>Hucho hucho</scientific_name>
+                              <common_name>Huchen</common_name>
+                            </taxonomy>
+                            <events>
+                              <type>speciation_or_duplication</type>
+                              <duplications>1</duplications>
+                            </events>
+                            <clade branch_length="0.011166">
+                              <name>ENSHHUG00000013129</name>
+                              <taxonomy>
+                                <id>62062</id>
+                                <scientific_name>Hucho hucho</scientific_name>
+                                <common_name>Huchen</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSHHUP00000020929</accession>
+                                <location>QNTS01000431.1:345500-359858</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                            </clade>
+                            <clade branch_length="0.018947">
+                              <name>ENSHHUG00000029495</name>
+                              <taxonomy>
+                                <id>62062</id>
+                                <scientific_name>Hucho hucho</scientific_name>
+                                <common_name>Huchen</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSHHUP00000048678</accession>
+                                <location>QNTS01000200.1:719230-728108</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                             </clade>
                           </clade>
                         </clade>

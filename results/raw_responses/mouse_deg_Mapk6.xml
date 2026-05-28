@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -882,20 +882,6 @@
                                               <common_name>Gray wolf</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSCAFG00845026900</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845037201</accession>
-                                                <name>MAPK6-201</name>
-                                                <location>30:17849097-17884048</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSCAFG00020018994</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -908,6 +894,20 @@
                                                 <location>QKWQ01001293.1:22568692-22582554</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00845026900</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845037201</accession>
+                                                <name>MAPK6-201</name>
+                                                <location>30:17849097-17884048</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.001129">
@@ -1184,67 +1184,6 @@
                                       <type>speciation_or_duplication</type>
                                       <duplications>1</duplications>
                                     </events>
-                                    <clade branch_length="0">
-                                      <confidence type="duplication_confidence_score">0</confidence>
-                                      <taxonomy>
-                                        <id>9347</id>
-                                        <scientific_name>Eutheria</scientific_name>
-                                        <common_name>Placentals</common_name>
-                                      </taxonomy>
-                                      <events>
-                                        <type>speciation_or_duplication</type>
-                                        <duplications>1</duplications>
-                                      </events>
-                                      <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                                      <clade branch_length="0">
-                                        <confidence type="bootstrap">36</confidence>
-                                        <taxonomy>
-                                          <id>9347</id>
-                                          <scientific_name>Eutheria</scientific_name>
-                                          <common_name>Placentals</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.021006">
-                                          <name>ENSCHOG00000000666</name>
-                                          <taxonomy>
-                                            <id>9358</id>
-                                            <scientific_name>Choloepus hoffmanni</scientific_name>
-                                            <common_name>Sloth</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCHOP00000000586</accession>
-                                            <location>GeneScaffold_623:27163-38496</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">choloepus_hoffmanni</property>
-                                        </clade>
-                                        <clade branch_length="0.111202">
-                                          <name>ENSBMSG00010016983</name>
-                                          <taxonomy>
-                                            <id>9771</id>
-                                            <scientific_name>Balaenoptera musculus</scientific_name>
-                                            <common_name>Blue whale</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBMSP00010023382</accession>
-                                            <location>15:16037509-16041119</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.035317">
-                                        <name>ENSOGAG00000030786</name>
-                                        <taxonomy>
-                                          <id>30611</id>
-                                          <scientific_name>Otolemur garnettii</scientific_name>
-                                          <common_name>Bushbaby</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSOGAP00000020101</accession>
-                                          <name>MAPK6-201</name>
-                                          <location>GL873530.1:4805894-4847677</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
-                                      </clade>
-                                    </clade>
                                     <clade branch_length="0">
                                       <taxonomy>
                                         <id>9347</id>
@@ -2216,6 +2155,67 @@
                                           <location>JH561981.1:582078-584183</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dasypus_novemcinctus</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <confidence type="duplication_confidence_score">0</confidence>
+                                      <taxonomy>
+                                        <id>9347</id>
+                                        <scientific_name>Eutheria</scientific_name>
+                                        <common_name>Placentals</common_name>
+                                      </taxonomy>
+                                      <events>
+                                        <type>speciation_or_duplication</type>
+                                        <duplications>1</duplications>
+                                      </events>
+                                      <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                                      <clade branch_length="0">
+                                        <confidence type="bootstrap">36</confidence>
+                                        <taxonomy>
+                                          <id>9347</id>
+                                          <scientific_name>Eutheria</scientific_name>
+                                          <common_name>Placentals</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.021006">
+                                          <name>ENSCHOG00000000666</name>
+                                          <taxonomy>
+                                            <id>9358</id>
+                                            <scientific_name>Choloepus hoffmanni</scientific_name>
+                                            <common_name>Sloth</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCHOP00000000586</accession>
+                                            <location>GeneScaffold_623:27163-38496</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">choloepus_hoffmanni</property>
+                                        </clade>
+                                        <clade branch_length="0.111202">
+                                          <name>ENSBMSG00010016983</name>
+                                          <taxonomy>
+                                            <id>9771</id>
+                                            <scientific_name>Balaenoptera musculus</scientific_name>
+                                            <common_name>Blue whale</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBMSP00010023382</accession>
+                                            <location>15:16037509-16041119</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">balaenoptera_musculus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.035317">
+                                        <name>ENSOGAG00000030786</name>
+                                        <taxonomy>
+                                          <id>30611</id>
+                                          <scientific_name>Otolemur garnettii</scientific_name>
+                                          <common_name>Bushbaby</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSOGAP00000020101</accession>
+                                          <name>MAPK6-201</name>
+                                          <location>GL873530.1:4805894-4847677</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">otolemur_garnettii</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -5314,6 +5314,19 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
+                                <name>ENSHHUG00000046989</name>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHHUP00000080703</accession>
+                                  <location>QNTS01004149.1:63839-64775</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                              <clade branch_length="0">
                                 <name>ENSHHUG00000046991</name>
                                 <taxonomy>
                                   <id>62062</id>
@@ -5324,19 +5337,6 @@
                                   <accession source="Ensembl">ENSHHUP00000080706</accession>
                                   <name>mapk6-201</name>
                                   <location>QNTS01004149.1:79189-83991</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSHHUG00000046989</name>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHHUP00000080703</accession>
-                                  <location>QNTS01004149.1:63839-64775</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                               </clade>

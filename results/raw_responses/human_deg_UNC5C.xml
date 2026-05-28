@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -587,20 +587,6 @@
                                                                   <common_name>Cattle</common_name>
                                                                 </taxonomy>
                                                                 <clade branch_length="0">
-                                                                  <name>ENSBMUG00000005998</name>
-                                                                  <taxonomy>
-                                                                    <id>72004</id>
-                                                                    <scientific_name>Bos mutus</scientific_name>
-                                                                    <common_name>Wild yak</common_name>
-                                                                  </taxonomy>
-                                                                  <sequence>
-                                                                    <accession source="Ensembl">ENSBMUP00000007648</accession>
-                                                                    <name>UNC5C-201</name>
-                                                                    <location>JH883055.1:174663-364796</location>
-                                                                  </sequence>
-                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                                </clade>
-                                                                <clade branch_length="0">
                                                                   <name>ENSBGRG00000000763</name>
                                                                   <taxonomy>
                                                                     <id>30521</id>
@@ -613,6 +599,20 @@
                                                                     <location>6:96786635-97235012</location>
                                                                   </sequence>
                                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                                </clade>
+                                                                <clade branch_length="0">
+                                                                  <name>ENSBMUG00000005998</name>
+                                                                  <taxonomy>
+                                                                    <id>72004</id>
+                                                                    <scientific_name>Bos mutus</scientific_name>
+                                                                    <common_name>Wild yak</common_name>
+                                                                  </taxonomy>
+                                                                  <sequence>
+                                                                    <accession source="Ensembl">ENSBMUP00000007648</accession>
+                                                                    <name>UNC5C-201</name>
+                                                                    <location>JH883055.1:174663-364796</location>
+                                                                  </sequence>
+                                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                                 </clade>
                                                               </clade>
                                                               <clade branch_length="0.002303">
@@ -804,20 +804,6 @@
                                                               <scientific_name>Monodontidae</scientific_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSDLEG00000000896</name>
-                                                              <taxonomy>
-                                                                <id>9749</id>
-                                                                <scientific_name>Delphinapterus leucas</scientific_name>
-                                                                <common_name>Beluga whale</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSDLEP00000001019</accession>
-                                                                <name>UNC5C-201</name>
-                                                                <location>ML702023.1:13893527-14074040</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSMMNG00015011568</name>
                                                               <taxonomy>
                                                                 <id>40151</id>
@@ -830,6 +816,20 @@
                                                                 <location>SIHG01006963.1:13775134-14175701</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSDLEG00000000896</name>
+                                                              <taxonomy>
+                                                                <id>9749</id>
+                                                                <scientific_name>Delphinapterus leucas</scientific_name>
+                                                                <common_name>Beluga whale</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSDLEP00000001019</accession>
+                                                                <name>UNC5C-201</name>
+                                                                <location>ML702023.1:13893527-14074040</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.009066">
@@ -4705,6 +4705,41 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <confidence type="bootstrap">43</confidence>
+                                        <taxonomy>
+                                          <id>504568</id>
+                                          <scientific_name>Salmoninae</scientific_name>
+                                          <common_name>Trouts, salmons &amp; chars</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.042532">
+                                          <name>ENSOMYG00000009126</name>
+                                          <taxonomy>
+                                            <id>8022</id>
+                                            <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                            <common_name>Rainbow trout</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSOMYP00000141266</accession>
+                                            <name>UNC5C-203</name>
+                                            <location>6:9645883-9957691</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                        </clade>
+                                        <clade branch_length="0.114986">
+                                          <name>ENSHHUG00000004855</name>
+                                          <taxonomy>
+                                            <id>62062</id>
+                                            <scientific_name>Hucho hucho</scientific_name>
+                                            <common_name>Huchen</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSHHUP00000007886</accession>
+                                            <location>QNTS01010416.1:16943-25652</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <taxonomy>
                                           <id>504568</id>
                                           <scientific_name>Salmoninae</scientific_name>
@@ -4798,41 +4833,6 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSHHUP00000063350</accession>
                                             <location>QNTS01004940.1:21194-74115</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <confidence type="bootstrap">43</confidence>
-                                        <taxonomy>
-                                          <id>504568</id>
-                                          <scientific_name>Salmoninae</scientific_name>
-                                          <common_name>Trouts, salmons &amp; chars</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.042532">
-                                          <name>ENSOMYG00000009126</name>
-                                          <taxonomy>
-                                            <id>8022</id>
-                                            <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                            <common_name>Rainbow trout</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSOMYP00000141266</accession>
-                                            <name>UNC5C-203</name>
-                                            <location>6:9645883-9957691</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                        </clade>
-                                        <clade branch_length="0.114986">
-                                          <name>ENSHHUG00000004855</name>
-                                          <taxonomy>
-                                            <id>62062</id>
-                                            <scientific_name>Hucho hucho</scientific_name>
-                                            <common_name>Huchen</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSHHUP00000007886</accession>
-                                            <location>QNTS01010416.1:16943-25652</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                         </clade>
@@ -6106,20 +6106,6 @@
                                                               <common_name>Gray wolf</common_name>
                                                             </taxonomy>
                                                             <clade branch_length="0">
-                                                              <name>ENSCAFG00845011730</name>
-                                                              <taxonomy>
-                                                                <id>9615</id>
-                                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                                <common_name>Dog</common_name>
-                                                              </taxonomy>
-                                                              <sequence>
-                                                                <accession source="Ensembl">ENSCAFP00845016337</accession>
-                                                                <name>UNC5A-201</name>
-                                                                <location>4:36855085-36917172</location>
-                                                              </sequence>
-                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                                            </clade>
-                                                            <clade branch_length="0">
                                                               <name>ENSCAFG00020011577</name>
                                                               <taxonomy>
                                                                 <id>286419</id>
@@ -6132,6 +6118,20 @@
                                                                 <location>QKWQ01001938.1:30517470-30578636</location>
                                                               </sequence>
                                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                                            </clade>
+                                                            <clade branch_length="0">
+                                                              <name>ENSCAFG00845011730</name>
+                                                              <taxonomy>
+                                                                <id>9615</id>
+                                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                                <common_name>Dog</common_name>
+                                                              </taxonomy>
+                                                              <sequence>
+                                                                <accession source="Ensembl">ENSCAFP00845016337</accession>
+                                                                <name>UNC5A-201</name>
+                                                                <location>4:36855085-36917172</location>
+                                                              </sequence>
+                                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                                             </clade>
                                                           </clade>
                                                           <clade branch_length="0.006214">
@@ -14369,19 +14369,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSNNAG00000004515</name>
-                                              <taxonomy>
-                                                <id>35670</id>
-                                                <scientific_name>Naja naja</scientific_name>
-                                                <common_name>Indian cobra</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSNNAP00000006633</accession>
-                                                <location>MIC_1:14111573-14202179</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSNNAG00000004533</name>
                                               <taxonomy>
                                                 <id>35670</id>
@@ -14391,6 +14378,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSNNAP00000006675</accession>
                                                 <location>MIC_1:14506462-14593681</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSNNAG00000004515</name>
+                                              <taxonomy>
+                                                <id>35670</id>
+                                                <scientific_name>Naja naja</scientific_name>
+                                                <common_name>Indian cobra</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSNNAP00000006633</accession>
+                                                <location>MIC_1:14111573-14202179</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
                                             </clade>
@@ -15179,20 +15179,6 @@
                                                                 <common_name>Macaques</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0.000533">
-                                                                <name>ENSMFAG00000039158</name>
-                                                                <taxonomy>
-                                                                  <id>9541</id>
-                                                                  <scientific_name>Macaca fascicularis</scientific_name>
-                                                                  <common_name>Crab-eating macaque</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSMFAP00000044283</accession>
-                                                                  <name>UNC5D-201</name>
-                                                                  <location>8:35621432-36184198</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                              </clade>
-                                                              <clade branch_length="0.000533">
                                                                 <name>ENSMMUG00000010638</name>
                                                                 <taxonomy>
                                                                   <id>9544</id>
@@ -15205,6 +15191,20 @@
                                                                   <location>8:35627658-36193478</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                              </clade>
+                                                              <clade branch_length="0.000533">
+                                                                <name>ENSMFAG00000039158</name>
+                                                                <taxonomy>
+                                                                  <id>9541</id>
+                                                                  <scientific_name>Macaca fascicularis</scientific_name>
+                                                                  <common_name>Crab-eating macaque</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSMFAP00000044283</accession>
+                                                                  <name>UNC5D-201</name>
+                                                                  <location>8:35621432-36184198</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                                               </clade>
                                                             </clade>
                                                             <clade branch_length="0.000531">
@@ -16641,20 +16641,6 @@
                                                         <scientific_name>Panthera</scientific_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSPTIG00000015078</name>
-                                                        <taxonomy>
-                                                          <id>74533</id>
-                                                          <scientific_name>Panthera tigris altaica</scientific_name>
-                                                          <common_name>Tiger</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPTIP00000016308</accession>
-                                                          <name>UNC5D-201</name>
-                                                          <location>KE722266.1:8292306-8524354</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPLOG00000004558</name>
                                                         <taxonomy>
                                                           <id>9689</id>
@@ -16667,6 +16653,20 @@
                                                           <location>B2:45241347-45788162</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPTIG00000015078</name>
+                                                        <taxonomy>
+                                                          <id>74533</id>
+                                                          <scientific_name>Panthera tigris altaica</scientific_name>
+                                                          <common_name>Tiger</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPTIP00000016308</accession>
+                                                          <name>UNC5D-201</name>
+                                                          <location>KE722266.1:8292306-8524354</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.001071">
@@ -19386,20 +19386,6 @@
                                                                     <duplications>1</duplications>
                                                                   </events>
                                                                   <clade branch_length="0">
-                                                                    <name>ENSPLAG00000011424</name>
-                                                                    <taxonomy>
-                                                                      <id>48699</id>
-                                                                      <scientific_name>Poecilia latipinna</scientific_name>
-                                                                      <common_name>Sailfin molly</common_name>
-                                                                    </taxonomy>
-                                                                    <sequence>
-                                                                      <accession source="Ensembl">ENSPLAP00000008752</accession>
-                                                                      <name>unc5da-201</name>
-                                                                      <location>KQ546064.1:15648-286992</location>
-                                                                    </sequence>
-                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                                                  </clade>
-                                                                  <clade branch_length="0">
                                                                     <name>ENSPLAG00000003578</name>
                                                                     <taxonomy>
                                                                       <id>48699</id>
@@ -19410,6 +19396,20 @@
                                                                       <accession source="Ensembl">ENSPLAP00000020570</accession>
                                                                       <name>unc5da-201</name>
                                                                       <location>KQ546925.1:112561-143907</location>
+                                                                    </sequence>
+                                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                                                  </clade>
+                                                                  <clade branch_length="0">
+                                                                    <name>ENSPLAG00000011424</name>
+                                                                    <taxonomy>
+                                                                      <id>48699</id>
+                                                                      <scientific_name>Poecilia latipinna</scientific_name>
+                                                                      <common_name>Sailfin molly</common_name>
+                                                                    </taxonomy>
+                                                                    <sequence>
+                                                                      <accession source="Ensembl">ENSPLAP00000008752</accession>
+                                                                      <name>unc5da-201</name>
+                                                                      <location>KQ546064.1:15648-286992</location>
                                                                     </sequence>
                                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                                                   </clade>
@@ -21803,20 +21803,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSBIXG00005009753</name>
-                                                  <taxonomy>
-                                                    <id>30522</id>
-                                                    <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                    <common_name>Hybrid - Bos Indicus</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBIXP00005003628</accession>
-                                                    <name>UNC5CL-201</name>
-                                                    <location>23:16039914-16046720</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSBTAG00000002919</name>
                                                   <taxonomy>
                                                     <id>9913</id>
@@ -21829,6 +21815,20 @@
                                                     <location>23:14950492-14963734</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBIXG00005009753</name>
+                                                  <taxonomy>
+                                                    <id>30522</id>
+                                                    <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                    <common_name>Hybrid - Bos Indicus</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBIXP00005003628</accession>
+                                                    <name>UNC5CL-201</name>
+                                                    <location>23:16039914-16046720</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                 </clade>
                                               </clade>
                                             </clade>

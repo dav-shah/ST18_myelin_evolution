@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1071,19 +1071,6 @@
                                                       <duplications>1</duplications>
                                                     </events>
                                                     <clade branch_length="0">
-                                                      <name>ENSCGRG00015036795</name>
-                                                      <taxonomy>
-                                                        <id>10029</id>
-                                                        <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
-                                                        <common_name>Chinese hamster PICR</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSCGRP00015017975</accession>
-                                                        <location>3:279976962-280083842</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSCGRG00015041437</name>
                                                       <taxonomy>
                                                         <id>10029</id>
@@ -1092,6 +1079,19 @@
                                                       </taxonomy>
                                                       <sequence>
                                                         <accession source="Ensembl">ENSCGRP00015054985</accession>
+                                                        <location>3:279976962-280083842</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSCGRG00015036795</name>
+                                                      <taxonomy>
+                                                        <id>10029</id>
+                                                        <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
+                                                        <common_name>Chinese hamster PICR</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSCGRP00015017975</accession>
                                                         <location>3:279976962-280083842</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
@@ -3743,6 +3743,39 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <taxonomy>
+                                            <id>9681</id>
+                                            <scientific_name>Felidae</scientific_name>
+                                            <common_name>Cat family</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.064232">
+                                            <name>ENSFCTG00005005142</name>
+                                            <taxonomy>
+                                              <id>9685</id>
+                                              <scientific_name>Felis catus reference breed</scientific_name>
+                                              <common_name>Domestic cat</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSFCTP00005009252</accession>
+                                              <location>D4:28441103-28444745</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
+                                          </clade>
+                                          <clade branch_length="0.068426">
+                                            <name>ENSPPRG00000016997</name>
+                                            <taxonomy>
+                                              <id>9691</id>
+                                              <scientific_name>Panthera pardus</scientific_name>
+                                              <common_name>Leopard</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPRP00000025967</accession>
+                                              <location>KV860366.1:2851031-2859342</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">6</confidence>
                                           <confidence type="duplication_confidence_score">0.25</confidence>
                                           <taxonomy>
@@ -3866,39 +3899,6 @@
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                             </clade>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <taxonomy>
-                                            <id>9681</id>
-                                            <scientific_name>Felidae</scientific_name>
-                                            <common_name>Cat family</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.064232">
-                                            <name>ENSFCTG00005005142</name>
-                                            <taxonomy>
-                                              <id>9685</id>
-                                              <scientific_name>Felis catus reference breed</scientific_name>
-                                              <common_name>Domestic cat</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSFCTP00005009252</accession>
-                                              <location>D4:28441103-28444745</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                                          </clade>
-                                          <clade branch_length="0.068426">
-                                            <name>ENSPPRG00000016997</name>
-                                            <taxonomy>
-                                              <id>9691</id>
-                                              <scientific_name>Panthera pardus</scientific_name>
-                                              <common_name>Leopard</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPRP00000025967</accession>
-                                              <location>KV860366.1:2851031-2859342</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                           </clade>
                                         </clade>
                                       </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -3048,6 +3048,41 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
+                                  <confidence type="bootstrap">16</confidence>
+                                  <taxonomy>
+                                    <id>504568</id>
+                                    <scientific_name>Salmoninae</scientific_name>
+                                    <common_name>Trouts, salmons &amp; chars</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.020587">
+                                    <name>ENSOTSG00005019871</name>
+                                    <taxonomy>
+                                      <id>74940</id>
+                                      <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                      <common_name>Chinook salmon</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSOTSP00005041482</accession>
+                                      <name>cntn1b-208</name>
+                                      <location>JAEPEU010007753.1:231358-259192</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                                  </clade>
+                                  <clade branch_length="0.058738">
+                                    <name>ENSHHUG00000017075</name>
+                                    <taxonomy>
+                                      <id>62062</id>
+                                      <scientific_name>Hucho hucho</scientific_name>
+                                      <common_name>Huchen</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSHHUP00000026959</accession>
+                                      <location>QNTS01063159.1:21-1091</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="duplication_confidence_score">0</confidence>
                                   <taxonomy>
                                     <id>504568</id>
@@ -3213,41 +3248,6 @@
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                                     </clade>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="bootstrap">16</confidence>
-                                  <taxonomy>
-                                    <id>504568</id>
-                                    <scientific_name>Salmoninae</scientific_name>
-                                    <common_name>Trouts, salmons &amp; chars</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.020587">
-                                    <name>ENSOTSG00005019871</name>
-                                    <taxonomy>
-                                      <id>74940</id>
-                                      <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                      <common_name>Chinook salmon</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSOTSP00005041482</accession>
-                                      <name>cntn1b-208</name>
-                                      <location>JAEPEU010007753.1:231358-259192</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                  </clade>
-                                  <clade branch_length="0.058738">
-                                    <name>ENSHHUG00000017075</name>
-                                    <taxonomy>
-                                      <id>62062</id>
-                                      <scientific_name>Hucho hucho</scientific_name>
-                                      <common_name>Huchen</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSHHUP00000026959</accession>
-                                      <location>QNTS01063159.1:21-1091</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -5804,20 +5804,6 @@
                                       <common_name>Macaques</common_name>
                                     </taxonomy>
                                     <clade branch_length="0.000774">
-                                      <name>ENSMFAG00000035494</name>
-                                      <taxonomy>
-                                        <id>9541</id>
-                                        <scientific_name>Macaca fascicularis</scientific_name>
-                                        <common_name>Crab-eating macaque</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMFAP00000022561</accession>
-                                        <name>CNTN1-201</name>
-                                        <location>11:39624308-39951080</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                    </clade>
-                                    <clade branch_length="0.000774">
                                       <name>ENSMMUG00000021163</name>
                                       <taxonomy>
                                         <id>9544</id>
@@ -5830,6 +5816,20 @@
                                         <location>11:40174593-40414643</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                    </clade>
+                                    <clade branch_length="0.000774">
+                                      <name>ENSMFAG00000035494</name>
+                                      <taxonomy>
+                                        <id>9541</id>
+                                        <scientific_name>Macaca fascicularis</scientific_name>
+                                        <common_name>Crab-eating macaque</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMFAP00000022561</accession>
+                                        <name>CNTN1-201</name>
+                                        <location>11:39624308-39951080</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0">

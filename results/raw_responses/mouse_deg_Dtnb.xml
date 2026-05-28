@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -2541,6 +2541,40 @@
                                                   <common_name>Old World monkeys</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
+                                                  <confidence type="bootstrap">100</confidence>
+                                                  <taxonomy>
+                                                    <id>9539</id>
+                                                    <scientific_name>Macaca</scientific_name>
+                                                    <common_name>Macaques</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSMFAG00000038698</name>
+                                                    <taxonomy>
+                                                      <id>9541</id>
+                                                      <scientific_name>Macaca fascicularis</scientific_name>
+                                                      <common_name>Crab-eating macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMFAP00000039200</accession>
+                                                      <location>13:82591329-82894043</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                  </clade>
+                                                  <clade branch_length="0.000685">
+                                                    <name>ENSMNEG00000032051</name>
+                                                    <taxonomy>
+                                                      <id>9545</id>
+                                                      <scientific_name>Macaca nemestrina</scientific_name>
+                                                      <common_name>Pig-tailed macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMNEP00000018001</accession>
+                                                      <location>KQ009260.1:7006462-7323868</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
                                                   <taxonomy>
                                                     <id>9528</id>
                                                     <scientific_name>Cercopithecinae</scientific_name>
@@ -2592,40 +2626,6 @@
                                                       <location>KN973318.1:6405952-6710626</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
-                                                  <confidence type="bootstrap">100</confidence>
-                                                  <taxonomy>
-                                                    <id>9539</id>
-                                                    <scientific_name>Macaca</scientific_name>
-                                                    <common_name>Macaques</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSMFAG00000038698</name>
-                                                    <taxonomy>
-                                                      <id>9541</id>
-                                                      <scientific_name>Macaca fascicularis</scientific_name>
-                                                      <common_name>Crab-eating macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMFAP00000039200</accession>
-                                                      <location>13:82591329-82894043</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                  </clade>
-                                                  <clade branch_length="0.000685">
-                                                    <name>ENSMNEG00000032051</name>
-                                                    <taxonomy>
-                                                      <id>9545</id>
-                                                      <scientific_name>Macaca nemestrina</scientific_name>
-                                                      <common_name>Pig-tailed macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMNEP00000018001</accession>
-                                                      <location>KQ009260.1:7006462-7323868</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -3329,20 +3329,6 @@
                                                 <common_name>Gray wolf</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSCAFG00020025160</name>
-                                                <taxonomy>
-                                                  <id>286419</id>
-                                                  <scientific_name>Canis lupus dingo</scientific_name>
-                                                  <common_name>Dingo</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCAFP00020032320</accession>
-                                                  <name>DTNB-201</name>
-                                                  <location>QKWQ01001382.1:44335899-44578826</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSCAFG00845026621</name>
                                                 <taxonomy>
                                                   <id>9615</id>
@@ -3355,6 +3341,20 @@
                                                   <location>17:19895340-20185797</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSCAFG00020025160</name>
+                                                <taxonomy>
+                                                  <id>286419</id>
+                                                  <scientific_name>Canis lupus dingo</scientific_name>
+                                                  <common_name>Dingo</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCAFP00020032320</accession>
+                                                  <name>DTNB-201</name>
+                                                  <location>QKWQ01001382.1:44335899-44578826</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0">
@@ -5447,19 +5447,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSMGAG00000019044</name>
-                                      <taxonomy>
-                                        <id>9103</id>
-                                        <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                        <common_name>Turkey</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMGAP00000028578</accession>
-                                        <location>3:53387235-53394829</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSMGAG00000010657</name>
                                       <taxonomy>
                                         <id>9103</id>
@@ -5469,6 +5456,19 @@
                                       <sequence>
                                         <accession source="Ensembl">ENSMGAP00000011104</accession>
                                         <location>3:53339305-53354510</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSMGAG00000019044</name>
+                                      <taxonomy>
+                                        <id>9103</id>
+                                        <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                        <common_name>Turkey</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMGAP00000028578</accession>
+                                        <location>3:53387235-53394829</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                                     </clade>
@@ -5641,19 +5641,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSCABG00000020012</name>
-                                <taxonomy>
-                                  <id>106734</id>
-                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                  <common_name>Abingdon island giant tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCABP00000027262</accession>
-                                  <location>PKMU01006334.1:314994-359222</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSCABG00000020010</name>
                                 <taxonomy>
                                   <id>106734</id>
@@ -5663,6 +5650,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSCABP00000027258</accession>
                                   <location>PKMU01006334.1:231820-296250</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSCABG00000020012</name>
+                                <taxonomy>
+                                  <id>106734</id>
+                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                  <common_name>Abingdon island giant tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCABP00000027262</accession>
+                                  <location>PKMU01006334.1:314994-359222</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                               </clade>
@@ -5822,19 +5822,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSNSUG00000020192</name>
-                                    <taxonomy>
-                                      <id>8663</id>
-                                      <scientific_name>Notechis scutatus</scientific_name>
-                                      <common_name>Mainland tiger snake</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSNSUP00000028338</accession>
-                                      <location>ULFQ01000033.1:6187411-6204125</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSNSUG00000020191</name>
                                     <taxonomy>
                                       <id>8663</id>
@@ -5844,6 +5831,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSNSUP00000028337</accession>
                                       <location>ULFQ01000033.1:6129379-6172771</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSNSUG00000020192</name>
+                                    <taxonomy>
+                                      <id>8663</id>
+                                      <scientific_name>Notechis scutatus</scientific_name>
+                                      <common_name>Mainland tiger snake</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSNSUP00000028338</accession>
+                                      <location>ULFQ01000033.1:6187411-6204125</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
                                   </clade>
@@ -7846,19 +7846,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSUMAG00000001881</name>
-                                              <taxonomy>
-                                                <id>29073</id>
-                                                <scientific_name>Ursus maritimus</scientific_name>
-                                                <common_name>Polar bear</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSUMAP00000002171</accession>
-                                                <location>KK498513.1:21665791-21698302</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSUMAG00000001974</name>
                                               <taxonomy>
                                                 <id>29073</id>
@@ -7868,6 +7855,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSUMAP00000002229</accession>
                                                 <location>KK498513.1:21714230-21722838</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSUMAG00000001881</name>
+                                              <taxonomy>
+                                                <id>29073</id>
+                                                <scientific_name>Ursus maritimus</scientific_name>
+                                                <common_name>Polar bear</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSUMAP00000002171</accession>
+                                                <location>KK498513.1:21665791-21698302</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                             </clade>
@@ -7974,19 +7974,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSCAFG00020011661</name>
-                                              <taxonomy>
-                                                <id>286419</id>
-                                                <scientific_name>Canis lupus dingo</scientific_name>
-                                                <common_name>Dingo</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00020014433</accession>
-                                                <location>QKWQ01001577.1:52075380-52092811</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSCAFG00020011663</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -7996,6 +7983,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSCAFP00020014442</accession>
                                                 <location>QKWQ01001577.1:52090936-52107283</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00020011661</name>
+                                              <taxonomy>
+                                                <id>286419</id>
+                                                <scientific_name>Canis lupus dingo</scientific_name>
+                                                <common_name>Dingo</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00020014433</accession>
+                                                <location>QKWQ01001577.1:52075380-52092811</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                             </clade>
@@ -8917,19 +8917,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSACIG00000018306</name>
-                                          <taxonomy>
-                                            <id>61819</id>
-                                            <scientific_name>Amphilophus citrinellus</scientific_name>
-                                            <common_name>Midas cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSACIP00000023562</accession>
-                                            <location>CCOE01000806.1:3949712-3954375</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSACIG00000018291</name>
                                           <taxonomy>
                                             <id>61819</id>
@@ -8939,6 +8926,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSACIP00000023546</accession>
                                             <location>CCOE01000806.1:3933410-3937000</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSACIG00000018306</name>
+                                          <taxonomy>
+                                            <id>61819</id>
+                                            <scientific_name>Amphilophus citrinellus</scientific_name>
+                                            <common_name>Midas cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSACIP00000023562</accession>
+                                            <location>CCOE01000806.1:3949712-3954375</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                         </clade>
@@ -9269,6 +9269,19 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <name>ENSOMEG00000006387</name>
+                                          <taxonomy>
+                                            <id>30732</id>
+                                            <scientific_name>Oryzias melastigma</scientific_name>
+                                            <common_name>Indian medaka</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSOMEP00000005383</accession>
+                                            <location>NVQA01000011.1:5284346-5289028</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <name>ENSOMEG00000006419</name>
                                           <taxonomy>
                                             <id>30732</id>
@@ -9279,19 +9292,6 @@
                                             <accession source="Ensembl">ENSOMEP00000005409</accession>
                                             <name>dtna-201</name>
                                             <location>NVQA01000011.1:5271944-5282661</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSOMEG00000006387</name>
-                                          <taxonomy>
-                                            <id>30732</id>
-                                            <scientific_name>Oryzias melastigma</scientific_name>
-                                            <common_name>Indian medaka</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSOMEP00000005383</accession>
-                                            <location>NVQA01000011.1:5284346-5289028</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
                                         </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -249,6 +249,40 @@
                               </taxonomy>
                               <clade branch_length="0">
                                 <taxonomy>
+                                  <id>175121</id>
+                                  <scientific_name>Passeroidea</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0.010724">
+                                  <name>ENSTGUG00000008690</name>
+                                  <taxonomy>
+                                    <id>59729</id>
+                                    <scientific_name>Taeniopygia guttata</scientific_name>
+                                    <common_name>Zebra finch</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSTGUP00000008965</accession>
+                                    <name>SP3-201</name>
+                                    <location>7:15523090-15557742</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
+                                </clade>
+                                <clade branch_length="0.020108">
+                                  <name>ENSSCAG00000016025</name>
+                                  <taxonomy>
+                                    <id>9135</id>
+                                    <scientific_name>Serinus canaria</scientific_name>
+                                    <common_name>Common canary</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSSCAP00000022292</accession>
+                                    <name>SP3-202</name>
+                                    <location>HG009217.1:20466188-20502782</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0">
+                                <taxonomy>
                                   <id>9126</id>
                                   <scientific_name>Passeriformes</scientific_name>
                                   <common_name>Perching birds</common_name>
@@ -302,40 +336,6 @@
                                     <location>JH739888.1:19307728-19330721</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">geospiza_fortis</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0">
-                                <taxonomy>
-                                  <id>175121</id>
-                                  <scientific_name>Passeroidea</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0.010724">
-                                  <name>ENSTGUG00000008690</name>
-                                  <taxonomy>
-                                    <id>59729</id>
-                                    <scientific_name>Taeniopygia guttata</scientific_name>
-                                    <common_name>Zebra finch</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSTGUP00000008965</accession>
-                                    <name>SP3-201</name>
-                                    <location>7:15523090-15557742</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
-                                </clade>
-                                <clade branch_length="0.020108">
-                                  <name>ENSSCAG00000016025</name>
-                                  <taxonomy>
-                                    <id>9135</id>
-                                    <scientific_name>Serinus canaria</scientific_name>
-                                    <common_name>Common canary</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSSCAP00000022292</accession>
-                                    <name>SP3-202</name>
-                                    <location>HG009217.1:20466188-20502782</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -1105,20 +1105,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSBTAG00000000176</name>
-                                                  <taxonomy>
-                                                    <id>9913</id>
-                                                    <scientific_name>Bos taurus reference breed</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBTAP00000060342</accession>
-                                                    <name>SP3-201</name>
-                                                    <location>2:22797253-22855036</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSBIXG00005005344</name>
                                                   <taxonomy>
                                                     <id>30522</id>
@@ -1131,6 +1117,20 @@
                                                     <location>2:22623348-22681164</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBTAG00000000176</name>
+                                                  <taxonomy>
+                                                    <id>9913</id>
+                                                    <scientific_name>Bos taurus reference breed</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBTAP00000060342</accession>
+                                                    <name>SP3-201</name>
+                                                    <location>2:22797253-22855036</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.00162">

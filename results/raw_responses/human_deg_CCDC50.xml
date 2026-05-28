@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -2348,6 +2348,19 @@
                                     <scientific_name>Oncorhynchus</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0.001041">
+                                    <name>ENSOKIG00005012404</name>
+                                    <taxonomy>
+                                      <id>8019</id>
+                                      <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                      <common_name>Coho salmon</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSOKIP00005028663</accession>
+                                      <location>LG13:45254241-45285708</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                  </clade>
+                                  <clade branch_length="0.001041">
                                     <name>ENSOTSG00005047524</name>
                                     <taxonomy>
                                       <id>74940</id>
@@ -2360,19 +2373,6 @@
                                       <location>LG05:44971742-45005744</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                  </clade>
-                                  <clade branch_length="0.001041">
-                                    <name>ENSOKIG00005012404</name>
-                                    <taxonomy>
-                                      <id>8019</id>
-                                      <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                      <common_name>Coho salmon</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSOKIP00005028663</accession>
-                                      <location>LG13:45254241-45285708</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.00419">
@@ -5666,6 +5666,42 @@
                                                     <common_name>Cattle</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
+                                                    <confidence type="bootstrap">100</confidence>
+                                                    <taxonomy>
+                                                      <id>9903</id>
+                                                      <scientific_name>Bos</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBMUG00000020188</name>
+                                                      <taxonomy>
+                                                        <id>72004</id>
+                                                        <scientific_name>Bos mutus</scientific_name>
+                                                        <common_name>Wild yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMUP00000026927</accession>
+                                                        <name>CCDC50-201</name>
+                                                        <location>JH881737.1:387936-466555</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBGRG00000000499</name>
+                                                      <taxonomy>
+                                                        <id>30521</id>
+                                                        <scientific_name>Bos grunniens</scientific_name>
+                                                        <common_name>Domestic yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBGRP00000000832</accession>
+                                                        <name>CCDC50-201</name>
+                                                        <location>1:82541012-82627010</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
                                                     <taxonomy>
                                                       <id>9903</id>
                                                       <scientific_name>Bos</scientific_name>
@@ -5698,42 +5734,6 @@
                                                         <location>1:75667313-75750363</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <confidence type="bootstrap">100</confidence>
-                                                    <taxonomy>
-                                                      <id>9903</id>
-                                                      <scientific_name>Bos</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0">
-                                                      <name>ENSBGRG00000000499</name>
-                                                      <taxonomy>
-                                                        <id>30521</id>
-                                                        <scientific_name>Bos grunniens</scientific_name>
-                                                        <common_name>Domestic yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBGRP00000000832</accession>
-                                                        <name>CCDC50-201</name>
-                                                        <location>1:82541012-82627010</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <name>ENSBMUG00000020188</name>
-                                                      <taxonomy>
-                                                        <id>72004</id>
-                                                        <scientific_name>Bos mutus</scientific_name>
-                                                        <common_name>Wild yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMUP00000026927</accession>
-                                                        <name>CCDC50-201</name>
-                                                        <location>JH881737.1:387936-466555</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -888,6 +888,41 @@
                                             <common_name>Old World monkeys</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
+                                            <confidence type="bootstrap">43</confidence>
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.001277">
+                                              <name>ENSMLEG00000034273</name>
+                                              <taxonomy>
+                                                <id>9568</id>
+                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                <common_name>Drill</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMLEP00000020117</accession>
+                                                <location>KN979192.1:949879-1011233</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                            </clade>
+                                            <clade branch_length="0.00625">
+                                              <name>ENSCSAG00000012992</name>
+                                              <taxonomy>
+                                                <id>60711</id>
+                                                <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                <common_name>Vervet-AGM</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCSAP00000009124</accession>
+                                                <name>CNGB3-201</name>
+                                                <location>8:81759642-81909760</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">40</confidence>
                                             <taxonomy>
                                               <id>9528</id>
@@ -987,41 +1022,6 @@
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                               </clade>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="bootstrap">43</confidence>
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.001277">
-                                              <name>ENSMLEG00000034273</name>
-                                              <taxonomy>
-                                                <id>9568</id>
-                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                <common_name>Drill</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMLEP00000020117</accession>
-                                                <location>KN979192.1:949879-1011233</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                            </clade>
-                                            <clade branch_length="0.00625">
-                                              <name>ENSCSAG00000012992</name>
-                                              <taxonomy>
-                                                <id>60711</id>
-                                                <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                <common_name>Vervet-AGM</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCSAP00000009124</accession>
-                                                <name>CNGB3-201</name>
-                                                <location>8:81759642-81909760</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -2244,20 +2244,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSBGRG00000012968</name>
-                                                  <taxonomy>
-                                                    <id>30521</id>
-                                                    <scientific_name>Bos grunniens</scientific_name>
-                                                    <common_name>Domestic yak</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSBGRP00000020820</accession>
-                                                    <name>CNGB3-201</name>
-                                                    <location>18:68789584-69011887</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSBMUG00000010700</name>
                                                   <taxonomy>
                                                     <id>72004</id>
@@ -2270,6 +2256,20 @@
                                                     <location>JH880404.1:2159397-2347914</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSBGRG00000012968</name>
+                                                  <taxonomy>
+                                                    <id>30521</id>
+                                                    <scientific_name>Bos grunniens</scientific_name>
+                                                    <common_name>Domestic yak</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSBGRP00000020820</accession>
+                                                    <name>CNGB3-201</name>
+                                                    <location>18:68789584-69011887</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.001277">
@@ -5703,19 +5703,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSMSPG00010006130</name>
-                                      <taxonomy>
-                                        <id>10096</id>
-                                        <scientific_name>Mus spretus reference strain</scientific_name>
-                                        <common_name>Western wild mouse</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMSPP00010005891</accession>
-                                        <location>8:92414661-92483474</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSMSPGG00010052458</name>
                                       <taxonomy>
                                         <id>10096</id>
@@ -5725,6 +5712,19 @@
                                       <sequence>
                                         <accession source="Ensembl">ENSMSPP00010005892</accession>
                                         <location>8:92416594-92453933</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSMSPG00010006130</name>
+                                      <taxonomy>
+                                        <id>10096</id>
+                                        <scientific_name>Mus spretus reference strain</scientific_name>
+                                        <common_name>Western wild mouse</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMSPP00010005891</accession>
+                                        <location>8:92414661-92483474</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
                                     </clade>
@@ -6329,20 +6329,6 @@
                             <common_name>Gray wolf</common_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <name>ENSCAFG00020009200</name>
-                            <taxonomy>
-                              <id>286419</id>
-                              <scientific_name>Canis lupus dingo</scientific_name>
-                              <common_name>Dingo</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCAFP00020011419</accession>
-                              <name>CNGB1-201</name>
-                              <location>QKWQ01000243.1:25589796-25626655</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSCAFG00845002559</name>
                             <taxonomy>
                               <id>9615</id>
@@ -6355,6 +6341,20 @@
                               <location>2:59113127-59180264</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSCAFG00020009200</name>
+                            <taxonomy>
+                              <id>286419</id>
+                              <scientific_name>Canis lupus dingo</scientific_name>
+                              <common_name>Dingo</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCAFP00020011419</accession>
+                              <name>CNGB1-201</name>
+                              <location>QKWQ01000243.1:25589796-25626655</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                           </clade>
                         </clade>
                         <clade branch_length="0.005365">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1033,19 +1033,6 @@
                                                           <duplications>1</duplications>
                                                         </events>
                                                         <clade branch_length="0">
-                                                          <name>ENSMSIG00000022661</name>
-                                                          <taxonomy>
-                                                            <id>10103</id>
-                                                            <scientific_name>Mus spicilegus</scientific_name>
-                                                            <common_name>Steppe mouse</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMSIP00000026883</accession>
-                                                            <location>QGOO01000609.1:180355-285489</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSMSIG00000022629</name>
                                                           <taxonomy>
                                                             <id>10103</id>
@@ -1055,6 +1042,19 @@
                                                           <sequence>
                                                             <accession source="Ensembl">ENSMSIP00000026835</accession>
                                                             <location>QGOO01000604.1:151313-256590</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSMSIG00000022661</name>
+                                                          <taxonomy>
+                                                            <id>10103</id>
+                                                            <scientific_name>Mus spicilegus</scientific_name>
+                                                            <common_name>Steppe mouse</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMSIP00000026883</accession>
+                                                            <location>QGOO01000609.1:180355-285489</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                                         </clade>
@@ -1368,42 +1368,6 @@
                                             </events>
                                             <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                             <clade branch_length="0">
-                                              <confidence type="bootstrap">33</confidence>
-                                              <taxonomy>
-                                                <id>9527</id>
-                                                <scientific_name>Cercopithecidae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.057057">
-                                                <name>ENSRBIG00000032538</name>
-                                                <taxonomy>
-                                                  <id>61621</id>
-                                                  <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                  <common_name>Black snub-nosed monkey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSRBIP00000017032</accession>
-                                                  <name>NDUFS4-202</name>
-                                                  <location>MCGX01013192.1:1050560-1094192</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                              </clade>
-                                              <clade branch_length="0.07572">
-                                                <name>ENSPANG00000041545</name>
-                                                <taxonomy>
-                                                  <id>9555</id>
-                                                  <scientific_name>Papio anubis</scientific_name>
-                                                  <common_name>Olive baboon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPANP00000050701</accession>
-                                                  <name>NDUFS4-202</name>
-                                                  <location>5:48169908-48286796</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <confidence type="bootstrap">65</confidence>
                                               <taxonomy>
                                                 <id>9527</id>
@@ -1547,6 +1511,42 @@
                                                   <location>KN297596.1:268279-389042</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">33</confidence>
+                                              <taxonomy>
+                                                <id>9527</id>
+                                                <scientific_name>Cercopithecidae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.057057">
+                                                <name>ENSRBIG00000032538</name>
+                                                <taxonomy>
+                                                  <id>61621</id>
+                                                  <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                  <common_name>Black snub-nosed monkey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSRBIP00000017032</accession>
+                                                  <name>NDUFS4-202</name>
+                                                  <location>MCGX01013192.1:1050560-1094192</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                              </clade>
+                                              <clade branch_length="0.07572">
+                                                <name>ENSPANG00000041545</name>
+                                                <taxonomy>
+                                                  <id>9555</id>
+                                                  <scientific_name>Papio anubis</scientific_name>
+                                                  <common_name>Olive baboon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPANP00000050701</accession>
+                                                  <name>NDUFS4-202</name>
+                                                  <location>5:48169908-48286796</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -3321,6 +3321,107 @@
                                 </events>
                                 <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                 <clade branch_length="0">
+                                  <taxonomy>
+                                    <id>1489872</id>
+                                    <scientific_name>Percomorphaceae</scientific_name>
+                                    <common_name>Teleost fishes</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.026973">
+                                    <confidence type="bootstrap">3</confidence>
+                                    <taxonomy>
+                                      <id>1489872</id>
+                                      <scientific_name>Percomorphaceae</scientific_name>
+                                      <common_name>Teleost fishes</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.135512">
+                                      <name>ENSHCOG00000006498</name>
+                                      <taxonomy>
+                                        <id>109280</id>
+                                        <scientific_name>Hippocampus comes</scientific_name>
+                                        <common_name>Tiger tail seahorse</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSHCOP00000004941</accession>
+                                        <name>ndufs4-201</name>
+                                        <location>KV879773.1:936379-953180</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
+                                    </clade>
+                                    <clade branch_length="0.185885">
+                                      <name>ENSCSEG00000020101</name>
+                                      <taxonomy>
+                                        <id>244447</id>
+                                        <scientific_name>Cynoglossus semilaevis</scientific_name>
+                                        <common_name>Tongue sole</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCSEP00000031394</accession>
+                                        <name>ndufs4-201</name>
+                                        <location>Z:9590322-9611729</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.029917">
+                                    <confidence type="bootstrap">27</confidence>
+                                    <taxonomy>
+                                      <id>1489872</id>
+                                      <scientific_name>Percomorphaceae</scientific_name>
+                                      <common_name>Teleost fishes</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.087695">
+                                      <confidence type="bootstrap">48</confidence>
+                                      <taxonomy>
+                                        <id>586240</id>
+                                        <scientific_name>Poeciliinae</scientific_name>
+                                        <common_name>Live-bearing aquarium fishes</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.082308">
+                                        <name>ENSXMAG00000010194</name>
+                                        <taxonomy>
+                                          <id>8083</id>
+                                          <scientific_name>Xiphophorus maculatus</scientific_name>
+                                          <common_name>Platyfish</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSXMAP00000025812</accession>
+                                          <name>ndufs4-201</name>
+                                          <location>12:10129643-10151038</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
+                                      </clade>
+                                      <clade branch_length="0.2402">
+                                        <name>ENSPLAG00000019458</name>
+                                        <taxonomy>
+                                          <id>48699</id>
+                                          <scientific_name>Poecilia latipinna</scientific_name>
+                                          <common_name>Sailfin molly</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPLAP00000015461</accession>
+                                          <name>ndufs4-202</name>
+                                          <location>KQ546949.1:9745-15812</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.140385">
+                                      <name>ENSMAMG00000012147</name>
+                                      <taxonomy>
+                                        <id>205130</id>
+                                        <scientific_name>Mastacembelus armatus</scientific_name>
+                                        <common_name>Zig-zag eel</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSMAMP00000048850</accession>
+                                        <name>NDUFS4-201</name>
+                                        <location>9:21432852-21449259</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
+                                    </clade>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="duplication_confidence_score">0</confidence>
                                   <taxonomy>
                                     <id>1489872</id>
@@ -4113,107 +4214,6 @@
                                         <location>9:18029403-18045458</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anabas_testudineus</property>
-                                    </clade>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>1489872</id>
-                                    <scientific_name>Percomorphaceae</scientific_name>
-                                    <common_name>Teleost fishes</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.026973">
-                                    <confidence type="bootstrap">3</confidence>
-                                    <taxonomy>
-                                      <id>1489872</id>
-                                      <scientific_name>Percomorphaceae</scientific_name>
-                                      <common_name>Teleost fishes</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.135512">
-                                      <name>ENSHCOG00000006498</name>
-                                      <taxonomy>
-                                        <id>109280</id>
-                                        <scientific_name>Hippocampus comes</scientific_name>
-                                        <common_name>Tiger tail seahorse</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSHCOP00000004941</accession>
-                                        <name>ndufs4-201</name>
-                                        <location>KV879773.1:936379-953180</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hippocampus_comes</property>
-                                    </clade>
-                                    <clade branch_length="0.185885">
-                                      <name>ENSCSEG00000020101</name>
-                                      <taxonomy>
-                                        <id>244447</id>
-                                        <scientific_name>Cynoglossus semilaevis</scientific_name>
-                                        <common_name>Tongue sole</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCSEP00000031394</accession>
-                                        <name>ndufs4-201</name>
-                                        <location>Z:9590322-9611729</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.029917">
-                                    <confidence type="bootstrap">27</confidence>
-                                    <taxonomy>
-                                      <id>1489872</id>
-                                      <scientific_name>Percomorphaceae</scientific_name>
-                                      <common_name>Teleost fishes</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.087695">
-                                      <confidence type="bootstrap">48</confidence>
-                                      <taxonomy>
-                                        <id>586240</id>
-                                        <scientific_name>Poeciliinae</scientific_name>
-                                        <common_name>Live-bearing aquarium fishes</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.082308">
-                                        <name>ENSXMAG00000010194</name>
-                                        <taxonomy>
-                                          <id>8083</id>
-                                          <scientific_name>Xiphophorus maculatus</scientific_name>
-                                          <common_name>Platyfish</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSXMAP00000025812</accession>
-                                          <name>ndufs4-201</name>
-                                          <location>12:10129643-10151038</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
-                                      </clade>
-                                      <clade branch_length="0.2402">
-                                        <name>ENSPLAG00000019458</name>
-                                        <taxonomy>
-                                          <id>48699</id>
-                                          <scientific_name>Poecilia latipinna</scientific_name>
-                                          <common_name>Sailfin molly</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPLAP00000015461</accession>
-                                          <name>ndufs4-202</name>
-                                          <location>KQ546949.1:9745-15812</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.140385">
-                                      <name>ENSMAMG00000012147</name>
-                                      <taxonomy>
-                                        <id>205130</id>
-                                        <scientific_name>Mastacembelus armatus</scientific_name>
-                                        <common_name>Zig-zag eel</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSMAMP00000048850</accession>
-                                        <name>NDUFS4-201</name>
-                                        <location>9:21432852-21449259</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mastacembelus_armatus</property>
                                     </clade>
                                   </clade>
                                 </clade>

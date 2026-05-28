@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -990,20 +990,6 @@
                                           <scientific_name>Panthera</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPPRG00000001349</name>
-                                          <taxonomy>
-                                            <id>9691</id>
-                                            <scientific_name>Panthera pardus</scientific_name>
-                                            <common_name>Leopard</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPPRP00000005484</accession>
-                                            <name>GIT2-205</name>
-                                            <location>KV860322.1:1663298-1715179</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPLOG00000020542</name>
                                           <taxonomy>
                                             <id>9689</id>
@@ -1016,6 +1002,20 @@
                                             <location>D4:69797709-69847561</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPPRG00000001349</name>
+                                          <taxonomy>
+                                            <id>9691</id>
+                                            <scientific_name>Panthera pardus</scientific_name>
+                                            <common_name>Leopard</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPPRP00000005484</accession>
+                                            <name>GIT2-205</name>
+                                            <location>KV860322.1:1663298-1715179</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0">
@@ -1325,42 +1325,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0.00052">
-                                                  <confidence type="bootstrap">92</confidence>
-                                                  <taxonomy>
-                                                    <id>9903</id>
-                                                    <scientific_name>Bos</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBTAG00000006506</name>
-                                                    <taxonomy>
-                                                      <id>9913</id>
-                                                      <scientific_name>Bos taurus reference breed</scientific_name>
-                                                      <common_name>Cattle</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBTAP00000008526</accession>
-                                                      <name>GIT2-202</name>
-                                                      <location>17:63304637-63347352</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBIXG00005029102</name>
-                                                    <taxonomy>
-                                                      <id>30522</id>
-                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBIXP00005026948</accession>
-                                                      <name>GIT2-204</name>
-                                                      <location>17:9455052-9497746</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0.00052">
                                                   <confidence type="bootstrap">64</confidence>
                                                   <taxonomy>
                                                     <id>9903</id>
@@ -1394,6 +1358,42 @@
                                                       <location>JH880719.1:822916-863765</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0.00052">
+                                                  <confidence type="bootstrap">92</confidence>
+                                                  <taxonomy>
+                                                    <id>9903</id>
+                                                    <scientific_name>Bos</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBTAG00000006506</name>
+                                                    <taxonomy>
+                                                      <id>9913</id>
+                                                      <scientific_name>Bos taurus reference breed</scientific_name>
+                                                      <common_name>Cattle</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBTAP00000008526</accession>
+                                                      <name>GIT2-202</name>
+                                                      <location>17:63304637-63347352</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBIXG00005029102</name>
+                                                    <taxonomy>
+                                                      <id>30522</id>
+                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBIXP00005026948</accession>
+                                                      <name>GIT2-204</name>
+                                                      <location>17:9455052-9497746</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -5687,20 +5687,6 @@
                                               <scientific_name>Haplochromini</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSMZEG00005018442</name>
-                                              <taxonomy>
-                                                <id>106582</id>
-                                                <scientific_name>Maylandia zebra</scientific_name>
-                                                <common_name>Zebra mbuna</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMZEP00005024691</accession>
-                                                <name>git2b-201</name>
-                                                <location>LG7:42764128-42784445</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSACLG00000015302</name>
                                               <taxonomy>
                                                 <id>8154</id>
@@ -5713,6 +5699,20 @@
                                                 <location>7:22829052-22846368</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMZEG00005018442</name>
+                                              <taxonomy>
+                                                <id>106582</id>
+                                                <scientific_name>Maylandia zebra</scientific_name>
+                                                <common_name>Zebra mbuna</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMZEP00005024691</accession>
+                                                <name>git2b-201</name>
+                                                <location>LG7:42764128-42784445</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.001053">

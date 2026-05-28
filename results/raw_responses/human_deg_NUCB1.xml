@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -1866,20 +1866,6 @@
                                                         <common_name>Macaques</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSMFAG00000038074</name>
-                                                        <taxonomy>
-                                                          <id>9541</id>
-                                                          <scientific_name>Macaca fascicularis</scientific_name>
-                                                          <common_name>Crab-eating macaque</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSMFAP00000037777</accession>
-                                                          <name>NUCB2-201</name>
-                                                          <location>14:48282458-48318891</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSMMUG00000005895</name>
                                                         <taxonomy>
                                                           <id>9544</id>
@@ -1892,6 +1878,20 @@
                                                           <location>14:48302100-48357692</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSMFAG00000038074</name>
+                                                        <taxonomy>
+                                                          <id>9541</id>
+                                                          <scientific_name>Macaca fascicularis</scientific_name>
+                                                          <common_name>Crab-eating macaque</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSMFAP00000037777</accession>
+                                                          <name>NUCB2-201</name>
+                                                          <location>14:48282458-48318891</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                                       </clade>
                                                     </clade>
                                                     <clade branch_length="0.000934">
@@ -2174,6 +2174,41 @@
                                             <scientific_name>Lemuriformes</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
+                                            <confidence type="bootstrap">1</confidence>
+                                            <taxonomy>
+                                              <id>376915</id>
+                                              <scientific_name>Lemuriformes</scientific_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.011375">
+                                              <name>ENSPSMG00000008836</name>
+                                              <taxonomy>
+                                                <id>1328070</id>
+                                                <scientific_name>Prolemur simus</scientific_name>
+                                                <common_name>Greater bamboo lemur</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPSMP00000012330</accession>
+                                                <name>NUCB2-201</name>
+                                                <location>MPIZ01000907.1:2055077-2076354</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
+                                            </clade>
+                                            <clade branch_length="0.013308">
+                                              <name>ENSMICG00000005512</name>
+                                              <taxonomy>
+                                                <id>30608</id>
+                                                <scientific_name>Microcebus murinus</scientific_name>
+                                                <common_name>Mouse Lemur</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMICP00000039177</accession>
+                                                <name>NUCB2-201</name>
+                                                <location>5:43528991-43560225</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="bootstrap">79</confidence>
                                             <confidence type="duplication_confidence_score">1</confidence>
                                             <taxonomy>
@@ -2210,41 +2245,6 @@
                                                 <location>KQ015424.1:2115579-2117206</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <confidence type="bootstrap">1</confidence>
-                                            <taxonomy>
-                                              <id>376915</id>
-                                              <scientific_name>Lemuriformes</scientific_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.011375">
-                                              <name>ENSPSMG00000008836</name>
-                                              <taxonomy>
-                                                <id>1328070</id>
-                                                <scientific_name>Prolemur simus</scientific_name>
-                                                <common_name>Greater bamboo lemur</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPSMP00000012330</accession>
-                                                <name>NUCB2-201</name>
-                                                <location>MPIZ01000907.1:2055077-2076354</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
-                                            </clade>
-                                            <clade branch_length="0.013308">
-                                              <name>ENSMICG00000005512</name>
-                                              <taxonomy>
-                                                <id>30608</id>
-                                                <scientific_name>Microcebus murinus</scientific_name>
-                                                <common_name>Mouse Lemur</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMICP00000039177</accession>
-                                                <name>NUCB2-201</name>
-                                                <location>5:43528991-43560225</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -3496,20 +3496,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSPFOG00000005435</name>
-                                                        <taxonomy>
-                                                          <id>48698</id>
-                                                          <scientific_name>Poecilia formosa</scientific_name>
-                                                          <common_name>Amazon molly</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPFOP00000005513</accession>
-                                                          <name>nucb2a-201</name>
-                                                          <location>KI519671.1:925152-932316</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPFOG00000005656</name>
                                                         <taxonomy>
                                                           <id>48698</id>
@@ -3520,6 +3506,20 @@
                                                           <accession source="Ensembl">ENSPFOP00000005670</accession>
                                                           <name>nucb2a-201</name>
                                                           <location>KI519671.1:934845-939693</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPFOG00000005435</name>
+                                                        <taxonomy>
+                                                          <id>48698</id>
+                                                          <scientific_name>Poecilia formosa</scientific_name>
+                                                          <common_name>Amazon molly</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPFOP00000005513</accession>
+                                                          <name>nucb2a-201</name>
+                                                          <location>KI519671.1:925152-932316</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
                                                       </clade>
@@ -7147,20 +7147,6 @@
                                                   <common_name>Gray wolf</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSCAFG00020026241</name>
-                                                  <taxonomy>
-                                                    <id>286419</id>
-                                                    <scientific_name>Canis lupus dingo</scientific_name>
-                                                    <common_name>Dingo</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCAFP00020033803</accession>
-                                                    <name>NUCB1-202</name>
-                                                    <location>QKWQ01000848.1:107981848-108002976</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSCAFG00845000560</name>
                                                   <taxonomy>
                                                     <id>9615</id>
@@ -7173,6 +7159,20 @@
                                                     <location>1:107978615-108001085</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSCAFG00020026241</name>
+                                                  <taxonomy>
+                                                    <id>286419</id>
+                                                    <scientific_name>Canis lupus dingo</scientific_name>
+                                                    <common_name>Dingo</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCAFP00020033803</accession>
+                                                    <name>NUCB1-202</name>
+                                                    <location>QKWQ01000848.1:107981848-108002976</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.0636">

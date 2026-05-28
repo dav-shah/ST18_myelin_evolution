@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -1418,20 +1418,6 @@
                                     <common_name>Gray wolf</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSCAFG00845008072</name>
-                                    <taxonomy>
-                                      <id>9615</id>
-                                      <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                      <common_name>Dog</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCAFP00845011030</accession>
-                                      <name>STXBP3-201</name>
-                                      <location>6:43280685-43330885</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSCAFG00020010965</name>
                                     <taxonomy>
                                       <id>286419</id>
@@ -1444,6 +1430,20 @@
                                       <location>QKWQ01001090.1:29944708-29994358</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSCAFG00845008072</name>
+                                    <taxonomy>
+                                      <id>9615</id>
+                                      <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                      <common_name>Dog</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCAFP00845011030</accession>
+                                      <name>STXBP3-201</name>
+                                      <location>6:43280685-43330885</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.002834">
@@ -1861,42 +1861,6 @@
                                             <common_name>Old World monkeys</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <confidence type="bootstrap">14</confidence>
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.001246">
-                                              <name>ENSPANG00000022421</name>
-                                              <taxonomy>
-                                                <id>9555</id>
-                                                <scientific_name>Papio anubis</scientific_name>
-                                                <common_name>Olive baboon</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPANP00000004795</accession>
-                                                <name>STXBP3-201</name>
-                                                <location>1:107152466-107207670</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                            </clade>
-                                            <clade branch_length="0.001247">
-                                              <name>ENSMLEG00000040893</name>
-                                              <taxonomy>
-                                                <id>9568</id>
-                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                <common_name>Drill</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMLEP00000033407</accession>
-                                                <name>STXBP3-201</name>
-                                                <location>KN973195.1:386193-447149</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <confidence type="bootstrap">6</confidence>
                                             <taxonomy>
                                               <id>9539</id>
@@ -1952,6 +1916,42 @@
                                                 <location>1:114906336-114964553</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <confidence type="bootstrap">14</confidence>
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.001246">
+                                              <name>ENSPANG00000022421</name>
+                                              <taxonomy>
+                                                <id>9555</id>
+                                                <scientific_name>Papio anubis</scientific_name>
+                                                <common_name>Olive baboon</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPANP00000004795</accession>
+                                                <name>STXBP3-201</name>
+                                                <location>1:107152466-107207670</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                            </clade>
+                                            <clade branch_length="0.001247">
+                                              <name>ENSMLEG00000040893</name>
+                                              <taxonomy>
+                                                <id>9568</id>
+                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                <common_name>Drill</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMLEP00000033407</accession>
+                                                <name>STXBP3-201</name>
+                                                <location>KN973195.1:386193-447149</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -3616,19 +3616,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSAPOG00000011856</name>
-                                          <taxonomy>
-                                            <id>80966</id>
-                                            <scientific_name>Acanthochromis polyacanthus</scientific_name>
-                                            <common_name>Spiny chromis</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSAPOP00000009598</accession>
-                                            <location>MVNR01014590.1:1493-2708</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSAPOG00000015311</name>
                                           <taxonomy>
                                             <id>80966</id>
@@ -3638,6 +3625,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSAPOP00000029431</accession>
                                             <location>MVNR01013138.1:1442-2657</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSAPOG00000011856</name>
+                                          <taxonomy>
+                                            <id>80966</id>
+                                            <scientific_name>Acanthochromis polyacanthus</scientific_name>
+                                            <common_name>Spiny chromis</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSAPOP00000009598</accession>
+                                            <location>MVNR01014590.1:1493-2708</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
                                         </clade>

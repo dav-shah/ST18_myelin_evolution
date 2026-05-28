@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -3425,19 +3425,6 @@
                                                       <duplications>1</duplications>
                                                     </events>
                                                     <clade branch_length="0">
-                                                      <name>ENSRROG00000045534</name>
-                                                      <taxonomy>
-                                                        <id>61622</id>
-                                                        <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                        <common_name>Golden snub-nosed monkey</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSRROP00000045231</accession>
-                                                        <location>KN299193.1:1-16482</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSRROG00000032011</name>
                                                       <taxonomy>
                                                         <id>61622</id>
@@ -3447,6 +3434,19 @@
                                                       <sequence>
                                                         <accession source="Ensembl">ENSRROP00000015675</accession>
                                                         <location>KN298927.1:506249-508291</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSRROG00000045534</name>
+                                                      <taxonomy>
+                                                        <id>61622</id>
+                                                        <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                        <common_name>Golden snub-nosed monkey</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSRROP00000045231</accession>
+                                                        <location>KN299193.1:1-16482</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                                     </clade>
@@ -5657,42 +5657,6 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <confidence type="bootstrap">75</confidence>
-                                              <taxonomy>
-                                                <id>9528</id>
-                                                <scientific_name>Cercopithecinae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSMLEG00000029553</name>
-                                                <taxonomy>
-                                                  <id>9568</id>
-                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                  <common_name>Drill</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMLEP00000010715</accession>
-                                                  <name>PLA2G12B-201</name>
-                                                  <location>KN976156.1:4517306-4555509</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSCATG00000041839</name>
-                                                <taxonomy>
-                                                  <id>9531</id>
-                                                  <scientific_name>Cercocebus atys</scientific_name>
-                                                  <common_name>Sooty mangabey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCATP00000038296</accession>
-                                                  <name>PLA2G12B-201</name>
-                                                  <location>KQ010842.1:7848040-7877935</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <taxonomy>
                                                 <id>9528</id>
                                                 <scientific_name>Cercopithecinae</scientific_name>
@@ -5768,6 +5732,42 @@
                                                   <location>9:58312500-58336930</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">75</confidence>
+                                              <taxonomy>
+                                                <id>9528</id>
+                                                <scientific_name>Cercopithecinae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <name>ENSCATG00000041839</name>
+                                                <taxonomy>
+                                                  <id>9531</id>
+                                                  <scientific_name>Cercocebus atys</scientific_name>
+                                                  <common_name>Sooty mangabey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCATP00000038296</accession>
+                                                  <name>PLA2G12B-201</name>
+                                                  <location>KQ010842.1:7848040-7877935</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSMLEG00000029553</name>
+                                                <taxonomy>
+                                                  <id>9568</id>
+                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                  <common_name>Drill</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMLEP00000010715</accession>
+                                                  <name>PLA2G12B-201</name>
+                                                  <location>KN976156.1:4517306-4555509</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -5851,20 +5851,6 @@
                                                 <common_name>Hominines</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSG00000138308</name>
-                                                <taxonomy>
-                                                  <id>9606</id>
-                                                  <scientific_name>Homo sapiens</scientific_name>
-                                                  <common_name>Human</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSP00000362123</accession>
-                                                  <name>PLA2G12B-201</name>
-                                                  <location>10:72933098-72954845</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSGGOG00000012772</name>
                                                 <taxonomy>
                                                   <id>9595</id>
@@ -5877,6 +5863,20 @@
                                                   <location>10:36811289-36830757</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSG00000138308</name>
+                                                <taxonomy>
+                                                  <id>9606</id>
+                                                  <scientific_name>Homo sapiens</scientific_name>
+                                                  <common_name>Human</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSP00000362123</accession>
+                                                  <name>PLA2G12B-201</name>
+                                                  <location>10:72933098-72954845</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.00221">
@@ -6764,20 +6764,6 @@
                                                   <scientific_name>Panthera</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPPRG00000004913</name>
-                                                  <taxonomy>
-                                                    <id>9691</id>
-                                                    <scientific_name>Panthera pardus</scientific_name>
-                                                    <common_name>Leopard</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPPRP00000010906</accession>
-                                                    <name>PLA2G12B-201</name>
-                                                    <location>KV860283.1:13007218-13040582</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPLOG00000019527</name>
                                                   <taxonomy>
                                                     <id>9689</id>
@@ -6790,6 +6776,20 @@
                                                     <location>D3:52223222-52253452</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPPRG00000004913</name>
+                                                  <taxonomy>
+                                                    <id>9691</id>
+                                                    <scientific_name>Panthera pardus</scientific_name>
+                                                    <common_name>Leopard</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPPRP00000010906</accession>
+                                                    <name>PLA2G12B-201</name>
+                                                    <location>KV860283.1:13007218-13040582</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -4007,19 +4007,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSPFOG00000011362</name>
-                                          <taxonomy>
-                                            <id>48698</id>
-                                            <scientific_name>Poecilia formosa</scientific_name>
-                                            <common_name>Amazon molly</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPFOP00000011403</accession>
-                                            <location>KI519739.1:728674-732594</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPFOG00000011233</name>
                                           <taxonomy>
                                             <id>48698</id>
@@ -4029,6 +4016,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSPFOP00000021345</accession>
                                             <location>KI519739.1:635718-734041</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPFOG00000011362</name>
+                                          <taxonomy>
+                                            <id>48698</id>
+                                            <scientific_name>Poecilia formosa</scientific_name>
+                                            <common_name>Amazon molly</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPFOP00000011403</accession>
+                                            <location>KI519739.1:728674-732594</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
                                         </clade>
@@ -4700,46 +4700,6 @@
                                       <scientific_name>Oncorhynchus</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <confidence type="duplication_confidence_score">1</confidence>
-                                      <taxonomy>
-                                        <id>74940</id>
-                                        <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                        <common_name>Chinook salmon</common_name>
-                                      </taxonomy>
-                                      <events>
-                                        <type>speciation_or_duplication</type>
-                                        <duplications>1</duplications>
-                                      </events>
-                                      <clade branch_length="0">
-                                        <name>ENSOTSG00005016740</name>
-                                        <taxonomy>
-                                          <id>74940</id>
-                                          <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                          <common_name>Chinook salmon</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSOTSP00005035533</accession>
-                                          <name>CDK12-201</name>
-                                          <location>LG23:11038049-11042980</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSOTSG00005078770</name>
-                                        <taxonomy>
-                                          <id>74940</id>
-                                          <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                                          <common_name>Chinook salmon</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSOTSP00005128568</accession>
-                                          <name>brd2b-201</name>
-                                          <location>LG23:11043321-11045058</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <confidence type="bootstrap">91</confidence>
                                       <taxonomy>
                                         <id>8016</id>
@@ -4771,6 +4731,46 @@
                                           <location>2:33750187-33757005</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <confidence type="duplication_confidence_score">1</confidence>
+                                      <taxonomy>
+                                        <id>74940</id>
+                                        <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                        <common_name>Chinook salmon</common_name>
+                                      </taxonomy>
+                                      <events>
+                                        <type>speciation_or_duplication</type>
+                                        <duplications>1</duplications>
+                                      </events>
+                                      <clade branch_length="0">
+                                        <name>ENSOTSG00005078770</name>
+                                        <taxonomy>
+                                          <id>74940</id>
+                                          <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                          <common_name>Chinook salmon</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSOTSP00005128568</accession>
+                                          <name>brd2b-201</name>
+                                          <location>LG23:11043321-11045058</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSOTSG00005016740</name>
+                                        <taxonomy>
+                                          <id>74940</id>
+                                          <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                                          <common_name>Chinook salmon</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSOTSP00005035533</accession>
+                                          <name>CDK12-201</name>
+                                          <location>LG23:11038049-11042980</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -5295,20 +5295,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSNBRG00000003756</name>
-                                          <taxonomy>
-                                            <id>32507</id>
-                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                            <common_name>Lyretail cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSNBRP00000004727</accession>
-                                            <name>brd2b-201</name>
-                                            <location>JH422356.1:941343-942440</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSNBRG00000003729</name>
                                           <taxonomy>
                                             <id>32507</id>
@@ -5319,6 +5305,20 @@
                                             <accession source="Ensembl">ENSNBRP00000004703</accession>
                                             <name>BRD2-201</name>
                                             <location>JH422356.1:933452-939227</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSNBRG00000003756</name>
+                                          <taxonomy>
+                                            <id>32507</id>
+                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                            <common_name>Lyretail cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSNBRP00000004727</accession>
+                                            <name>brd2b-201</name>
+                                            <location>JH422356.1:941343-942440</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
                                         </clade>
@@ -5951,19 +5951,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSAMXG00000017090</name>
-                                    <taxonomy>
-                                      <id>7994</id>
-                                      <scientific_name>Astyanax mexicanus</scientific_name>
-                                      <common_name>Mexican tetra</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSAMXP00000017601</accession>
-                                      <location>18:32617399-32629242</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSAMXG00000040055</name>
                                     <taxonomy>
                                       <id>7994</id>
@@ -5974,6 +5961,19 @@
                                       <accession source="Ensembl">ENSAMXP00000052704</accession>
                                       <name>brd2b-201</name>
                                       <location>18:32637604-32646983</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSAMXG00000017090</name>
+                                    <taxonomy>
+                                      <id>7994</id>
+                                      <scientific_name>Astyanax mexicanus</scientific_name>
+                                      <common_name>Mexican tetra</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSAMXP00000017601</accession>
+                                      <location>18:32617399-32629242</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
                                   </clade>
@@ -8162,44 +8162,6 @@
                                   <clade branch_length="0">
                                     <confidence type="duplication_confidence_score">1</confidence>
                                     <taxonomy>
-                                      <id>9135</id>
-                                      <scientific_name>Serinus canaria</scientific_name>
-                                      <common_name>Common canary</common_name>
-                                    </taxonomy>
-                                    <events>
-                                      <type>speciation_or_duplication</type>
-                                      <duplications>1</duplications>
-                                    </events>
-                                    <clade branch_length="0">
-                                      <name>ENSSCAG00000006885</name>
-                                      <taxonomy>
-                                        <id>9135</id>
-                                        <scientific_name>Serinus canaria</scientific_name>
-                                        <common_name>Common canary</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSCAP00000009043</accession>
-                                        <location>HG009573.1:36894-39557</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <name>ENSSCAG00000006882</name>
-                                      <taxonomy>
-                                        <id>9135</id>
-                                        <scientific_name>Serinus canaria</scientific_name>
-                                        <common_name>Common canary</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSCAP00000009037</accession>
-                                        <location>HG009573.1:16997-24308</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <confidence type="duplication_confidence_score">1</confidence>
-                                    <taxonomy>
                                       <id>59729</id>
                                       <scientific_name>Taeniopygia guttata</scientific_name>
                                       <common_name>Zebra finch</common_name>
@@ -8233,6 +8195,44 @@
                                         <location>RRCB01000076.1:5274-30505</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <confidence type="duplication_confidence_score">1</confidence>
+                                    <taxonomy>
+                                      <id>9135</id>
+                                      <scientific_name>Serinus canaria</scientific_name>
+                                      <common_name>Common canary</common_name>
+                                    </taxonomy>
+                                    <events>
+                                      <type>speciation_or_duplication</type>
+                                      <duplications>1</duplications>
+                                    </events>
+                                    <clade branch_length="0">
+                                      <name>ENSSCAG00000006885</name>
+                                      <taxonomy>
+                                        <id>9135</id>
+                                        <scientific_name>Serinus canaria</scientific_name>
+                                        <common_name>Common canary</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSCAP00000009043</accession>
+                                        <location>HG009573.1:36894-39557</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSSCAG00000006882</name>
+                                      <taxonomy>
+                                        <id>9135</id>
+                                        <scientific_name>Serinus canaria</scientific_name>
+                                        <common_name>Common canary</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSCAP00000009037</accession>
+                                        <location>HG009573.1:16997-24308</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                                     </clade>
                                   </clade>
                                 </clade>
@@ -9202,20 +9202,6 @@
                                           <common_name>Gray wolf</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSCAFG00845018726</name>
-                                          <taxonomy>
-                                            <id>9615</id>
-                                            <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                            <common_name>Dog</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCAFP00845025912</accession>
-                                            <name>BRD2-201</name>
-                                            <location>12:2864927-2876950</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCAFG00020002542</name>
                                           <taxonomy>
                                             <id>286419</id>
@@ -9228,6 +9214,20 @@
                                             <location>QKWQ01001619.1:2535043-2542194</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCAFG00845018726</name>
+                                          <taxonomy>
+                                            <id>9615</id>
+                                            <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                            <common_name>Dog</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCAFP00845025912</accession>
+                                            <name>BRD2-201</name>
+                                            <location>12:2864927-2876950</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.006234">
@@ -11049,19 +11049,6 @@
                                   <common_name>Cattle</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSBGRG00000021854</name>
-                                  <taxonomy>
-                                    <id>30521</id>
-                                    <scientific_name>Bos grunniens</scientific_name>
-                                    <common_name>Domestic yak</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSBGRP00000034936</accession>
-                                    <location>8:1705847-1729700</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSBMUG00000012134</name>
                                   <taxonomy>
                                     <id>72004</id>
@@ -11073,6 +11060,19 @@
                                     <location>JH882243.1:734958-757376</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSBGRG00000021854</name>
+                                  <taxonomy>
+                                    <id>30521</id>
+                                    <scientific_name>Bos grunniens</scientific_name>
+                                    <common_name>Domestic yak</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSBGRP00000034936</accession>
+                                    <location>8:1705847-1729700</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0.034196">

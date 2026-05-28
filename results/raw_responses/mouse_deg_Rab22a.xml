@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -347,6 +347,41 @@
                               <common_name>Perching birds</common_name>
                             </taxonomy>
                             <clade branch_length="0">
+                              <confidence type="bootstrap">10</confidence>
+                              <taxonomy>
+                                <id>175121</id>
+                                <scientific_name>Passeroidea</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.010765">
+                                <name>ENSSCAG00000015354</name>
+                                <taxonomy>
+                                  <id>9135</id>
+                                  <scientific_name>Serinus canaria</scientific_name>
+                                  <common_name>Common canary</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSCAP00000021348</accession>
+                                  <name>RAB22A-201</name>
+                                  <location>HG009230.1:10055178-10066968</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
+                              </clade>
+                              <clade branch_length="0.014485">
+                                <name>ENSTGUG00000026289</name>
+                                <taxonomy>
+                                  <id>59729</id>
+                                  <scientific_name>Taeniopygia guttata</scientific_name>
+                                  <common_name>Zebra finch</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSTGUP00000037081</accession>
+                                  <name>RAB22A-202</name>
+                                  <location>20:11728157-11748221</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
                               <confidence type="bootstrap">2</confidence>
                               <taxonomy>
                                 <id>9126</id>
@@ -380,41 +415,6 @@
                                   <location>JH739946.1:1654021-1664134</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">geospiza_fortis</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <confidence type="bootstrap">10</confidence>
-                              <taxonomy>
-                                <id>175121</id>
-                                <scientific_name>Passeroidea</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0.010765">
-                                <name>ENSSCAG00000015354</name>
-                                <taxonomy>
-                                  <id>9135</id>
-                                  <scientific_name>Serinus canaria</scientific_name>
-                                  <common_name>Common canary</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSCAP00000021348</accession>
-                                  <name>RAB22A-201</name>
-                                  <location>HG009230.1:10055178-10066968</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                              </clade>
-                              <clade branch_length="0.014485">
-                                <name>ENSTGUG00000026289</name>
-                                <taxonomy>
-                                  <id>59729</id>
-                                  <scientific_name>Taeniopygia guttata</scientific_name>
-                                  <common_name>Zebra finch</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSTGUP00000037081</accession>
-                                  <name>RAB22A-202</name>
-                                  <location>20:11728157-11748221</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
                               </clade>
                             </clade>
                           </clade>
@@ -935,10 +935,101 @@
                                         </taxonomy>
                                         <clade branch_length="0">
                                           <taxonomy>
+                                            <id>542827</id>
+                                            <scientific_name>Rhinopithecus</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSRROG00000043562</name>
+                                            <taxonomy>
+                                              <id>61622</id>
+                                              <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                              <common_name>Golden snub-nosed monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSRROP00000040617</accession>
+                                              <name>RAB22A-201</name>
+                                              <location>KN295893.1:1748505-1802640</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSRBIG00000037689</name>
+                                            <taxonomy>
+                                              <id>61621</id>
+                                              <scientific_name>Rhinopithecus bieti</scientific_name>
+                                              <common_name>Black snub-nosed monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSRBIP00000027637</accession>
+                                              <name>RAB22A-201</name>
+                                              <location>MCGX01011938.1:4384156-4439783</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <taxonomy>
                                             <id>9528</id>
                                             <scientific_name>Cercopithecinae</scientific_name>
                                             <common_name>Old World monkeys</common_name>
                                           </taxonomy>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">15</confidence>
+                                              <taxonomy>
+                                                <id>9539</id>
+                                                <scientific_name>Macaca</scientific_name>
+                                                <common_name>Macaques</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <name>ENSMNEG00000028401</name>
+                                                <taxonomy>
+                                                  <id>9545</id>
+                                                  <scientific_name>Macaca nemestrina</scientific_name>
+                                                  <common_name>Pig-tailed macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMNEP00000007649</accession>
+                                                  <name>RAB22A-202</name>
+                                                  <location>KQ008039.1:6136392-6188026</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                              </clade>
+                                              <clade branch_length="0.002075">
+                                                <name>ENSMFAG00000044247</name>
+                                                <taxonomy>
+                                                  <id>9541</id>
+                                                  <scientific_name>Macaca fascicularis</scientific_name>
+                                                  <common_name>Crab-eating macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMFAP00000025512</accession>
+                                                  <name>RAB22A-201</name>
+                                                  <location>10:90741095-90794949</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCATG00000011350</name>
+                                              <taxonomy>
+                                                <id>9531</id>
+                                                <scientific_name>Cercocebus atys</scientific_name>
+                                                <common_name>Sooty mangabey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCATP00000002667</accession>
+                                                <name>RAB22A-202</name>
+                                                <location>KQ012863.1:2204387-2257751</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                            </clade>
+                                          </clade>
                                           <clade branch_length="0">
                                             <confidence type="bootstrap">3</confidence>
                                             <taxonomy>
@@ -997,97 +1088,6 @@
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                             </clade>
                                           </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <confidence type="bootstrap">15</confidence>
-                                              <taxonomy>
-                                                <id>9539</id>
-                                                <scientific_name>Macaca</scientific_name>
-                                                <common_name>Macaques</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSMNEG00000028401</name>
-                                                <taxonomy>
-                                                  <id>9545</id>
-                                                  <scientific_name>Macaca nemestrina</scientific_name>
-                                                  <common_name>Pig-tailed macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMNEP00000007649</accession>
-                                                  <name>RAB22A-202</name>
-                                                  <location>KQ008039.1:6136392-6188026</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                              </clade>
-                                              <clade branch_length="0.002075">
-                                                <name>ENSMFAG00000044247</name>
-                                                <taxonomy>
-                                                  <id>9541</id>
-                                                  <scientific_name>Macaca fascicularis</scientific_name>
-                                                  <common_name>Crab-eating macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMFAP00000025512</accession>
-                                                  <name>RAB22A-201</name>
-                                                  <location>10:90741095-90794949</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSCATG00000011350</name>
-                                              <taxonomy>
-                                                <id>9531</id>
-                                                <scientific_name>Cercocebus atys</scientific_name>
-                                                <common_name>Sooty mangabey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCATP00000002667</accession>
-                                                <name>RAB22A-202</name>
-                                                <location>KQ012863.1:2204387-2257751</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                            </clade>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <taxonomy>
-                                            <id>542827</id>
-                                            <scientific_name>Rhinopithecus</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSRBIG00000037689</name>
-                                            <taxonomy>
-                                              <id>61621</id>
-                                              <scientific_name>Rhinopithecus bieti</scientific_name>
-                                              <common_name>Black snub-nosed monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSRBIP00000027637</accession>
-                                              <name>RAB22A-201</name>
-                                              <location>MCGX01011938.1:4384156-4439783</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSRROG00000043562</name>
-                                            <taxonomy>
-                                              <id>61622</id>
-                                              <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                              <common_name>Golden snub-nosed monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSRROP00000040617</accession>
-                                              <name>RAB22A-201</name>
-                                              <location>KN295893.1:1748505-1802640</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                          </clade>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.002078">
@@ -1112,20 +1112,6 @@
                                               <common_name>Chimpanzees</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPPAG00000030833</name>
-                                              <taxonomy>
-                                                <id>9597</id>
-                                                <scientific_name>Pan paniscus</scientific_name>
-                                                <common_name>Bonobo</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPPAP00000015395</accession>
-                                                <name>RAB22A-201</name>
-                                                <location>20:55929801-55983009</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPTRG00000044969</name>
                                               <taxonomy>
                                                 <id>9598</id>
@@ -1138,6 +1124,20 @@
                                                 <location>20:60325693-60385036</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPPAG00000030833</name>
+                                              <taxonomy>
+                                                <id>9597</id>
+                                                <scientific_name>Pan paniscus</scientific_name>
+                                                <common_name>Bonobo</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPPAP00000015395</accession>
+                                                <name>RAB22A-201</name>
+                                                <location>20:55929801-55983009</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0">
@@ -2064,20 +2064,6 @@
                                   <scientific_name>Marmotini</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSUPAG00010012586</name>
-                                  <taxonomy>
-                                    <id>9999</id>
-                                    <scientific_name>Urocitellus parryii</scientific_name>
-                                    <common_name>Arctic ground squirrel</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSUPAP00010015757</accession>
-                                    <name>RAB22A-201</name>
-                                    <location>QVIC01000538.1:1031230-1116176</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSSTOG00000001120</name>
                                   <taxonomy>
                                     <id>43179</id>
@@ -2090,6 +2076,20 @@
                                     <location>JH393340.1:907400-963488</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSUPAG00010012586</name>
+                                  <taxonomy>
+                                    <id>9999</id>
+                                    <scientific_name>Urocitellus parryii</scientific_name>
+                                    <common_name>Arctic ground squirrel</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSUPAP00010015757</accession>
+                                    <name>RAB22A-201</name>
+                                    <location>QVIC01000538.1:1031230-1116176</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0.00479">
@@ -2707,20 +2707,6 @@
                                       <scientific_name>Panthera</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPTIG00000007752</name>
-                                      <taxonomy>
-                                        <id>74533</id>
-                                        <scientific_name>Panthera tigris altaica</scientific_name>
-                                        <common_name>Tiger</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPTIP00000005556</accession>
-                                        <name>RAB22A-201</name>
-                                        <location>KE721849.1:4852322-4912013</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPPRG00000016807</name>
                                       <taxonomy>
                                         <id>9691</id>
@@ -2733,6 +2719,20 @@
                                         <location>KV860377.1:5806837-5868027</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPTIG00000007752</name>
+                                      <taxonomy>
+                                        <id>74533</id>
+                                        <scientific_name>Panthera tigris altaica</scientific_name>
+                                        <common_name>Tiger</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPTIP00000005556</accession>
+                                        <name>RAB22A-201</name>
+                                        <location>KE721849.1:4852322-4912013</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0">
@@ -3502,20 +3502,6 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
-                                                    <name>ENSPLAG00000018718</name>
-                                                    <taxonomy>
-                                                      <id>48699</id>
-                                                      <scientific_name>Poecilia latipinna</scientific_name>
-                                                      <common_name>Sailfin molly</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPLAP00000028917</accession>
-                                                      <name>rab22a-201</name>
-                                                      <location>KQ546485.1:2130-11088</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPLAG00000017232</name>
                                                     <taxonomy>
                                                       <id>48699</id>
@@ -3526,6 +3512,20 @@
                                                       <accession source="Ensembl">ENSPLAP00000013685</accession>
                                                       <name>rab22a-202</name>
                                                       <location>KQ546406.1:200808-208879</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPLAG00000018718</name>
+                                                    <taxonomy>
+                                                      <id>48699</id>
+                                                      <scientific_name>Poecilia latipinna</scientific_name>
+                                                      <common_name>Sailfin molly</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPLAP00000028917</accession>
+                                                      <name>rab22a-201</name>
+                                                      <location>KQ546485.1:2130-11088</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                                   </clade>

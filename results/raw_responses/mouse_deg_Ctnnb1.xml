@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -119,19 +119,6 @@
                   <duplications>1</duplications>
                 </events>
                 <clade branch_length="0">
-                  <name>ENSPMAG00000009742</name>
-                  <taxonomy>
-                    <id>7757</id>
-                    <scientific_name>Petromyzon marinus</scientific_name>
-                    <common_name>Lamprey</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSPMAP00000010710</accession>
-                    <location>GL476415:727007-752908</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
-                </clade>
-                <clade branch_length="0">
                   <name>ENSPMAG00000008477</name>
                   <taxonomy>
                     <id>7757</id>
@@ -141,6 +128,19 @@
                   <sequence>
                     <accession source="Ensembl">ENSPMAP00000009331</accession>
                     <location>GL477332:178494-238170</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
+                </clade>
+                <clade branch_length="0">
+                  <name>ENSPMAG00000009742</name>
+                  <taxonomy>
+                    <id>7757</id>
+                    <scientific_name>Petromyzon marinus</scientific_name>
+                    <common_name>Lamprey</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSPMAP00000010710</accession>
+                    <location>GL476415:727007-752908</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
                 </clade>
@@ -4562,41 +4562,6 @@
                                         <scientific_name>Salmoninae</scientific_name>
                                         <common_name>Trouts, salmons &amp; chars</common_name>
                                       </taxonomy>
-                                      <clade branch_length="0.005222">
-                                        <name>ENSOKIG00005035058</name>
-                                        <taxonomy>
-                                          <id>8019</id>
-                                          <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                          <common_name>Coho salmon</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSOKIP00005081519</accession>
-                                          <name>ctnnb1-202</name>
-                                          <location>ML762279.1:1075366-1108312</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                                      </clade>
-                                      <clade branch_length="0.022286">
-                                        <name>ENSHHUG00000020870</name>
-                                        <taxonomy>
-                                          <id>62062</id>
-                                          <scientific_name>Hucho hucho</scientific_name>
-                                          <common_name>Huchen</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSHHUP00000033112</accession>
-                                          <name>ctnnb1-202</name>
-                                          <location>QNTS01003319.1:76738-85261</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <taxonomy>
-                                        <id>504568</id>
-                                        <scientific_name>Salmoninae</scientific_name>
-                                        <common_name>Trouts, salmons &amp; chars</common_name>
-                                      </taxonomy>
                                       <clade branch_length="0.00409">
                                         <name>ENSOKIG00005022993</name>
                                         <taxonomy>
@@ -4622,6 +4587,41 @@
                                           <accession source="Ensembl">ENSHHUP00000041462</accession>
                                           <name>ctnnb1-202</name>
                                           <location>QNTS01006536.1:32665-38550</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <taxonomy>
+                                        <id>504568</id>
+                                        <scientific_name>Salmoninae</scientific_name>
+                                        <common_name>Trouts, salmons &amp; chars</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.005222">
+                                        <name>ENSOKIG00005035058</name>
+                                        <taxonomy>
+                                          <id>8019</id>
+                                          <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                          <common_name>Coho salmon</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSOKIP00005081519</accession>
+                                          <name>ctnnb1-202</name>
+                                          <location>ML762279.1:1075366-1108312</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                      </clade>
+                                      <clade branch_length="0.022286">
+                                        <name>ENSHHUG00000020870</name>
+                                        <taxonomy>
+                                          <id>62062</id>
+                                          <scientific_name>Hucho hucho</scientific_name>
+                                          <common_name>Huchen</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSHHUP00000033112</accession>
+                                          <name>ctnnb1-202</name>
+                                          <location>QNTS01003319.1:76738-85261</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                       </clade>

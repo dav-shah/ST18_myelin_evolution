@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.5849</confidence>
       <taxonomy>
@@ -603,20 +603,6 @@
                                           <common_name>Chimpanzees</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPPAG00000019250</name>
-                                          <taxonomy>
-                                            <id>9597</id>
-                                            <scientific_name>Pan paniscus</scientific_name>
-                                            <common_name>Bonobo</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPPAP00000004599</accession>
-                                            <name>FXYD4-201</name>
-                                            <location>10:43536179-43539001</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPTRG00000002445</name>
                                           <taxonomy>
                                             <id>9598</id>
@@ -629,6 +615,20 @@
                                             <location>10:45189966-45192788</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPPAG00000019250</name>
+                                          <taxonomy>
+                                            <id>9597</id>
+                                            <scientific_name>Pan paniscus</scientific_name>
+                                            <common_name>Bonobo</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPPAP00000004599</accession>
+                                            <name>FXYD4-201</name>
+                                            <location>10:43536179-43539001</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.00567">
@@ -823,20 +823,6 @@
                                         <scientific_name>Rhinopithecus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSRBIG00000021441</name>
-                                        <taxonomy>
-                                          <id>61621</id>
-                                          <scientific_name>Rhinopithecus bieti</scientific_name>
-                                          <common_name>Black snub-nosed monkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSRBIP00000004686</accession>
-                                          <name>FXYD4-201</name>
-                                          <location>MCGX01011063.1:393328-399617</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSRROG00000039691</name>
                                         <taxonomy>
                                           <id>61622</id>
@@ -849,6 +835,20 @@
                                           <location>KN297540.1:386367-389668</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSRBIG00000021441</name>
+                                        <taxonomy>
+                                          <id>61621</id>
+                                          <scientific_name>Rhinopithecus bieti</scientific_name>
+                                          <common_name>Black snub-nosed monkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSRBIP00000004686</accession>
+                                          <name>FXYD4-201</name>
+                                          <location>MCGX01011063.1:393328-399617</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -1330,19 +1330,6 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
-                                      <name>ENSVVUG00000013139</name>
-                                      <taxonomy>
-                                        <id>9627</id>
-                                        <scientific_name>Vulpes vulpes</scientific_name>
-                                        <common_name>Red fox</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSVVUP00000017885</accession>
-                                        <location>NBDQ01000108.1:984566-984932</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSVVUG00000004142</name>
                                       <taxonomy>
                                         <id>9627</id>
@@ -1352,6 +1339,19 @@
                                       <sequence>
                                         <accession source="Ensembl">ENSVVUP00000005273</accession>
                                         <location>NBDQ01000047.1:359602-359968</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSVVUG00000013139</name>
+                                      <taxonomy>
+                                        <id>9627</id>
+                                        <scientific_name>Vulpes vulpes</scientific_name>
+                                        <common_name>Red fox</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSVVUP00000017885</accession>
+                                        <location>NBDQ01000108.1:984566-984932</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
                                     </clade>
@@ -1735,6 +1735,148 @@
                           </taxonomy>
                           <clade branch_length="0">
                             <taxonomy>
+                              <id>314145</id>
+                              <scientific_name>Laurasiatheria</scientific_name>
+                              <common_name>Laurasiatherian mammals</common_name>
+                            </taxonomy>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>314145</id>
+                                <scientific_name>Laurasiatheria</scientific_name>
+                                <common_name>Laurasiatherian mammals</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.007677">
+                                <confidence type="bootstrap">8</confidence>
+                                <taxonomy>
+                                  <id>91561</id>
+                                  <scientific_name>Artiodactyla</scientific_name>
+                                  <common_name>Cetaceans and Even-toed ungulates</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.034104">
+                                  <confidence type="bootstrap">82</confidence>
+                                  <taxonomy>
+                                    <id>35497</id>
+                                    <scientific_name>Suina</scientific_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.02131">
+                                    <name>ENSCWAG00000000022</name>
+                                    <taxonomy>
+                                      <id>51154</id>
+                                      <scientific_name>Catagonus wagneri</scientific_name>
+                                      <common_name>Chacoan peccary</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCWAP00000000041</accession>
+                                      <name>FXYD3-201</name>
+                                      <location>PVHT020000178.1:3303362-3306832</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
+                                  </clade>
+                                  <clade branch_length="0.059599">
+                                    <name>ENSSSCG00000024666</name>
+                                    <taxonomy>
+                                      <id>9823</id>
+                                      <scientific_name>Sus scrofa reference breed</scientific_name>
+                                      <common_name>Pig</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSSCP00000053131</accession>
+                                      <name>FXYD3-202</name>
+                                      <location>6:44647466-44654374</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sus_scrofa</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.074015">
+                                  <name>ENSCDRG00005009383</name>
+                                  <taxonomy>
+                                    <id>9838</id>
+                                    <scientific_name>Camelus dromedarius</scientific_name>
+                                    <common_name>Arabian camel</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCDRP00005013372</accession>
+                                    <name>FXYD3-201</name>
+                                    <location>9:16718751-16724832</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.036177">
+                                <confidence type="bootstrap">100</confidence>
+                                <taxonomy>
+                                  <id>9789</id>
+                                  <scientific_name>Equus</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0">
+                                  <name>ENSEASG00005027984</name>
+                                  <taxonomy>
+                                    <id>9793</id>
+                                    <scientific_name>Equus asinus reference breed</scientific_name>
+                                    <common_name>Donkey</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSEASP00005047083</accession>
+                                    <name>FXYD3-201</name>
+                                    <location>26:6441243-6445357</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSECAG00000016498</name>
+                                  <taxonomy>
+                                    <id>9796</id>
+                                    <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                    <common_name>Horse</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSECAP00000014141</accession>
+                                    <name>FXYD3-202</name>
+                                    <location>10:6406697-6414800</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
+                                </clade>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.03428">
+                              <confidence type="bootstrap">64</confidence>
+                              <taxonomy>
+                                <id>9397</id>
+                                <scientific_name>Chiroptera</scientific_name>
+                                <common_name>Bats</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.042204">
+                                <name>ENSPVAG00000000496</name>
+                                <taxonomy>
+                                  <id>132908</id>
+                                  <scientific_name>Pteropus vampyrus</scientific_name>
+                                  <common_name>Megabat</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSPVAP00000000465</accession>
+                                  <name>FXYD3-201</name>
+                                  <location>GeneScaffold_514:98645-101555</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
+                              </clade>
+                              <clade branch_length="0.047734">
+                                <name>ENSMLUG00000006421</name>
+                                <taxonomy>
+                                  <id>59463</id>
+                                  <scientific_name>Myotis lucifugus</scientific_name>
+                                  <common_name>Microbat</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSMLUP00000005867</accession>
+                                  <name>FXYD3-201</name>
+                                  <location>GL430011:1883850-1886701</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
+                              </clade>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
+                            <taxonomy>
                               <id>314146</id>
                               <scientific_name>Euarchontoglires</scientific_name>
                               <common_name>Primates and Rodents</common_name>
@@ -2075,19 +2217,6 @@
                                             <common_name>Chimpanzees</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPPAG00000017820</name>
-                                            <taxonomy>
-                                              <id>9597</id>
-                                              <scientific_name>Pan paniscus</scientific_name>
-                                              <common_name>Bonobo</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPPAP00000004206</accession>
-                                              <location>19:40800225-40807996</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPTRG00000010829</name>
                                             <taxonomy>
                                               <id>9598</id>
@@ -2100,6 +2229,19 @@
                                               <location>19:37060392-37070747</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPPAG00000017820</name>
+                                            <taxonomy>
+                                              <id>9597</id>
+                                              <scientific_name>Pan paniscus</scientific_name>
+                                              <common_name>Bonobo</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPPAP00000004206</accession>
+                                              <location>19:40800225-40807996</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0">
@@ -2175,6 +2317,85 @@
                                       <common_name>Old World monkeys</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
+                                      <taxonomy>
+                                        <id>9528</id>
+                                        <scientific_name>Cercopithecinae</scientific_name>
+                                        <common_name>Old World monkeys</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.005849">
+                                        <confidence type="bootstrap">39</confidence>
+                                        <taxonomy>
+                                          <id>9539</id>
+                                          <scientific_name>Macaca</scientific_name>
+                                          <common_name>Macaques</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.005935">
+                                          <confidence type="bootstrap">69</confidence>
+                                          <taxonomy>
+                                            <id>9539</id>
+                                            <scientific_name>Macaca</scientific_name>
+                                            <common_name>Macaques</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSMFAG00000003734</name>
+                                            <taxonomy>
+                                              <id>9541</id>
+                                              <scientific_name>Macaca fascicularis</scientific_name>
+                                              <common_name>Crab-eating macaque</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMFAP00000034529</accession>
+                                              <name>FXYD3-203</name>
+                                              <location>19:34777625-34786319</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSMNEG00000035253</name>
+                                            <taxonomy>
+                                              <id>9545</id>
+                                              <scientific_name>Macaca nemestrina</scientific_name>
+                                              <common_name>Pig-tailed macaque</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMNEP00000023328</accession>
+                                              <name>FXYD3-203</name>
+                                              <location>KQ005702.1:7949931-7958849</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.005839">
+                                          <name>ENSMMUG00000022127</name>
+                                          <taxonomy>
+                                            <id>9544</id>
+                                            <scientific_name>Macaca mulatta</scientific_name>
+                                            <common_name>Macaque</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSMMUP00000055343</accession>
+                                            <name>FXYD3-201</name>
+                                            <location>19:34543672-34549747</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.00584">
+                                        <name>ENSCSAG00000004556</name>
+                                        <taxonomy>
+                                          <id>60711</id>
+                                          <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                          <common_name>Vervet-AGM</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCSAP00000000886</accession>
+                                          <name>FXYD3-201</name>
+                                          <location>6:30052066-30056026</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <confidence type="bootstrap">35</confidence>
                                       <taxonomy>
                                         <id>9528</id>
@@ -2232,85 +2453,6 @@
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                       </clade>
                                     </clade>
-                                    <clade branch_length="0">
-                                      <taxonomy>
-                                        <id>9528</id>
-                                        <scientific_name>Cercopithecinae</scientific_name>
-                                        <common_name>Old World monkeys</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.005849">
-                                        <confidence type="bootstrap">39</confidence>
-                                        <taxonomy>
-                                          <id>9539</id>
-                                          <scientific_name>Macaca</scientific_name>
-                                          <common_name>Macaques</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.005935">
-                                          <confidence type="bootstrap">69</confidence>
-                                          <taxonomy>
-                                            <id>9539</id>
-                                            <scientific_name>Macaca</scientific_name>
-                                            <common_name>Macaques</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSMNEG00000035253</name>
-                                            <taxonomy>
-                                              <id>9545</id>
-                                              <scientific_name>Macaca nemestrina</scientific_name>
-                                              <common_name>Pig-tailed macaque</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMNEP00000023328</accession>
-                                              <name>FXYD3-203</name>
-                                              <location>KQ005702.1:7949931-7958849</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <name>ENSMFAG00000003734</name>
-                                            <taxonomy>
-                                              <id>9541</id>
-                                              <scientific_name>Macaca fascicularis</scientific_name>
-                                              <common_name>Crab-eating macaque</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMFAP00000034529</accession>
-                                              <name>FXYD3-203</name>
-                                              <location>19:34777625-34786319</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.005839">
-                                          <name>ENSMMUG00000022127</name>
-                                          <taxonomy>
-                                            <id>9544</id>
-                                            <scientific_name>Macaca mulatta</scientific_name>
-                                            <common_name>Macaque</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSMMUP00000055343</accession>
-                                            <name>FXYD3-201</name>
-                                            <location>19:34543672-34549747</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.00584">
-                                        <name>ENSCSAG00000004556</name>
-                                        <taxonomy>
-                                          <id>60711</id>
-                                          <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                          <common_name>Vervet-AGM</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCSAP00000000886</accession>
-                                          <name>FXYD3-201</name>
-                                          <location>6:30052066-30056026</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                      </clade>
-                                    </clade>
                                   </clade>
                                   <clade branch_length="0.005835">
                                     <confidence type="bootstrap">82</confidence>
@@ -2351,148 +2493,6 @@
                               </clade>
                             </clade>
                           </clade>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>314145</id>
-                              <scientific_name>Laurasiatheria</scientific_name>
-                              <common_name>Laurasiatherian mammals</common_name>
-                            </taxonomy>
-                            <clade branch_length="0">
-                              <taxonomy>
-                                <id>314145</id>
-                                <scientific_name>Laurasiatheria</scientific_name>
-                                <common_name>Laurasiatherian mammals</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.007677">
-                                <confidence type="bootstrap">8</confidence>
-                                <taxonomy>
-                                  <id>91561</id>
-                                  <scientific_name>Artiodactyla</scientific_name>
-                                  <common_name>Cetaceans and Even-toed ungulates</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.034104">
-                                  <confidence type="bootstrap">82</confidence>
-                                  <taxonomy>
-                                    <id>35497</id>
-                                    <scientific_name>Suina</scientific_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.02131">
-                                    <name>ENSCWAG00000000022</name>
-                                    <taxonomy>
-                                      <id>51154</id>
-                                      <scientific_name>Catagonus wagneri</scientific_name>
-                                      <common_name>Chacoan peccary</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCWAP00000000041</accession>
-                                      <name>FXYD3-201</name>
-                                      <location>PVHT020000178.1:3303362-3306832</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
-                                  </clade>
-                                  <clade branch_length="0.059599">
-                                    <name>ENSSSCG00000024666</name>
-                                    <taxonomy>
-                                      <id>9823</id>
-                                      <scientific_name>Sus scrofa reference breed</scientific_name>
-                                      <common_name>Pig</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSSCP00000053131</accession>
-                                      <name>FXYD3-202</name>
-                                      <location>6:44647466-44654374</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sus_scrofa</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.074015">
-                                  <name>ENSCDRG00005009383</name>
-                                  <taxonomy>
-                                    <id>9838</id>
-                                    <scientific_name>Camelus dromedarius</scientific_name>
-                                    <common_name>Arabian camel</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCDRP00005013372</accession>
-                                    <name>FXYD3-201</name>
-                                    <location>9:16718751-16724832</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.036177">
-                                <confidence type="bootstrap">100</confidence>
-                                <taxonomy>
-                                  <id>9789</id>
-                                  <scientific_name>Equus</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0">
-                                  <name>ENSECAG00000016498</name>
-                                  <taxonomy>
-                                    <id>9796</id>
-                                    <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                    <common_name>Horse</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSECAP00000014141</accession>
-                                    <name>FXYD3-202</name>
-                                    <location>10:6406697-6414800</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                                </clade>
-                                <clade branch_length="0">
-                                  <name>ENSEASG00005027984</name>
-                                  <taxonomy>
-                                    <id>9793</id>
-                                    <scientific_name>Equus asinus reference breed</scientific_name>
-                                    <common_name>Donkey</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSEASP00005047083</accession>
-                                    <name>FXYD3-201</name>
-                                    <location>26:6441243-6445357</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                                </clade>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.03428">
-                              <confidence type="bootstrap">64</confidence>
-                              <taxonomy>
-                                <id>9397</id>
-                                <scientific_name>Chiroptera</scientific_name>
-                                <common_name>Bats</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.042204">
-                                <name>ENSPVAG00000000496</name>
-                                <taxonomy>
-                                  <id>132908</id>
-                                  <scientific_name>Pteropus vampyrus</scientific_name>
-                                  <common_name>Megabat</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSPVAP00000000465</accession>
-                                  <name>FXYD3-201</name>
-                                  <location>GeneScaffold_514:98645-101555</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pteropus_vampyrus</property>
-                              </clade>
-                              <clade branch_length="0.047734">
-                                <name>ENSMLUG00000006421</name>
-                                <taxonomy>
-                                  <id>59463</id>
-                                  <scientific_name>Myotis lucifugus</scientific_name>
-                                  <common_name>Microbat</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSMLUP00000005867</accession>
-                                  <name>FXYD3-201</name>
-                                  <location>GL430011:1883850-1886701</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                              </clade>
-                            </clade>
-                          </clade>
                         </clade>
                         <clade branch_length="0.017297">
                           <taxonomy>
@@ -2500,149 +2500,6 @@
                             <scientific_name>Boreoeutheria</scientific_name>
                             <common_name>Placental mammals</common_name>
                           </taxonomy>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">1</confidence>
-                            <taxonomy>
-                              <id>314146</id>
-                              <scientific_name>Euarchontoglires</scientific_name>
-                              <common_name>Primates and Rodents</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.047274">
-                              <confidence type="bootstrap">30</confidence>
-                              <taxonomy>
-                                <id>376915</id>
-                                <scientific_name>Lemuriformes</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0.010771">
-                                <confidence type="bootstrap">40</confidence>
-                                <taxonomy>
-                                  <id>376915</id>
-                                  <scientific_name>Lemuriformes</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0.033271">
-                                  <name>ENSPSMG00000024216</name>
-                                  <taxonomy>
-                                    <id>1328070</id>
-                                    <scientific_name>Prolemur simus</scientific_name>
-                                    <common_name>Greater bamboo lemur</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPSMP00000035124</accession>
-                                    <name>FXYD3-201</name>
-                                    <location>MPIZ01000185.1:136794-139578</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
-                                </clade>
-                                <clade branch_length="0.061568">
-                                  <name>ENSPCOG00000021508</name>
-                                  <taxonomy>
-                                    <id>379532</id>
-                                    <scientific_name>Propithecus coquereli</scientific_name>
-                                    <common_name>Coquerel's sifaka</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPCOP00000019151</accession>
-                                    <name>FXYD3-202</name>
-                                    <location>KQ023269.1:1001680-1004750</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.041979">
-                                <name>ENSMICG00000044563</name>
-                                <taxonomy>
-                                  <id>30608</id>
-                                  <scientific_name>Microcebus murinus</scientific_name>
-                                  <common_name>Mouse Lemur</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSMICP00000041511</accession>
-                                  <name>FXYD3-202</name>
-                                  <location>22:25777392-25782909</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.075198">
-                              <confidence type="bootstrap">34</confidence>
-                              <taxonomy>
-                                <id>33550</id>
-                                <scientific_name>Hystricomorpha</scientific_name>
-                                <common_name>Guinea pigs and others</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.001234">
-                                <confidence type="bootstrap">37</confidence>
-                                <taxonomy>
-                                  <id>33550</id>
-                                  <scientific_name>Hystricomorpha</scientific_name>
-                                  <common_name>Guinea pigs and others</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.013834">
-                                  <confidence type="bootstrap">54</confidence>
-                                  <taxonomy>
-                                    <id>33550</id>
-                                    <scientific_name>Hystricomorpha</scientific_name>
-                                    <common_name>Guinea pigs and others</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.00533">
-                                    <name>ENSCLAG00000014308</name>
-                                    <taxonomy>
-                                      <id>34839</id>
-                                      <scientific_name>Chinchilla lanigera</scientific_name>
-                                      <common_name>Long-tailed chinchilla</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCLAP00000020882</accession>
-                                      <name>FXYD3-201</name>
-                                      <location>JH721928.1:4436334-4444315</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
-                                  </clade>
-                                  <clade branch_length="0.056322">
-                                    <name>ENSCPOG00000002940</name>
-                                    <taxonomy>
-                                      <id>10141</id>
-                                      <scientific_name>Cavia porcellus</scientific_name>
-                                      <common_name>Guinea Pig</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCPOP00000016151</accession>
-                                      <name>FXYD3-201</name>
-                                      <location>DS562911.1:479337-485921</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cavia_porcellus</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.036529">
-                                  <name>ENSODEG00000014504</name>
-                                  <taxonomy>
-                                    <id>10160</id>
-                                    <scientific_name>Octodon degus</scientific_name>
-                                    <common_name>Degu</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSODEP00000019650</accession>
-                                    <name>Fxyd3-201</name>
-                                    <location>JH651598.1:6467348-6469996</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.096345">
-                                <name>ENSHGLG00000015814</name>
-                                <taxonomy>
-                                  <id>10181</id>
-                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                  <common_name>Naked mole-rat female</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHGLP00000022170</accession>
-                                  <location>28:26578146-26591476</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                              </clade>
-                            </clade>
-                          </clade>
                           <clade branch_length="0">
                             <taxonomy>
                               <id>314145</id>
@@ -2890,6 +2747,149 @@
                                   <location>GeneScaffold_426:301-1742</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
+                              </clade>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
+                            <confidence type="bootstrap">1</confidence>
+                            <taxonomy>
+                              <id>314146</id>
+                              <scientific_name>Euarchontoglires</scientific_name>
+                              <common_name>Primates and Rodents</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.047274">
+                              <confidence type="bootstrap">30</confidence>
+                              <taxonomy>
+                                <id>376915</id>
+                                <scientific_name>Lemuriformes</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.010771">
+                                <confidence type="bootstrap">40</confidence>
+                                <taxonomy>
+                                  <id>376915</id>
+                                  <scientific_name>Lemuriformes</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0.033271">
+                                  <name>ENSPSMG00000024216</name>
+                                  <taxonomy>
+                                    <id>1328070</id>
+                                    <scientific_name>Prolemur simus</scientific_name>
+                                    <common_name>Greater bamboo lemur</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPSMP00000035124</accession>
+                                    <name>FXYD3-201</name>
+                                    <location>MPIZ01000185.1:136794-139578</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">prolemur_simus</property>
+                                </clade>
+                                <clade branch_length="0.061568">
+                                  <name>ENSPCOG00000021508</name>
+                                  <taxonomy>
+                                    <id>379532</id>
+                                    <scientific_name>Propithecus coquereli</scientific_name>
+                                    <common_name>Coquerel's sifaka</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPCOP00000019151</accession>
+                                    <name>FXYD3-202</name>
+                                    <location>KQ023269.1:1001680-1004750</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">propithecus_coquereli</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.041979">
+                                <name>ENSMICG00000044563</name>
+                                <taxonomy>
+                                  <id>30608</id>
+                                  <scientific_name>Microcebus murinus</scientific_name>
+                                  <common_name>Mouse Lemur</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSMICP00000041511</accession>
+                                  <name>FXYD3-202</name>
+                                  <location>22:25777392-25782909</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microcebus_murinus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.075198">
+                              <confidence type="bootstrap">34</confidence>
+                              <taxonomy>
+                                <id>33550</id>
+                                <scientific_name>Hystricomorpha</scientific_name>
+                                <common_name>Guinea pigs and others</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.001234">
+                                <confidence type="bootstrap">37</confidence>
+                                <taxonomy>
+                                  <id>33550</id>
+                                  <scientific_name>Hystricomorpha</scientific_name>
+                                  <common_name>Guinea pigs and others</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.013834">
+                                  <confidence type="bootstrap">54</confidence>
+                                  <taxonomy>
+                                    <id>33550</id>
+                                    <scientific_name>Hystricomorpha</scientific_name>
+                                    <common_name>Guinea pigs and others</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.00533">
+                                    <name>ENSCLAG00000014308</name>
+                                    <taxonomy>
+                                      <id>34839</id>
+                                      <scientific_name>Chinchilla lanigera</scientific_name>
+                                      <common_name>Long-tailed chinchilla</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCLAP00000020882</accession>
+                                      <name>FXYD3-201</name>
+                                      <location>JH721928.1:4436334-4444315</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
+                                  </clade>
+                                  <clade branch_length="0.056322">
+                                    <name>ENSCPOG00000002940</name>
+                                    <taxonomy>
+                                      <id>10141</id>
+                                      <scientific_name>Cavia porcellus</scientific_name>
+                                      <common_name>Guinea Pig</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCPOP00000016151</accession>
+                                      <name>FXYD3-201</name>
+                                      <location>DS562911.1:479337-485921</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cavia_porcellus</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.036529">
+                                  <name>ENSODEG00000014504</name>
+                                  <taxonomy>
+                                    <id>10160</id>
+                                    <scientific_name>Octodon degus</scientific_name>
+                                    <common_name>Degu</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSODEP00000019650</accession>
+                                    <name>Fxyd3-201</name>
+                                    <location>JH651598.1:6467348-6469996</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.096345">
+                                <name>ENSHGLG00000015814</name>
+                                <taxonomy>
+                                  <id>10181</id>
+                                  <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                  <common_name>Naked mole-rat female</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHGLP00000022170</accession>
+                                  <location>28:26578146-26591476</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
                               </clade>
                             </clade>
                           </clade>
@@ -3804,20 +3804,6 @@
                                 <common_name>Cattle</common_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <name>ENSBGRG00000016874</name>
-                                <taxonomy>
-                                  <id>30521</id>
-                                  <scientific_name>Bos grunniens</scientific_name>
-                                  <common_name>Domestic yak</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSBGRP00000026844</accession>
-                                  <name>FXYD5-201</name>
-                                  <location>20:70746214-70759985</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSBIXG00005000138</name>
                                 <taxonomy>
                                   <id>30522</id>
@@ -3830,6 +3816,20 @@
                                   <location>18:19996075-20007072</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSBGRG00000016874</name>
+                                <taxonomy>
+                                  <id>30521</id>
+                                  <scientific_name>Bos grunniens</scientific_name>
+                                  <common_name>Domestic yak</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSBGRP00000026844</accession>
+                                  <name>FXYD5-201</name>
+                                  <location>20:70746214-70759985</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                               </clade>
                             </clade>
                             <clade branch_length="0">
@@ -4550,6 +4550,19 @@
                                   <common_name>Hominines</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <name>ENSGGOG00000043263</name>
+                                  <taxonomy>
+                                    <id>9595</id>
+                                    <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                    <common_name>Gorilla</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSGGOP00000031413</accession>
+                                    <location>19:34643029-34652446</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                </clade>
+                                <clade branch_length="0">
                                   <name>ENSG00000221946</name>
                                   <taxonomy>
                                     <id>9606</id>
@@ -4563,19 +4576,6 @@
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
                                 </clade>
-                                <clade branch_length="0">
-                                  <name>ENSGGOG00000043263</name>
-                                  <taxonomy>
-                                    <id>9595</id>
-                                    <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                    <common_name>Gorilla</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSGGOP00000031413</accession>
-                                    <location>19:34643029-34652446</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                </clade>
                               </clade>
                               <clade branch_length="0.01289">
                                 <confidence type="bootstrap">100</confidence>
@@ -4584,20 +4584,6 @@
                                   <scientific_name>Cercopithecinae</scientific_name>
                                   <common_name>Old World monkeys</common_name>
                                 </taxonomy>
-                                <clade branch_length="0">
-                                  <name>ENSMMUG00000023206</name>
-                                  <taxonomy>
-                                    <id>9544</id>
-                                    <scientific_name>Macaca mulatta</scientific_name>
-                                    <common_name>Macaque</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMMUP00000030545</accession>
-                                    <name>FXYD7-201</name>
-                                    <location>19:34570387-34581229</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                </clade>
                                 <clade branch_length="0">
                                   <name>ENSCSAG00000004532</name>
                                   <taxonomy>
@@ -4611,6 +4597,20 @@
                                     <location>6:30076294-30086786</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSMMUG00000023206</name>
+                                  <taxonomy>
+                                    <id>9544</id>
+                                    <scientific_name>Macaca mulatta</scientific_name>
+                                    <common_name>Macaque</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMMUP00000030545</accession>
+                                    <name>FXYD7-201</name>
+                                    <location>19:34570387-34581229</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -4897,20 +4897,6 @@
                                   <scientific_name>Panthera</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSPTIG00000006235</name>
-                                  <taxonomy>
-                                    <id>74533</id>
-                                    <scientific_name>Panthera tigris altaica</scientific_name>
-                                    <common_name>Tiger</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPTIP00000003491</accession>
-                                    <name>FXYD2-201</name>
-                                    <location>KE721734.1:885783-892703</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSPPRG00000000076</name>
                                   <taxonomy>
                                     <id>9691</id>
@@ -4923,6 +4909,20 @@
                                     <location>KV860326.1:4969248-4978602</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPTIG00000006235</name>
+                                  <taxonomy>
+                                    <id>74533</id>
+                                    <scientific_name>Panthera tigris altaica</scientific_name>
+                                    <common_name>Tiger</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPTIP00000003491</accession>
+                                    <name>FXYD2-201</name>
+                                    <location>KE721734.1:885783-892703</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0">
@@ -6568,20 +6568,6 @@
                             <common_name>Terrapins</common_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <name>ENSCPBG00000020852</name>
-                            <taxonomy>
-                              <id>8478</id>
-                              <scientific_name>Chrysemys picta bellii</scientific_name>
-                              <common_name>Painted turtle</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCPBP00000029588</accession>
-                              <name>FXYD6-203</name>
-                              <location>KK088243.1:6094932-6135950</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSTMTG00000006819</name>
                             <taxonomy>
                               <id>2587831</id>
@@ -6594,6 +6580,20 @@
                               <location>PRFB02000375.1:17439349-17478044</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSCPBG00000020852</name>
+                            <taxonomy>
+                              <id>8478</id>
+                              <scientific_name>Chrysemys picta bellii</scientific_name>
+                              <common_name>Painted turtle</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCPBP00000029588</accession>
+                              <name>FXYD6-203</name>
+                              <location>KK088243.1:6094932-6135950</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
                           </clade>
                         </clade>
                         <clade branch_length="0.106444">
@@ -6905,20 +6905,6 @@
                                         <scientific_name>Ursus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSUAMG00000003655</name>
-                                        <taxonomy>
-                                          <id>9643</id>
-                                          <scientific_name>Ursus americanus</scientific_name>
-                                          <common_name>American black bear</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSUAMP00000003961</accession>
-                                          <name>FXYD6-201</name>
-                                          <location>LZNR01000401.1:452506-485816</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSUMAG00000002147</name>
                                         <taxonomy>
                                           <id>29073</id>
@@ -6931,6 +6917,20 @@
                                           <location>KK498590.1:5170858-5176865</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSUAMG00000003655</name>
+                                        <taxonomy>
+                                          <id>9643</id>
+                                          <scientific_name>Ursus americanus</scientific_name>
+                                          <common_name>American black bear</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSUAMP00000003961</accession>
+                                          <name>FXYD6-201</name>
+                                          <location>LZNR01000401.1:452506-485816</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.00631">
@@ -7027,19 +7027,6 @@
                                       <scientific_name>Panthera</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPLOG00000021160</name>
-                                      <taxonomy>
-                                        <id>9689</id>
-                                        <scientific_name>Panthera leo</scientific_name>
-                                        <common_name>Lion</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPLOP00000028900</accession>
-                                        <location>D2:14085866-14116841</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPTIG00000021745</name>
                                       <taxonomy>
                                         <id>74533</id>
@@ -7052,6 +7039,19 @@
                                         <location>KE721734.1:871717-877786</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPLOG00000021160</name>
+                                      <taxonomy>
+                                        <id>9689</id>
+                                        <scientific_name>Panthera leo</scientific_name>
+                                        <common_name>Lion</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPLOP00000028900</accession>
+                                        <location>D2:14085866-14116841</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0">
@@ -7182,6 +7182,19 @@
                                           <scientific_name>Monodontidae</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <name>ENSDLEG00000012568</name>
+                                          <taxonomy>
+                                            <id>9749</id>
+                                            <scientific_name>Delphinapterus leucas</scientific_name>
+                                            <common_name>Beluga whale</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSDLEP00000017194</accession>
+                                            <location>ML702080.1:10385548-10413053</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <name>ENSMMNG00015015719</name>
                                           <taxonomy>
                                             <id>40151</id>
@@ -7194,19 +7207,6 @@
                                             <location>SIHG01006970.1:14369093-14374047</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSDLEG00000012568</name>
-                                          <taxonomy>
-                                            <id>9749</id>
-                                            <scientific_name>Delphinapterus leucas</scientific_name>
-                                            <common_name>Beluga whale</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSDLEP00000017194</accession>
-                                            <location>ML702080.1:10385548-10413053</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.005618">
@@ -7332,6 +7332,19 @@
                                               <common_name>Cattle</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
+                                              <name>ENSBIXG00005025421</name>
+                                              <taxonomy>
+                                                <id>30522</id>
+                                                <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                <common_name>Hybrid - Bos Indicus</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSBIXP00005022534</accession>
+                                                <location>15:55766885-55803877</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <name>ENSBTAG00000014354</name>
                                               <taxonomy>
                                                 <id>9913</id>
@@ -7344,19 +7357,6 @@
                                                 <location>15:28497534-28534109</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <name>ENSBIXG00005025421</name>
-                                              <taxonomy>
-                                                <id>30522</id>
-                                                <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                <common_name>Hybrid - Bos Indicus</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSBIXP00005022534</accession>
-                                                <location>15:55766885-55803877</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.005524">
@@ -7627,20 +7627,6 @@
                                               <scientific_name>Mus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSMUSG00000066705</name>
-                                              <taxonomy>
-                                                <id>10090</id>
-                                                <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                <common_name>Mouse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMUSP00000083101</accession>
-                                                <name>Fxyd6-201</name>
-                                                <location>9:45281483-45307457</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMSPG00010010967</name>
                                               <taxonomy>
                                                 <id>10096</id>
@@ -7653,6 +7639,20 @@
                                                 <location>9:43121414-43144196</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spretus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMUSG00000066705</name>
+                                              <taxonomy>
+                                                <id>10090</id>
+                                                <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                <common_name>Mouse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMUSP00000083101</accession>
+                                                <name>Fxyd6-201</name>
+                                                <location>9:45281483-45307457</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.005519">
@@ -7803,6 +7803,19 @@
                                           <scientific_name>Marmotini</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <name>ENSUPAG00010006193</name>
+                                          <taxonomy>
+                                            <id>9999</id>
+                                            <scientific_name>Urocitellus parryii</scientific_name>
+                                            <common_name>Arctic ground squirrel</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSUPAP00010007696</accession>
+                                            <location>QVIC01000171.1:2947152-2977188</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <name>ENSSTOG00000023242</name>
                                           <taxonomy>
                                             <id>43179</id>
@@ -7815,19 +7828,6 @@
                                             <location>JH393352.1:2974971-3006011</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSUPAG00010006193</name>
-                                          <taxonomy>
-                                            <id>9999</id>
-                                            <scientific_name>Urocitellus parryii</scientific_name>
-                                            <common_name>Arctic ground squirrel</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSUPAP00010007696</accession>
-                                            <location>QVIC01000171.1:2947152-2977188</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0">
@@ -8029,20 +8029,6 @@
                                               <scientific_name>Cebidae</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSSBOG00000025645</name>
-                                              <taxonomy>
-                                                <id>39432</id>
-                                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                                <common_name>Bolivian squirrel monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSSBOP00000018005</accession>
-                                                <name>FXYD6-202</name>
-                                                <location>JH378113.1:22697701-22736962</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSCJAG00000043611</name>
                                               <taxonomy>
                                                 <id>9483</id>
@@ -8055,6 +8041,20 @@
                                                 <location>11:15264431-15303106</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSSBOG00000025645</name>
+                                              <taxonomy>
+                                                <id>39432</id>
+                                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                                <common_name>Bolivian squirrel monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSSBOP00000018005</accession>
+                                                <name>FXYD6-202</name>
+                                                <location>JH378113.1:22697701-22736962</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0">
@@ -9955,20 +9955,6 @@
                                     <common_name>Bovids</common_name>
                                   </taxonomy>
                                   <clade branch_length="0.005615">
-                                    <name>ENSOARG00020051436</name>
-                                    <taxonomy>
-                                      <id>9940</id>
-                                      <scientific_name>Ovis aries reference breed</scientific_name>
-                                      <common_name>Sheep</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSOARP00020078542</accession>
-                                      <name>FXYD1-201</name>
-                                      <location>14:45151927-45158204</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ovis_aries</property>
-                                  </clade>
-                                  <clade branch_length="0.005615">
                                     <name>ENSBTAG00000017816</name>
                                     <taxonomy>
                                       <id>9913</id>
@@ -9981,6 +9967,20 @@
                                       <location>18:45862234-45868522</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                  </clade>
+                                  <clade branch_length="0.005615">
+                                    <name>ENSOARG00020051436</name>
+                                    <taxonomy>
+                                      <id>9940</id>
+                                      <scientific_name>Ovis aries reference breed</scientific_name>
+                                      <common_name>Sheep</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSOARP00020078542</accession>
+                                      <name>FXYD1-201</name>
+                                      <location>14:45151927-45158204</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ovis_aries</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.076498">
@@ -10084,20 +10084,6 @@
                                     <common_name>Dog, coyote, wolf, fox</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSCAFG00845003545</name>
-                                    <taxonomy>
-                                      <id>9615</id>
-                                      <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                      <common_name>Dog</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCAFP00845005014</accession>
-                                      <name>FXYD1-201</name>
-                                      <location>1:118033833-118037313</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSVVUG00000015265</name>
                                     <taxonomy>
                                       <id>9627</id>
@@ -10110,6 +10096,20 @@
                                       <location>NBDQ01000081.1:4938974-4941764</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vulpes_vulpes</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSCAFG00845003545</name>
+                                    <taxonomy>
+                                      <id>9615</id>
+                                      <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                      <common_name>Dog</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCAFP00845005014</accession>
+                                      <name>FXYD1-201</name>
+                                      <location>1:118033833-118037313</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.026986">
@@ -10161,20 +10161,6 @@
                                     <scientific_name>Panthera</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSPPRG00000013310</name>
-                                    <taxonomy>
-                                      <id>9691</id>
-                                      <scientific_name>Panthera pardus</scientific_name>
-                                      <common_name>Leopard</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPPRP00000022902</accession>
-                                      <name>FXYD1-201</name>
-                                      <location>KV860365.1:6326933-6331780</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSPTIG00000006411</name>
                                     <taxonomy>
                                       <id>74533</id>
@@ -10187,6 +10173,20 @@
                                       <location>KE722261.1:13500788-13504930</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSPPRG00000013310</name>
+                                    <taxonomy>
+                                      <id>9691</id>
+                                      <scientific_name>Panthera pardus</scientific_name>
+                                      <common_name>Leopard</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPPRP00000022902</accession>
+                                      <name>FXYD1-201</name>
+                                      <location>KV860365.1:6326933-6331780</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0">

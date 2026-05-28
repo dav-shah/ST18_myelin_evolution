@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0794</confidence>
       <taxonomy>
@@ -844,6 +844,19 @@
                           <scientific_name>Ursus</scientific_name>
                         </taxonomy>
                         <clade branch_length="0">
+                          <name>ENSUAMG00000001628</name>
+                          <taxonomy>
+                            <id>9643</id>
+                            <scientific_name>Ursus americanus</scientific_name>
+                            <common_name>American black bear</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSUAMP00000001734</accession>
+                            <location>LZNR01008672.1:76636-85357</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                        </clade>
+                        <clade branch_length="0">
                           <name>ENSUMAG00000007702</name>
                           <taxonomy>
                             <id>29073</id>
@@ -856,19 +869,6 @@
                             <location>KK498674.1:1195109-1293023</location>
                           </sequence>
                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                        </clade>
-                        <clade branch_length="0">
-                          <name>ENSUAMG00000001628</name>
-                          <taxonomy>
-                            <id>9643</id>
-                            <scientific_name>Ursus americanus</scientific_name>
-                            <common_name>American black bear</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSUAMP00000001734</accession>
-                            <location>LZNR01008672.1:76636-85357</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                         </clade>
                       </clade>
                       <clade branch_length="0.036347">
@@ -3020,19 +3020,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSPTXG00000017023</name>
-                                        <taxonomy>
-                                          <id>8673</id>
-                                          <scientific_name>Pseudonaja textilis</scientific_name>
-                                          <common_name>Eastern brown snake</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPTXP00000024460</accession>
-                                          <location>ULFR01000012.1:11930488-11932471</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPTXG00000017027</name>
                                         <taxonomy>
                                           <id>8673</id>
@@ -3042,6 +3029,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSPTXP00000024465</accession>
                                           <location>ULFR01000012.1:11977614-11980147</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPTXG00000017023</name>
+                                        <taxonomy>
+                                          <id>8673</id>
+                                          <scientific_name>Pseudonaja textilis</scientific_name>
+                                          <common_name>Eastern brown snake</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPTXP00000024460</accession>
+                                          <location>ULFR01000012.1:11930488-11932471</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                                       </clade>
@@ -4044,20 +4044,6 @@
                                                       <scientific_name>Haplochromini</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSACLG00000007505</name>
-                                                      <taxonomy>
-                                                        <id>8154</id>
-                                                        <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                        <common_name>Eastern happy</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSACLP00000010942</accession>
-                                                        <name>gnal2-204</name>
-                                                        <location>18:9928122-9981983</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMZEG00005024311</name>
                                                       <taxonomy>
                                                         <id>106582</id>
@@ -4070,6 +4056,20 @@
                                                         <location>LG18:7274300-7329443</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSACLG00000007505</name>
+                                                      <taxonomy>
+                                                        <id>8154</id>
+                                                        <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                        <common_name>Eastern happy</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSACLP00000010942</accession>
+                                                        <name>gnal2-204</name>
+                                                        <location>18:9928122-9981983</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">
@@ -5659,19 +5659,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSPREG00000010351</name>
-                                                        <taxonomy>
-                                                          <id>8081</id>
-                                                          <scientific_name>Poecilia reticulata</scientific_name>
-                                                          <common_name>Guppy</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPREP00000015338</accession>
-                                                          <location>KK215289.1:330722-332440</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSPREG00000010339</name>
                                                         <taxonomy>
                                                           <id>8081</id>
@@ -5681,6 +5668,19 @@
                                                         <sequence>
                                                           <accession source="Ensembl">ENSPREP00000015325</accession>
                                                           <location>KK215289.1:325296-326812</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPREG00000010351</name>
+                                                        <taxonomy>
+                                                          <id>8081</id>
+                                                          <scientific_name>Poecilia reticulata</scientific_name>
+                                                          <common_name>Guppy</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPREP00000015338</accession>
+                                                          <location>KK215289.1:330722-332440</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_reticulata</property>
                                                       </clade>
@@ -6168,19 +6168,6 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
-                                                <name>ENSOMEG00000009014</name>
-                                                <taxonomy>
-                                                  <id>30732</id>
-                                                  <scientific_name>Oryzias melastigma</scientific_name>
-                                                  <common_name>Indian medaka</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSOMEP00000026890</accession>
-                                                  <location>NVQA01000035.1:4860327-4866179</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSOMEG00000009070</name>
                                                 <taxonomy>
                                                   <id>30732</id>
@@ -6190,6 +6177,19 @@
                                                 <sequence>
                                                   <accession source="Ensembl">ENSOMEP00000007925</accession>
                                                   <location>NVQA01000035.1:4829471-4832516</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSOMEG00000009014</name>
+                                                <taxonomy>
+                                                  <id>30732</id>
+                                                  <scientific_name>Oryzias melastigma</scientific_name>
+                                                  <common_name>Indian medaka</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSOMEP00000026890</accession>
+                                                  <location>NVQA01000035.1:4860327-4866179</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
                                               </clade>

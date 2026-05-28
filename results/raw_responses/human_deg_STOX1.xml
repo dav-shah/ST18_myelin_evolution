@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.9442</confidence>
       <taxonomy>
@@ -116,19 +116,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSCARG00000022817</name>
-                        <taxonomy>
-                          <id>7957</id>
-                          <scientific_name>Carassius auratus</scientific_name>
-                          <common_name>Goldfish</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSCARP00000052837</accession>
-                          <location>14:14006295-14007952</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSCARG00000065857</name>
                         <taxonomy>
                           <id>7957</id>
@@ -138,6 +125,19 @@
                         <sequence>
                           <accession source="Ensembl">ENSCARP00000125545</accession>
                           <location>QPKE01000765.1:16408-17785</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSCARG00000022817</name>
+                        <taxonomy>
+                          <id>7957</id>
+                          <scientific_name>Carassius auratus</scientific_name>
+                          <common_name>Goldfish</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSCARP00000052837</accession>
+                          <location>14:14006295-14007952</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
                       </clade>
@@ -179,19 +179,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSLACG00000016019</name>
-                            <taxonomy>
-                              <id>7897</id>
-                              <scientific_name>Latimeria chalumnae</scientific_name>
-                              <common_name>Coelacanth</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSLACP00000018185</accession>
-                              <location>JH126933.1:1430160-1430489</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSLACG00000016194</name>
                             <taxonomy>
                               <id>7897</id>
@@ -202,6 +189,19 @@
                               <accession source="Ensembl">ENSLACP00000018387</accession>
                               <name>STOX1-201</name>
                               <location>JH126933.1:1483742-1496905</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSLACG00000016019</name>
+                            <taxonomy>
+                              <id>7897</id>
+                              <scientific_name>Latimeria chalumnae</scientific_name>
+                              <common_name>Coelacanth</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSLACP00000018185</accession>
+                              <location>JH126933.1:1430160-1430489</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
                           </clade>
@@ -2352,20 +2352,6 @@
                                                                 <common_name>Cattle</common_name>
                                                               </taxonomy>
                                                               <clade branch_length="0">
-                                                                <name>ENSBTAG00000019028</name>
-                                                                <taxonomy>
-                                                                  <id>9913</id>
-                                                                  <scientific_name>Bos taurus reference breed</scientific_name>
-                                                                  <common_name>Cattle</common_name>
-                                                                </taxonomy>
-                                                                <sequence>
-                                                                  <accession source="Ensembl">ENSBTAP00000083952</accession>
-                                                                  <name>STOX1-201</name>
-                                                                  <location>28:25111884-25175979</location>
-                                                                </sequence>
-                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                                              </clade>
-                                                              <clade branch_length="0">
                                                                 <name>ENSBIXG00005018781</name>
                                                                 <taxonomy>
                                                                   <id>30522</id>
@@ -2378,6 +2364,20 @@
                                                                   <location>28:25081531-25141221</location>
                                                                 </sequence>
                                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                              </clade>
+                                                              <clade branch_length="0">
+                                                                <name>ENSBTAG00000019028</name>
+                                                                <taxonomy>
+                                                                  <id>9913</id>
+                                                                  <scientific_name>Bos taurus reference breed</scientific_name>
+                                                                  <common_name>Cattle</common_name>
+                                                                </taxonomy>
+                                                                <sequence>
+                                                                  <accession source="Ensembl">ENSBTAP00000083952</accession>
+                                                                  <name>STOX1-201</name>
+                                                                  <location>28:25111884-25175979</location>
+                                                                </sequence>
+                                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
                                                               </clade>
                                                             </clade>
                                                           </clade>
@@ -6552,19 +6552,6 @@
                                                       <duplications>1</duplications>
                                                     </events>
                                                     <clade branch_length="0">
-                                                      <name>ENSBGRG00000020927</name>
-                                                      <taxonomy>
-                                                        <id>30521</id>
-                                                        <scientific_name>Bos grunniens</scientific_name>
-                                                        <common_name>Domestic yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBGRP00000033316</accession>
-                                                        <location>28:41581464-41689817</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBGRG00000020882</name>
                                                       <taxonomy>
                                                         <id>30521</id>
@@ -6574,6 +6561,19 @@
                                                       <sequence>
                                                         <accession source="Ensembl">ENSBGRP00000033301</accession>
                                                         <location>28:41576506-41580207</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBGRG00000020927</name>
+                                                      <taxonomy>
+                                                        <id>30521</id>
+                                                        <scientific_name>Bos grunniens</scientific_name>
+                                                        <common_name>Domestic yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBGRP00000033316</accession>
+                                                        <location>28:41581464-41689817</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                     </clade>
@@ -10010,19 +10010,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSKMAG00000010956</name>
-                                            <taxonomy>
-                                              <id>37003</id>
-                                              <scientific_name>Kryptolebias marmoratus</scientific_name>
-                                              <common_name>Mangrove rivulus</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSKMAP00000014611</accession>
-                                              <location>LWHD01000652.1:99136-99479</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSKMAG00000010917</name>
                                             <taxonomy>
                                               <id>37003</id>
@@ -10033,6 +10020,19 @@
                                               <accession source="Ensembl">ENSKMAP00000014559</accession>
                                               <name>stox2b-201</name>
                                               <location>LWHD01000652.1:77745-91149</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSKMAG00000010956</name>
+                                            <taxonomy>
+                                              <id>37003</id>
+                                              <scientific_name>Kryptolebias marmoratus</scientific_name>
+                                              <common_name>Mangrove rivulus</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSKMAP00000014611</accession>
+                                              <location>LWHD01000652.1:99136-99479</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
                                           </clade>

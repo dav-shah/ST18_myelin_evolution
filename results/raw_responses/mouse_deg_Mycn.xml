@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -2988,19 +2988,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSMMNG00015005811</name>
-                                              <taxonomy>
-                                                <id>40151</id>
-                                                <scientific_name>Monodon monoceros</scientific_name>
-                                                <common_name>Narwhal</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMMNP00015007817</accession>
-                                                <location>SIHG01006961.1:76705290-76706583</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMMNG00015005789</name>
                                               <taxonomy>
                                                 <id>40151</id>
@@ -3011,6 +2998,19 @@
                                                 <accession source="Ensembl">ENSMMNP00015007776</accession>
                                                 <name>MYCN-201</name>
                                                 <location>SIHG01006961.1:76701925-76705716</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMMNG00015005811</name>
+                                              <taxonomy>
+                                                <id>40151</id>
+                                                <scientific_name>Monodon monoceros</scientific_name>
+                                                <common_name>Narwhal</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMMNP00015007817</accession>
+                                                <location>SIHG01006961.1:76705290-76706583</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                             </clade>
@@ -5196,40 +5196,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <confidence type="bootstrap">47</confidence>
-                <taxonomy>
-                  <id>8487</id>
-                  <scientific_name>Testudinidae</scientific_name>
-                  <common_name>Tortoises</common_name>
-                </taxonomy>
-                <clade branch_length="0.108634">
-                  <name>ENSGEVG00005021075</name>
-                  <taxonomy>
-                    <id>1825980</id>
-                    <scientific_name>Gopherus evgoodei</scientific_name>
-                    <common_name>Goodes thornscrub tortoise</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSGEVP00005030179</accession>
-                    <location>VHHN01000342.1:560550-562048</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
-                </clade>
-                <clade branch_length="0.123717">
-                  <name>ENSCABG00000013525</name>
-                  <taxonomy>
-                    <id>106734</id>
-                    <scientific_name>Chelonoidis abingdonii</scientific_name>
-                    <common_name>Abingdon island giant tortoise</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSCABP00000018232</accession>
-                    <location>PKMU01003107.1:15599-16372</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                </clade>
-              </clade>
-              <clade branch_length="0">
                 <confidence type="bootstrap">61</confidence>
                 <taxonomy>
                   <id>8487</id>
@@ -5259,6 +5225,40 @@
                   <sequence>
                     <accession source="Ensembl">ENSCABP00000007110</accession>
                     <location>PKMU01002321.1:15361-17963</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
+                </clade>
+              </clade>
+              <clade branch_length="0">
+                <confidence type="bootstrap">47</confidence>
+                <taxonomy>
+                  <id>8487</id>
+                  <scientific_name>Testudinidae</scientific_name>
+                  <common_name>Tortoises</common_name>
+                </taxonomy>
+                <clade branch_length="0.108634">
+                  <name>ENSGEVG00005021075</name>
+                  <taxonomy>
+                    <id>1825980</id>
+                    <scientific_name>Gopherus evgoodei</scientific_name>
+                    <common_name>Goodes thornscrub tortoise</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSGEVP00005030179</accession>
+                    <location>VHHN01000342.1:560550-562048</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                </clade>
+                <clade branch_length="0.123717">
+                  <name>ENSCABG00000013525</name>
+                  <taxonomy>
+                    <id>106734</id>
+                    <scientific_name>Chelonoidis abingdonii</scientific_name>
+                    <common_name>Abingdon island giant tortoise</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSCABP00000018232</accession>
+                    <location>PKMU01003107.1:15599-16372</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                 </clade>

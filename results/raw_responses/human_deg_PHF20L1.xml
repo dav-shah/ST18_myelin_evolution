@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -686,19 +686,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSOANG00000036376</name>
-                        <taxonomy>
-                          <id>9258</id>
-                          <scientific_name>Ornithorhynchus anatinus</scientific_name>
-                          <common_name>Platypus</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSOANP00000037569</accession>
-                          <location>4:6368996-6370211</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ornithorhynchus_anatinus</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSOANG00000039518</name>
                         <taxonomy>
                           <id>9258</id>
@@ -708,6 +695,19 @@
                         <sequence>
                           <accession source="Ensembl">ENSOANP00000044774</accession>
                           <location>4:6333661-6363892</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ornithorhynchus_anatinus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSOANG00000036376</name>
+                        <taxonomy>
+                          <id>9258</id>
+                          <scientific_name>Ornithorhynchus anatinus</scientific_name>
+                          <common_name>Platypus</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSOANP00000037569</accession>
+                          <location>4:6368996-6370211</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ornithorhynchus_anatinus</property>
                       </clade>
@@ -2533,41 +2533,6 @@
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <taxonomy>
-                                                  <id>9528</id>
-                                                  <scientific_name>Cercopithecinae</scientific_name>
-                                                  <common_name>Old World monkeys</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.000704">
-                                                  <name>ENSPANG00000021863</name>
-                                                  <taxonomy>
-                                                    <id>9555</id>
-                                                    <scientific_name>Papio anubis</scientific_name>
-                                                    <common_name>Olive baboon</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPANP00000039001</accession>
-                                                    <name>PHF20L1-202</name>
-                                                    <location>8:128069800-128139722</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                </clade>
-                                                <clade branch_length="0.001409">
-                                                  <name>ENSCATG00000040677</name>
-                                                  <taxonomy>
-                                                    <id>9531</id>
-                                                    <scientific_name>Cercocebus atys</scientific_name>
-                                                    <common_name>Sooty mangabey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCATP00000035724</accession>
-                                                    <name>PHF20L1-201</name>
-                                                    <location>KQ009788.1:6652466-6726253</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">72</confidence>
                                                 <taxonomy>
                                                   <id>9539</id>
@@ -2623,6 +2588,41 @@
                                                     <location>KQ005503.1:7044379-7118384</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <taxonomy>
+                                                  <id>9528</id>
+                                                  <scientific_name>Cercopithecinae</scientific_name>
+                                                  <common_name>Old World monkeys</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.000704">
+                                                  <name>ENSPANG00000021863</name>
+                                                  <taxonomy>
+                                                    <id>9555</id>
+                                                    <scientific_name>Papio anubis</scientific_name>
+                                                    <common_name>Olive baboon</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPANP00000039001</accession>
+                                                    <name>PHF20L1-202</name>
+                                                    <location>8:128069800-128139722</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                </clade>
+                                                <clade branch_length="0.001409">
+                                                  <name>ENSCATG00000040677</name>
+                                                  <taxonomy>
+                                                    <id>9531</id>
+                                                    <scientific_name>Cercocebus atys</scientific_name>
+                                                    <common_name>Sooty mangabey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCATP00000035724</accession>
+                                                    <name>PHF20L1-201</name>
+                                                    <location>KQ009788.1:6652466-6726253</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -2706,6 +2706,61 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <taxonomy>
+                                          <id>9479</id>
+                                          <scientific_name>Platyrrhini</scientific_name>
+                                          <common_name>New World monkeys</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <confidence type="bootstrap">4</confidence>
+                                          <taxonomy>
+                                            <id>9498</id>
+                                            <scientific_name>Cebidae</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.006703">
+                                            <name>ENSCJAG00000004502</name>
+                                            <taxonomy>
+                                              <id>9483</id>
+                                              <scientific_name>Callithrix jacchus</scientific_name>
+                                              <common_name>White-tufted-ear marmoset</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCJAP00000056557</accession>
+                                              <name>PHF20L1-202</name>
+                                              <location>16:62880274-62957417</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
+                                          </clade>
+                                          <clade branch_length="0.006744">
+                                            <name>ENSCCAG00000020490</name>
+                                            <taxonomy>
+                                              <id>2715852</id>
+                                              <scientific_name>Cebus imitator</scientific_name>
+                                              <common_name>Panamanian white-faced capuchin</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCCAP00000005928</accession>
+                                              <name>PHF20L1-201</name>
+                                              <location>KV389439.1:3656549-3731282</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.004225">
+                                          <name>ENSANAG00000035493</name>
+                                          <taxonomy>
+                                            <id>37293</id>
+                                            <scientific_name>Aotus nancymaae</scientific_name>
+                                            <common_name>Ma's night monkey</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSANAP00000036362</accession>
+                                            <location>KZ205289.1:1443993-1514290</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <confidence type="bootstrap">13</confidence>
                                         <taxonomy>
                                           <id>9479</id>
@@ -2764,61 +2819,6 @@
                                             <location>JH378163.1:5700515-5772223</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <taxonomy>
-                                          <id>9479</id>
-                                          <scientific_name>Platyrrhini</scientific_name>
-                                          <common_name>New World monkeys</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">4</confidence>
-                                          <taxonomy>
-                                            <id>9498</id>
-                                            <scientific_name>Cebidae</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.006703">
-                                            <name>ENSCJAG00000004502</name>
-                                            <taxonomy>
-                                              <id>9483</id>
-                                              <scientific_name>Callithrix jacchus</scientific_name>
-                                              <common_name>White-tufted-ear marmoset</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCJAP00000056557</accession>
-                                              <name>PHF20L1-202</name>
-                                              <location>16:62880274-62957417</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
-                                          </clade>
-                                          <clade branch_length="0.006744">
-                                            <name>ENSCCAG00000020490</name>
-                                            <taxonomy>
-                                              <id>2715852</id>
-                                              <scientific_name>Cebus imitator</scientific_name>
-                                              <common_name>Panamanian white-faced capuchin</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCCAP00000005928</accession>
-                                              <name>PHF20L1-201</name>
-                                              <location>KV389439.1:3656549-3731282</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.004225">
-                                          <name>ENSANAG00000035493</name>
-                                          <taxonomy>
-                                            <id>37293</id>
-                                            <scientific_name>Aotus nancymaae</scientific_name>
-                                            <common_name>Ma's night monkey</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSANAP00000036362</accession>
-                                            <location>KZ205289.1:1443993-1514290</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -3023,6 +3023,40 @@
                             <type>speciation_or_duplication</type>
                             <duplications>1</duplications>
                           </events>
+                          <clade branch_length="0">
+                            <confidence type="bootstrap">8</confidence>
+                            <taxonomy>
+                              <id>8782</id>
+                              <scientific_name>Aves</scientific_name>
+                              <common_name>Birds</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.030925">
+                              <name>ENSSCUG00000008833</name>
+                              <taxonomy>
+                                <id>441894</id>
+                                <scientific_name>Struthio camelus australis</scientific_name>
+                                <common_name>African ostrich</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSCUP00000012083</accession>
+                                <location>KL206064.1:24862-74478</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">struthio_camelus_australis</property>
+                            </clade>
+                            <clade branch_length="0.049572">
+                              <name>ENSMGAG00000021255</name>
+                              <taxonomy>
+                                <id>9103</id>
+                                <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                <common_name>Turkey</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMGAP00000026603</accession>
+                                <location>3:92160742-92178698</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                            </clade>
+                          </clade>
                           <clade branch_length="0">
                             <taxonomy>
                               <id>8782</id>
@@ -3323,40 +3357,6 @@
                                 <location>KL206064.1:74211-79715</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">struthio_camelus_australis</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">8</confidence>
-                            <taxonomy>
-                              <id>8782</id>
-                              <scientific_name>Aves</scientific_name>
-                              <common_name>Birds</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.030925">
-                              <name>ENSSCUG00000008833</name>
-                              <taxonomy>
-                                <id>441894</id>
-                                <scientific_name>Struthio camelus australis</scientific_name>
-                                <common_name>African ostrich</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSCUP00000012083</accession>
-                                <location>KL206064.1:24862-74478</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">struthio_camelus_australis</property>
-                            </clade>
-                            <clade branch_length="0.049572">
-                              <name>ENSMGAG00000021255</name>
-                              <taxonomy>
-                                <id>9103</id>
-                                <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                <common_name>Turkey</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMGAP00000026603</accession>
-                                <location>3:92160742-92178698</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                             </clade>
                           </clade>
                         </clade>

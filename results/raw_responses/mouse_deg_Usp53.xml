@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0052</confidence>
       <taxonomy>
@@ -731,20 +731,6 @@
                                           <common_name>Gray wolf</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSCAFG00020017496</name>
-                                          <taxonomy>
-                                            <id>286419</id>
-                                            <scientific_name>Canis lupus dingo</scientific_name>
-                                            <common_name>Dingo</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCAFP00020022149</accession>
-                                            <name>USP53-203</name>
-                                            <location>QKWQ01001846.1:11808916-11855764</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCAFG00845030047</name>
                                           <taxonomy>
                                             <id>9615</id>
@@ -757,6 +743,20 @@
                                             <location>32:38369244-38434063</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCAFG00020017496</name>
+                                          <taxonomy>
+                                            <id>286419</id>
+                                            <scientific_name>Canis lupus dingo</scientific_name>
+                                            <common_name>Dingo</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCAFP00020022149</accession>
+                                            <name>USP53-203</name>
+                                            <location>QKWQ01001846.1:11808916-11855764</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.003622">
@@ -795,20 +795,6 @@
                                           <scientific_name>Panthera</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPPRG00000002944</name>
-                                          <taxonomy>
-                                            <id>9691</id>
-                                            <scientific_name>Panthera pardus</scientific_name>
-                                            <common_name>Leopard</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPPRP00000007985</accession>
-                                            <name>USP53-201</name>
-                                            <location>KV860275.1:20534344-20597202</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPLOG00000014535</name>
                                           <taxonomy>
                                             <id>9689</id>
@@ -821,6 +807,20 @@
                                             <location>B2:102795674-102858224</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPPRG00000002944</name>
+                                          <taxonomy>
+                                            <id>9691</id>
+                                            <scientific_name>Panthera pardus</scientific_name>
+                                            <common_name>Leopard</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPPRP00000007985</accession>
+                                            <name>USP53-201</name>
+                                            <location>KV860275.1:20534344-20597202</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.000444">
@@ -2213,19 +2213,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSSPUG00000008605</name>
-                        <taxonomy>
-                          <id>8508</id>
-                          <scientific_name>Sphenodon punctatus</scientific_name>
-                          <common_name>Tuatara</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSSPUP00000011201</accession>
-                          <location>QEPC01003843.1:488098-490898</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSSPUG00000008599</name>
                         <taxonomy>
                           <id>8508</id>
@@ -2235,6 +2222,19 @@
                         <sequence>
                           <accession source="Ensembl">ENSSPUP00000011196</accession>
                           <location>QEPC01003843.1:467207-487683</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSSPUG00000008605</name>
+                        <taxonomy>
+                          <id>8508</id>
+                          <scientific_name>Sphenodon punctatus</scientific_name>
+                          <common_name>Tuatara</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSSPUP00000011201</accession>
+                          <location>QEPC01003843.1:488098-490898</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                       </clade>

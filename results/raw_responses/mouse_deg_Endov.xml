@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -950,6 +950,40 @@
                                             <common_name>Tooth whales</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>9722</id>
+                                              <scientific_name>Odontoceti</scientific_name>
+                                              <common_name>Tooth whales</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.003109">
+                                              <name>ENSTTRG00000000545</name>
+                                              <taxonomy>
+                                                <id>9739</id>
+                                                <scientific_name>Tursiops truncatus</scientific_name>
+                                                <common_name>Dolphin</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSTTRP00000000513</accession>
+                                                <name>ENDOV-201</name>
+                                                <location>GeneScaffold_2512:367388-384328</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
+                                            </clade>
+                                            <clade branch_length="0.420537">
+                                              <name>ENSPCTG00005021075</name>
+                                              <taxonomy>
+                                                <id>9755</id>
+                                                <scientific_name>Physeter macrocephalus</scientific_name>
+                                                <common_name>Sperm whale</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPCTP00005029518</accession>
+                                                <location>14:123654440-123692554</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
                                             <confidence type="duplication_confidence_score">0.6667</confidence>
                                             <taxonomy>
                                               <id>9722</id>
@@ -1049,40 +1083,6 @@
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
                                               </clade>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>9722</id>
-                                              <scientific_name>Odontoceti</scientific_name>
-                                              <common_name>Tooth whales</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.003109">
-                                              <name>ENSTTRG00000000545</name>
-                                              <taxonomy>
-                                                <id>9739</id>
-                                                <scientific_name>Tursiops truncatus</scientific_name>
-                                                <common_name>Dolphin</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSTTRP00000000513</accession>
-                                                <name>ENDOV-201</name>
-                                                <location>GeneScaffold_2512:367388-384328</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tursiops_truncatus</property>
-                                            </clade>
-                                            <clade branch_length="0.420537">
-                                              <name>ENSPCTG00005021075</name>
-                                              <taxonomy>
-                                                <id>9755</id>
-                                                <scientific_name>Physeter macrocephalus</scientific_name>
-                                                <common_name>Sperm whale</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPCTP00005029518</accession>
-                                                <location>14:123654440-123692554</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">physeter_catodon</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -1213,20 +1213,6 @@
                                                 <common_name>Cattle</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSBIXG00005014113</name>
-                                                <taxonomy>
-                                                  <id>30522</id>
-                                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                  <common_name>Hybrid - Bos Indicus</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSBIXP00005033339</accession>
-                                                  <name>ENDOV-204</name>
-                                                  <location>19:53181884-53196915</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSBMUG00000017644</name>
                                                 <taxonomy>
                                                   <id>72004</id>
@@ -1239,6 +1225,20 @@
                                                   <location>JH882985.1:221690-238598</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSBIXG00005014113</name>
+                                                <taxonomy>
+                                                  <id>30522</id>
+                                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                  <common_name>Hybrid - Bos Indicus</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSBIXP00005033339</accession>
+                                                  <name>ENDOV-204</name>
+                                                  <location>19:53181884-53196915</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.038623">
@@ -2045,20 +2045,6 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0.001431">
-                                              <name>ENSCATG00000042834</name>
-                                              <taxonomy>
-                                                <id>9531</id>
-                                                <scientific_name>Cercocebus atys</scientific_name>
-                                                <common_name>Sooty mangabey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCATP00000040496</accession>
-                                                <name>ENDOV-202</name>
-                                                <location>KQ009809.1:2828662-2848282</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                            </clade>
-                                            <clade branch_length="0.001431">
                                               <name>ENSPANG00000019621</name>
                                               <taxonomy>
                                                 <id>9555</id>
@@ -2071,6 +2057,20 @@
                                                 <location>17:72025308-72040411</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                            </clade>
+                                            <clade branch_length="0.001431">
+                                              <name>ENSCATG00000042834</name>
+                                              <taxonomy>
+                                                <id>9531</id>
+                                                <scientific_name>Cercocebus atys</scientific_name>
+                                                <common_name>Sooty mangabey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCATP00000040496</accession>
+                                                <name>ENDOV-202</name>
+                                                <location>KQ009809.1:2828662-2848282</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                             </clade>
                                           </clade>
                                         </clade>

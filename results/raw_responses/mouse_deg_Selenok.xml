@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1042,19 +1042,6 @@
                                               <scientific_name>Xiphophorus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSXCOG00000003129</name>
-                                              <taxonomy>
-                                                <id>32473</id>
-                                                <scientific_name>Xiphophorus couchianus</scientific_name>
-                                                <common_name>Monterrey platyfish</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSXCOP00000003979</accession>
-                                                <location>KQ557201.1:8675444-8676639</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSXMAG00000019293</name>
                                               <taxonomy>
                                                 <id>8083</id>
@@ -1067,6 +1054,19 @@
                                                 <location>1:9755420-9756616</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSXCOG00000003129</name>
+                                              <taxonomy>
+                                                <id>32473</id>
+                                                <scientific_name>Xiphophorus couchianus</scientific_name>
+                                                <common_name>Monterrey platyfish</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSXCOP00000003979</accession>
+                                                <location>KQ557201.1:8675444-8676639</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -2265,6 +2265,40 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <confidence type="bootstrap">7</confidence>
+                                          <taxonomy>
+                                            <id>9479</id>
+                                            <scientific_name>Platyrrhini</scientific_name>
+                                            <common_name>New World monkeys</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.011414">
+                                            <name>ENSANAG00000028603</name>
+                                            <taxonomy>
+                                              <id>37293</id>
+                                              <scientific_name>Aotus nancymaae</scientific_name>
+                                              <common_name>Ma's night monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSANAP00000021631</accession>
+                                              <location>KZ200088.1:2907751-2913593</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                          </clade>
+                                          <clade branch_length="0.019278">
+                                            <name>ENSCJAG00000087131</name>
+                                            <taxonomy>
+                                              <id>9483</id>
+                                              <scientific_name>Callithrix jacchus</scientific_name>
+                                              <common_name>White-tufted-ear marmoset</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCJAP00000084926</accession>
+                                              <location>6:98960995-98961270</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <taxonomy>
                                             <id>9479</id>
                                             <scientific_name>Platyrrhini</scientific_name>
@@ -2386,40 +2420,6 @@
                                               <location>KZ208300.1:2080763-2081302</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">7</confidence>
-                                          <taxonomy>
-                                            <id>9479</id>
-                                            <scientific_name>Platyrrhini</scientific_name>
-                                            <common_name>New World monkeys</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.011414">
-                                            <name>ENSANAG00000028603</name>
-                                            <taxonomy>
-                                              <id>37293</id>
-                                              <scientific_name>Aotus nancymaae</scientific_name>
-                                              <common_name>Ma's night monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSANAP00000021631</accession>
-                                              <location>KZ200088.1:2907751-2913593</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                          </clade>
-                                          <clade branch_length="0.019278">
-                                            <name>ENSCJAG00000087131</name>
-                                            <taxonomy>
-                                              <id>9483</id>
-                                              <scientific_name>Callithrix jacchus</scientific_name>
-                                              <common_name>White-tufted-ear marmoset</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCJAP00000084926</accession>
-                                              <location>6:98960995-98961270</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -2644,20 +2644,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRROG00000037961</name>
-                                              <taxonomy>
-                                                <id>61622</id>
-                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                <common_name>Golden snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRROP00000028342</accession>
-                                                <name>SELENOK-201</name>
-                                                <location>KN297561.1:7998-14260</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRBIG00000042324</name>
                                               <taxonomy>
                                                 <id>61621</id>
@@ -2670,6 +2656,20 @@
                                                 <location>MCGX01011922.1:861928-868189</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRROG00000037961</name>
+                                              <taxonomy>
+                                                <id>61622</id>
+                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                <common_name>Golden snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRROP00000028342</accession>
+                                                <name>SELENOK-201</name>
+                                                <location>KN297561.1:7998-14260</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.003822">
@@ -4170,41 +4170,6 @@
                                                           <scientific_name>Bos</scientific_name>
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
-                                                        <clade branch_length="0.003783">
-                                                          <name>ENSBIXG00005029520</name>
-                                                          <taxonomy>
-                                                            <id>30522</id>
-                                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                            <common_name>Hybrid - Bos Indicus</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBIXP00005028109</accession>
-                                                            <name>SELENOK-201</name>
-                                                            <location>22:13759420-13766683</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                        </clade>
-                                                        <clade branch_length="0.052248">
-                                                          <name>ENSBGRG00000021608</name>
-                                                          <taxonomy>
-                                                            <id>30521</id>
-                                                            <scientific_name>Bos grunniens</scientific_name>
-                                                            <common_name>Domestic yak</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBGRP00000034546</accession>
-                                                            <name>SELENOK-202</name>
-                                                            <location>22:15670108-15677934</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                        </clade>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <taxonomy>
-                                                          <id>9903</id>
-                                                          <scientific_name>Bos</scientific_name>
-                                                          <common_name>Cattle</common_name>
-                                                        </taxonomy>
                                                         <clade branch_length="0">
                                                           <name>ENSBTAG00000032374</name>
                                                           <taxonomy>
@@ -4232,6 +4197,41 @@
                                                             <location>JH881195.1:155458-162115</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                        </clade>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <taxonomy>
+                                                          <id>9903</id>
+                                                          <scientific_name>Bos</scientific_name>
+                                                          <common_name>Cattle</common_name>
+                                                        </taxonomy>
+                                                        <clade branch_length="0.003783">
+                                                          <name>ENSBIXG00005029520</name>
+                                                          <taxonomy>
+                                                            <id>30522</id>
+                                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                            <common_name>Hybrid - Bos Indicus</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBIXP00005028109</accession>
+                                                            <name>SELENOK-201</name>
+                                                            <location>22:13759420-13766683</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                                        </clade>
+                                                        <clade branch_length="0.052248">
+                                                          <name>ENSBGRG00000021608</name>
+                                                          <taxonomy>
+                                                            <id>30521</id>
+                                                            <scientific_name>Bos grunniens</scientific_name>
+                                                            <common_name>Domestic yak</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBGRP00000034546</accession>
+                                                            <name>SELENOK-202</name>
+                                                            <location>22:15670108-15677934</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>
@@ -4444,20 +4444,6 @@
                                         <scientific_name>Panthera</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPPRG00000006338</name>
-                                        <taxonomy>
-                                          <id>9691</id>
-                                          <scientific_name>Panthera pardus</scientific_name>
-                                          <common_name>Leopard</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPPRP00000012947</accession>
-                                          <name>SELENOK-201</name>
-                                          <location>KV860329.1:15154299-15160631</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPTIG00000008166</name>
                                         <taxonomy>
                                           <id>74533</id>
@@ -4470,6 +4456,20 @@
                                           <location>KE721759.1:1194783-1201972</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPPRG00000006338</name>
+                                        <taxonomy>
+                                          <id>9691</id>
+                                          <scientific_name>Panthera pardus</scientific_name>
+                                          <common_name>Leopard</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPPRP00000012947</accession>
+                                          <name>SELENOK-201</name>
+                                          <location>KV860329.1:15154299-15160631</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0">

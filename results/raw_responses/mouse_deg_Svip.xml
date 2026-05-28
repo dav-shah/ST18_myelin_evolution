@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>32525</id>
@@ -142,6 +142,41 @@
                           <common_name>Cat family</common_name>
                         </taxonomy>
                         <clade branch_length="0">
+                          <confidence type="bootstrap">98</confidence>
+                          <taxonomy>
+                            <id>9688</id>
+                            <scientific_name>Panthera</scientific_name>
+                          </taxonomy>
+                          <clade branch_length="0">
+                            <name>ENSPPRG00000015315</name>
+                            <taxonomy>
+                              <id>9691</id>
+                              <scientific_name>Panthera pardus</scientific_name>
+                              <common_name>Leopard</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPPRP00000025100</accession>
+                              <name>SVIP-201</name>
+                              <location>KV860301.1:15818758-15828223</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSPLOG00000020876</name>
+                            <taxonomy>
+                              <id>9689</id>
+                              <scientific_name>Panthera leo</scientific_name>
+                              <common_name>Lion</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPLOP00000028504</accession>
+                              <name>SVIP-201</name>
+                              <location>D2:73159979-73167550</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
                           <confidence type="duplication_confidence_score">1</confidence>
                           <taxonomy>
                             <id>9685</id>
@@ -178,41 +213,6 @@
                               <location>C2:99427245-99427502</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">felis_catus</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
-                          <confidence type="bootstrap">98</confidence>
-                          <taxonomy>
-                            <id>9688</id>
-                            <scientific_name>Panthera</scientific_name>
-                          </taxonomy>
-                          <clade branch_length="0">
-                            <name>ENSPPRG00000015315</name>
-                            <taxonomy>
-                              <id>9691</id>
-                              <scientific_name>Panthera pardus</scientific_name>
-                              <common_name>Leopard</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPPRP00000025100</accession>
-                              <name>SVIP-201</name>
-                              <location>KV860301.1:15818758-15828223</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSPLOG00000020876</name>
-                            <taxonomy>
-                              <id>9689</id>
-                              <scientific_name>Panthera leo</scientific_name>
-                              <common_name>Lion</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPLOP00000028504</accession>
-                              <name>SVIP-201</name>
-                              <location>D2:73159979-73167550</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                           </clade>
                         </clade>
                       </clade>
@@ -288,20 +288,6 @@
                             <common_name>Gray wolf</common_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <name>ENSCAFG00845023374</name>
-                            <taxonomy>
-                              <id>9615</id>
-                              <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                              <common_name>Dog</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCAFP00845032347</accession>
-                              <name>SVIP-201</name>
-                              <location>21:45527473-45536734</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSCAFG00020019459</name>
                             <taxonomy>
                               <id>286419</id>
@@ -314,6 +300,20 @@
                               <location>QKWQ01001430.1:21802607-21809419</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSCAFG00845023374</name>
+                            <taxonomy>
+                              <id>9615</id>
+                              <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                              <common_name>Dog</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCAFP00845032347</accession>
+                              <name>SVIP-201</name>
+                              <location>21:45527473-45536734</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                           </clade>
                         </clade>
                       </clade>
@@ -716,19 +716,6 @@
                                     <scientific_name>Monodontidae</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSMMNG00015019447</name>
-                                    <taxonomy>
-                                      <id>40151</id>
-                                      <scientific_name>Monodon monoceros</scientific_name>
-                                      <common_name>Narwhal</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSMMNP00015026566</accession>
-                                      <location>SIHG01006966.1:81267292-81267525</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSDLEG00000007893</name>
                                     <taxonomy>
                                       <id>9749</id>
@@ -740,6 +727,19 @@
                                       <location>ML702038.1:11836792-11837025</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSMMNG00015019447</name>
+                                    <taxonomy>
+                                      <id>40151</id>
+                                      <scientific_name>Monodon monoceros</scientific_name>
+                                      <common_name>Narwhal</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSMMNP00015026566</accession>
+                                      <location>SIHG01006966.1:81267292-81267525</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.009872">
@@ -1294,19 +1294,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0.004914">
-                              <name>ENSSBOG00000025364</name>
-                              <taxonomy>
-                                <id>39432</id>
-                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                <common_name>Bolivian squirrel monkey</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSSBOP00000017397</accession>
-                                <location>JH378105.1:26351127-26360596</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                            </clade>
-                            <clade branch_length="0.004914">
                               <name>ENSSBOG00000014814</name>
                               <taxonomy>
                                 <id>39432</id>
@@ -1316,6 +1303,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSSBOP00000002912</accession>
                                 <location>JH378152.1:9675730-9675963</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
+                            </clade>
+                            <clade branch_length="0.004914">
+                              <name>ENSSBOG00000025364</name>
+                              <taxonomy>
+                                <id>39432</id>
+                                <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                <common_name>Bolivian squirrel monkey</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSSBOP00000017397</accession>
+                                <location>JH378105.1:26351127-26360596</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
                             </clade>
@@ -1518,20 +1518,6 @@
                                         <scientific_name>Mus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSMSIG00000011561</name>
-                                        <taxonomy>
-                                          <id>10103</id>
-                                          <scientific_name>Mus spicilegus</scientific_name>
-                                          <common_name>Steppe mouse</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMSIP00000013350</accession>
-                                          <name>Svip-201</name>
-                                          <location>QGOO01036979.1:263321-269358</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSMUSG00000074093</name>
                                         <taxonomy>
                                           <id>10090</id>
@@ -1544,6 +1530,20 @@
                                           <location>7:51646919-51655766</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSMSIG00000011561</name>
+                                        <taxonomy>
+                                          <id>10103</id>
+                                          <scientific_name>Mus spicilegus</scientific_name>
+                                          <common_name>Steppe mouse</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMSIP00000013350</accession>
+                                          <name>Svip-201</name>
+                                          <location>QGOO01036979.1:263321-269358</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.004908">

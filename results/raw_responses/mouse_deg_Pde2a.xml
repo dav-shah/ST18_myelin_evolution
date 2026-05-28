@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -214,19 +214,6 @@
                     <duplications>1</duplications>
                   </events>
                   <clade branch_length="0">
-                    <name>ENSDARG00000079064</name>
-                    <taxonomy>
-                      <id>7955</id>
-                      <scientific_name>Danio rerio</scientific_name>
-                      <common_name>Zebrafish</common_name>
-                    </taxonomy>
-                    <sequence>
-                      <accession source="Ensembl">ENSDARP00000103210</accession>
-                      <location>15:47100392-47107557</location>
-                    </sequence>
-                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
-                  </clade>
-                  <clade branch_length="0">
                     <name>ENSDARG00000114444</name>
                     <taxonomy>
                       <id>7955</id>
@@ -237,6 +224,19 @@
                       <accession source="Ensembl">ENSDARP00000156175</accession>
                       <name>pde2a-201</name>
                       <location>15:47110884-47115787</location>
+                    </sequence>
+                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
+                  </clade>
+                  <clade branch_length="0">
+                    <name>ENSDARG00000079064</name>
+                    <taxonomy>
+                      <id>7955</id>
+                      <scientific_name>Danio rerio</scientific_name>
+                      <common_name>Zebrafish</common_name>
+                    </taxonomy>
+                    <sequence>
+                      <accession source="Ensembl">ENSDARP00000103210</accession>
+                      <location>15:47100392-47107557</location>
                     </sequence>
                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
                   </clade>
@@ -405,19 +405,6 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
-                      <name>ENSPKIG00000022614</name>
-                      <taxonomy>
-                        <id>1676925</id>
-                        <scientific_name>Paramormyrops kingsleyae</scientific_name>
-                        <common_name>Paramormyrops kingsleyae</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSPKIP00000006263</accession>
-                        <location>PGUA01000047.1:1226308-1228016</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">paramormyrops_kingsleyae</property>
-                    </clade>
-                    <clade branch_length="0">
                       <name>ENSPKIG00000022627</name>
                       <taxonomy>
                         <id>1676925</id>
@@ -427,6 +414,19 @@
                       <sequence>
                         <accession source="Ensembl">ENSPKIP00000006281</accession>
                         <location>PGUA01000047.1:1231192-1232090</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">paramormyrops_kingsleyae</property>
+                    </clade>
+                    <clade branch_length="0">
+                      <name>ENSPKIG00000022614</name>
+                      <taxonomy>
+                        <id>1676925</id>
+                        <scientific_name>Paramormyrops kingsleyae</scientific_name>
+                        <common_name>Paramormyrops kingsleyae</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSPKIP00000006263</accession>
+                        <location>PGUA01000047.1:1226308-1228016</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">paramormyrops_kingsleyae</property>
                     </clade>
@@ -2600,20 +2600,6 @@
                                                         <common_name>Cattle</common_name>
                                                       </taxonomy>
                                                       <clade branch_length="0">
-                                                        <name>ENSBGRG00000006673</name>
-                                                        <taxonomy>
-                                                          <id>30521</id>
-                                                          <scientific_name>Bos grunniens</scientific_name>
-                                                          <common_name>Domestic yak</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSBGRP00000011723</accession>
-                                                          <name>PDE2A-205</name>
-                                                          <location>13:34425447-34541992</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSBMUG00000018425</name>
                                                         <taxonomy>
                                                           <id>72004</id>
@@ -2626,6 +2612,20 @@
                                                           <location>JH880908.1:449814-517911</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSBGRG00000006673</name>
+                                                        <taxonomy>
+                                                          <id>30521</id>
+                                                          <scientific_name>Bos grunniens</scientific_name>
+                                                          <common_name>Domestic yak</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSBGRP00000011723</accession>
+                                                          <name>PDE2A-205</name>
+                                                          <location>13:34425447-34541992</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                       </clade>
                                                     </clade>
                                                   </clade>
@@ -3460,19 +3460,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSLBEG00000027657</name>
-                                <taxonomy>
-                                  <id>56723</id>
-                                  <scientific_name>Labrus bergylta</scientific_name>
-                                  <common_name>Ballan wrasse</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSLBEP00000037023</accession>
-                                  <location>FKLU01000171.1:677116-678995</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSLBEG00000027665</name>
                                 <taxonomy>
                                   <id>56723</id>
@@ -3482,6 +3469,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSLBEP00000037035</accession>
                                   <location>FKLU01000171.1:681462-682830</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSLBEG00000027657</name>
+                                <taxonomy>
+                                  <id>56723</id>
+                                  <scientific_name>Labrus bergylta</scientific_name>
+                                  <common_name>Ballan wrasse</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSLBEP00000037023</accession>
+                                  <location>FKLU01000171.1:677116-678995</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">labrus_bergylta</property>
                               </clade>
@@ -3716,19 +3716,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSCVAG00000003575</name>
-                                    <taxonomy>
-                                      <id>28743</id>
-                                      <scientific_name>Cyprinodon variegatus</scientific_name>
-                                      <common_name>Sheepshead minnow</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCVAP00000021498</accession>
-                                      <location>KL653403.1:56314-58570</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinodon_variegatus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSCVAG00000003588</name>
                                     <taxonomy>
                                       <id>28743</id>
@@ -3738,6 +3725,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSCVAP00000021499</accession>
                                       <location>KL653403.1:48387-50335</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinodon_variegatus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSCVAG00000003575</name>
+                                    <taxonomy>
+                                      <id>28743</id>
+                                      <scientific_name>Cyprinodon variegatus</scientific_name>
+                                      <common_name>Sheepshead minnow</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCVAP00000021498</accession>
+                                      <location>KL653403.1:56314-58570</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinodon_variegatus</property>
                                   </clade>
@@ -3779,19 +3779,6 @@
                                             <scientific_name>Poecilia</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPLAG00000009687</name>
-                                            <taxonomy>
-                                              <id>48699</id>
-                                              <scientific_name>Poecilia latipinna</scientific_name>
-                                              <common_name>Sailfin molly</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPLAP00000007350</accession>
-                                              <location>KQ547600.1:2703-4957</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPFOG00000021686</name>
                                             <taxonomy>
                                               <id>48698</id>
@@ -3804,6 +3791,19 @@
                                               <location>KI519765.1:1049412-1171217</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPLAG00000009687</name>
+                                            <taxonomy>
+                                              <id>48699</id>
+                                              <scientific_name>Poecilia latipinna</scientific_name>
+                                              <common_name>Sailfin molly</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPLAP00000007350</accession>
+                                              <location>KQ547600.1:2703-4957</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.005894">
@@ -3855,19 +3855,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSXCOG00000012847</name>
-                                          <taxonomy>
-                                            <id>32473</id>
-                                            <scientific_name>Xiphophorus couchianus</scientific_name>
-                                            <common_name>Monterrey platyfish</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSXCOP00000017029</accession>
-                                            <location>KQ557210.1:16043116-16044356</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSXCOG00000012848</name>
                                           <taxonomy>
                                             <id>32473</id>
@@ -3877,6 +3864,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSXCOP00000017030</accession>
                                             <location>KQ557210.1:16047220-16049489</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSXCOG00000012847</name>
+                                          <taxonomy>
+                                            <id>32473</id>
+                                            <scientific_name>Xiphophorus couchianus</scientific_name>
+                                            <common_name>Monterrey platyfish</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSXCOP00000017029</accession>
+                                            <location>KQ557210.1:16043116-16044356</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
                                         </clade>
@@ -3972,19 +3972,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSORLG00000028472</name>
-                                    <taxonomy>
-                                      <id>8090</id>
-                                      <scientific_name>Oryzias latipes</scientific_name>
-                                      <common_name>Japanese medaka HdrR</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSORLP00000030400</accession>
-                                      <location>13:22245355-22247361</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSORLG00000025156</name>
                                     <taxonomy>
                                       <id>8090</id>
@@ -3994,6 +3981,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSORLP00000035848</accession>
                                       <location>13:22249314-22251740</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSORLG00000028472</name>
+                                    <taxonomy>
+                                      <id>8090</id>
+                                      <scientific_name>Oryzias latipes</scientific_name>
+                                      <common_name>Japanese medaka HdrR</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSORLP00000030400</accession>
+                                      <location>13:22245355-22247361</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
                                   </clade>
@@ -4035,19 +4035,6 @@
                               <duplications>1</duplications>
                             </events>
                             <clade branch_length="0">
-                              <name>ENSCSEG00000019089</name>
-                              <taxonomy>
-                                <id>244447</id>
-                                <scientific_name>Cynoglossus semilaevis</scientific_name>
-                                <common_name>Tongue sole</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSCSEP00000029784</accession>
-                                <location>4:19537822-19540586</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSCSEG00000019082</name>
                               <taxonomy>
                                 <id>244447</id>
@@ -4057,6 +4044,19 @@
                               <sequence>
                                 <accession source="Ensembl">ENSCSEP00000029779</accession>
                                 <location>4:19533870-19535302</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSCSEG00000019089</name>
+                              <taxonomy>
+                                <id>244447</id>
+                                <scientific_name>Cynoglossus semilaevis</scientific_name>
+                                <common_name>Tongue sole</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSCSEP00000029784</accession>
+                                <location>4:19537822-19540586</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
                             </clade>
@@ -4140,19 +4140,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSPNYG00000013018</name>
-                                        <taxonomy>
-                                          <id>303518</id>
-                                          <scientific_name>Pundamilia nyererei</scientific_name>
-                                          <common_name>Makobe Island cichlid</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPNYP00000017194</accession>
-                                          <location>JH419390.1:730220-730914</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPNYG00000012999</name>
                                         <taxonomy>
                                           <id>303518</id>
@@ -4162,6 +4149,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSPNYP00000017173</accession>
                                           <location>JH419390.1:723152-726488</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPNYG00000013018</name>
+                                        <taxonomy>
+                                          <id>303518</id>
+                                          <scientific_name>Pundamilia nyererei</scientific_name>
+                                          <common_name>Makobe Island cichlid</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPNYP00000017194</accession>
+                                          <location>JH419390.1:730220-730914</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
                                       </clade>

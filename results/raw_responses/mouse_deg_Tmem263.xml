@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1157,20 +1157,6 @@
                                             <scientific_name>Panthera</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPTIG00000017470</name>
-                                            <taxonomy>
-                                              <id>74533</id>
-                                              <scientific_name>Panthera tigris altaica</scientific_name>
-                                              <common_name>Tiger</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPTIP00000019793</accession>
-                                              <name>TMEM263-201</name>
-                                              <location>KE722235.1:4935974-4943775</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPPRG00000009078</name>
                                             <taxonomy>
                                               <id>9691</id>
@@ -1183,6 +1169,20 @@
                                               <location>KV860285.1:17141932-17162540</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPTIG00000017470</name>
+                                            <taxonomy>
+                                              <id>74533</id>
+                                              <scientific_name>Panthera tigris altaica</scientific_name>
+                                              <common_name>Tiger</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPTIP00000019793</accession>
+                                              <name>TMEM263-201</name>
+                                              <location>KE722235.1:4935974-4943775</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0">
@@ -1511,6 +1511,62 @@
                                   <common_name>Placental mammals</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <taxonomy>
+                                    <id>314145</id>
+                                    <scientific_name>Laurasiatheria</scientific_name>
+                                    <common_name>Laurasiatherian mammals</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.00983">
+                                    <confidence type="bootstrap">79</confidence>
+                                    <taxonomy>
+                                      <id>35497</id>
+                                      <scientific_name>Suina</scientific_name>
+                                    </taxonomy>
+                                    <clade branch_length="0">
+                                      <name>ENSSSCG00000038968</name>
+                                      <taxonomy>
+                                        <id>9823</id>
+                                        <scientific_name>Sus scrofa reference breed</scientific_name>
+                                        <common_name>Pig</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSSCP00000068255</accession>
+                                        <name>TMEM263-202</name>
+                                        <location>5:13379780-13398360</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sus_scrofa</property>
+                                    </clade>
+                                    <clade branch_length="0.009803">
+                                      <name>ENSCWAG00000020539</name>
+                                      <taxonomy>
+                                        <id>51154</id>
+                                        <scientific_name>Catagonus wagneri</scientific_name>
+                                        <common_name>Chacoan peccary</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCWAP00000027188</accession>
+                                        <name>TMEM263-201</name>
+                                        <location>PVHT021183646.1:5346579-5361563</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.080624">
+                                    <name>ENSSARG00000010827</name>
+                                    <taxonomy>
+                                      <id>42254</id>
+                                      <scientific_name>Sorex araneus</scientific_name>
+                                      <common_name>Shrew</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSSARP00000009770</accession>
+                                      <name>TMEM263-201</name>
+                                      <location>GeneScaffold_4221:6085-11198</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="duplication_confidence_score">0</confidence>
                                   <taxonomy>
                                     <id>314146</id>
@@ -1739,41 +1795,6 @@
                                                   <scientific_name>Cercopithecinae</scientific_name>
                                                   <common_name>Old World monkeys</common_name>
                                                 </taxonomy>
-                                                <clade branch_length="0.003241">
-                                                  <name>ENSCATG00000045155</name>
-                                                  <taxonomy>
-                                                    <id>9531</id>
-                                                    <scientific_name>Cercocebus atys</scientific_name>
-                                                    <common_name>Sooty mangabey</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCATP00000045550</accession>
-                                                    <name>TMEM263-201</name>
-                                                    <location>KQ011983.1:6527324-6542432</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                </clade>
-                                                <clade branch_length="0.013067">
-                                                  <name>ENSCSAG00000002931</name>
-                                                  <taxonomy>
-                                                    <id>60711</id>
-                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                    <common_name>Vervet-AGM</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCSAP00000015107</accession>
-                                                    <name>TMEM263-201</name>
-                                                    <location>11:102168715-102184333</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <taxonomy>
-                                                  <id>9528</id>
-                                                  <scientific_name>Cercopithecinae</scientific_name>
-                                                  <common_name>Old World monkeys</common_name>
-                                                </taxonomy>
                                                 <clade branch_length="0">
                                                   <taxonomy>
                                                     <id>9539</id>
@@ -1842,6 +1863,41 @@
                                                     <location>KN973618.1:3218881-3236098</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <taxonomy>
+                                                  <id>9528</id>
+                                                  <scientific_name>Cercopithecinae</scientific_name>
+                                                  <common_name>Old World monkeys</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.003241">
+                                                  <name>ENSCATG00000045155</name>
+                                                  <taxonomy>
+                                                    <id>9531</id>
+                                                    <scientific_name>Cercocebus atys</scientific_name>
+                                                    <common_name>Sooty mangabey</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCATP00000045550</accession>
+                                                    <name>TMEM263-201</name>
+                                                    <location>KQ011983.1:6527324-6542432</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                </clade>
+                                                <clade branch_length="0.013067">
+                                                  <name>ENSCSAG00000002931</name>
+                                                  <taxonomy>
+                                                    <id>60711</id>
+                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                    <common_name>Vervet-AGM</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCSAP00000015107</accession>
+                                                    <name>TMEM263-201</name>
+                                                    <location>11:102168715-102184333</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -1928,20 +1984,6 @@
                                                     <common_name>Chimpanzees</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSPPAG00000006977</name>
-                                                    <taxonomy>
-                                                      <id>9597</id>
-                                                      <scientific_name>Pan paniscus</scientific_name>
-                                                      <common_name>Bonobo</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSPPAP00000001584</accession>
-                                                      <name>TMEM263-201</name>
-                                                      <location>12:107918464-107935525</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSPTRG00000005394</name>
                                                     <taxonomy>
                                                       <id>9598</id>
@@ -1954,6 +1996,20 @@
                                                       <location>12:109918655-109937303</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSPPAG00000006977</name>
+                                                    <taxonomy>
+                                                      <id>9597</id>
+                                                      <scientific_name>Pan paniscus</scientific_name>
+                                                      <common_name>Bonobo</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSPPAP00000001584</accession>
+                                                      <name>TMEM263-201</name>
+                                                      <location>12:107918464-107935525</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0">
@@ -2197,20 +2253,6 @@
                                             <scientific_name>Marmotini</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSUPAG00010001824</name>
-                                            <taxonomy>
-                                              <id>9999</id>
-                                              <scientific_name>Urocitellus parryii</scientific_name>
-                                              <common_name>Arctic ground squirrel</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSUPAP00010002152</accession>
-                                              <name>TMEM263-201</name>
-                                              <location>QVIC01000007.1:1294848-1310468</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSSTOG00000010177</name>
                                             <taxonomy>
                                               <id>43179</id>
@@ -2223,6 +2265,20 @@
                                               <location>JH393302.1:8008672-8028624</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSUPAG00010001824</name>
+                                            <taxonomy>
+                                              <id>9999</id>
+                                              <scientific_name>Urocitellus parryii</scientific_name>
+                                              <common_name>Arctic ground squirrel</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSUPAP00010002152</accession>
+                                              <name>TMEM263-201</name>
+                                              <location>QVIC01000007.1:1294848-1310468</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0">
@@ -2241,62 +2297,6 @@
                                         </clade>
                                       </clade>
                                     </clade>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <taxonomy>
-                                    <id>314145</id>
-                                    <scientific_name>Laurasiatheria</scientific_name>
-                                    <common_name>Laurasiatherian mammals</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.00983">
-                                    <confidence type="bootstrap">79</confidence>
-                                    <taxonomy>
-                                      <id>35497</id>
-                                      <scientific_name>Suina</scientific_name>
-                                    </taxonomy>
-                                    <clade branch_length="0">
-                                      <name>ENSSSCG00000038968</name>
-                                      <taxonomy>
-                                        <id>9823</id>
-                                        <scientific_name>Sus scrofa reference breed</scientific_name>
-                                        <common_name>Pig</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSSCP00000068255</accession>
-                                        <name>TMEM263-202</name>
-                                        <location>5:13379780-13398360</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sus_scrofa</property>
-                                    </clade>
-                                    <clade branch_length="0.009803">
-                                      <name>ENSCWAG00000020539</name>
-                                      <taxonomy>
-                                        <id>51154</id>
-                                        <scientific_name>Catagonus wagneri</scientific_name>
-                                        <common_name>Chacoan peccary</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCWAP00000027188</accession>
-                                        <name>TMEM263-201</name>
-                                        <location>PVHT021183646.1:5346579-5361563</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">catagonus_wagneri</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.080624">
-                                    <name>ENSSARG00000010827</name>
-                                    <taxonomy>
-                                      <id>42254</id>
-                                      <scientific_name>Sorex araneus</scientific_name>
-                                      <common_name>Shrew</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSSARP00000009770</accession>
-                                      <name>TMEM263-201</name>
-                                      <location>GeneScaffold_4221:6085-11198</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
                                   </clade>
                                 </clade>
                               </clade>
@@ -3333,20 +3333,6 @@
                             <duplications>1</duplications>
                           </events>
                           <clade branch_length="0">
-                            <name>ENSIPUG00015011714</name>
-                            <taxonomy>
-                              <id>7998</id>
-                              <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
-                              <common_name>Channel catfish</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSIPUP00015019841</accession>
-                              <name>TMEM263-202</name>
-                              <location>Y:11845475-11850668</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSIPUG00015021714</name>
                             <taxonomy>
                               <id>7998</id>
@@ -3357,6 +3343,20 @@
                               <accession source="Ensembl">ENSIPUP00015047006</accession>
                               <name>TMEM263-201</name>
                               <location>X:10180787-10183728</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSIPUG00015011714</name>
+                            <taxonomy>
+                              <id>7998</id>
+                              <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
+                              <common_name>Channel catfish</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSIPUP00015019841</accession>
+                              <name>TMEM263-202</name>
+                              <location>Y:11845475-11850668</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
                           </clade>
@@ -3512,62 +3512,6 @@
                                               <scientific_name>Poeciliinae</scientific_name>
                                               <common_name>Live-bearing aquarium fishes</common_name>
                                             </taxonomy>
-                                            <clade branch_length="0.027296">
-                                              <confidence type="bootstrap">96</confidence>
-                                              <taxonomy>
-                                                <id>8080</id>
-                                                <scientific_name>Poecilia</scientific_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSPFOG00000016562</name>
-                                                <taxonomy>
-                                                  <id>48698</id>
-                                                  <scientific_name>Poecilia formosa</scientific_name>
-                                                  <common_name>Amazon molly</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPFOP00000016621</accession>
-                                                  <name>tmem263-201</name>
-                                                  <location>KI519623.1:1819221-1821721</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSPLAG00000014873</name>
-                                                <taxonomy>
-                                                  <id>48699</id>
-                                                  <scientific_name>Poecilia latipinna</scientific_name>
-                                                  <common_name>Sailfin molly</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPLAP00000011708</accession>
-                                                  <name>tmem263-201</name>
-                                                  <location>KQ545744.1:351652-354155</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.004131">
-                                              <name>ENSXMAG00000029938</name>
-                                              <taxonomy>
-                                                <id>8083</id>
-                                                <scientific_name>Xiphophorus maculatus</scientific_name>
-                                                <common_name>Platyfish</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSXMAP00000030020</accession>
-                                                <name>tmem263-201</name>
-                                                <location>2:13656630-13664924</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>586240</id>
-                                              <scientific_name>Poeciliinae</scientific_name>
-                                              <common_name>Live-bearing aquarium fishes</common_name>
-                                            </taxonomy>
                                             <clade branch_length="0.027297">
                                               <taxonomy>
                                                 <id>8080</id>
@@ -3635,6 +3579,62 @@
                                                 <location>KQ557212.1:13981993-13984449</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>586240</id>
+                                              <scientific_name>Poeciliinae</scientific_name>
+                                              <common_name>Live-bearing aquarium fishes</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.027296">
+                                              <confidence type="bootstrap">96</confidence>
+                                              <taxonomy>
+                                                <id>8080</id>
+                                                <scientific_name>Poecilia</scientific_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <name>ENSPFOG00000016562</name>
+                                                <taxonomy>
+                                                  <id>48698</id>
+                                                  <scientific_name>Poecilia formosa</scientific_name>
+                                                  <common_name>Amazon molly</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPFOP00000016621</accession>
+                                                  <name>tmem263-201</name>
+                                                  <location>KI519623.1:1819221-1821721</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_formosa</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPLAG00000014873</name>
+                                                <taxonomy>
+                                                  <id>48699</id>
+                                                  <scientific_name>Poecilia latipinna</scientific_name>
+                                                  <common_name>Sailfin molly</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPLAP00000011708</accession>
+                                                  <name>tmem263-201</name>
+                                                  <location>KQ545744.1:351652-354155</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">poecilia_latipinna</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.004131">
+                                              <name>ENSXMAG00000029938</name>
+                                              <taxonomy>
+                                                <id>8083</id>
+                                                <scientific_name>Xiphophorus maculatus</scientific_name>
+                                                <common_name>Platyfish</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSXMAP00000030020</accession>
+                                                <name>tmem263-201</name>
+                                                <location>2:13656630-13664924</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_maculatus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -7618,20 +7618,6 @@
                                       <scientific_name>Oncorhynchus</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSOMYG00000060894</name>
-                                      <taxonomy>
-                                        <id>8022</id>
-                                        <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                        <common_name>Rainbow trout</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSOMYP00000140328</accession>
-                                        <name>zgc:101566-201</name>
-                                        <location>2:92401256-92439431</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSOKIG00005006780</name>
                                       <taxonomy>
                                         <id>8019</id>
@@ -7644,6 +7630,20 @@
                                         <location>LG22:47068207-47109945</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSOMYG00000060894</name>
+                                      <taxonomy>
+                                        <id>8022</id>
+                                        <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                        <common_name>Rainbow trout</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSOMYP00000140328</accession>
+                                        <name>zgc:101566-201</name>
+                                        <location>2:92401256-92439431</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.010059">

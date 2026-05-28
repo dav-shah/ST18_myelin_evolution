@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1049,20 +1049,6 @@
                                             <scientific_name>Rhinopithecus</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSRBIG00000040518</name>
-                                            <taxonomy>
-                                              <id>61621</id>
-                                              <scientific_name>Rhinopithecus bieti</scientific_name>
-                                              <common_name>Black snub-nosed monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSRBIP00000033549</accession>
-                                              <name>REEP3-201</name>
-                                              <location>MCGX01003982.1:1304405-1413709</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSRROG00000006857</name>
                                             <taxonomy>
                                               <id>61622</id>
@@ -1075,6 +1061,20 @@
                                               <location>KN294728.1:1341092-1402904</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSRBIG00000040518</name>
+                                            <taxonomy>
+                                              <id>61621</id>
+                                              <scientific_name>Rhinopithecus bieti</scientific_name>
+                                              <common_name>Black snub-nosed monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSRBIP00000033549</accession>
+                                              <name>REEP3-201</name>
+                                              <location>MCGX01003982.1:1304405-1413709</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -3383,6 +3383,41 @@
                           <scientific_name>Salmoninae</scientific_name>
                           <common_name>Trouts, salmons &amp; chars</common_name>
                         </taxonomy>
+                        <clade branch_length="0.001451">
+                          <name>ENSOTSG00005055803</name>
+                          <taxonomy>
+                            <id>74940</id>
+                            <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
+                            <common_name>Chinook salmon</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSOTSP00005156821</accession>
+                            <name>reep3b-202</name>
+                            <location>JAEPEU010006845.1:39717-86931</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                        </clade>
+                        <clade branch_length="0.181578">
+                          <name>ENSSSAG00000045385</name>
+                          <taxonomy>
+                            <id>8030</id>
+                            <scientific_name>Salmo salar</scientific_name>
+                            <common_name>Atlantic salmon</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSSSAP00000169689</accession>
+                            <name>reep3b-204</name>
+                            <location>18:47434442-47478331</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0">
+                        <taxonomy>
+                          <id>504568</id>
+                          <scientific_name>Salmoninae</scientific_name>
+                          <common_name>Trouts, salmons &amp; chars</common_name>
+                        </taxonomy>
                         <clade branch_length="0">
                           <taxonomy>
                             <id>8016</id>
@@ -3525,41 +3560,6 @@
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                           </clade>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0">
-                        <taxonomy>
-                          <id>504568</id>
-                          <scientific_name>Salmoninae</scientific_name>
-                          <common_name>Trouts, salmons &amp; chars</common_name>
-                        </taxonomy>
-                        <clade branch_length="0.001451">
-                          <name>ENSOTSG00005055803</name>
-                          <taxonomy>
-                            <id>74940</id>
-                            <scientific_name>Oncorhynchus tshawytscha reference strain</scientific_name>
-                            <common_name>Chinook salmon</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSOTSP00005156821</accession>
-                            <name>reep3b-202</name>
-                            <location>JAEPEU010006845.1:39717-86931</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
-                        </clade>
-                        <clade branch_length="0.181578">
-                          <name>ENSSSAG00000045385</name>
-                          <taxonomy>
-                            <id>8030</id>
-                            <scientific_name>Salmo salar</scientific_name>
-                            <common_name>Atlantic salmon</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSSSAP00000169689</accession>
-                            <name>reep3b-204</name>
-                            <location>18:47434442-47478331</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                         </clade>
                       </clade>
                     </clade>

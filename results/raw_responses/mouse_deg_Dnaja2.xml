@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -855,20 +855,6 @@
                                                             <common_name>Chimpanzees</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSPTRG00000008085</name>
-                                                            <taxonomy>
-                                                              <id>9598</id>
-                                                              <scientific_name>Pan troglodytes</scientific_name>
-                                                              <common_name>Chimpanzee</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSPTRP00000013803</accession>
-                                                              <name>DNAJA2-201</name>
-                                                              <location>16:37380279-37398724</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSPPAG00000012449</name>
                                                             <taxonomy>
                                                               <id>9597</id>
@@ -881,6 +867,20 @@
                                                               <location>16:46113088-46130028</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSPTRG00000008085</name>
+                                                            <taxonomy>
+                                                              <id>9598</id>
+                                                              <scientific_name>Pan troglodytes</scientific_name>
+                                                              <common_name>Chimpanzee</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSPTRP00000013803</accession>
+                                                              <name>DNAJA2-201</name>
+                                                              <location>16:37380279-37398724</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.001014">
@@ -950,46 +950,47 @@
                                                     <common_name>Old World monkeys</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <confidence type="bootstrap">36</confidence>
-                                                    <taxonomy>
-                                                      <id>542827</id>
-                                                      <scientific_name>Rhinopithecus</scientific_name>
-                                                    </taxonomy>
-                                                    <clade branch_length="0">
-                                                      <name>ENSRBIG00000044770</name>
-                                                      <taxonomy>
-                                                        <id>61621</id>
-                                                        <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                        <common_name>Black snub-nosed monkey</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSRBIP00000043178</accession>
-                                                        <name>DNAJA2-201</name>
-                                                        <location>MCGX01004298.1:401285-419282</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                                    </clade>
-                                                    <clade branch_length="0.001014">
-                                                      <name>ENSRROG00000041281</name>
-                                                      <taxonomy>
-                                                        <id>61622</id>
-                                                        <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                        <common_name>Golden snub-nosed monkey</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSRROP00000035580</accession>
-                                                        <name>DNAJA2-201</name>
-                                                        <location>KN299638.1:697056-717164</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                                    </clade>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <taxonomy>
                                                       <id>9528</id>
                                                       <scientific_name>Cercopithecinae</scientific_name>
                                                       <common_name>Old World monkeys</common_name>
                                                     </taxonomy>
+                                                    <clade branch_length="0">
+                                                      <confidence type="bootstrap">49</confidence>
+                                                      <taxonomy>
+                                                        <id>9528</id>
+                                                        <scientific_name>Cercopithecinae</scientific_name>
+                                                        <common_name>Old World monkeys</common_name>
+                                                      </taxonomy>
+                                                      <clade branch_length="0">
+                                                        <name>ENSPANG00000008681</name>
+                                                        <taxonomy>
+                                                          <id>9555</id>
+                                                          <scientific_name>Papio anubis</scientific_name>
+                                                          <common_name>Olive baboon</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSPANP00000012627</accession>
+                                                          <name>DNAJA2-201</name>
+                                                          <location>18:42871352-42888953</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSCATG00000033759</name>
+                                                        <taxonomy>
+                                                          <id>9531</id>
+                                                          <scientific_name>Cercocebus atys</scientific_name>
+                                                          <common_name>Sooty mangabey</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSCATP00000019957</accession>
+                                                          <name>DNAJA2-201</name>
+                                                          <location>KQ009501.1:43239492-43259166</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                      </clade>
+                                                    </clade>
                                                     <clade branch_length="0">
                                                       <taxonomy>
                                                         <id>9528</id>
@@ -1115,41 +1116,40 @@
                                                         </clade>
                                                       </clade>
                                                     </clade>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <confidence type="bootstrap">36</confidence>
+                                                    <taxonomy>
+                                                      <id>542827</id>
+                                                      <scientific_name>Rhinopithecus</scientific_name>
+                                                    </taxonomy>
                                                     <clade branch_length="0">
-                                                      <confidence type="bootstrap">49</confidence>
+                                                      <name>ENSRBIG00000044770</name>
                                                       <taxonomy>
-                                                        <id>9528</id>
-                                                        <scientific_name>Cercopithecinae</scientific_name>
-                                                        <common_name>Old World monkeys</common_name>
+                                                        <id>61621</id>
+                                                        <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                        <common_name>Black snub-nosed monkey</common_name>
                                                       </taxonomy>
-                                                      <clade branch_length="0">
-                                                        <name>ENSPANG00000008681</name>
-                                                        <taxonomy>
-                                                          <id>9555</id>
-                                                          <scientific_name>Papio anubis</scientific_name>
-                                                          <common_name>Olive baboon</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSPANP00000012627</accession>
-                                                          <name>DNAJA2-201</name>
-                                                          <location>18:42871352-42888953</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
-                                                        <name>ENSCATG00000033759</name>
-                                                        <taxonomy>
-                                                          <id>9531</id>
-                                                          <scientific_name>Cercocebus atys</scientific_name>
-                                                          <common_name>Sooty mangabey</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSCATP00000019957</accession>
-                                                          <name>DNAJA2-201</name>
-                                                          <location>KQ009501.1:43239492-43259166</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                                      </clade>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSRBIP00000043178</accession>
+                                                        <name>DNAJA2-201</name>
+                                                        <location>MCGX01004298.1:401285-419282</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                                    </clade>
+                                                    <clade branch_length="0.001014">
+                                                      <name>ENSRROG00000041281</name>
+                                                      <taxonomy>
+                                                        <id>61622</id>
+                                                        <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                        <common_name>Golden snub-nosed monkey</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSRROP00000035580</accession>
+                                                        <name>DNAJA2-201</name>
+                                                        <location>KN299638.1:697056-717164</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>
@@ -1924,20 +1924,6 @@
                                                             <scientific_name>Monodontidae</scientific_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSMMNG00015000782</name>
-                                                            <taxonomy>
-                                                              <id>40151</id>
-                                                              <scientific_name>Monodon monoceros</scientific_name>
-                                                              <common_name>Narwhal</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSMMNP00015000981</accession>
-                                                              <name>DNAJA2-201</name>
-                                                              <location>SIHG01006952.1:36198985-36212199</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSDLEG00000003905</name>
                                                             <taxonomy>
                                                               <id>9749</id>
@@ -1950,6 +1936,20 @@
                                                               <location>ML702013.1:942346-954784</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSMMNG00015000782</name>
+                                                            <taxonomy>
+                                                              <id>40151</id>
+                                                              <scientific_name>Monodon monoceros</scientific_name>
+                                                              <common_name>Narwhal</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSMMNP00015000981</accession>
+                                                              <name>DNAJA2-201</name>
+                                                              <location>SIHG01006952.1:36198985-36212199</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0">
@@ -4423,20 +4423,6 @@
                                               <scientific_name>Haplochromini</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSMZEG00005004386</name>
-                                              <taxonomy>
-                                                <id>106582</id>
-                                                <scientific_name>Maylandia zebra</scientific_name>
-                                                <common_name>Zebra mbuna</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMZEP00005005668</accession>
-                                                <name>DNAJA2-201</name>
-                                                <location>LG1:5646514-5657151</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSACLG00000021308</name>
                                               <taxonomy>
                                                 <id>8154</id>
@@ -4449,6 +4435,20 @@
                                                 <location>1:33212066-33222527</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMZEG00005004386</name>
+                                              <taxonomy>
+                                                <id>106582</id>
+                                                <scientific_name>Maylandia zebra</scientific_name>
+                                                <common_name>Zebra mbuna</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMZEP00005005668</accession>
+                                                <name>DNAJA2-201</name>
+                                                <location>LG1:5646514-5657151</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.004069">
@@ -6124,20 +6124,6 @@
                                             <scientific_name>Haplochromini</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSACLG00000023903</name>
-                                            <taxonomy>
-                                              <id>8154</id>
-                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                              <common_name>Eastern happy</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSACLP00000079018</accession>
-                                              <name>dnaja2b-201</name>
-                                              <location>7:57660729-57667546</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSMZEG00005020000</name>
                                             <taxonomy>
                                               <id>106582</id>
@@ -6150,6 +6136,20 @@
                                               <location>LG7:10469563-10476997</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSACLG00000023903</name>
+                                            <taxonomy>
+                                              <id>8154</id>
+                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                              <common_name>Eastern happy</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSACLP00000079018</accession>
+                                              <name>dnaja2b-201</name>
+                                              <location>7:57660729-57667546</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.041363">

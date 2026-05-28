@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -2034,6 +2034,42 @@
                                                 <common_name>Old World monkeys</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <confidence type="bootstrap">1</confidence>
+                                                <taxonomy>
+                                                  <id>9528</id>
+                                                  <scientific_name>Cercopithecinae</scientific_name>
+                                                  <common_name>Old World monkeys</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.001939">
+                                                  <name>ENSPANG00000004220</name>
+                                                  <taxonomy>
+                                                    <id>9555</id>
+                                                    <scientific_name>Papio anubis</scientific_name>
+                                                    <common_name>Olive baboon</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPANP00000004142</accession>
+                                                    <name>SRPK3-203</name>
+                                                    <location>X:1783289-1788552</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                                </clade>
+                                                <clade branch_length="0.003884">
+                                                  <name>ENSCSAG00000006884</name>
+                                                  <taxonomy>
+                                                    <id>60711</id>
+                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
+                                                    <common_name>Vervet-AGM</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCSAP00000003171</accession>
+                                                    <name>SRPK3-201</name>
+                                                    <location>X:128207989-128212410</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <confidence type="bootstrap">12</confidence>
                                                 <taxonomy>
                                                   <id>9539</id>
@@ -2089,42 +2125,6 @@
                                                     <location>KQ007211.1:411688-416979</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <confidence type="bootstrap">1</confidence>
-                                                <taxonomy>
-                                                  <id>9528</id>
-                                                  <scientific_name>Cercopithecinae</scientific_name>
-                                                  <common_name>Old World monkeys</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.001939">
-                                                  <name>ENSPANG00000004220</name>
-                                                  <taxonomy>
-                                                    <id>9555</id>
-                                                    <scientific_name>Papio anubis</scientific_name>
-                                                    <common_name>Olive baboon</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPANP00000004142</accession>
-                                                    <name>SRPK3-203</name>
-                                                    <location>X:1783289-1788552</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                                </clade>
-                                                <clade branch_length="0.003884">
-                                                  <name>ENSCSAG00000006884</name>
-                                                  <taxonomy>
-                                                    <id>60711</id>
-                                                    <scientific_name>Chlorocebus sabaeus</scientific_name>
-                                                    <common_name>Vervet-AGM</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCSAP00000003171</accession>
-                                                    <name>SRPK3-201</name>
-                                                    <location>X:128207989-128212410</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
                                                 </clade>
                                               </clade>
                                             </clade>
@@ -4558,6 +4558,19 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
+                                    <name>ENSOMEG00000011469</name>
+                                    <taxonomy>
+                                      <id>30732</id>
+                                      <scientific_name>Oryzias melastigma</scientific_name>
+                                      <common_name>Indian medaka</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSOMEP00000028398</accession>
+                                      <location>NVQA01000024.1:30944610-30946283</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
+                                  </clade>
+                                  <clade branch_length="0">
                                     <name>ENSOMEG00000011459</name>
                                     <taxonomy>
                                       <id>30732</id>
@@ -4568,19 +4581,6 @@
                                       <accession source="Ensembl">ENSOMEP00000010181</accession>
                                       <name>srpk3-202</name>
                                       <location>NVQA01000024.1:30949255-30961725</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <name>ENSOMEG00000011469</name>
-                                    <taxonomy>
-                                      <id>30732</id>
-                                      <scientific_name>Oryzias melastigma</scientific_name>
-                                      <common_name>Indian medaka</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSOMEP00000028398</accession>
-                                      <location>NVQA01000024.1:30944610-30946283</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_melastigma</property>
                                   </clade>
@@ -4827,19 +4827,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSACIG00000004868</name>
-                                  <taxonomy>
-                                    <id>61819</id>
-                                    <scientific_name>Amphilophus citrinellus</scientific_name>
-                                    <common_name>Midas cichlid</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSACIP00000006192</accession>
-                                    <location>CCOE01000166.1:801878-802505</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSACIG00000004837</name>
                                   <taxonomy>
                                     <id>61819</id>
@@ -4850,6 +4837,19 @@
                                     <accession source="Ensembl">ENSACIP00000006176</accession>
                                     <name>SRPK3-201</name>
                                     <location>CCOE01000166.1:793486-795556</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSACIG00000004868</name>
+                                  <taxonomy>
+                                    <id>61819</id>
+                                    <scientific_name>Amphilophus citrinellus</scientific_name>
+                                    <common_name>Midas cichlid</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSACIP00000006192</accession>
+                                    <location>CCOE01000166.1:801878-802505</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphilophus_citrinellus</property>
                                 </clade>
@@ -4929,6 +4929,19 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
+                                          <name>ENSPNYG00000020006</name>
+                                          <taxonomy>
+                                            <id>303518</id>
+                                            <scientific_name>Pundamilia nyererei</scientific_name>
+                                            <common_name>Makobe Island cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPNYP00000026544</accession>
+                                            <location>JH419415.1:521082-521712</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <name>ENSPNYG00000020031</name>
                                           <taxonomy>
                                             <id>303518</id>
@@ -4939,19 +4952,6 @@
                                             <accession source="Ensembl">ENSPNYP00000026560</accession>
                                             <name>srpk3-201</name>
                                             <location>JH419415.1:524431-537216</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSPNYG00000020006</name>
-                                          <taxonomy>
-                                            <id>303518</id>
-                                            <scientific_name>Pundamilia nyererei</scientific_name>
-                                            <common_name>Makobe Island cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPNYP00000026544</accession>
-                                            <location>JH419415.1:521082-521712</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
                                         </clade>
@@ -6520,19 +6520,6 @@
                             <scientific_name>Oncorhynchus</scientific_name>
                           </taxonomy>
                           <clade branch_length="0.002874">
-                            <name>ENSOKIG00005013561</name>
-                            <taxonomy>
-                              <id>8019</id>
-                              <scientific_name>Oncorhynchus kisutch</scientific_name>
-                              <common_name>Coho salmon</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSOKIP00005031582</accession>
-                              <location>LG1:20779994-20786521</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                          </clade>
-                          <clade branch_length="0.002874">
                             <name>ENSOTSG00005043456</name>
                             <taxonomy>
                               <id>74940</id>
@@ -6545,6 +6532,19 @@
                               <location>LG02:20119369-20126078</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_tshawytscha</property>
+                          </clade>
+                          <clade branch_length="0.002874">
+                            <name>ENSOKIG00005013561</name>
+                            <taxonomy>
+                              <id>8019</id>
+                              <scientific_name>Oncorhynchus kisutch</scientific_name>
+                              <common_name>Coho salmon</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSOKIP00005031582</accession>
+                              <location>LG1:20779994-20786521</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                           </clade>
                         </clade>
                         <clade branch_length="0.003847">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -978,20 +978,6 @@
                                   <scientific_name>Panthera</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSPLOG00000008053</name>
-                                  <taxonomy>
-                                    <id>9689</id>
-                                    <scientific_name>Panthera leo</scientific_name>
-                                    <common_name>Lion</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPLOP00000011070</accession>
-                                    <name>RIT1-201</name>
-                                    <location>VOCV01000250.1:922282-927777</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSPPRG00000000399</name>
                                   <taxonomy>
                                     <id>9691</id>
@@ -1004,6 +990,20 @@
                                     <location>KV860410.1:2058605-2066568</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPLOG00000008053</name>
+                                  <taxonomy>
+                                    <id>9689</id>
+                                    <scientific_name>Panthera leo</scientific_name>
+                                    <common_name>Lion</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPLOP00000011070</accession>
+                                    <name>RIT1-201</name>
+                                    <location>VOCV01000250.1:922282-927777</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                 </clade>
                               </clade>
                               <clade branch_length="0.002325">
@@ -1505,42 +1505,6 @@
                                                   <common_name>Hominines</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <confidence type="bootstrap">6</confidence>
-                                                  <taxonomy>
-                                                    <id>207598</id>
-                                                    <scientific_name>Homininae</scientific_name>
-                                                    <common_name>Hominines</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSGGOG00000001461</name>
-                                                    <taxonomy>
-                                                      <id>9595</id>
-                                                      <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                      <common_name>Gorilla</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSGGOP00000022550</accession>
-                                                      <name>RIT1-201</name>
-                                                      <location>1:134983547-134996979</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSG00000143622</name>
-                                                    <taxonomy>
-                                                      <id>9606</id>
-                                                      <scientific_name>Homo sapiens</scientific_name>
-                                                      <common_name>Human</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSP00000357306</accession>
-                                                      <name>RIT1-202</name>
-                                                      <location>1:155897808-155911408</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <confidence type="bootstrap">31</confidence>
                                                   <taxonomy>
                                                     <id>9596</id>
@@ -1574,6 +1538,42 @@
                                                       <location>1:135063000-135074942</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <confidence type="bootstrap">6</confidence>
+                                                  <taxonomy>
+                                                    <id>207598</id>
+                                                    <scientific_name>Homininae</scientific_name>
+                                                    <common_name>Hominines</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSG00000143622</name>
+                                                    <taxonomy>
+                                                      <id>9606</id>
+                                                      <scientific_name>Homo sapiens</scientific_name>
+                                                      <common_name>Human</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSP00000357306</accession>
+                                                      <name>RIT1-202</name>
+                                                      <location>1:155897808-155911408</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSGGOG00000001461</name>
+                                                    <taxonomy>
+                                                      <id>9595</id>
+                                                      <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                      <common_name>Gorilla</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSGGOP00000022550</accession>
+                                                      <name>RIT1-201</name>
+                                                      <location>1:134983547-134996979</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -1634,20 +1634,6 @@
                                                     <common_name>Macaques</common_name>
                                                   </taxonomy>
                                                   <clade branch_length="0">
-                                                    <name>ENSMMUG00000053454</name>
-                                                    <taxonomy>
-                                                      <id>9544</id>
-                                                      <scientific_name>Macaca mulatta</scientific_name>
-                                                      <common_name>Macaque</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSMMUP00000024831</accession>
-                                                      <name>RIT1-202</name>
-                                                      <location>1:95084132-95097523</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSMFAG00000054543</name>
                                                     <taxonomy>
                                                       <id>9541</id>
@@ -1660,6 +1646,20 @@
                                                       <location>1:94561899-94573075</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSMMUG00000053454</name>
+                                                    <taxonomy>
+                                                      <id>9544</id>
+                                                      <scientific_name>Macaca mulatta</scientific_name>
+                                                      <common_name>Macaque</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSMMUP00000024831</accession>
+                                                      <name>RIT1-202</name>
+                                                      <location>1:95084132-95097523</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                   </clade>
                                                 </clade>
                                                 <clade branch_length="0.001896">
@@ -2315,20 +2315,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBGRG00000021581</name>
-                                                      <taxonomy>
-                                                        <id>30521</id>
-                                                        <scientific_name>Bos grunniens</scientific_name>
-                                                        <common_name>Domestic yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBGRP00000034533</accession>
-                                                        <name>RIT1-201</name>
-                                                        <location>3:2366284-2372754</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBTAG00000000105</name>
                                                       <taxonomy>
                                                         <id>9913</id>
@@ -2341,6 +2327,20 @@
                                                         <location>3:14853235-14862512</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBGRG00000021581</name>
+                                                      <taxonomy>
+                                                        <id>30521</id>
+                                                        <scientific_name>Bos grunniens</scientific_name>
+                                                        <common_name>Domestic yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBGRP00000034533</accession>
+                                                        <name>RIT1-201</name>
+                                                        <location>3:2366284-2372754</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.1467</confidence>
       <taxonomy>
@@ -544,6 +544,61 @@
                       <common_name>Placental mammals</common_name>
                     </taxonomy>
                     <clade branch_length="0">
+                      <confidence type="bootstrap">5</confidence>
+                      <taxonomy>
+                        <id>376913</id>
+                        <scientific_name>Haplorrhini</scientific_name>
+                        <common_name>Dry-nosed primates</common_name>
+                      </taxonomy>
+                      <clade branch_length="0.011162">
+                        <confidence type="bootstrap">18</confidence>
+                        <taxonomy>
+                          <id>9526</id>
+                          <scientific_name>Catarrhini</scientific_name>
+                          <common_name>Apes and Old World monkeys</common_name>
+                        </taxonomy>
+                        <clade branch_length="0">
+                          <name>ENSNLEG00000035848</name>
+                          <taxonomy>
+                            <id>61853</id>
+                            <scientific_name>Nomascus leucogenys</scientific_name>
+                            <common_name>Gibbon</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSNLEP00000039349</accession>
+                            <location>24:6820079-6900246</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nomascus_leucogenys</property>
+                        </clade>
+                        <clade branch_length="0.048962">
+                          <name>ENSRBIG00000039336</name>
+                          <taxonomy>
+                            <id>61621</id>
+                            <scientific_name>Rhinopithecus bieti</scientific_name>
+                            <common_name>Black snub-nosed monkey</common_name>
+                          </taxonomy>
+                          <sequence>
+                            <accession source="Ensembl">ENSRBIP00000030974</accession>
+                            <location>MCGX01014723.1:2759113-2827746</location>
+                          </sequence>
+                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0.010468">
+                        <name>ENSTSYG00000025553</name>
+                        <taxonomy>
+                          <id>1868482</id>
+                          <scientific_name>Carlito syrichta</scientific_name>
+                          <common_name>Tarsier</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSTSYP00000034573</accession>
+                          <location>KE938307.1:498566-586551</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carlito_syrichta</property>
+                      </clade>
+                    </clade>
+                    <clade branch_length="0">
                       <confidence type="duplication_confidence_score">0</confidence>
                       <taxonomy>
                         <id>314145</id>
@@ -776,61 +831,6 @@
                           <location>ML702061.1:18916946-18951255</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                      </clade>
-                    </clade>
-                    <clade branch_length="0">
-                      <confidence type="bootstrap">5</confidence>
-                      <taxonomy>
-                        <id>376913</id>
-                        <scientific_name>Haplorrhini</scientific_name>
-                        <common_name>Dry-nosed primates</common_name>
-                      </taxonomy>
-                      <clade branch_length="0.011162">
-                        <confidence type="bootstrap">18</confidence>
-                        <taxonomy>
-                          <id>9526</id>
-                          <scientific_name>Catarrhini</scientific_name>
-                          <common_name>Apes and Old World monkeys</common_name>
-                        </taxonomy>
-                        <clade branch_length="0">
-                          <name>ENSNLEG00000035848</name>
-                          <taxonomy>
-                            <id>61853</id>
-                            <scientific_name>Nomascus leucogenys</scientific_name>
-                            <common_name>Gibbon</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSNLEP00000039349</accession>
-                            <location>24:6820079-6900246</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nomascus_leucogenys</property>
-                        </clade>
-                        <clade branch_length="0.048962">
-                          <name>ENSRBIG00000039336</name>
-                          <taxonomy>
-                            <id>61621</id>
-                            <scientific_name>Rhinopithecus bieti</scientific_name>
-                            <common_name>Black snub-nosed monkey</common_name>
-                          </taxonomy>
-                          <sequence>
-                            <accession source="Ensembl">ENSRBIP00000030974</accession>
-                            <location>MCGX01014723.1:2759113-2827746</location>
-                          </sequence>
-                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0.010468">
-                        <name>ENSTSYG00000025553</name>
-                        <taxonomy>
-                          <id>1868482</id>
-                          <scientific_name>Carlito syrichta</scientific_name>
-                          <common_name>Tarsier</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSTSYP00000034573</accession>
-                          <location>KE938307.1:498566-586551</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carlito_syrichta</property>
                       </clade>
                     </clade>
                   </clade>

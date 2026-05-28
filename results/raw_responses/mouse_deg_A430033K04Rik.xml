@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.6383</confidence>
       <taxonomy>
@@ -146,19 +146,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSVURG00010017828</name>
-                                  <taxonomy>
-                                    <id>29139</id>
-                                    <scientific_name>Vombatus ursinus</scientific_name>
-                                    <common_name>Common wombat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSVURP00010023264</accession>
-                                    <location>UNPS02014786.1:51017451-51048246</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSVURG00010009899</name>
                                   <taxonomy>
                                     <id>29139</id>
@@ -168,6 +155,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSVURP00010012849</accession>
                                     <location>UNPS02014786.1:18348313-18377799</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSVURG00010017828</name>
+                                  <taxonomy>
+                                    <id>29139</id>
+                                    <scientific_name>Vombatus ursinus</scientific_name>
+                                    <common_name>Common wombat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSVURP00010023264</accession>
+                                    <location>UNPS02014786.1:51017451-51048246</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                                 </clade>
@@ -538,41 +538,6 @@
                                             <common_name>Hominines</common_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>207598</id>
-                                              <scientific_name>Homininae</scientific_name>
-                                              <common_name>Hominines</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.001655">
-                                              <name>ENSG00000197714</name>
-                                              <taxonomy>
-                                                <id>9606</id>
-                                                <scientific_name>Homo sapiens</scientific_name>
-                                                <common_name>Human</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSP00000353491</accession>
-                                                <name>ZNF460-201</name>
-                                                <location>19:57279982-57296357</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                            </clade>
-                                            <clade branch_length="0.001656">
-                                              <name>ENSGGOG00000038472</name>
-                                              <taxonomy>
-                                                <id>9595</id>
-                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                <common_name>Gorilla</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSGGOP00000048440</accession>
-                                                <name>ZNF460-202</name>
-                                                <location>19:56615956-56630394</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <confidence type="bootstrap">64</confidence>
                                             <taxonomy>
                                               <id>9596</id>
@@ -606,6 +571,41 @@
                                                 <location>19:59823801-59838338</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>207598</id>
+                                              <scientific_name>Homininae</scientific_name>
+                                              <common_name>Hominines</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.001655">
+                                              <name>ENSG00000197714</name>
+                                              <taxonomy>
+                                                <id>9606</id>
+                                                <scientific_name>Homo sapiens</scientific_name>
+                                                <common_name>Human</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSP00000353491</accession>
+                                                <name>ZNF460-201</name>
+                                                <location>19:57279982-57296357</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                            </clade>
+                                            <clade branch_length="0.001656">
+                                              <name>ENSGGOG00000038472</name>
+                                              <taxonomy>
+                                                <id>9595</id>
+                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                <common_name>Gorilla</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSGGOP00000048440</accession>
+                                                <name>ZNF460-202</name>
+                                                <location>19:56615956-56630394</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -1345,19 +1345,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSSARG00000002333</name>
-                                            <taxonomy>
-                                              <id>42254</id>
-                                              <scientific_name>Sorex araneus</scientific_name>
-                                              <common_name>Shrew</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSSARP00000002097</accession>
-                                              <location>scaffold_172542:4244-5368</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSSARG00000006302</name>
                                             <taxonomy>
                                               <id>42254</id>
@@ -1367,6 +1354,19 @@
                                             <sequence>
                                               <accession source="Ensembl">ENSSARP00000005690</accession>
                                               <location>scaffold_209450:5638-6762</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSSARG00000002333</name>
+                                            <taxonomy>
+                                              <id>42254</id>
+                                              <scientific_name>Sorex araneus</scientific_name>
+                                              <common_name>Shrew</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSSARP00000002097</accession>
+                                              <location>scaffold_172542:4244-5368</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sorex_araneus</property>
                                           </clade>
@@ -2295,19 +2295,6 @@
                                         <scientific_name>Ursus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSUAMG00000019495</name>
-                                        <taxonomy>
-                                          <id>9643</id>
-                                          <scientific_name>Ursus americanus</scientific_name>
-                                          <common_name>American black bear</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSUAMP00000025020</accession>
-                                          <location>LZNR01001544.1:338261-345586</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSUMAG00000003996</name>
                                         <taxonomy>
                                           <id>29073</id>
@@ -2319,6 +2306,19 @@
                                           <location>KK498731.1:476634-483979</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSUAMG00000019495</name>
+                                        <taxonomy>
+                                          <id>9643</id>
+                                          <scientific_name>Ursus americanus</scientific_name>
+                                          <common_name>American black bear</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSUAMP00000025020</accession>
+                                          <location>LZNR01001544.1:338261-345586</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.06433">
@@ -4083,19 +4083,6 @@
                                               <scientific_name>Equus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSECAG00000029244</name>
-                                              <taxonomy>
-                                                <id>9796</id>
-                                                <scientific_name>Equus caballus breed thoroughbred</scientific_name>
-                                                <common_name>Horse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSECAP00000089929</accession>
-                                                <location>20:27524969-27542658</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSEASG00005012092</name>
                                               <taxonomy>
                                                 <id>9793</id>
@@ -4107,6 +4094,19 @@
                                                 <location>8:55290949-55311193</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSECAG00000029244</name>
+                                              <taxonomy>
+                                                <id>9796</id>
+                                                <scientific_name>Equus caballus breed thoroughbred</scientific_name>
+                                                <common_name>Horse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSECAP00000089929</accession>
+                                                <location>20:27524969-27542658</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_caballus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -6332,19 +6332,6 @@
                                               <common_name>Gray wolf</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSCAFG00845007197</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845009932</accession>
-                                                <location>11:68541295-68556673</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSCAFG00020022585</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -6356,6 +6343,19 @@
                                                 <location>QKWQ01002178.1:58303580-58306857</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00845007197</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845009932</accession>
+                                                <location>11:68541295-68556673</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.00152">
@@ -14191,19 +14191,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSVURG00010017943</name>
-                                <taxonomy>
-                                  <id>29139</id>
-                                  <scientific_name>Vombatus ursinus</scientific_name>
-                                  <common_name>Common wombat</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSVURP00010023406</accession>
-                                  <location>UNPS02014786.1:51299197-51305443</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSVURG00010010410</name>
                                 <taxonomy>
                                   <id>29139</id>
@@ -14213,6 +14200,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSVURP00010013519</accession>
                                   <location>UNPS02014786.1:18629923-18636305</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSVURG00010017943</name>
+                                <taxonomy>
+                                  <id>29139</id>
+                                  <scientific_name>Vombatus ursinus</scientific_name>
+                                  <common_name>Common wombat</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSVURP00010023406</accession>
+                                  <location>UNPS02014786.1:51299197-51305443</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                               </clade>
@@ -14638,19 +14638,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSVURG00010022527</name>
-                                          <taxonomy>
-                                            <id>29139</id>
-                                            <scientific_name>Vombatus ursinus</scientific_name>
-                                            <common_name>Common wombat</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSVURP00010029454</accession>
-                                            <location>UNPS02005414.1:21-1916</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSVURG00010022523</name>
                                           <taxonomy>
                                             <id>29139</id>
@@ -14660,6 +14647,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSVURP00010029453</accession>
                                             <location>UNPS02005412.1:21-1835</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSVURG00010022527</name>
+                                          <taxonomy>
+                                            <id>29139</id>
+                                            <scientific_name>Vombatus ursinus</scientific_name>
+                                            <common_name>Common wombat</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSVURP00010029454</accession>
+                                            <location>UNPS02005414.1:21-1916</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                                         </clade>
@@ -18837,20 +18837,6 @@
                                         <common_name>Hominines</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSGGOG00000008173</name>
-                                        <taxonomy>
-                                          <id>9595</id>
-                                          <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                          <common_name>Gorilla</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSGGOP00000007990</accession>
-                                          <name>ZNF517-201</name>
-                                          <location>8:146474324-146485643</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSG00000197363</name>
                                         <taxonomy>
                                           <id>9606</id>
@@ -18863,6 +18849,20 @@
                                           <location>8:144798866-144811169</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSGGOG00000008173</name>
+                                        <taxonomy>
+                                          <id>9595</id>
+                                          <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                          <common_name>Gorilla</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSGGOP00000007990</accession>
+                                          <name>ZNF517-201</name>
+                                          <location>8:146474324-146485643</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.041934">
@@ -19692,20 +19692,6 @@
                                         <common_name>Chimpanzees</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSPTRG00000011601</name>
-                                        <taxonomy>
-                                          <id>9598</id>
-                                          <scientific_name>Pan troglodytes</scientific_name>
-                                          <common_name>Chimpanzee</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSPTRP00000019946</accession>
-                                          <name>MZF1-201</name>
-                                          <location>19:61284300-61295049</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSPPAG00000030657</name>
                                         <taxonomy>
                                           <id>9597</id>
@@ -19718,6 +19704,20 @@
                                           <location>19:64388496-64398938</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSPTRG00000011601</name>
+                                        <taxonomy>
+                                          <id>9598</id>
+                                          <scientific_name>Pan troglodytes</scientific_name>
+                                          <common_name>Chimpanzee</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSPTRP00000019946</accession>
+                                          <name>MZF1-201</name>
+                                          <location>19:61284300-61295049</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.001485">
@@ -20231,20 +20231,6 @@
                                     <common_name>Gray wolf</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSCAFG00845000187</name>
-                                    <taxonomy>
-                                      <id>9615</id>
-                                      <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                      <common_name>Dog</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCAFP00845000203</accession>
-                                      <name>MZF1-201</name>
-                                      <location>1:100001086-100010478</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSCAFG00020014821</name>
                                     <taxonomy>
                                       <id>286419</id>
@@ -20257,6 +20243,20 @@
                                       <location>QKWQ01000848.1:100032591-100041378</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSCAFG00845000187</name>
+                                    <taxonomy>
+                                      <id>9615</id>
+                                      <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                      <common_name>Dog</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCAFP00845000203</accession>
+                                      <name>MZF1-201</name>
+                                      <location>1:100001086-100010478</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.004591">
@@ -20978,19 +20978,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSVURG00010002437</name>
-                                          <taxonomy>
-                                            <id>29139</id>
-                                            <scientific_name>Vombatus ursinus</scientific_name>
-                                            <common_name>Common wombat</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSVURP00010003005</accession>
-                                            <location>UNPS02014812.1:60142772-60143274</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSVURG00010004066</name>
                                           <taxonomy>
                                             <id>29139</id>
@@ -21000,6 +20987,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSVURP00010005176</accession>
                                             <location>UNPS02015255.1:15775033-15775535</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSVURG00010002437</name>
+                                          <taxonomy>
+                                            <id>29139</id>
+                                            <scientific_name>Vombatus ursinus</scientific_name>
+                                            <common_name>Common wombat</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSVURP00010003005</accession>
+                                            <location>UNPS02014812.1:60142772-60143274</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                                         </clade>
@@ -21127,19 +21127,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSVURG00010016347</name>
-                                        <taxonomy>
-                                          <id>29139</id>
-                                          <scientific_name>Vombatus ursinus</scientific_name>
-                                          <common_name>Common wombat</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSVURP00010021359</accession>
-                                          <location>UNPS02010280.1:16777-22550</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSVURG00010016336</name>
                                         <taxonomy>
                                           <id>29139</id>
@@ -21149,6 +21136,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSVURP00010021345</accession>
                                           <location>UNPS02010278.1:16788-22623</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSVURG00010016347</name>
+                                        <taxonomy>
+                                          <id>29139</id>
+                                          <scientific_name>Vombatus ursinus</scientific_name>
+                                          <common_name>Common wombat</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSVURP00010021359</accession>
+                                          <location>UNPS02010280.1:16777-22550</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                                       </clade>
@@ -25587,19 +25587,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSLLEG00000015950</name>
-                                              <taxonomy>
-                                                <id>445787</id>
-                                                <scientific_name>Leptobrachium leishanense</scientific_name>
-                                                <common_name>Leishan spiny toad</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSLLEP00000025226</accession>
-                                                <location>6:183885352-184022470</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">leptobrachium_leishanense</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSLLEG00000016088</name>
                                               <taxonomy>
                                                 <id>445787</id>
@@ -25609,6 +25596,19 @@
                                               <sequence>
                                                 <accession source="Ensembl">ENSLLEP00000025345</accession>
                                                 <location>6:183972464-184022470</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">leptobrachium_leishanense</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSLLEG00000015950</name>
+                                              <taxonomy>
+                                                <id>445787</id>
+                                                <scientific_name>Leptobrachium leishanense</scientific_name>
+                                                <common_name>Leishan spiny toad</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSLLEP00000025226</accession>
+                                                <location>6:183885352-184022470</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">leptobrachium_leishanense</property>
                                             </clade>

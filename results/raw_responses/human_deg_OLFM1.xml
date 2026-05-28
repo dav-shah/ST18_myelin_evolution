@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0053</confidence>
       <taxonomy>
@@ -1810,42 +1810,6 @@
               </events>
               <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
               <clade branch_length="0">
-                <confidence type="bootstrap">17</confidence>
-                <taxonomy>
-                  <id>314145</id>
-                  <scientific_name>Laurasiatheria</scientific_name>
-                  <common_name>Laurasiatherian mammals</common_name>
-                </taxonomy>
-                <clade branch_length="0.065624">
-                  <name>ENSEEUG00000013453</name>
-                  <taxonomy>
-                    <id>9365</id>
-                    <scientific_name>Erinaceus europaeus</scientific_name>
-                    <common_name>Hedgehog</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSEEUP00000012279</accession>
-                    <name>OLFM1-201</name>
-                    <location>GeneScaffold_3481:3388-23973</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
-                </clade>
-                <clade branch_length="0.139636">
-                  <name>ENSEASG00005010702</name>
-                  <taxonomy>
-                    <id>9793</id>
-                    <scientific_name>Equus asinus reference breed</scientific_name>
-                    <common_name>Donkey</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSEASP00005036330</accession>
-                    <name>OLFM1-202</name>
-                    <location>10:9641802-9681376</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
-                </clade>
-              </clade>
-              <clade branch_length="0">
                 <confidence type="bootstrap">57</confidence>
                 <confidence type="duplication_confidence_score">0</confidence>
                 <taxonomy>
@@ -1974,6 +1938,42 @@
                     <location>CACRXJ010000087.1:393741-394970</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sciurus_vulgaris</property>
+                </clade>
+              </clade>
+              <clade branch_length="0">
+                <confidence type="bootstrap">17</confidence>
+                <taxonomy>
+                  <id>314145</id>
+                  <scientific_name>Laurasiatheria</scientific_name>
+                  <common_name>Laurasiatherian mammals</common_name>
+                </taxonomy>
+                <clade branch_length="0.065624">
+                  <name>ENSEEUG00000013453</name>
+                  <taxonomy>
+                    <id>9365</id>
+                    <scientific_name>Erinaceus europaeus</scientific_name>
+                    <common_name>Hedgehog</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSEEUP00000012279</accession>
+                    <name>OLFM1-201</name>
+                    <location>GeneScaffold_3481:3388-23973</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">erinaceus_europaeus</property>
+                </clade>
+                <clade branch_length="0.139636">
+                  <name>ENSEASG00005010702</name>
+                  <taxonomy>
+                    <id>9793</id>
+                    <scientific_name>Equus asinus reference breed</scientific_name>
+                    <common_name>Donkey</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSEASP00005036330</accession>
+                    <name>OLFM1-202</name>
+                    <location>10:9641802-9681376</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">equus_asinus</property>
                 </clade>
               </clade>
             </clade>
@@ -4036,6 +4036,19 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
+                                    <name>ENSCARG00000044602</name>
+                                    <taxonomy>
+                                      <id>7957</id>
+                                      <scientific_name>Carassius auratus</scientific_name>
+                                      <common_name>Goldfish</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCARP00000090495</accession>
+                                      <location>QPKE01007295.1:316-2490</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
+                                  </clade>
+                                  <clade branch_length="0">
                                     <name>ENSCARG00000044607</name>
                                     <taxonomy>
                                       <id>7957</id>
@@ -4046,19 +4059,6 @@
                                       <accession source="Ensembl">ENSCARP00000090512</accession>
                                       <name>olfm1b-201</name>
                                       <location>QPKE01007295.1:4269-16274</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <name>ENSCARG00000044602</name>
-                                    <taxonomy>
-                                      <id>7957</id>
-                                      <scientific_name>Carassius auratus</scientific_name>
-                                      <common_name>Goldfish</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCARP00000090495</accession>
-                                      <location>QPKE01007295.1:316-2490</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
                                   </clade>

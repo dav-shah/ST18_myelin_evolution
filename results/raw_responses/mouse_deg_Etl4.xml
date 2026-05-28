@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0104</confidence>
       <taxonomy>
@@ -13,6 +13,88 @@
         <type>speciation_or_duplication</type>
         <duplications>1</duplications>
       </events>
+      <clade branch_length="0">
+        <confidence type="duplication_confidence_score">0</confidence>
+        <taxonomy>
+          <id>7742</id>
+          <scientific_name>Vertebrata</scientific_name>
+          <common_name>Vertebrates</common_name>
+        </taxonomy>
+        <events>
+          <type>speciation_or_duplication</type>
+          <duplications>1</duplications>
+        </events>
+        <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+        <clade branch_length="0.196679">
+          <confidence type="bootstrap">29</confidence>
+          <taxonomy>
+            <id>7742</id>
+            <scientific_name>Vertebrata</scientific_name>
+            <common_name>Vertebrates</common_name>
+          </taxonomy>
+          <clade branch_length="0">
+            <name>ENSCSEG00000001030</name>
+            <taxonomy>
+              <id>244447</id>
+              <scientific_name>Cynoglossus semilaevis</scientific_name>
+              <common_name>Tongue sole</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSCSEP00000001514</accession>
+              <name>si:ch211-285f17.1-201</name>
+              <location>3:15853604-15858187</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+          </clade>
+          <clade branch_length="1.56407">
+            <name>ENSEBUG00000013794</name>
+            <taxonomy>
+              <id>7764</id>
+              <scientific_name>Eptatretus burgeri</scientific_name>
+              <common_name>Hagfish</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSEBUP00000022395</accession>
+              <location>FYBX02008949.1:2844611-2850713</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+          </clade>
+        </clade>
+        <clade branch_length="0.281911">
+          <taxonomy>
+            <id>7742</id>
+            <scientific_name>Vertebrata</scientific_name>
+            <common_name>Vertebrates</common_name>
+          </taxonomy>
+          <clade branch_length="1e-06">
+            <name>ENSDARG00000092172</name>
+            <taxonomy>
+              <id>7955</id>
+              <scientific_name>Danio rerio</scientific_name>
+              <common_name>Zebrafish</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSDARP00000121015</accession>
+              <name>si:ch211-285f17.1-206</name>
+              <location>24:9590188-9596571</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
+          </clade>
+          <clade branch_length="1.12064">
+            <name>ENSPMAG00000004889</name>
+            <taxonomy>
+              <id>7757</id>
+              <scientific_name>Petromyzon marinus</scientific_name>
+              <common_name>Lamprey</common_name>
+            </taxonomy>
+            <sequence>
+              <accession source="Ensembl">ENSPMAP00000005357</accession>
+              <location>GL484615:3252-9680</location>
+            </sequence>
+            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
+          </clade>
+        </clade>
+      </clade>
       <clade branch_length="0">
         <confidence type="duplication_confidence_score">0.2094</confidence>
         <taxonomy>
@@ -443,19 +525,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSXCOG00000011461</name>
-                                        <taxonomy>
-                                          <id>32473</id>
-                                          <scientific_name>Xiphophorus couchianus</scientific_name>
-                                          <common_name>Monterrey platyfish</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSXCOP00000015127</accession>
-                                          <location>KQ557214.1:13290087-13294854</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSXCOG00000011463</name>
                                         <taxonomy>
                                           <id>32473</id>
@@ -465,6 +534,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSXCOP00000015130</accession>
                                           <location>KQ557214.1:13319463-13327631</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSXCOG00000011461</name>
+                                        <taxonomy>
+                                          <id>32473</id>
+                                          <scientific_name>Xiphophorus couchianus</scientific_name>
+                                          <common_name>Monterrey platyfish</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSXCOP00000015127</accession>
+                                          <location>KQ557214.1:13290087-13294854</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xiphophorus_couchianus</property>
                                       </clade>
@@ -5857,88 +5939,6 @@
                 </clade>
               </clade>
             </clade>
-          </clade>
-        </clade>
-      </clade>
-      <clade branch_length="0">
-        <confidence type="duplication_confidence_score">0</confidence>
-        <taxonomy>
-          <id>7742</id>
-          <scientific_name>Vertebrata</scientific_name>
-          <common_name>Vertebrates</common_name>
-        </taxonomy>
-        <events>
-          <type>speciation_or_duplication</type>
-          <duplications>1</duplications>
-        </events>
-        <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-        <clade branch_length="0.196679">
-          <confidence type="bootstrap">29</confidence>
-          <taxonomy>
-            <id>7742</id>
-            <scientific_name>Vertebrata</scientific_name>
-            <common_name>Vertebrates</common_name>
-          </taxonomy>
-          <clade branch_length="0">
-            <name>ENSCSEG00000001030</name>
-            <taxonomy>
-              <id>244447</id>
-              <scientific_name>Cynoglossus semilaevis</scientific_name>
-              <common_name>Tongue sole</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSCSEP00000001514</accession>
-              <name>si:ch211-285f17.1-201</name>
-              <location>3:15853604-15858187</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-          </clade>
-          <clade branch_length="1.56407">
-            <name>ENSEBUG00000013794</name>
-            <taxonomy>
-              <id>7764</id>
-              <scientific_name>Eptatretus burgeri</scientific_name>
-              <common_name>Hagfish</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSEBUP00000022395</accession>
-              <location>FYBX02008949.1:2844611-2850713</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
-          </clade>
-        </clade>
-        <clade branch_length="0.281911">
-          <taxonomy>
-            <id>7742</id>
-            <scientific_name>Vertebrata</scientific_name>
-            <common_name>Vertebrates</common_name>
-          </taxonomy>
-          <clade branch_length="1e-06">
-            <name>ENSDARG00000092172</name>
-            <taxonomy>
-              <id>7955</id>
-              <scientific_name>Danio rerio</scientific_name>
-              <common_name>Zebrafish</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSDARP00000121015</accession>
-              <name>si:ch211-285f17.1-206</name>
-              <location>24:9590188-9596571</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">danio_rerio</property>
-          </clade>
-          <clade branch_length="1.12064">
-            <name>ENSPMAG00000004889</name>
-            <taxonomy>
-              <id>7757</id>
-              <scientific_name>Petromyzon marinus</scientific_name>
-              <common_name>Lamprey</common_name>
-            </taxonomy>
-            <sequence>
-              <accession source="Ensembl">ENSPMAP00000005357</accession>
-              <location>GL484615:3252-9680</location>
-            </sequence>
-            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
           </clade>
         </clade>
       </clade>

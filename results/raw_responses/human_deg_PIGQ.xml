@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -957,20 +957,6 @@
                                                   <common_name>Gray wolf</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSCAFG00845028060</name>
-                                                  <taxonomy>
-                                                    <id>9615</id>
-                                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                    <common_name>Dog</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCAFP00845038865</accession>
-                                                    <name>PIGQ-201</name>
-                                                    <location>6:40312752-40324121</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSCAFG00020009069</name>
                                                   <taxonomy>
                                                     <id>286419</id>
@@ -983,6 +969,20 @@
                                                     <location>QKWQ01001090.1:26975062-26983401</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSCAFG00845028060</name>
+                                                  <taxonomy>
+                                                    <id>9615</id>
+                                                    <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                    <common_name>Dog</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCAFP00845038865</accession>
+                                                    <name>PIGQ-201</name>
+                                                    <location>6:40312752-40324121</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.042054">
@@ -4107,6 +4107,40 @@
                                       <duplications>1</duplications>
                                     </events>
                                     <clade branch_length="0">
+                                      <taxonomy>
+                                        <id>8028</id>
+                                        <scientific_name>Salmo</scientific_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.005581">
+                                        <name>ENSSTUG00000038686</name>
+                                        <taxonomy>
+                                          <id>8032</id>
+                                          <scientific_name>Salmo trutta</scientific_name>
+                                          <common_name>Brown trout</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSTUP00000088547</accession>
+                                          <name>pigq-201</name>
+                                          <location>CAAJIE010000137.1:254334-267467</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                      </clade>
+                                      <clade branch_length="0.032542">
+                                        <name>ENSSSAG00000093084</name>
+                                        <taxonomy>
+                                          <id>8030</id>
+                                          <scientific_name>Salmo salar</scientific_name>
+                                          <common_name>Atlantic salmon</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSSSAP00000149928</accession>
+                                          <name>pigq-206</name>
+                                          <location>3:95817241-95835116</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <confidence type="bootstrap">1</confidence>
                                       <taxonomy>
                                         <id>8028</id>
@@ -4137,40 +4171,6 @@
                                           <accession source="Ensembl">ENSSSAP00000105809</accession>
                                           <name>pigq-204</name>
                                           <location>6:6155210-6177298</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <taxonomy>
-                                        <id>8028</id>
-                                        <scientific_name>Salmo</scientific_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.005581">
-                                        <name>ENSSTUG00000038686</name>
-                                        <taxonomy>
-                                          <id>8032</id>
-                                          <scientific_name>Salmo trutta</scientific_name>
-                                          <common_name>Brown trout</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSTUP00000088547</accession>
-                                          <name>pigq-201</name>
-                                          <location>CAAJIE010000137.1:254334-267467</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
-                                      </clade>
-                                      <clade branch_length="0.032542">
-                                        <name>ENSSSAG00000093084</name>
-                                        <taxonomy>
-                                          <id>8030</id>
-                                          <scientific_name>Salmo salar</scientific_name>
-                                          <common_name>Atlantic salmon</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSSSAP00000149928</accession>
-                                          <name>pigq-206</name>
-                                          <location>3:95817241-95835116</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                       </clade>

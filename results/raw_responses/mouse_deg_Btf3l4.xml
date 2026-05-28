@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -175,19 +175,6 @@
                               <scientific_name>Haplochromini</scientific_name>
                             </taxonomy>
                             <clade branch_length="0">
-                              <name>ENSMZEG00005024303</name>
-                              <taxonomy>
-                                <id>106582</id>
-                                <scientific_name>Maylandia zebra</scientific_name>
-                                <common_name>Zebra mbuna</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMZEP00005032618</accession>
-                                <location>LG18:7160317-7171251</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSPNYG00000004837</name>
                               <taxonomy>
                                 <id>303518</id>
@@ -200,6 +187,19 @@
                                 <location>JH419236.1:1838595-1847456</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSMZEG00005024303</name>
+                              <taxonomy>
+                                <id>106582</id>
+                                <scientific_name>Maylandia zebra</scientific_name>
+                                <common_name>Zebra mbuna</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMZEP00005032618</accession>
+                                <location>LG18:7160317-7171251</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                             </clade>
                           </clade>
                           <clade branch_length="0.002662">
@@ -819,6 +819,81 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
+                        <taxonomy>
+                          <id>186626</id>
+                          <scientific_name>Otophysi</scientific_name>
+                          <common_name>Teleost fishes</common_name>
+                        </taxonomy>
+                        <clade branch_length="0.061874">
+                          <confidence type="bootstrap">48</confidence>
+                          <taxonomy>
+                            <id>1489739</id>
+                            <scientific_name>Characoidei</scientific_name>
+                          </taxonomy>
+                          <clade branch_length="0.038904">
+                            <name>ENSPNAG00000012839</name>
+                            <taxonomy>
+                              <id>42514</id>
+                              <scientific_name>Pygocentrus nattereri reference strain</scientific_name>
+                              <common_name>Red-bellied piranha</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPNAP00000027357</accession>
+                              <name>BTF3L4-202</name>
+                              <location>15:23877669-23881742</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pygocentrus_nattereri</property>
+                          </clade>
+                          <clade branch_length="0.073526">
+                            <name>ENSAMXG00000029439</name>
+                            <taxonomy>
+                              <id>7994</id>
+                              <scientific_name>Astyanax mexicanus</scientific_name>
+                              <common_name>Mexican tetra</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSAMXP00000053504</accession>
+                              <name>btf3l4-201</name>
+                              <location>5:15137951-15143705</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0.067306">
+                          <taxonomy>
+                            <id>2743694</id>
+                            <scientific_name>Cyprininae</scientific_name>
+                          </taxonomy>
+                          <clade branch_length="0.032851">
+                            <name>ENSCCRG00000075040</name>
+                            <taxonomy>
+                              <id>630221</id>
+                              <scientific_name>Cyprinus carpio carpio</scientific_name>
+                              <common_name>Common carp</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCCRP00000167943</accession>
+                              <name>btf3l4-202</name>
+                              <location>CAJNDQ010000014.1:3661341-3665710</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinus_carpio_carpio</property>
+                          </clade>
+                          <clade branch_length="0.043493">
+                            <name>ENSCARG00000006913</name>
+                            <taxonomy>
+                              <id>7957</id>
+                              <scientific_name>Carassius auratus</scientific_name>
+                              <common_name>Goldfish</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSCARP00000014921</accession>
+                              <location>36:9252785-9255330</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
+                          </clade>
+                        </clade>
+                      </clade>
+                      <clade branch_length="0">
                         <confidence type="duplication_confidence_score">0</confidence>
                         <taxonomy>
                           <id>186626</id>
@@ -898,81 +973,6 @@
                               <location>10:23953849-23956835</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
-                          </clade>
-                        </clade>
-                      </clade>
-                      <clade branch_length="0">
-                        <taxonomy>
-                          <id>186626</id>
-                          <scientific_name>Otophysi</scientific_name>
-                          <common_name>Teleost fishes</common_name>
-                        </taxonomy>
-                        <clade branch_length="0.061874">
-                          <confidence type="bootstrap">48</confidence>
-                          <taxonomy>
-                            <id>1489739</id>
-                            <scientific_name>Characoidei</scientific_name>
-                          </taxonomy>
-                          <clade branch_length="0.038904">
-                            <name>ENSPNAG00000012839</name>
-                            <taxonomy>
-                              <id>42514</id>
-                              <scientific_name>Pygocentrus nattereri reference strain</scientific_name>
-                              <common_name>Red-bellied piranha</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPNAP00000027357</accession>
-                              <name>BTF3L4-202</name>
-                              <location>15:23877669-23881742</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pygocentrus_nattereri</property>
-                          </clade>
-                          <clade branch_length="0.073526">
-                            <name>ENSAMXG00000029439</name>
-                            <taxonomy>
-                              <id>7994</id>
-                              <scientific_name>Astyanax mexicanus</scientific_name>
-                              <common_name>Mexican tetra</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSAMXP00000053504</accession>
-                              <name>btf3l4-201</name>
-                              <location>5:15137951-15143705</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astyanax_mexicanus</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0.067306">
-                          <taxonomy>
-                            <id>2743694</id>
-                            <scientific_name>Cyprininae</scientific_name>
-                          </taxonomy>
-                          <clade branch_length="0.032851">
-                            <name>ENSCCRG00000075040</name>
-                            <taxonomy>
-                              <id>630221</id>
-                              <scientific_name>Cyprinus carpio carpio</scientific_name>
-                              <common_name>Common carp</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCCRP00000167943</accession>
-                              <name>btf3l4-202</name>
-                              <location>CAJNDQ010000014.1:3661341-3665710</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinus_carpio_carpio</property>
-                          </clade>
-                          <clade branch_length="0.043493">
-                            <name>ENSCARG00000006913</name>
-                            <taxonomy>
-                              <id>7957</id>
-                              <scientific_name>Carassius auratus</scientific_name>
-                              <common_name>Goldfish</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSCARP00000014921</accession>
-                              <location>36:9252785-9255330</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carassius_auratus</property>
                           </clade>
                         </clade>
                       </clade>
@@ -1909,20 +1909,6 @@
                                   <common_name>Old World monkeys</common_name>
                                 </taxonomy>
                                 <clade branch_length="0">
-                                  <name>ENSMFAG00000046175</name>
-                                  <taxonomy>
-                                    <id>9541</id>
-                                    <scientific_name>Macaca fascicularis</scientific_name>
-                                    <common_name>Crab-eating macaque</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMFAP00000039989</accession>
-                                    <name>BTF3L4-201</name>
-                                    <location>1:171998243-172029677</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSCATG00000029142</name>
                                   <taxonomy>
                                     <id>9531</id>
@@ -1935,6 +1921,20 @@
                                     <location>KQ010662.1:27395074-27427843</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSMFAG00000046175</name>
+                                  <taxonomy>
+                                    <id>9541</id>
+                                    <scientific_name>Macaca fascicularis</scientific_name>
+                                    <common_name>Crab-eating macaque</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMFAP00000039989</accession>
+                                    <name>BTF3L4-201</name>
+                                    <location>1:171998243-172029677</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -2269,41 +2269,6 @@
                                 <common_name>Cetaceans and Even-toed ungulates</common_name>
                               </taxonomy>
                               <clade branch_length="0.008077">
-                                <confidence type="bootstrap">55</confidence>
-                                <taxonomy>
-                                  <id>9747</id>
-                                  <scientific_name>Monodontidae</scientific_name>
-                                </taxonomy>
-                                <clade branch_length="0">
-                                  <name>ENSDLEG00000018068</name>
-                                  <taxonomy>
-                                    <id>9749</id>
-                                    <scientific_name>Delphinapterus leucas</scientific_name>
-                                    <common_name>Beluga whale</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSDLEP00000024881</accession>
-                                    <name>BTF3L4-202</name>
-                                    <location>ML702084.1:19551430-19579286</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
-                                </clade>
-                                <clade branch_length="0">
-                                  <name>ENSMMNG00015015217</name>
-                                  <taxonomy>
-                                    <id>40151</id>
-                                    <scientific_name>Monodon monoceros</scientific_name>
-                                    <common_name>Narwhal</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMMNP00015020701</accession>
-                                    <name>BTF3L4-201</name>
-                                    <location>SIHG01006960.1:137861830-137889221</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.008077">
                                 <confidence type="bootstrap">36</confidence>
                                 <taxonomy>
                                   <id>35500</id>
@@ -2420,6 +2385,41 @@
                                     <location>PVHU020014279.1:10117108-10140197</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">moschus_moschiferus</property>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.008077">
+                                <confidence type="bootstrap">55</confidence>
+                                <taxonomy>
+                                  <id>9747</id>
+                                  <scientific_name>Monodontidae</scientific_name>
+                                </taxonomy>
+                                <clade branch_length="0">
+                                  <name>ENSMMNG00015015217</name>
+                                  <taxonomy>
+                                    <id>40151</id>
+                                    <scientific_name>Monodon monoceros</scientific_name>
+                                    <common_name>Narwhal</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMMNP00015020701</accession>
+                                    <name>BTF3L4-201</name>
+                                    <location>SIHG01006960.1:137861830-137889221</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSDLEG00000018068</name>
+                                  <taxonomy>
+                                    <id>9749</id>
+                                    <scientific_name>Delphinapterus leucas</scientific_name>
+                                    <common_name>Beluga whale</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSDLEP00000024881</accession>
+                                    <name>BTF3L4-202</name>
+                                    <location>ML702084.1:19551430-19579286</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
                                 </clade>
                               </clade>
                             </clade>
@@ -2570,20 +2570,6 @@
                                       <scientific_name>Passeroidea</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0.002669">
-                                      <name>ENSSCAG00000005810</name>
-                                      <taxonomy>
-                                        <id>9135</id>
-                                        <scientific_name>Serinus canaria</scientific_name>
-                                        <common_name>Common canary</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSCAP00000007537</accession>
-                                        <name>BTF3L4-201</name>
-                                        <location>HG009218.1:21343677-21351026</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
-                                    </clade>
-                                    <clade branch_length="0.002669">
                                       <name>ENSTGUG00000027297</name>
                                       <taxonomy>
                                         <id>59729</id>
@@ -2596,6 +2582,20 @@
                                         <location>8:7433879-7448207</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">taeniopygia_guttata</property>
+                                    </clade>
+                                    <clade branch_length="0.002669">
+                                      <name>ENSSCAG00000005810</name>
+                                      <taxonomy>
+                                        <id>9135</id>
+                                        <scientific_name>Serinus canaria</scientific_name>
+                                        <common_name>Common canary</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSCAP00000007537</accession>
+                                        <name>BTF3L4-201</name>
+                                        <location>HG009218.1:21343677-21351026</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">serinus_canaria</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0">
@@ -2696,39 +2696,6 @@
                                 <scientific_name>Testudinoidea</scientific_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <name>ENSTMTG00000002263</name>
-                                <taxonomy>
-                                  <id>2587831</id>
-                                  <scientific_name>Terrapene triunguis</scientific_name>
-                                  <common_name>Three-toed box turtle</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSTMTP00000002945</accession>
-                                  <location>PRFB02000104.1:4692423-4702525</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
-                              </clade>
-                              <clade branch_length="0.018877">
-                                <name>ENSCABG00000017923</name>
-                                <taxonomy>
-                                  <id>106734</id>
-                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
-                                  <common_name>Abingdon island giant tortoise</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCABP00000024312</accession>
-                                  <name>BTF3L4-201</name>
-                                  <location>PKMU01008789.1:902810-912823</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <taxonomy>
-                                <id>8486</id>
-                                <scientific_name>Testudinoidea</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0">
                                 <name>ENSTMTG00000012550</name>
                                 <taxonomy>
                                   <id>2587831</id>
@@ -2754,6 +2721,39 @@
                                   <location>8:102677923-102688484</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gopherus_evgoodei</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>8486</id>
+                                <scientific_name>Testudinoidea</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0">
+                                <name>ENSTMTG00000002263</name>
+                                <taxonomy>
+                                  <id>2587831</id>
+                                  <scientific_name>Terrapene triunguis</scientific_name>
+                                  <common_name>Three-toed box turtle</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSTMTP00000002945</accession>
+                                  <location>PRFB02000104.1:4692423-4702525</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">terrapene_carolina_triunguis</property>
+                              </clade>
+                              <clade branch_length="0.018877">
+                                <name>ENSCABG00000017923</name>
+                                <taxonomy>
+                                  <id>106734</id>
+                                  <scientific_name>Chelonoidis abingdonii</scientific_name>
+                                  <common_name>Abingdon island giant tortoise</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCABP00000024312</accession>
+                                  <name>BTF3L4-201</name>
+                                  <location>PKMU01008789.1:902810-912823</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chelonoidis_abingdonii</property>
                               </clade>
                             </clade>
                           </clade>
@@ -2963,517 +2963,6 @@
                               <scientific_name>Theria</scientific_name>
                               <common_name>Marsupials and Placental mammals</common_name>
                             </taxonomy>
-                            <clade branch_length="0">
-                              <taxonomy>
-                                <id>9347</id>
-                                <scientific_name>Eutheria</scientific_name>
-                                <common_name>Placentals</common_name>
-                              </taxonomy>
-                              <clade branch_length="0">
-                                <taxonomy>
-                                  <id>1437010</id>
-                                  <scientific_name>Boreoeutheria</scientific_name>
-                                  <common_name>Placental mammals</common_name>
-                                </taxonomy>
-                                <clade branch_length="0.002685">
-                                  <confidence type="duplication_confidence_score">0</confidence>
-                                  <taxonomy>
-                                    <id>314146</id>
-                                    <scientific_name>Euarchontoglires</scientific_name>
-                                    <common_name>Primates and Rodents</common_name>
-                                  </taxonomy>
-                                  <events>
-                                    <type>speciation_or_duplication</type>
-                                    <duplications>1</duplications>
-                                  </events>
-                                  <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                                  <clade branch_length="0.004609">
-                                    <confidence type="duplication_confidence_score">0</confidence>
-                                    <taxonomy>
-                                      <id>314146</id>
-                                      <scientific_name>Euarchontoglires</scientific_name>
-                                      <common_name>Primates and Rodents</common_name>
-                                    </taxonomy>
-                                    <events>
-                                      <type>speciation_or_duplication</type>
-                                      <duplications>1</duplications>
-                                    </events>
-                                    <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
-                                    <clade branch_length="0">
-                                      <confidence type="duplication_confidence_score">0.0588</confidence>
-                                      <taxonomy>
-                                        <id>314146</id>
-                                        <scientific_name>Euarchontoglires</scientific_name>
-                                        <common_name>Primates and Rodents</common_name>
-                                      </taxonomy>
-                                      <events>
-                                        <type>speciation_or_duplication</type>
-                                        <duplications>1</duplications>
-                                      </events>
-                                      <clade branch_length="0">
-                                        <taxonomy>
-                                          <id>314146</id>
-                                          <scientific_name>Euarchontoglires</scientific_name>
-                                          <common_name>Primates and Rodents</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.006278">
-                                          <taxonomy>
-                                            <id>314293</id>
-                                            <scientific_name>Simiiformes</scientific_name>
-                                            <common_name>Simians</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.008027">
-                                            <taxonomy>
-                                              <id>314295</id>
-                                              <scientific_name>Hominoidea</scientific_name>
-                                              <common_name>Apes</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <name>ENSG00000134717</name>
-                                              <taxonomy>
-                                                <id>9606</id>
-                                                <scientific_name>Homo sapiens</scientific_name>
-                                                <common_name>Human</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSP00000360664</accession>
-                                                <name>BTF3L4-201</name>
-                                                <location>1:52056199-52090716</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                            </clade>
-                                            <clade branch_length="0.010712">
-                                              <name>ENSNLEG00000016041</name>
-                                              <taxonomy>
-                                                <id>61853</id>
-                                                <scientific_name>Nomascus leucogenys</scientific_name>
-                                                <common_name>Gibbon</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSNLEP00000025876</accession>
-                                                <name>BTF3L4-201</name>
-                                                <location>12:20904839-20938359</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nomascus_leucogenys</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.008069">
-                                            <name>ENSANAG00000025045</name>
-                                            <taxonomy>
-                                              <id>37293</id>
-                                              <scientific_name>Aotus nancymaae</scientific_name>
-                                              <common_name>Ma's night monkey</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSANAP00000014281</accession>
-                                              <name>BTF3L4-201</name>
-                                              <location>KZ201208.1:1195599-1224514</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.011926">
-                                          <taxonomy>
-                                            <id>9989</id>
-                                            <scientific_name>Rodentia</scientific_name>
-                                            <common_name>Rodents</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <taxonomy>
-                                              <id>9989</id>
-                                              <scientific_name>Rodentia</scientific_name>
-                                              <common_name>Rodents</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.016114">
-                                              <name>ENSSTOG00000006129</name>
-                                              <taxonomy>
-                                                <id>43179</id>
-                                                <scientific_name>Ictidomys tridecemlineatus</scientific_name>
-                                                <common_name>Squirrel</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSSTOP00000005477</accession>
-                                                <name>BTF3L4-201</name>
-                                                <location>JH393332.1:8846120-8877029</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
-                                            </clade>
-                                            <clade branch_length="0.041962">
-                                              <name>ENSCLAG00000007659</name>
-                                              <taxonomy>
-                                                <id>34839</id>
-                                                <scientific_name>Chinchilla lanigera</scientific_name>
-                                                <common_name>Long-tailed chinchilla</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCLAP00000011092</accession>
-                                                <name>BTF3L4-201</name>
-                                                <location>JH721924.1:7044634-7069593</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.046378">
-                                            <taxonomy>
-                                              <id>10088</id>
-                                              <scientific_name>Mus</scientific_name>
-                                              <common_name>Mice</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.004357">
-                                              <taxonomy>
-                                                <id>862507</id>
-                                                <scientific_name>Mus</scientific_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSMSIG00000009654</name>
-                                                <taxonomy>
-                                                  <id>10103</id>
-                                                  <scientific_name>Mus spicilegus</scientific_name>
-                                                  <common_name>Steppe mouse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMSIP00000011056</accession>
-                                                  <location>QGOO01037308.1:1019228-1033631</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
-                                              </clade>
-                                              <clade branch_length="0.005317">
-                                                <name>ENSMUSG00000114133</name>
-                                                <taxonomy>
-                                                  <id>10090</id>
-                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                  <common_name>Mouse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMUSP00000152074</accession>
-                                                  <name>Btf3l4b-201</name>
-                                                  <location>13:96215724-96217884</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.019996">
-                                              <name>MGP_PahariEiJ_G0028607</name>
-                                              <taxonomy>
-                                                <id>10093</id>
-                                                <scientific_name>Mus pahari strain PAHARI_EIJ</scientific_name>
-                                                <common_name>Shrew mouse</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">MGP_PahariEiJ_P0078614</accession>
-                                                <location>6:59606435-59624056</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_pahari</property>
-                                            </clade>
-                                          </clade>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <taxonomy>
-                                          <id>314146</id>
-                                          <scientific_name>Euarchontoglires</scientific_name>
-                                          <common_name>Primates and Rodents</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.003047">
-                                          <taxonomy>
-                                            <id>314293</id>
-                                            <scientific_name>Simiiformes</scientific_name>
-                                            <common_name>Simians</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.005352">
-                                            <taxonomy>
-                                              <id>9526</id>
-                                              <scientific_name>Catarrhini</scientific_name>
-                                              <common_name>Apes and Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.003208">
-                                              <confidence type="bootstrap">71</confidence>
-                                              <taxonomy>
-                                                <id>9528</id>
-                                                <scientific_name>Cercopithecinae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSMLEG00000043474</name>
-                                                <taxonomy>
-                                                  <id>9568</id>
-                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                  <common_name>Drill</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMLEP00000038848</accession>
-                                                  <name>BTF3L4-201</name>
-                                                  <location>KN973429.1:1468091-1509285</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSPANG00000025278</name>
-                                                <taxonomy>
-                                                  <id>9555</id>
-                                                  <scientific_name>Papio anubis</scientific_name>
-                                                  <common_name>Olive baboon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPANP00000005902</accession>
-                                                  <name>BTF3L4-201</name>
-                                                  <location>1:50497237-50528820</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.007482">
-                                              <name>ENSGGOG00000010677</name>
-                                              <taxonomy>
-                                                <id>9595</id>
-                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
-                                                <common_name>Gorilla</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSGGOP00000049099</accession>
-                                                <name>BTF3L4-201</name>
-                                                <location>1:52659185-52684234</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.013962">
-                                            <name>ENSCJAG00000023403</name>
-                                            <taxonomy>
-                                              <id>9483</id>
-                                              <scientific_name>Callithrix jacchus</scientific_name>
-                                              <common_name>White-tufted-ear marmoset</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCJAP00000055626</accession>
-                                              <location>1:89601799-89602275</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.007242">
-                                          <taxonomy>
-                                            <id>314147</id>
-                                            <scientific_name>Glires</scientific_name>
-                                            <common_name>Rodents and rabbits</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.005721">
-                                            <taxonomy>
-                                              <id>9989</id>
-                                              <scientific_name>Rodentia</scientific_name>
-                                              <common_name>Rodents</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <taxonomy>
-                                                <id>9989</id>
-                                                <scientific_name>Rodentia</scientific_name>
-                                                <common_name>Rodents</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.019769">
-                                                <taxonomy>
-                                                  <id>33550</id>
-                                                  <scientific_name>Hystricomorpha</scientific_name>
-                                                  <common_name>Guinea pigs and others</common_name>
-                                                </taxonomy>
-                                                <clade branch_length="0.013367">
-                                                  <name>ENSHGLG00000033881</name>
-                                                  <taxonomy>
-                                                    <id>10181</id>
-                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                    <common_name>Naked mole-rat female</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSHGLP00000045108</accession>
-                                                    <name>BTF3L4-201</name>
-                                                    <location>7:1089611-1116175</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                                </clade>
-                                                <clade branch_length="0.025364">
-                                                  <name>ENSCPOG00000036248</name>
-                                                  <taxonomy>
-                                                    <id>10141</id>
-                                                    <scientific_name>Cavia porcellus</scientific_name>
-                                                    <common_name>Guinea Pig</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSCPOP00000030450</accession>
-                                                    <name>BTF3L4-201</name>
-                                                    <location>DS562967.1:3504898-3534902</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cavia_porcellus</property>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.018497">
-                                                <name>ENSMMMG00000016539</name>
-                                                <taxonomy>
-                                                  <id>9994</id>
-                                                  <scientific_name>Marmota marmota marmota</scientific_name>
-                                                  <common_name>Alpine marmot</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMMMP00000018694</accession>
-                                                  <name>BTF3L4-201</name>
-                                                  <location>CZRN01000016.1:13701683-13726184</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0.047413">
-                                              <confidence type="bootstrap">2</confidence>
-                                              <taxonomy>
-                                                <id>862507</id>
-                                                <scientific_name>Mus</scientific_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.002883">
-                                                <name>MGP_CAROLIEiJ_G0026274</name>
-                                                <taxonomy>
-                                                  <id>10089</id>
-                                                  <scientific_name>Mus caroli strain CAROLI_EIJ</scientific_name>
-                                                  <common_name>Ryukyu mouse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">MGP_CAROLIEiJ_P0063503</accession>
-                                                  <name>Btf3l4-201</name>
-                                                  <location>4:100912493-100931591</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
-                                              </clade>
-                                              <clade branch_length="0.01054">
-                                                <name>ENSMUSG00000028568</name>
-                                                <taxonomy>
-                                                  <id>10090</id>
-                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
-                                                  <common_name>Mouse</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMUSP00000099803</accession>
-                                                  <name>Btf3l4-204</name>
-                                                  <location>4:108671492-108690811</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
-                                              </clade>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.027437">
-                                            <name>ENSOCUG00000001517</name>
-                                            <taxonomy>
-                                              <id>9986</id>
-                                              <scientific_name>Oryctolagus cuniculus</scientific_name>
-                                              <common_name>Rabbit</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSOCUP00000015675</accession>
-                                              <name>BTF3L4-201</name>
-                                              <location>13:114664662-114684407</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
-                                          </clade>
-                                        </clade>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.028026">
-                                      <name>ENSUPAG00010021796</name>
-                                      <taxonomy>
-                                        <id>9999</id>
-                                        <scientific_name>Urocitellus parryii</scientific_name>
-                                        <common_name>Arctic ground squirrel</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSUPAP00010027577</accession>
-                                        <name>BTF3L4-201</name>
-                                        <location>QVIC01000022.1:6943960-6971461</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0.024494">
-                                    <name>ENSTSYG00000033616</name>
-                                    <taxonomy>
-                                      <id>1868482</id>
-                                      <scientific_name>Carlito syrichta</scientific_name>
-                                      <common_name>Tarsier</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSTSYP00000033821</accession>
-                                      <name>BTF3L4-201</name>
-                                      <location>KE942690.1:88583-108245</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carlito_syrichta</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0.005316">
-                                  <taxonomy>
-                                    <id>314145</id>
-                                    <scientific_name>Laurasiatheria</scientific_name>
-                                    <common_name>Laurasiatherian mammals</common_name>
-                                  </taxonomy>
-                                  <clade branch_length="0.008095">
-                                    <name>ENSCDRG00005006016</name>
-                                    <taxonomy>
-                                      <id>9838</id>
-                                      <scientific_name>Camelus dromedarius</scientific_name>
-                                      <common_name>Arabian camel</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSCDRP00005008532</accession>
-                                      <name>BTF3L4-201</name>
-                                      <location>13:39252503-39271775</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
-                                  </clade>
-                                  <clade branch_length="0.021852">
-                                    <name>ENSMLUG00000016884</name>
-                                    <taxonomy>
-                                      <id>59463</id>
-                                      <scientific_name>Myotis lucifugus</scientific_name>
-                                      <common_name>Microbat</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSMLUP00000015390</accession>
-                                      <name>BTF3L4-201</name>
-                                      <location>GL429804:6727632-6748997</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
-                                  </clade>
-                                </clade>
-                              </clade>
-                              <clade branch_length="0.032775">
-                                <name>ENSDNOG00000003181</name>
-                                <taxonomy>
-                                  <id>9361</id>
-                                  <scientific_name>Dasypus novemcinctus</scientific_name>
-                                  <common_name>Armadillo</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSDNOP00000002457</accession>
-                                  <name>BTF3L4-201</name>
-                                  <location>JH575428.1:3075854-3095079</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dasypus_novemcinctus</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.101981">
-                              <name>ENSMEUG00000006135</name>
-                              <taxonomy>
-                                <id>9315</id>
-                                <scientific_name>Notamacropus eugenii</scientific_name>
-                                <common_name>Wallaby</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSMEUP00000005602</accession>
-                                <name>BTF3L4-201</name>
-                                <location>GeneScaffold_3180:2659-10343</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notamacropus_eugenii</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>32525</id>
-                              <scientific_name>Theria</scientific_name>
-                              <common_name>Marsupials and Placental mammals</common_name>
-                            </taxonomy>
                             <clade branch_length="0.002938">
                               <confidence type="duplication_confidence_score">0</confidence>
                               <taxonomy>
@@ -3590,20 +3079,6 @@
                                             <scientific_name>Panthera</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSPLOG00000019427</name>
-                                            <taxonomy>
-                                              <id>9689</id>
-                                              <scientific_name>Panthera leo</scientific_name>
-                                              <common_name>Lion</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPLOP00000026588</accession>
-                                              <name>BTF3L4-202</name>
-                                              <location>C2:176704950-176726214</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSPTIG00000006624</name>
                                             <taxonomy>
                                               <id>74533</id>
@@ -3616,6 +3091,20 @@
                                               <location>KE721694.1:2256311-2278526</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSPLOG00000019427</name>
+                                            <taxonomy>
+                                              <id>9689</id>
+                                              <scientific_name>Panthera leo</scientific_name>
+                                              <common_name>Lion</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPLOP00000026588</accession>
+                                              <name>BTF3L4-202</name>
+                                              <location>C2:176704950-176726214</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.006858">
@@ -3831,6 +3320,517 @@
                                 <location>2:50780794-50781255</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodelphis_domestica</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
+                            <taxonomy>
+                              <id>32525</id>
+                              <scientific_name>Theria</scientific_name>
+                              <common_name>Marsupials and Placental mammals</common_name>
+                            </taxonomy>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>9347</id>
+                                <scientific_name>Eutheria</scientific_name>
+                                <common_name>Placentals</common_name>
+                              </taxonomy>
+                              <clade branch_length="0">
+                                <taxonomy>
+                                  <id>1437010</id>
+                                  <scientific_name>Boreoeutheria</scientific_name>
+                                  <common_name>Placental mammals</common_name>
+                                </taxonomy>
+                                <clade branch_length="0.002685">
+                                  <confidence type="duplication_confidence_score">0</confidence>
+                                  <taxonomy>
+                                    <id>314146</id>
+                                    <scientific_name>Euarchontoglires</scientific_name>
+                                    <common_name>Primates and Rodents</common_name>
+                                  </taxonomy>
+                                  <events>
+                                    <type>speciation_or_duplication</type>
+                                    <duplications>1</duplications>
+                                  </events>
+                                  <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                                  <clade branch_length="0.004609">
+                                    <confidence type="duplication_confidence_score">0</confidence>
+                                    <taxonomy>
+                                      <id>314146</id>
+                                      <scientific_name>Euarchontoglires</scientific_name>
+                                      <common_name>Primates and Rodents</common_name>
+                                    </taxonomy>
+                                    <events>
+                                      <type>speciation_or_duplication</type>
+                                      <duplications>1</duplications>
+                                    </events>
+                                    <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                                    <clade branch_length="0">
+                                      <confidence type="duplication_confidence_score">0.0588</confidence>
+                                      <taxonomy>
+                                        <id>314146</id>
+                                        <scientific_name>Euarchontoglires</scientific_name>
+                                        <common_name>Primates and Rodents</common_name>
+                                      </taxonomy>
+                                      <events>
+                                        <type>speciation_or_duplication</type>
+                                        <duplications>1</duplications>
+                                      </events>
+                                      <clade branch_length="0">
+                                        <taxonomy>
+                                          <id>314146</id>
+                                          <scientific_name>Euarchontoglires</scientific_name>
+                                          <common_name>Primates and Rodents</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.003047">
+                                          <taxonomy>
+                                            <id>314293</id>
+                                            <scientific_name>Simiiformes</scientific_name>
+                                            <common_name>Simians</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.005352">
+                                            <taxonomy>
+                                              <id>9526</id>
+                                              <scientific_name>Catarrhini</scientific_name>
+                                              <common_name>Apes and Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.003208">
+                                              <confidence type="bootstrap">71</confidence>
+                                              <taxonomy>
+                                                <id>9528</id>
+                                                <scientific_name>Cercopithecinae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <name>ENSMLEG00000043474</name>
+                                                <taxonomy>
+                                                  <id>9568</id>
+                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                  <common_name>Drill</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMLEP00000038848</accession>
+                                                  <name>BTF3L4-201</name>
+                                                  <location>KN973429.1:1468091-1509285</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSPANG00000025278</name>
+                                                <taxonomy>
+                                                  <id>9555</id>
+                                                  <scientific_name>Papio anubis</scientific_name>
+                                                  <common_name>Olive baboon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPANP00000005902</accession>
+                                                  <name>BTF3L4-201</name>
+                                                  <location>1:50497237-50528820</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.007482">
+                                              <name>ENSGGOG00000010677</name>
+                                              <taxonomy>
+                                                <id>9595</id>
+                                                <scientific_name>Gorilla gorilla gorilla</scientific_name>
+                                                <common_name>Gorilla</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSGGOP00000049099</accession>
+                                                <name>BTF3L4-201</name>
+                                                <location>1:52659185-52684234</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gorilla_gorilla</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.013962">
+                                            <name>ENSCJAG00000023403</name>
+                                            <taxonomy>
+                                              <id>9483</id>
+                                              <scientific_name>Callithrix jacchus</scientific_name>
+                                              <common_name>White-tufted-ear marmoset</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCJAP00000055626</accession>
+                                              <location>1:89601799-89602275</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callithrix_jacchus</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.007242">
+                                          <taxonomy>
+                                            <id>314147</id>
+                                            <scientific_name>Glires</scientific_name>
+                                            <common_name>Rodents and rabbits</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.005721">
+                                            <taxonomy>
+                                              <id>9989</id>
+                                              <scientific_name>Rodentia</scientific_name>
+                                              <common_name>Rodents</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <taxonomy>
+                                                <id>9989</id>
+                                                <scientific_name>Rodentia</scientific_name>
+                                                <common_name>Rodents</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.019769">
+                                                <taxonomy>
+                                                  <id>33550</id>
+                                                  <scientific_name>Hystricomorpha</scientific_name>
+                                                  <common_name>Guinea pigs and others</common_name>
+                                                </taxonomy>
+                                                <clade branch_length="0.013367">
+                                                  <name>ENSHGLG00000033881</name>
+                                                  <taxonomy>
+                                                    <id>10181</id>
+                                                    <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                    <common_name>Naked mole-rat female</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSHGLP00000045108</accession>
+                                                    <name>BTF3L4-201</name>
+                                                    <location>7:1089611-1116175</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                                </clade>
+                                                <clade branch_length="0.025364">
+                                                  <name>ENSCPOG00000036248</name>
+                                                  <taxonomy>
+                                                    <id>10141</id>
+                                                    <scientific_name>Cavia porcellus</scientific_name>
+                                                    <common_name>Guinea Pig</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSCPOP00000030450</accession>
+                                                    <name>BTF3L4-201</name>
+                                                    <location>DS562967.1:3504898-3534902</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cavia_porcellus</property>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.018497">
+                                                <name>ENSMMMG00000016539</name>
+                                                <taxonomy>
+                                                  <id>9994</id>
+                                                  <scientific_name>Marmota marmota marmota</scientific_name>
+                                                  <common_name>Alpine marmot</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMMMP00000018694</accession>
+                                                  <name>BTF3L4-201</name>
+                                                  <location>CZRN01000016.1:13701683-13726184</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.047413">
+                                              <confidence type="bootstrap">2</confidence>
+                                              <taxonomy>
+                                                <id>862507</id>
+                                                <scientific_name>Mus</scientific_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.002883">
+                                                <name>MGP_CAROLIEiJ_G0026274</name>
+                                                <taxonomy>
+                                                  <id>10089</id>
+                                                  <scientific_name>Mus caroli strain CAROLI_EIJ</scientific_name>
+                                                  <common_name>Ryukyu mouse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">MGP_CAROLIEiJ_P0063503</accession>
+                                                  <name>Btf3l4-201</name>
+                                                  <location>4:100912493-100931591</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_caroli</property>
+                                              </clade>
+                                              <clade branch_length="0.01054">
+                                                <name>ENSMUSG00000028568</name>
+                                                <taxonomy>
+                                                  <id>10090</id>
+                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                  <common_name>Mouse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMUSP00000099803</accession>
+                                                  <name>Btf3l4-204</name>
+                                                  <location>4:108671492-108690811</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                                              </clade>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.027437">
+                                            <name>ENSOCUG00000001517</name>
+                                            <taxonomy>
+                                              <id>9986</id>
+                                              <scientific_name>Oryctolagus cuniculus</scientific_name>
+                                              <common_name>Rabbit</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSOCUP00000015675</accession>
+                                              <name>BTF3L4-201</name>
+                                              <location>13:114664662-114684407</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryctolagus_cuniculus</property>
+                                          </clade>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <taxonomy>
+                                          <id>314146</id>
+                                          <scientific_name>Euarchontoglires</scientific_name>
+                                          <common_name>Primates and Rodents</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.006278">
+                                          <taxonomy>
+                                            <id>314293</id>
+                                            <scientific_name>Simiiformes</scientific_name>
+                                            <common_name>Simians</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.008027">
+                                            <taxonomy>
+                                              <id>314295</id>
+                                              <scientific_name>Hominoidea</scientific_name>
+                                              <common_name>Apes</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <name>ENSG00000134717</name>
+                                              <taxonomy>
+                                                <id>9606</id>
+                                                <scientific_name>Homo sapiens</scientific_name>
+                                                <common_name>Human</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSP00000360664</accession>
+                                                <name>BTF3L4-201</name>
+                                                <location>1:52056199-52090716</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                            </clade>
+                                            <clade branch_length="0.010712">
+                                              <name>ENSNLEG00000016041</name>
+                                              <taxonomy>
+                                                <id>61853</id>
+                                                <scientific_name>Nomascus leucogenys</scientific_name>
+                                                <common_name>Gibbon</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSNLEP00000025876</accession>
+                                                <name>BTF3L4-201</name>
+                                                <location>12:20904839-20938359</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">nomascus_leucogenys</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.008069">
+                                            <name>ENSANAG00000025045</name>
+                                            <taxonomy>
+                                              <id>37293</id>
+                                              <scientific_name>Aotus nancymaae</scientific_name>
+                                              <common_name>Ma's night monkey</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSANAP00000014281</accession>
+                                              <name>BTF3L4-201</name>
+                                              <location>KZ201208.1:1195599-1224514</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.011926">
+                                          <taxonomy>
+                                            <id>9989</id>
+                                            <scientific_name>Rodentia</scientific_name>
+                                            <common_name>Rodents</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <taxonomy>
+                                              <id>9989</id>
+                                              <scientific_name>Rodentia</scientific_name>
+                                              <common_name>Rodents</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.016114">
+                                              <name>ENSSTOG00000006129</name>
+                                              <taxonomy>
+                                                <id>43179</id>
+                                                <scientific_name>Ictidomys tridecemlineatus</scientific_name>
+                                                <common_name>Squirrel</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSSTOP00000005477</accession>
+                                                <name>BTF3L4-201</name>
+                                                <location>JH393332.1:8846120-8877029</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictidomys_tridecemlineatus</property>
+                                            </clade>
+                                            <clade branch_length="0.041962">
+                                              <name>ENSCLAG00000007659</name>
+                                              <taxonomy>
+                                                <id>34839</id>
+                                                <scientific_name>Chinchilla lanigera</scientific_name>
+                                                <common_name>Long-tailed chinchilla</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCLAP00000011092</accession>
+                                                <name>BTF3L4-201</name>
+                                                <location>JH721924.1:7044634-7069593</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chinchilla_lanigera</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.046378">
+                                            <taxonomy>
+                                              <id>10088</id>
+                                              <scientific_name>Mus</scientific_name>
+                                              <common_name>Mice</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.004357">
+                                              <taxonomy>
+                                                <id>862507</id>
+                                                <scientific_name>Mus</scientific_name>
+                                              </taxonomy>
+                                              <clade branch_length="0">
+                                                <name>ENSMSIG00000009654</name>
+                                                <taxonomy>
+                                                  <id>10103</id>
+                                                  <scientific_name>Mus spicilegus</scientific_name>
+                                                  <common_name>Steppe mouse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMSIP00000011056</accession>
+                                                  <location>QGOO01037308.1:1019228-1033631</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_spicilegus</property>
+                                              </clade>
+                                              <clade branch_length="0.005317">
+                                                <name>ENSMUSG00000114133</name>
+                                                <taxonomy>
+                                                  <id>10090</id>
+                                                  <scientific_name>Mus musculus reference (CL57BL6) strain</scientific_name>
+                                                  <common_name>Mouse</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMUSP00000152074</accession>
+                                                  <name>Btf3l4b-201</name>
+                                                  <location>13:96215724-96217884</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_musculus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0.019996">
+                                              <name>MGP_PahariEiJ_G0028607</name>
+                                              <taxonomy>
+                                                <id>10093</id>
+                                                <scientific_name>Mus pahari strain PAHARI_EIJ</scientific_name>
+                                                <common_name>Shrew mouse</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">MGP_PahariEiJ_P0078614</accession>
+                                                <location>6:59606435-59624056</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mus_pahari</property>
+                                            </clade>
+                                          </clade>
+                                        </clade>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.028026">
+                                      <name>ENSUPAG00010021796</name>
+                                      <taxonomy>
+                                        <id>9999</id>
+                                        <scientific_name>Urocitellus parryii</scientific_name>
+                                        <common_name>Arctic ground squirrel</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSUPAP00010027577</accession>
+                                        <name>BTF3L4-201</name>
+                                        <location>QVIC01000022.1:6943960-6971461</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0.024494">
+                                    <name>ENSTSYG00000033616</name>
+                                    <taxonomy>
+                                      <id>1868482</id>
+                                      <scientific_name>Carlito syrichta</scientific_name>
+                                      <common_name>Tarsier</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSTSYP00000033821</accession>
+                                      <name>BTF3L4-201</name>
+                                      <location>KE942690.1:88583-108245</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">carlito_syrichta</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0.005316">
+                                  <taxonomy>
+                                    <id>314145</id>
+                                    <scientific_name>Laurasiatheria</scientific_name>
+                                    <common_name>Laurasiatherian mammals</common_name>
+                                  </taxonomy>
+                                  <clade branch_length="0.008095">
+                                    <name>ENSCDRG00005006016</name>
+                                    <taxonomy>
+                                      <id>9838</id>
+                                      <scientific_name>Camelus dromedarius</scientific_name>
+                                      <common_name>Arabian camel</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSCDRP00005008532</accession>
+                                      <name>BTF3L4-201</name>
+                                      <location>13:39252503-39271775</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">camelus_dromedarius</property>
+                                  </clade>
+                                  <clade branch_length="0.021852">
+                                    <name>ENSMLUG00000016884</name>
+                                    <taxonomy>
+                                      <id>59463</id>
+                                      <scientific_name>Myotis lucifugus</scientific_name>
+                                      <common_name>Microbat</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSMLUP00000015390</accession>
+                                      <name>BTF3L4-201</name>
+                                      <location>GL429804:6727632-6748997</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myotis_lucifugus</property>
+                                  </clade>
+                                </clade>
+                              </clade>
+                              <clade branch_length="0.032775">
+                                <name>ENSDNOG00000003181</name>
+                                <taxonomy>
+                                  <id>9361</id>
+                                  <scientific_name>Dasypus novemcinctus</scientific_name>
+                                  <common_name>Armadillo</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSDNOP00000002457</accession>
+                                  <name>BTF3L4-201</name>
+                                  <location>JH575428.1:3075854-3095079</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">dasypus_novemcinctus</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.101981">
+                              <name>ENSMEUG00000006135</name>
+                              <taxonomy>
+                                <id>9315</id>
+                                <scientific_name>Notamacropus eugenii</scientific_name>
+                                <common_name>Wallaby</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSMEUP00000005602</accession>
+                                <name>BTF3L4-201</name>
+                                <location>GeneScaffold_3180:2659-10343</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notamacropus_eugenii</property>
                             </clade>
                           </clade>
                         </clade>
@@ -4127,19 +4127,6 @@
                                                   <common_name>Chimpanzees</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPTRG00000044157</name>
-                                                  <taxonomy>
-                                                    <id>9598</id>
-                                                    <scientific_name>Pan troglodytes</scientific_name>
-                                                    <common_name>Chimpanzee</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPTRP00000083458</accession>
-                                                    <location>6:141450647-141451119</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPPAG00000043546</name>
                                                   <taxonomy>
                                                     <id>9597</id>
@@ -4151,6 +4138,19 @@
                                                     <location>6:139379959-139385356</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPTRG00000044157</name>
+                                                  <taxonomy>
+                                                    <id>9598</id>
+                                                    <scientific_name>Pan troglodytes</scientific_name>
+                                                    <common_name>Chimpanzee</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPTRP00000083458</accession>
+                                                    <location>6:141450647-141451119</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.012711">
@@ -5206,19 +5206,6 @@
                                       <scientific_name>Salmo</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSSSAG00000006729</name>
-                                      <taxonomy>
-                                        <id>8030</id>
-                                        <scientific_name>Salmo salar</scientific_name>
-                                        <common_name>Atlantic salmon</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSSSAP00000013569</accession>
-                                        <location>16:47367700-47371322</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSSTUG00000039763</name>
                                       <taxonomy>
                                         <id>8032</id>
@@ -5231,6 +5218,19 @@
                                         <location>17:11184116-11187614</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_trutta</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSSSAG00000006729</name>
+                                      <taxonomy>
+                                        <id>8030</id>
+                                        <scientific_name>Salmo salar</scientific_name>
+                                        <common_name>Atlantic salmon</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSSSAP00000013569</accession>
+                                        <location>16:47367700-47371322</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.275172">
@@ -5397,20 +5397,6 @@
                                         <scientific_name>Haplochromini</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSMZEG00005006528</name>
-                                        <taxonomy>
-                                          <id>106582</id>
-                                          <scientific_name>Maylandia zebra</scientific_name>
-                                          <common_name>Zebra mbuna</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMZEP00005008570</accession>
-                                          <name>btf3l4-201</name>
-                                          <location>LG23:2275342-2283151</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSHBUG00000007167</name>
                                         <taxonomy>
                                           <id>8153</id>
@@ -5423,6 +5409,20 @@
                                           <location>JH425817.1:278116-283428</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">haplochromis_burtoni</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSMZEG00005006528</name>
+                                        <taxonomy>
+                                          <id>106582</id>
+                                          <scientific_name>Maylandia zebra</scientific_name>
+                                          <common_name>Zebra mbuna</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMZEP00005008570</accession>
+                                          <name>btf3l4-201</name>
+                                          <location>LG23:2275342-2283151</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.04852">

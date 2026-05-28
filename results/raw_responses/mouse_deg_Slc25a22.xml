@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -114,39 +114,6 @@
                             <scientific_name>Elapidae</scientific_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <confidence type="bootstrap">27</confidence>
-                            <taxonomy>
-                              <id>42167</id>
-                              <scientific_name>Acanthophiinae</scientific_name>
-                            </taxonomy>
-                            <clade branch_length="0.022515">
-                              <name>ENSNSUG00000013603</name>
-                              <taxonomy>
-                                <id>8663</id>
-                                <scientific_name>Notechis scutatus</scientific_name>
-                                <common_name>Mainland tiger snake</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSNSUP00000018629</accession>
-                                <location>ULFQ01000070.1:160167-161514</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
-                            </clade>
-                            <clade branch_length="0.116765">
-                              <name>ENSPTXG00000007678</name>
-                              <taxonomy>
-                                <id>8673</id>
-                                <scientific_name>Pseudonaja textilis</scientific_name>
-                                <common_name>Eastern brown snake</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPTXP00000010867</accession>
-                                <location>ULFR01000058.1:5483721-5487007</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
                             <confidence type="bootstrap">65</confidence>
                             <taxonomy>
                               <id>8602</id>
@@ -177,6 +144,39 @@
                                 <location>3:41789034-41797088</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
+                            <confidence type="bootstrap">27</confidence>
+                            <taxonomy>
+                              <id>42167</id>
+                              <scientific_name>Acanthophiinae</scientific_name>
+                            </taxonomy>
+                            <clade branch_length="0.022515">
+                              <name>ENSNSUG00000013603</name>
+                              <taxonomy>
+                                <id>8663</id>
+                                <scientific_name>Notechis scutatus</scientific_name>
+                                <common_name>Mainland tiger snake</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSNSUP00000018629</accession>
+                                <location>ULFQ01000070.1:160167-161514</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                            </clade>
+                            <clade branch_length="0.116765">
+                              <name>ENSPTXG00000007678</name>
+                              <taxonomy>
+                                <id>8673</id>
+                                <scientific_name>Pseudonaja textilis</scientific_name>
+                                <common_name>Eastern brown snake</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPTXP00000010867</accession>
+                                <location>ULFR01000058.1:5483721-5487007</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                             </clade>
                           </clade>
                         </clade>
@@ -2598,20 +2598,6 @@
                                         <common_name>Gray wolf</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSCAFG00845018530</name>
-                                        <taxonomy>
-                                          <id>9615</id>
-                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                          <common_name>Dog</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCAFP00845025653</accession>
-                                          <name>SLC25A22-202</name>
-                                          <location>18:26393071-26469044</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSCAFG00020006861</name>
                                         <taxonomy>
                                           <id>286419</id>
@@ -2624,6 +2610,20 @@
                                           <location>QKWQ01000458.1:23733475-23737835</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSCAFG00845018530</name>
+                                        <taxonomy>
+                                          <id>9615</id>
+                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                          <common_name>Dog</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCAFP00845025653</accession>
+                                          <name>SLC25A22-202</name>
+                                          <location>18:26393071-26469044</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.094412">

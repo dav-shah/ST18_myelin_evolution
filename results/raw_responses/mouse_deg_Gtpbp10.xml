@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1296,6 +1296,40 @@
                                 <scientific_name>Salmoninae</scientific_name>
                                 <common_name>Trouts, salmons &amp; chars</common_name>
                               </taxonomy>
+                              <clade branch_length="0.009025">
+                                <name>ENSHHUG00000014223</name>
+                                <taxonomy>
+                                  <id>62062</id>
+                                  <scientific_name>Hucho hucho</scientific_name>
+                                  <common_name>Huchen</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSHHUP00000022801</accession>
+                                  <name>gtpbp10-201</name>
+                                  <location>QNTS01001953.1:35282-38065</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                              </clade>
+                              <clade branch_length="0.106871">
+                                <name>ENSOKIG00005012199</name>
+                                <taxonomy>
+                                  <id>8019</id>
+                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                  <common_name>Coho salmon</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOKIP00005028156</accession>
+                                  <location>LG2:1592601-1593769</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>504568</id>
+                                <scientific_name>Salmoninae</scientific_name>
+                                <common_name>Trouts, salmons &amp; chars</common_name>
+                              </taxonomy>
                               <clade branch_length="0.006855">
                                 <confidence type="bootstrap">2</confidence>
                                 <taxonomy>
@@ -1522,40 +1556,6 @@
                                   <location>QNTS01001779.1:56829-60217</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <taxonomy>
-                                <id>504568</id>
-                                <scientific_name>Salmoninae</scientific_name>
-                                <common_name>Trouts, salmons &amp; chars</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.009025">
-                                <name>ENSHHUG00000014223</name>
-                                <taxonomy>
-                                  <id>62062</id>
-                                  <scientific_name>Hucho hucho</scientific_name>
-                                  <common_name>Huchen</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSHHUP00000022801</accession>
-                                  <name>gtpbp10-201</name>
-                                  <location>QNTS01001953.1:35282-38065</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                              </clade>
-                              <clade branch_length="0.106871">
-                                <name>ENSOKIG00005012199</name>
-                                <taxonomy>
-                                  <id>8019</id>
-                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                  <common_name>Coho salmon</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOKIP00005028156</accession>
-                                  <location>LG2:1592601-1593769</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                               </clade>
                             </clade>
                           </clade>
@@ -3397,20 +3397,6 @@
                                                       <scientific_name>Ursus</scientific_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSUMAG00000018594</name>
-                                                      <taxonomy>
-                                                        <id>29073</id>
-                                                        <scientific_name>Ursus maritimus</scientific_name>
-                                                        <common_name>Polar bear</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSUMAP00000025487</accession>
-                                                        <name>GTPBP10-201</name>
-                                                        <location>KK498551.1:12095976-12122909</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSUAMG00000006921</name>
                                                       <taxonomy>
                                                         <id>9643</id>
@@ -3423,6 +3409,20 @@
                                                         <location>LZNR01006379.1:58376-85417</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSUMAG00000018594</name>
+                                                      <taxonomy>
+                                                        <id>29073</id>
+                                                        <scientific_name>Ursus maritimus</scientific_name>
+                                                        <common_name>Polar bear</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSUMAP00000025487</accession>
+                                                        <name>GTPBP10-201</name>
+                                                        <location>KK498551.1:12095976-12122909</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.008299">

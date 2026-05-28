@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.6879</confidence>
       <taxonomy>
@@ -315,20 +315,6 @@
                                                       <common_name>Macaques</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMNEG00000036543</name>
-                                                      <taxonomy>
-                                                        <id>9545</id>
-                                                        <scientific_name>Macaca nemestrina</scientific_name>
-                                                        <common_name>Pig-tailed macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMNEP00000026187</accession>
-                                                        <name>ERICH6B-201</name>
-                                                        <location>KQ005309.1:164392-227881</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMMUG00000044896</name>
                                                       <taxonomy>
                                                         <id>9544</id>
@@ -341,6 +327,20 @@
                                                         <location>17:24063561-24126849</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMNEG00000036543</name>
+                                                      <taxonomy>
+                                                        <id>9545</id>
+                                                        <scientific_name>Macaca nemestrina</scientific_name>
+                                                        <common_name>Pig-tailed macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMNEP00000026187</accession>
+                                                        <name>ERICH6B-201</name>
+                                                        <location>KQ005309.1:164392-227881</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.000889">
@@ -3585,41 +3585,6 @@
                                                   <common_name>Cattle</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <taxonomy>
-                                                    <id>9903</id>
-                                                    <scientific_name>Bos</scientific_name>
-                                                    <common_name>Cattle</common_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBGRG00000014731</name>
-                                                    <taxonomy>
-                                                      <id>30521</id>
-                                                      <scientific_name>Bos grunniens</scientific_name>
-                                                      <common_name>Domestic yak</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBGRP00000023491</accession>
-                                                      <name>ERICH6-201</name>
-                                                      <location>1:127874784-127925869</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSBIXG00005009455</name>
-                                                    <taxonomy>
-                                                      <id>30522</id>
-                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSBIXP00005029524</accession>
-                                                      <name>ERICH6-201</name>
-                                                      <location>1:116862049-116909121</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <confidence type="bootstrap">66</confidence>
                                                   <taxonomy>
                                                     <id>9903</id>
@@ -3653,6 +3618,41 @@
                                                       <location>JH882363.1:1184124-1229128</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <taxonomy>
+                                                    <id>9903</id>
+                                                    <scientific_name>Bos</scientific_name>
+                                                    <common_name>Cattle</common_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBGRG00000014731</name>
+                                                    <taxonomy>
+                                                      <id>30521</id>
+                                                      <scientific_name>Bos grunniens</scientific_name>
+                                                      <common_name>Domestic yak</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBGRP00000023491</accession>
+                                                      <name>ERICH6-201</name>
+                                                      <location>1:127874784-127925869</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSBIXG00005009455</name>
+                                                    <taxonomy>
+                                                      <id>30522</id>
+                                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSBIXP00005029524</accession>
+                                                      <name>ERICH6-201</name>
+                                                      <location>1:116862049-116909121</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                   </clade>
                                                 </clade>
                                               </clade>
@@ -6838,20 +6838,6 @@
                                 <common_name>Gray wolf</common_name>
                               </taxonomy>
                               <clade branch_length="0">
-                                <name>ENSCAFG00845025479</name>
-                                <taxonomy>
-                                  <id>9615</id>
-                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                  <common_name>Dog</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCAFP00845035243</accession>
-                                  <name>C3orf20-201</name>
-                                  <location>20:4809736-4878165</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSCAFG00020006113</name>
                                 <taxonomy>
                                   <id>286419</id>
@@ -6864,6 +6850,20 @@
                                   <location>QKWQ01001454.1:4790147-4855598</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSCAFG00845025479</name>
+                                <taxonomy>
+                                  <id>9615</id>
+                                  <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                  <common_name>Dog</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCAFP00845035243</accession>
+                                  <name>C3orf20-201</name>
+                                  <location>20:4809736-4878165</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                               </clade>
                             </clade>
                             <clade branch_length="0.004582">

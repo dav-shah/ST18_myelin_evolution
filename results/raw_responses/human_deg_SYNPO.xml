@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1243,6 +1243,40 @@
                                         <common_name>Trouts, salmons &amp; chars</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
+                                        <confidence type="bootstrap">67</confidence>
+                                        <taxonomy>
+                                          <id>504568</id>
+                                          <scientific_name>Salmoninae</scientific_name>
+                                          <common_name>Trouts, salmons &amp; chars</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.08116">
+                                          <name>ENSHHUG00000046574</name>
+                                          <taxonomy>
+                                            <id>62062</id>
+                                            <scientific_name>Hucho hucho</scientific_name>
+                                            <common_name>Huchen</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSHHUP00000079942</accession>
+                                            <location>QNTS01000288.1:561610-587036</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                        </clade>
+                                        <clade branch_length="0.559046">
+                                          <name>ENSSSAG00000110901</name>
+                                          <taxonomy>
+                                            <id>8030</id>
+                                            <scientific_name>Salmo salar</scientific_name>
+                                            <common_name>Atlantic salmon</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSSSAP00000182003</accession>
+                                            <location>18:61198195-61237816</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <confidence type="bootstrap">22</confidence>
                                         <taxonomy>
                                           <id>8016</id>
@@ -1295,40 +1329,6 @@
                                             <location>9:22672224-22727000</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <confidence type="bootstrap">67</confidence>
-                                        <taxonomy>
-                                          <id>504568</id>
-                                          <scientific_name>Salmoninae</scientific_name>
-                                          <common_name>Trouts, salmons &amp; chars</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.08116">
-                                          <name>ENSHHUG00000046574</name>
-                                          <taxonomy>
-                                            <id>62062</id>
-                                            <scientific_name>Hucho hucho</scientific_name>
-                                            <common_name>Huchen</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSHHUP00000079942</accession>
-                                            <location>QNTS01000288.1:561610-587036</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                        </clade>
-                                        <clade branch_length="0.559046">
-                                          <name>ENSSSAG00000110901</name>
-                                          <taxonomy>
-                                            <id>8030</id>
-                                            <scientific_name>Salmo salar</scientific_name>
-                                            <common_name>Atlantic salmon</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSSSAP00000182003</accession>
-                                            <location>18:61198195-61237816</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">salmo_salar</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -4781,20 +4781,6 @@
                                                           <common_name>Macaques</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0.001785">
-                                                          <name>ENSMNEG00000030337</name>
-                                                          <taxonomy>
-                                                            <id>9545</id>
-                                                            <scientific_name>Macaca nemestrina</scientific_name>
-                                                            <common_name>Pig-tailed macaque</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMNEP00000012057</accession>
-                                                            <name>SYNPO2-202</name>
-                                                            <location>KQ004939.1:18282446-18512504</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                                        </clade>
-                                                        <clade branch_length="0.001785">
                                                           <name>ENSMMUG00000008702</name>
                                                           <taxonomy>
                                                             <id>9544</id>
@@ -4807,6 +4793,20 @@
                                                             <location>5:116951618-117123325</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
+                                                        </clade>
+                                                        <clade branch_length="0.001785">
+                                                          <name>ENSMNEG00000030337</name>
+                                                          <taxonomy>
+                                                            <id>9545</id>
+                                                            <scientific_name>Macaca nemestrina</scientific_name>
+                                                            <common_name>Pig-tailed macaque</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMNEP00000012057</accession>
+                                                            <name>SYNPO2-202</name>
+                                                            <location>KQ004939.1:18282446-18512504</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0">
@@ -5912,19 +5912,6 @@
                         <duplications>1</duplications>
                       </events>
                       <clade branch_length="0">
-                        <name>ENSXETG00000044533</name>
-                        <taxonomy>
-                          <id>8364</id>
-                          <scientific_name>Xenopus tropicalis</scientific_name>
-                          <common_name>Tropical clawed frog</common_name>
-                        </taxonomy>
-                        <sequence>
-                          <accession source="Ensembl">ENSXETP00000117234</accession>
-                          <location>1:70620543-70707818</location>
-                        </sequence>
-                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xenopus_tropicalis</property>
-                      </clade>
-                      <clade branch_length="0">
                         <name>ENSXETG00000047286</name>
                         <taxonomy>
                           <id>8364</id>
@@ -5934,6 +5921,19 @@
                         <sequence>
                           <accession source="Ensembl">ENSXETP00000117503</accession>
                           <location>1:70710316-70721319</location>
+                        </sequence>
+                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xenopus_tropicalis</property>
+                      </clade>
+                      <clade branch_length="0">
+                        <name>ENSXETG00000044533</name>
+                        <taxonomy>
+                          <id>8364</id>
+                          <scientific_name>Xenopus tropicalis</scientific_name>
+                          <common_name>Tropical clawed frog</common_name>
+                        </taxonomy>
+                        <sequence>
+                          <accession source="Ensembl">ENSXETP00000117234</accession>
+                          <location>1:70620543-70707818</location>
                         </sequence>
                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">xenopus_tropicalis</property>
                       </clade>
@@ -7214,20 +7214,6 @@
                                                       <common_name>Old World monkeys</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMLEG00000039611</name>
-                                                      <taxonomy>
-                                                        <id>9568</id>
-                                                        <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                        <common_name>Drill</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMLEP00000030836</accession>
-                                                        <name>SYNPO2L-202</name>
-                                                        <location>KN976156.1:5342709-5352781</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSCATG00000041832</name>
                                                       <taxonomy>
                                                         <id>9531</id>
@@ -7240,6 +7226,20 @@
                                                         <location>KQ010842.1:8571452-8582723</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMLEG00000039611</name>
+                                                      <taxonomy>
+                                                        <id>9568</id>
+                                                        <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                        <common_name>Drill</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMLEP00000030836</accession>
+                                                        <name>SYNPO2L-202</name>
+                                                        <location>KN976156.1:5342709-5352781</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                                     </clade>
                                                   </clade>
                                                 </clade>
@@ -7768,20 +7768,6 @@
                                                           <scientific_name>Monodontidae</scientific_name>
                                                         </taxonomy>
                                                         <clade branch_length="0.000917">
-                                                          <name>ENSMMNG00015010901</name>
-                                                          <taxonomy>
-                                                            <id>40151</id>
-                                                            <scientific_name>Monodon monoceros</scientific_name>
-                                                            <common_name>Narwhal</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSMMNP00015014760</accession>
-                                                            <name>SYNPO2L-201</name>
-                                                            <location>SIHG01006967.1:23808145-23816224</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
-                                                        </clade>
-                                                        <clade branch_length="0.000917">
                                                           <name>ENSDLEG00000012344</name>
                                                           <taxonomy>
                                                             <id>9749</id>
@@ -7794,6 +7780,20 @@
                                                             <location>ML702075.1:59349485-59357571</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">delphinapterus_leucas</property>
+                                                        </clade>
+                                                        <clade branch_length="0.000917">
+                                                          <name>ENSMMNG00015010901</name>
+                                                          <taxonomy>
+                                                            <id>40151</id>
+                                                            <scientific_name>Monodon monoceros</scientific_name>
+                                                            <common_name>Narwhal</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSMMNP00015014760</accession>
+                                                            <name>SYNPO2L-201</name>
+                                                            <location>SIHG01006967.1:23808145-23816224</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">monodon_monoceros</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.003677">
@@ -8188,20 +8188,6 @@
                                                 <scientific_name>Ursus</scientific_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSUMAG00000009773</name>
-                                                <taxonomy>
-                                                  <id>29073</id>
-                                                  <scientific_name>Ursus maritimus</scientific_name>
-                                                  <common_name>Polar bear</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSUMAP00000013230</accession>
-                                                  <name>SYNPO2L-201</name>
-                                                  <location>KK498624.1:13488271-13496076</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSUAMG00000015132</name>
                                                 <taxonomy>
                                                   <id>9643</id>
@@ -8214,6 +8200,20 @@
                                                   <location>LZNR01000253.1:20934-28740</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSUMAG00000009773</name>
+                                                <taxonomy>
+                                                  <id>29073</id>
+                                                  <scientific_name>Ursus maritimus</scientific_name>
+                                                  <common_name>Polar bear</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSUMAP00000013230</accession>
+                                                  <name>SYNPO2L-201</name>
+                                                  <location>KK498624.1:13488271-13496076</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.007466">
@@ -10816,20 +10816,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSAPOG00000020621</name>
-                                                        <taxonomy>
-                                                          <id>80966</id>
-                                                          <scientific_name>Acanthochromis polyacanthus</scientific_name>
-                                                          <common_name>Spiny chromis</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSAPOP00000032601</accession>
-                                                          <name>synpo2la-201</name>
-                                                          <location>MVNR01001335.1:181086-188585</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSAPOG00000021083</name>
                                                         <taxonomy>
                                                           <id>80966</id>
@@ -10840,6 +10826,20 @@
                                                           <accession source="Ensembl">ENSAPOP00000032889</accession>
                                                           <name>synpo2la-201</name>
                                                           <location>MVNR01006078.1:2045-8580</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSAPOG00000020621</name>
+                                                        <taxonomy>
+                                                          <id>80966</id>
+                                                          <scientific_name>Acanthochromis polyacanthus</scientific_name>
+                                                          <common_name>Spiny chromis</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSAPOP00000032601</accession>
+                                                          <name>synpo2la-201</name>
+                                                          <location>MVNR01001335.1:181086-188585</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">acanthochromis_polyacanthus</property>
                                                       </clade>

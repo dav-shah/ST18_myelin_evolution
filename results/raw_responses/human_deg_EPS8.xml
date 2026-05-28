@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1265,6 +1265,19 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
+                                <name>ENSCSEG00000003779</name>
+                                <taxonomy>
+                                  <id>244447</id>
+                                  <scientific_name>Cynoglossus semilaevis</scientific_name>
+                                  <common_name>Tongue sole</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSCSEP00000005844</accession>
+                                  <location>8:16468574-16470442</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+                              </clade>
+                              <clade branch_length="0">
                                 <name>ENSCSEG00000003771</name>
                                 <taxonomy>
                                   <id>244447</id>
@@ -1275,19 +1288,6 @@
                                   <accession source="Ensembl">ENSCSEP00000005839</accession>
                                   <name>eps8a-201</name>
                                   <location>8:16462234-16468014</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                              </clade>
-                              <clade branch_length="0">
-                                <name>ENSCSEG00000003779</name>
-                                <taxonomy>
-                                  <id>244447</id>
-                                  <scientific_name>Cynoglossus semilaevis</scientific_name>
-                                  <common_name>Tongue sole</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSCSEP00000005844</accession>
-                                  <location>8:16468574-16470442</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
                               </clade>
@@ -2615,19 +2615,6 @@
                                                         <duplications>1</duplications>
                                                       </events>
                                                       <clade branch_length="0">
-                                                        <name>ENSODEG00000009964</name>
-                                                        <taxonomy>
-                                                          <id>10160</id>
-                                                          <scientific_name>Octodon degus</scientific_name>
-                                                          <common_name>Degu</common_name>
-                                                        </taxonomy>
-                                                        <sequence>
-                                                          <accession source="Ensembl">ENSODEP00000013481</accession>
-                                                          <location>JH651527.1:6500399-6519249</location>
-                                                        </sequence>
-                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
-                                                      </clade>
-                                                      <clade branch_length="0">
                                                         <name>ENSODEG00000009447</name>
                                                         <taxonomy>
                                                           <id>10160</id>
@@ -2637,6 +2624,19 @@
                                                         <sequence>
                                                           <accession source="Ensembl">ENSODEP00000012765</accession>
                                                           <location>JH651527.1:6451700-6495796</location>
+                                                        </sequence>
+                                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
+                                                      </clade>
+                                                      <clade branch_length="0">
+                                                        <name>ENSODEG00000009964</name>
+                                                        <taxonomy>
+                                                          <id>10160</id>
+                                                          <scientific_name>Octodon degus</scientific_name>
+                                                          <common_name>Degu</common_name>
+                                                        </taxonomy>
+                                                        <sequence>
+                                                          <accession source="Ensembl">ENSODEP00000013481</accession>
+                                                          <location>JH651527.1:6500399-6519249</location>
                                                         </sequence>
                                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
                                                       </clade>
@@ -3424,20 +3424,6 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSBMUG00000006171</name>
-                                                          <taxonomy>
-                                                            <id>72004</id>
-                                                            <scientific_name>Bos mutus</scientific_name>
-                                                            <common_name>Wild yak</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBMUP00000007871</accession>
-                                                            <name>EPS8-205</name>
-                                                            <location>JH882953.1:878808-1076005</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSBGRG00000001929</name>
                                                           <taxonomy>
                                                             <id>30521</id>
@@ -3450,6 +3436,20 @@
                                                             <location>5:8013918-8226843</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBMUG00000006171</name>
+                                                          <taxonomy>
+                                                            <id>72004</id>
+                                                            <scientific_name>Bos mutus</scientific_name>
+                                                            <common_name>Wild yak</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBMUP00000007871</accession>
+                                                            <name>EPS8-205</name>
+                                                            <location>JH882953.1:878808-1076005</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                         </clade>
                                                       </clade>
                                                       <clade branch_length="0.000889">
@@ -3887,19 +3887,6 @@
                                 <duplications>1</duplications>
                               </events>
                               <clade branch_length="0">
-                                <name>ENSSPUG00000017438</name>
-                                <taxonomy>
-                                  <id>8508</id>
-                                  <scientific_name>Sphenodon punctatus</scientific_name>
-                                  <common_name>Tuatara</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSPUP00000022699</accession>
-                                  <location>QEPC01005362.1:260636-314152</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                              </clade>
-                              <clade branch_length="0">
                                 <name>ENSSPUG00000017444</name>
                                 <taxonomy>
                                   <id>8508</id>
@@ -3909,6 +3896,19 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSSPUP00000022706</accession>
                                   <location>QEPC01005362.1:317675-329482</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                              </clade>
+                              <clade branch_length="0">
+                                <name>ENSSPUG00000017438</name>
+                                <taxonomy>
+                                  <id>8508</id>
+                                  <scientific_name>Sphenodon punctatus</scientific_name>
+                                  <common_name>Tuatara</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSPUP00000022699</accession>
+                                  <location>QEPC01005362.1:260636-314152</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                               </clade>
@@ -4306,19 +4306,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSMGAG00000019599</name>
-                                        <taxonomy>
-                                          <id>9103</id>
-                                          <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                          <common_name>Turkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMGAP00000027757</accession>
-                                          <location>1:59224151-59236360</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSMGAG00000013554</name>
                                         <taxonomy>
                                           <id>9103</id>
@@ -4328,6 +4315,19 @@
                                         <sequence>
                                           <accession source="Ensembl">ENSMGAP00000027007</accession>
                                           <location>1:59275381-59305340</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSMGAG00000019599</name>
+                                        <taxonomy>
+                                          <id>9103</id>
+                                          <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                          <common_name>Turkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMGAP00000027757</accession>
+                                          <location>1:59224151-59236360</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                                       </clade>

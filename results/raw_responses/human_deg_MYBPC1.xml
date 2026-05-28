@@ -1,48 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
         <scientific_name>Vertebrata</scientific_name>
         <common_name>Vertebrates</common_name>
       </taxonomy>
-      <clade branch_length="0">
-        <confidence type="bootstrap">16</confidence>
-        <taxonomy>
-          <id>1476529</id>
-          <scientific_name>Cyclostomata</scientific_name>
-          <common_name>Jawless vertebrates</common_name>
-        </taxonomy>
-        <clade branch_length="0.467023">
-          <name>ENSPMAG00000002904</name>
-          <taxonomy>
-            <id>7757</id>
-            <scientific_name>Petromyzon marinus</scientific_name>
-            <common_name>Lamprey</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSPMAP00000003164</accession>
-            <location>GL483104:5293-9444</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
-        </clade>
-        <clade branch_length="0.474289">
-          <name>ENSEBUG00000003263</name>
-          <taxonomy>
-            <id>7764</id>
-            <scientific_name>Eptatretus burgeri</scientific_name>
-            <common_name>Hagfish</common_name>
-          </taxonomy>
-          <sequence>
-            <accession source="Ensembl">ENSEBUP00000004802</accession>
-            <name>mybpc1-201</name>
-            <location>FYBX02010227.1:1146081-1205489</location>
-          </sequence>
-          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
-        </clade>
-      </clade>
       <clade branch_length="0">
         <confidence type="bootstrap">7</confidence>
         <confidence type="duplication_confidence_score">0.0052</confidence>
@@ -1256,20 +1221,6 @@
                                                       <common_name>Cattle</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSBMUG00000009435</name>
-                                                      <taxonomy>
-                                                        <id>72004</id>
-                                                        <scientific_name>Bos mutus</scientific_name>
-                                                        <common_name>Wild yak</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSBMUP00000012442</accession>
-                                                        <name>MYBPC1-204</name>
-                                                        <location>JH881444.1:359046-460011</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSBGRG00000001036</name>
                                                       <taxonomy>
                                                         <id>30521</id>
@@ -1282,6 +1233,20 @@
                                                         <location>5:39821013-39937790</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSBMUG00000009435</name>
+                                                      <taxonomy>
+                                                        <id>72004</id>
+                                                        <scientific_name>Bos mutus</scientific_name>
+                                                        <common_name>Wild yak</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSBMUP00000012442</accession>
+                                                        <name>MYBPC1-204</name>
+                                                        <location>JH881444.1:359046-460011</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.001">
@@ -4443,6 +4408,41 @@
             <location>2:1779086-1782023</location>
           </sequence>
           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">gadus_morhua</property>
+        </clade>
+      </clade>
+      <clade branch_length="0">
+        <confidence type="bootstrap">16</confidence>
+        <taxonomy>
+          <id>1476529</id>
+          <scientific_name>Cyclostomata</scientific_name>
+          <common_name>Jawless vertebrates</common_name>
+        </taxonomy>
+        <clade branch_length="0.467023">
+          <name>ENSPMAG00000002904</name>
+          <taxonomy>
+            <id>7757</id>
+            <scientific_name>Petromyzon marinus</scientific_name>
+            <common_name>Lamprey</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSPMAP00000003164</accession>
+            <location>GL483104:5293-9444</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">petromyzon_marinus</property>
+        </clade>
+        <clade branch_length="0.474289">
+          <name>ENSEBUG00000003263</name>
+          <taxonomy>
+            <id>7764</id>
+            <scientific_name>Eptatretus burgeri</scientific_name>
+            <common_name>Hagfish</common_name>
+          </taxonomy>
+          <sequence>
+            <accession source="Ensembl">ENSEBUP00000004802</accession>
+            <name>mybpc1-201</name>
+            <location>FYBX02010227.1:1146081-1205489</location>
+          </sequence>
+          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
         </clade>
       </clade>
     </clade>

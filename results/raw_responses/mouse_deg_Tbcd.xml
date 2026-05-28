@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -98,6 +98,19 @@
                       <duplications>1</duplications>
                     </events>
                     <clade branch_length="0">
+                      <name>ENSLACG00000005502</name>
+                      <taxonomy>
+                        <id>7897</id>
+                        <scientific_name>Latimeria chalumnae</scientific_name>
+                        <common_name>Coelacanth</common_name>
+                      </taxonomy>
+                      <sequence>
+                        <accession source="Ensembl">ENSLACP00000006205</accession>
+                        <location>JH127588.1:170520-235700</location>
+                      </sequence>
+                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
+                    </clade>
+                    <clade branch_length="0">
                       <name>ENSLACG00000009336</name>
                       <taxonomy>
                         <id>7897</id>
@@ -108,19 +121,6 @@
                         <accession source="Ensembl">ENSLACP00000010599</accession>
                         <name>tbcd-201</name>
                         <location>JH127588.1:412820-506574</location>
-                      </sequence>
-                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
-                    </clade>
-                    <clade branch_length="0">
-                      <name>ENSLACG00000005502</name>
-                      <taxonomy>
-                        <id>7897</id>
-                        <scientific_name>Latimeria chalumnae</scientific_name>
-                        <common_name>Coelacanth</common_name>
-                      </taxonomy>
-                      <sequence>
-                        <accession source="Ensembl">ENSLACP00000006205</accession>
-                        <location>JH127588.1:170520-235700</location>
                       </sequence>
                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">latimeria_chalumnae</property>
                     </clade>
@@ -2072,20 +2072,6 @@
                                             <scientific_name>Panthera</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0.000584">
-                                            <name>ENSPLOG00000016429</name>
-                                            <taxonomy>
-                                              <id>9689</id>
-                                              <scientific_name>Panthera leo</scientific_name>
-                                              <common_name>Lion</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPLOP00000022434</accession>
-                                              <name>TBCD-201</name>
-                                              <location>VOCV01000307.1:281500-445241</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                          </clade>
-                                          <clade branch_length="0.000584">
                                             <name>ENSPPRG00000010991</name>
                                             <taxonomy>
                                               <id>9691</id>
@@ -2098,6 +2084,20 @@
                                               <location>KV860320.1:271832-448084</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                          </clade>
+                                          <clade branch_length="0.000584">
+                                            <name>ENSPLOG00000016429</name>
+                                            <taxonomy>
+                                              <id>9689</id>
+                                              <scientific_name>Panthera leo</scientific_name>
+                                              <common_name>Lion</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPLOP00000022434</accession>
+                                              <name>TBCD-201</name>
+                                              <location>VOCV01000307.1:281500-445241</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.001544">
@@ -4164,19 +4164,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSHHUG00000008732</name>
-                                          <taxonomy>
-                                            <id>62062</id>
-                                            <scientific_name>Hucho hucho</scientific_name>
-                                            <common_name>Huchen</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSHHUP00000014125</accession>
-                                            <location>QNTS01008424.1:22816-24671</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSHHUG00000008724</name>
                                           <taxonomy>
                                             <id>62062</id>
@@ -4186,6 +4173,19 @@
                                           <sequence>
                                             <accession source="Ensembl">ENSHHUP00000014103</accession>
                                             <location>QNTS01008424.1:1487-12396</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSHHUG00000008732</name>
+                                          <taxonomy>
+                                            <id>62062</id>
+                                            <scientific_name>Hucho hucho</scientific_name>
+                                            <common_name>Huchen</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSHHUP00000014125</accession>
+                                            <location>QNTS01008424.1:22816-24671</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">hucho_hucho</property>
                                         </clade>
@@ -4441,19 +4441,6 @@
                 <duplications>1</duplications>
               </events>
               <clade branch_length="0">
-                <name>ENSEBUG00000002464</name>
-                <taxonomy>
-                  <id>7764</id>
-                  <scientific_name>Eptatretus burgeri</scientific_name>
-                  <common_name>Hagfish</common_name>
-                </taxonomy>
-                <sequence>
-                  <accession source="Ensembl">ENSEBUP00000003376</accession>
-                  <location>FYBX02010154.1:5220763-5276430</location>
-                </sequence>
-                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
-              </clade>
-              <clade branch_length="0">
                 <name>ENSEBUG00000016808</name>
                 <taxonomy>
                   <id>7764</id>
@@ -4463,6 +4450,19 @@
                 <sequence>
                   <accession source="Ensembl">ENSEBUP00000027425</accession>
                   <location>FYBX02010154.1:5019140-5237507</location>
+                </sequence>
+                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
+              </clade>
+              <clade branch_length="0">
+                <name>ENSEBUG00000002464</name>
+                <taxonomy>
+                  <id>7764</id>
+                  <scientific_name>Eptatretus burgeri</scientific_name>
+                  <common_name>Hagfish</common_name>
+                </taxonomy>
+                <sequence>
+                  <accession source="Ensembl">ENSEBUP00000003376</accession>
+                  <location>FYBX02010154.1:5220763-5276430</location>
                 </sequence>
                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">eptatretus_burgeri</property>
               </clade>

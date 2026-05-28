@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -787,20 +787,6 @@
                                                   <common_name>Chimpanzees</common_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPPAG00000037285</name>
-                                                  <taxonomy>
-                                                    <id>9597</id>
-                                                    <scientific_name>Pan paniscus</scientific_name>
-                                                    <common_name>Bonobo</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPPAP00000028546</accession>
-                                                    <name>WDR20-209</name>
-                                                    <location>14:102577138-102660459</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPTRG00000006737</name>
                                                   <taxonomy>
                                                     <id>9598</id>
@@ -813,6 +799,20 @@
                                                     <location>14:87408621-87492617</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPPAG00000037285</name>
+                                                  <taxonomy>
+                                                    <id>9597</id>
+                                                    <scientific_name>Pan paniscus</scientific_name>
+                                                    <common_name>Bonobo</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPPAP00000028546</accession>
+                                                    <name>WDR20-209</name>
+                                                    <location>14:102577138-102660459</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.007114">
@@ -2417,44 +2417,6 @@
                           <common_name>Reptiles and birds</common_name>
                         </taxonomy>
                         <clade branch_length="0">
-                          <confidence type="duplication_confidence_score">1</confidence>
-                          <taxonomy>
-                            <id>8508</id>
-                            <scientific_name>Sphenodon punctatus</scientific_name>
-                            <common_name>Tuatara</common_name>
-                          </taxonomy>
-                          <events>
-                            <type>speciation_or_duplication</type>
-                            <duplications>1</duplications>
-                          </events>
-                          <clade branch_length="0">
-                            <name>ENSSPUG00000008869</name>
-                            <taxonomy>
-                              <id>8508</id>
-                              <scientific_name>Sphenodon punctatus</scientific_name>
-                              <common_name>Tuatara</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSSPUP00000011542</accession>
-                              <location>QEPC01010089.1:2364921-2366132</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                          </clade>
-                          <clade branch_length="0">
-                            <name>ENSSPUG00000008876</name>
-                            <taxonomy>
-                              <id>8508</id>
-                              <scientific_name>Sphenodon punctatus</scientific_name>
-                              <common_name>Tuatara</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSSPUP00000011550</accession>
-                              <location>QEPC01010089.1:2468212-2468460</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                          </clade>
-                        </clade>
-                        <clade branch_length="0">
                           <taxonomy>
                             <id>1329799</id>
                             <scientific_name>Archelosauria</scientific_name>
@@ -2485,19 +2447,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSABRG00000011271</name>
-                                  <taxonomy>
-                                    <id>132585</id>
-                                    <scientific_name>Anser brachyrhynchus</scientific_name>
-                                    <common_name>Pink-footed goose</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSABRP00000012571</accession>
-                                    <location>NXHY01000100.1:894145-895353</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSABRG00000011269</name>
                                   <taxonomy>
                                     <id>132585</id>
@@ -2507,6 +2456,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSABRP00000012568</accession>
                                     <location>NXHY01000100.1:862455-862703</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSABRG00000011271</name>
+                                  <taxonomy>
+                                    <id>132585</id>
+                                    <scientific_name>Anser brachyrhynchus</scientific_name>
+                                    <common_name>Pink-footed goose</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSABRP00000012571</accession>
+                                    <location>NXHY01000100.1:894145-895353</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
                                 </clade>
@@ -2598,6 +2560,44 @@
                               <location>KK082923.1:940061-987039</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chrysemys_picta_bellii</property>
+                          </clade>
+                        </clade>
+                        <clade branch_length="0">
+                          <confidence type="duplication_confidence_score">1</confidence>
+                          <taxonomy>
+                            <id>8508</id>
+                            <scientific_name>Sphenodon punctatus</scientific_name>
+                            <common_name>Tuatara</common_name>
+                          </taxonomy>
+                          <events>
+                            <type>speciation_or_duplication</type>
+                            <duplications>1</duplications>
+                          </events>
+                          <clade branch_length="0">
+                            <name>ENSSPUG00000008876</name>
+                            <taxonomy>
+                              <id>8508</id>
+                              <scientific_name>Sphenodon punctatus</scientific_name>
+                              <common_name>Tuatara</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSSPUP00000011550</accession>
+                              <location>QEPC01010089.1:2468212-2468460</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSSPUG00000008869</name>
+                            <taxonomy>
+                              <id>8508</id>
+                              <scientific_name>Sphenodon punctatus</scientific_name>
+                              <common_name>Tuatara</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSSPUP00000011542</accession>
+                              <location>QEPC01010089.1:2364921-2366132</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                           </clade>
                         </clade>
                       </clade>
@@ -6674,6 +6674,165 @@
                                   <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                                   <clade branch_length="0">
                                     <taxonomy>
+                                      <id>1489872</id>
+                                      <scientific_name>Percomorphaceae</scientific_name>
+                                      <common_name>Teleost fishes</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.008587">
+                                      <taxonomy>
+                                        <id>1489872</id>
+                                        <scientific_name>Percomorphaceae</scientific_name>
+                                        <common_name>Teleost fishes</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.004114">
+                                        <taxonomy>
+                                          <id>1489922</id>
+                                          <scientific_name>Eupercaria</scientific_name>
+                                          <common_name>Teleost fishes</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.067241">
+                                          <name>ENSCLMG00005004908</name>
+                                          <taxonomy>
+                                            <id>8103</id>
+                                            <scientific_name>Cyclopterus lumpus</scientific_name>
+                                            <common_name>Lumpfish</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCLMP00005008562</accession>
+                                            <name>DMWD-202</name>
+                                            <location>25:2357692-2364539</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
+                                        </clade>
+                                        <clade branch_length="0.158246">
+                                          <name>ENSTNIG00000006652</name>
+                                          <taxonomy>
+                                            <id>99883</id>
+                                            <scientific_name>Tetraodon nigroviridis</scientific_name>
+                                            <common_name>Tetraodon</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSTNIP00000009432</accession>
+                                            <name>DMWD-201</name>
+                                            <location>16:6692690-6695470</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.203484">
+                                        <name>ENSCSEG00000006104</name>
+                                        <taxonomy>
+                                          <id>244447</id>
+                                          <scientific_name>Cynoglossus semilaevis</scientific_name>
+                                          <common_name>Tongue sole</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCSEP00000009510</accession>
+                                          <name>DMWD-203</name>
+                                          <location>4:7819300-7841650</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.019292">
+                                      <taxonomy>
+                                        <id>1489908</id>
+                                        <scientific_name>Ovalentaria</scientific_name>
+                                        <common_name>Teleost fishes</common_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.007417">
+                                        <taxonomy>
+                                          <id>1489908</id>
+                                          <scientific_name>Ovalentaria</scientific_name>
+                                          <common_name>Teleost fishes</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0.085624">
+                                          <name>ENSAPEG00000017294</name>
+                                          <taxonomy>
+                                            <id>161767</id>
+                                            <scientific_name>Amphiprion percula</scientific_name>
+                                            <common_name>Orange clownfish</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSAPEP00000024324</accession>
+                                            <name>DMWD-201</name>
+                                            <location>9:34079917-34088381</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
+                                        </clade>
+                                        <clade branch_length="0.121929">
+                                          <name>ENSKMAG00000013865</name>
+                                          <taxonomy>
+                                            <id>37003</id>
+                                            <scientific_name>Kryptolebias marmoratus</scientific_name>
+                                            <common_name>Mangrove rivulus</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSKMAP00000018697</accession>
+                                            <name>DMWD-202</name>
+                                            <location>LWHD01000674.1:53703-59121</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.055737">
+                                        <taxonomy>
+                                          <id>318546</id>
+                                          <scientific_name>Pseudocrenilabrinae</scientific_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <taxonomy>
+                                            <id>319058</id>
+                                            <scientific_name>Haplochromini</scientific_name>
+                                          </taxonomy>
+                                          <clade branch_length="0">
+                                            <name>ENSPNYG00000021885</name>
+                                            <taxonomy>
+                                              <id>303518</id>
+                                              <scientific_name>Pundamilia nyererei</scientific_name>
+                                              <common_name>Makobe Island cichlid</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPNYP00000029036</accession>
+                                              <name>zmp:0000000529-201</name>
+                                              <location>JH419357.1:264416-273025</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
+                                          </clade>
+                                          <clade branch_length="0.009852">
+                                            <name>ENSMZEG00005024462</name>
+                                            <taxonomy>
+                                              <id>106582</id>
+                                              <scientific_name>Maylandia zebra</scientific_name>
+                                              <common_name>Zebra mbuna</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMZEP00005032849</accession>
+                                              <name>DMWD-201</name>
+                                              <location>LG14:32888070-32899055</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0.018047">
+                                          <name>ENSNBRG00000016057</name>
+                                          <taxonomy>
+                                            <id>32507</id>
+                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                            <common_name>Lyretail cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSNBRP00000020911</accession>
+                                            <name>DMWD-201</name>
+                                            <location>JH422409.1:243780-257121</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                        </clade>
+                                      </clade>
+                                    </clade>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <taxonomy>
                                       <id>123369</id>
                                       <scientific_name>Euacanthomorphacea</scientific_name>
                                     </taxonomy>
@@ -7348,165 +7507,6 @@
                                         <location>13:3915780-3923568</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">myripristis_murdjan</property>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <taxonomy>
-                                      <id>1489872</id>
-                                      <scientific_name>Percomorphaceae</scientific_name>
-                                      <common_name>Teleost fishes</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.008587">
-                                      <taxonomy>
-                                        <id>1489872</id>
-                                        <scientific_name>Percomorphaceae</scientific_name>
-                                        <common_name>Teleost fishes</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.004114">
-                                        <taxonomy>
-                                          <id>1489922</id>
-                                          <scientific_name>Eupercaria</scientific_name>
-                                          <common_name>Teleost fishes</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.067241">
-                                          <name>ENSCLMG00005004908</name>
-                                          <taxonomy>
-                                            <id>8103</id>
-                                            <scientific_name>Cyclopterus lumpus</scientific_name>
-                                            <common_name>Lumpfish</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCLMP00005008562</accession>
-                                            <name>DMWD-202</name>
-                                            <location>25:2357692-2364539</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
-                                        </clade>
-                                        <clade branch_length="0.158246">
-                                          <name>ENSTNIG00000006652</name>
-                                          <taxonomy>
-                                            <id>99883</id>
-                                            <scientific_name>Tetraodon nigroviridis</scientific_name>
-                                            <common_name>Tetraodon</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSTNIP00000009432</accession>
-                                            <name>DMWD-201</name>
-                                            <location>16:6692690-6695470</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.203484">
-                                        <name>ENSCSEG00000006104</name>
-                                        <taxonomy>
-                                          <id>244447</id>
-                                          <scientific_name>Cynoglossus semilaevis</scientific_name>
-                                          <common_name>Tongue sole</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCSEP00000009510</accession>
-                                          <name>DMWD-203</name>
-                                          <location>4:7819300-7841650</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cynoglossus_semilaevis</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.019292">
-                                      <taxonomy>
-                                        <id>1489908</id>
-                                        <scientific_name>Ovalentaria</scientific_name>
-                                        <common_name>Teleost fishes</common_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.007417">
-                                        <taxonomy>
-                                          <id>1489908</id>
-                                          <scientific_name>Ovalentaria</scientific_name>
-                                          <common_name>Teleost fishes</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0.085624">
-                                          <name>ENSAPEG00000017294</name>
-                                          <taxonomy>
-                                            <id>161767</id>
-                                            <scientific_name>Amphiprion percula</scientific_name>
-                                            <common_name>Orange clownfish</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSAPEP00000024324</accession>
-                                            <name>DMWD-201</name>
-                                            <location>9:34079917-34088381</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">amphiprion_percula</property>
-                                        </clade>
-                                        <clade branch_length="0.121929">
-                                          <name>ENSKMAG00000013865</name>
-                                          <taxonomy>
-                                            <id>37003</id>
-                                            <scientific_name>Kryptolebias marmoratus</scientific_name>
-                                            <common_name>Mangrove rivulus</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSKMAP00000018697</accession>
-                                            <name>DMWD-202</name>
-                                            <location>LWHD01000674.1:53703-59121</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">kryptolebias_marmoratus</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.055737">
-                                        <taxonomy>
-                                          <id>318546</id>
-                                          <scientific_name>Pseudocrenilabrinae</scientific_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <taxonomy>
-                                            <id>319058</id>
-                                            <scientific_name>Haplochromini</scientific_name>
-                                          </taxonomy>
-                                          <clade branch_length="0">
-                                            <name>ENSPNYG00000021885</name>
-                                            <taxonomy>
-                                              <id>303518</id>
-                                              <scientific_name>Pundamilia nyererei</scientific_name>
-                                              <common_name>Makobe Island cichlid</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPNYP00000029036</accession>
-                                              <name>zmp:0000000529-201</name>
-                                              <location>JH419357.1:264416-273025</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pundamilia_nyererei</property>
-                                          </clade>
-                                          <clade branch_length="0.009852">
-                                            <name>ENSMZEG00005024462</name>
-                                            <taxonomy>
-                                              <id>106582</id>
-                                              <scientific_name>Maylandia zebra</scientific_name>
-                                              <common_name>Zebra mbuna</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMZEP00005032849</accession>
-                                              <name>DMWD-201</name>
-                                              <location>LG14:32888070-32899055</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0.018047">
-                                          <name>ENSNBRG00000016057</name>
-                                          <taxonomy>
-                                            <id>32507</id>
-                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                            <common_name>Lyretail cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSNBRP00000020911</accession>
-                                            <name>DMWD-201</name>
-                                            <location>JH422409.1:243780-257121</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                        </clade>
-                                      </clade>
                                     </clade>
                                   </clade>
                                 </clade>
@@ -9186,20 +9186,6 @@
                                                           <common_name>Cattle</common_name>
                                                         </taxonomy>
                                                         <clade branch_length="0">
-                                                          <name>ENSBIXG00005023338</name>
-                                                          <taxonomy>
-                                                            <id>30522</id>
-                                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                            <common_name>Hybrid - Bos Indicus</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBIXP00005040614</accession>
-                                                            <name>DMWD-202</name>
-                                                            <location>18:12498754-12505702</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSBTAG00000021417</name>
                                                           <taxonomy>
                                                             <id>9913</id>
@@ -9212,6 +9198,20 @@
                                                             <location>18:53320793-53328418</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBIXG00005023338</name>
+                                                          <taxonomy>
+                                                            <id>30522</id>
+                                                            <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                            <common_name>Hybrid - Bos Indicus</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBIXP00005040614</accession>
+                                                            <name>DMWD-202</name>
+                                                            <location>18:12498754-12505702</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                                         </clade>
                                                       </clade>
                                                     </clade>

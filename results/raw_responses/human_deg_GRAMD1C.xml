@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -233,6 +233,19 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
+                                        <name>ENSLCAG00010012049</name>
+                                        <taxonomy>
+                                          <id>8187</id>
+                                          <scientific_name>Lates calcarifer</scientific_name>
+                                          <common_name>Barramundi perch</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSLCAP00010025767</accession>
+                                          <location>CYIF01000048.1:2267078-2269966</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <name>ENSLCAG00010012044</name>
                                         <taxonomy>
                                           <id>8187</id>
@@ -243,19 +256,6 @@
                                           <accession source="Ensembl">ENSLCAP00010025755</accession>
                                           <name>gramd1c-201</name>
                                           <location>CYIF01000048.1:2260188-2265347</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSLCAG00010012049</name>
-                                        <taxonomy>
-                                          <id>8187</id>
-                                          <scientific_name>Lates calcarifer</scientific_name>
-                                          <common_name>Barramundi perch</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSLCAP00010025767</accession>
-                                          <location>CYIF01000048.1:2267078-2269966</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
                                       </clade>
@@ -814,19 +814,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSORLG00000020467</name>
-                                          <taxonomy>
-                                            <id>8090</id>
-                                            <scientific_name>Oryzias latipes</scientific_name>
-                                            <common_name>Japanese medaka HdrR</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSORLP00000025359</accession>
-                                            <location>20:17689054-17696538</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSORLG00000009136</name>
                                           <taxonomy>
                                             <id>8090</id>
@@ -837,6 +824,19 @@
                                             <accession source="Ensembl">ENSORLP00000030515</accession>
                                             <name>gramd1c-201</name>
                                             <location>20:17703443-17710750</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSORLG00000020467</name>
+                                          <taxonomy>
+                                            <id>8090</id>
+                                            <scientific_name>Oryzias latipes</scientific_name>
+                                            <common_name>Japanese medaka HdrR</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSORLP00000025359</accession>
+                                            <location>20:17689054-17696538</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oryzias_latipes</property>
                                         </clade>
@@ -2096,20 +2096,6 @@
                                                 <common_name>Macaques</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSMNEG00000028748</name>
-                                                <taxonomy>
-                                                  <id>9545</id>
-                                                  <scientific_name>Macaca nemestrina</scientific_name>
-                                                  <common_name>Pig-tailed macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMNEP00000008529</accession>
-                                                  <name>GRAMD1C-202</name>
-                                                  <location>KQ007944.1:13143067-13259838</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSMFAG00000032955</name>
                                                 <taxonomy>
                                                   <id>9541</id>
@@ -2122,6 +2108,20 @@
                                                   <location>2:160836212-160940964</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSMNEG00000028748</name>
+                                                <taxonomy>
+                                                  <id>9545</id>
+                                                  <scientific_name>Macaca nemestrina</scientific_name>
+                                                  <common_name>Pig-tailed macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMNEP00000008529</accession>
+                                                  <name>GRAMD1C-202</name>
+                                                  <location>KQ007944.1:13143067-13259838</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0">
@@ -4321,19 +4321,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSPTXG00000009289</name>
-                                  <taxonomy>
-                                    <id>8673</id>
-                                    <scientific_name>Pseudonaja textilis</scientific_name>
-                                    <common_name>Eastern brown snake</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSPTXP00000013304</accession>
-                                    <location>ULFR01000042.1:10370909-10409195</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSPTXG00000009287</name>
                                   <taxonomy>
                                     <id>8673</id>
@@ -4343,6 +4330,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSPTXP00000013301</accession>
                                     <location>ULFR01000042.1:10343312-10366806</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSPTXG00000009289</name>
+                                  <taxonomy>
+                                    <id>8673</id>
+                                    <scientific_name>Pseudonaja textilis</scientific_name>
+                                    <common_name>Eastern brown snake</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSPTXP00000013304</accession>
+                                    <location>ULFR01000042.1:10370909-10409195</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                                 </clade>

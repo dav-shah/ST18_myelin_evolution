@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.766</confidence>
       <taxonomy>
@@ -2828,6 +2828,19 @@
                                         <scientific_name>Haplochromini</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
+                                        <name>ENSMZEG00005022761</name>
+                                        <taxonomy>
+                                          <id>106582</id>
+                                          <scientific_name>Maylandia zebra</scientific_name>
+                                          <common_name>Zebra mbuna</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSMZEP00005030547</accession>
+                                          <location>LG7:25560231-25561050</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                      </clade>
+                                      <clade branch_length="0">
                                         <name>ENSACLG00000016146</name>
                                         <taxonomy>
                                           <id>8154</id>
@@ -2840,19 +2853,6 @@
                                           <location>7:41995136-41995955</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                      </clade>
-                                      <clade branch_length="0">
-                                        <name>ENSMZEG00005022761</name>
-                                        <taxonomy>
-                                          <id>106582</id>
-                                          <scientific_name>Maylandia zebra</scientific_name>
-                                          <common_name>Zebra mbuna</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSMZEP00005030547</accession>
-                                          <location>LG7:25560231-25561050</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -3736,63 +3736,6 @@
                                           <common_name>Old World monkeys</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <taxonomy>
-                                            <id>9528</id>
-                                            <scientific_name>Cercopithecinae</scientific_name>
-                                            <common_name>Old World monkeys</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.002681">
-                                            <confidence type="bootstrap">30</confidence>
-                                            <taxonomy>
-                                              <id>9528</id>
-                                              <scientific_name>Cercopithecinae</scientific_name>
-                                              <common_name>Old World monkeys</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0">
-                                              <name>ENSCATG00000041745</name>
-                                              <taxonomy>
-                                                <id>9531</id>
-                                                <scientific_name>Cercocebus atys</scientific_name>
-                                                <common_name>Sooty mangabey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCATP00000038084</accession>
-                                                <name>MANSC1-201</name>
-                                                <location>KQ012841.1:13255447-13276862</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
-                                            </clade>
-                                            <clade branch_length="0.006721">
-                                              <name>ENSMLEG00000036313</name>
-                                              <taxonomy>
-                                                <id>9568</id>
-                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                <common_name>Drill</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMLEP00000024314</accession>
-                                                <name>MANSC1-201</name>
-                                                <location>KN976568.1:1447535-1470480</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0.005381">
-                                            <name>ENSPANG00000016197</name>
-                                            <taxonomy>
-                                              <id>9555</id>
-                                              <scientific_name>Papio anubis</scientific_name>
-                                              <common_name>Olive baboon</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSPANP00000007506</accession>
-                                              <name>MANSC1-202</name>
-                                              <location>9:11804765-11818746</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <confidence type="bootstrap">15</confidence>
                                           <taxonomy>
                                             <id>9539</id>
@@ -3848,6 +3791,63 @@
                                               <location>11:14539682-14566893</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <taxonomy>
+                                            <id>9528</id>
+                                            <scientific_name>Cercopithecinae</scientific_name>
+                                            <common_name>Old World monkeys</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.002681">
+                                            <confidence type="bootstrap">30</confidence>
+                                            <taxonomy>
+                                              <id>9528</id>
+                                              <scientific_name>Cercopithecinae</scientific_name>
+                                              <common_name>Old World monkeys</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0">
+                                              <name>ENSCATG00000041745</name>
+                                              <taxonomy>
+                                                <id>9531</id>
+                                                <scientific_name>Cercocebus atys</scientific_name>
+                                                <common_name>Sooty mangabey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCATP00000038084</accession>
+                                                <name>MANSC1-201</name>
+                                                <location>KQ012841.1:13255447-13276862</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                            </clade>
+                                            <clade branch_length="0.006721">
+                                              <name>ENSMLEG00000036313</name>
+                                              <taxonomy>
+                                                <id>9568</id>
+                                                <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                <common_name>Drill</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMLEP00000024314</accession>
+                                                <name>MANSC1-201</name>
+                                                <location>KN976568.1:1447535-1470480</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0.005381">
+                                            <name>ENSPANG00000016197</name>
+                                            <taxonomy>
+                                              <id>9555</id>
+                                              <scientific_name>Papio anubis</scientific_name>
+                                              <common_name>Olive baboon</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSPANP00000007506</accession>
+                                              <name>MANSC1-202</name>
+                                              <location>9:11804765-11818746</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
                                           </clade>
                                         </clade>
                                       </clade>

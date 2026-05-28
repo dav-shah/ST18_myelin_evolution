@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -1690,20 +1690,6 @@
                                     <scientific_name>Ursus</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSUMAG00000009849</name>
-                                    <taxonomy>
-                                      <id>29073</id>
-                                      <scientific_name>Ursus maritimus</scientific_name>
-                                      <common_name>Polar bear</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSUMAP00000013322</accession>
-                                      <name>SLC35D2-201</name>
-                                      <location>KK499515.1:2790575-2837716</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSUAMG00000007170</name>
                                     <taxonomy>
                                       <id>9643</id>
@@ -1716,6 +1702,20 @@
                                       <location>LZNR01014547.1:5103-44795</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_americanus</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSUMAG00000009849</name>
+                                    <taxonomy>
+                                      <id>29073</id>
+                                      <scientific_name>Ursus maritimus</scientific_name>
+                                      <common_name>Polar bear</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSUMAP00000013322</accession>
+                                      <name>SLC35D2-201</name>
+                                      <location>KK499515.1:2790575-2837716</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ursus_maritimus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.016699">
@@ -2228,41 +2228,6 @@
                                         <common_name>Cattle</common_name>
                                       </taxonomy>
                                       <clade branch_length="0.001061">
-                                        <confidence type="bootstrap">33</confidence>
-                                        <taxonomy>
-                                          <id>9903</id>
-                                          <scientific_name>Bos</scientific_name>
-                                          <common_name>Cattle</common_name>
-                                        </taxonomy>
-                                        <clade branch_length="0">
-                                          <name>ENSBMUG00000015644</name>
-                                          <taxonomy>
-                                            <id>72004</id>
-                                            <scientific_name>Bos mutus</scientific_name>
-                                            <common_name>Wild yak</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBMUP00000020788</accession>
-                                            <location>JH881133.1:1021756-1053303</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <name>ENSBGRG00000010244</name>
-                                          <taxonomy>
-                                            <id>30521</id>
-                                            <scientific_name>Bos grunniens</scientific_name>
-                                            <common_name>Domestic yak</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSBGRP00000016796</accession>
-                                            <name>SLC35D2-203</name>
-                                            <location>7:19282383-19415857</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
-                                        </clade>
-                                      </clade>
-                                      <clade branch_length="0.001061">
                                         <confidence type="bootstrap">2</confidence>
                                         <taxonomy>
                                           <id>9903</id>
@@ -2296,6 +2261,41 @@
                                             <location>8:83000641-83058720</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                        </clade>
+                                      </clade>
+                                      <clade branch_length="0.001061">
+                                        <confidence type="bootstrap">33</confidence>
+                                        <taxonomy>
+                                          <id>9903</id>
+                                          <scientific_name>Bos</scientific_name>
+                                          <common_name>Cattle</common_name>
+                                        </taxonomy>
+                                        <clade branch_length="0">
+                                          <name>ENSBGRG00000010244</name>
+                                          <taxonomy>
+                                            <id>30521</id>
+                                            <scientific_name>Bos grunniens</scientific_name>
+                                            <common_name>Domestic yak</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBGRP00000016796</accession>
+                                            <name>SLC35D2-203</name>
+                                            <location>7:19282383-19415857</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSBMUG00000015644</name>
+                                          <taxonomy>
+                                            <id>72004</id>
+                                            <scientific_name>Bos mutus</scientific_name>
+                                            <common_name>Wild yak</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSBMUP00000020788</accession>
+                                            <location>JH881133.1:1021756-1053303</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                         </clade>
                                       </clade>
                                     </clade>
@@ -3540,19 +3540,6 @@
                   <duplications>1</duplications>
                 </events>
                 <clade branch_length="0">
-                  <name>ENSSPUG00000004523</name>
-                  <taxonomy>
-                    <id>8508</id>
-                    <scientific_name>Sphenodon punctatus</scientific_name>
-                    <common_name>Tuatara</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSSPUP00000005844</accession>
-                    <location>QEPC01008874.1:8373601-8381918</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
-                </clade>
-                <clade branch_length="0">
                   <name>ENSSPUG00000004528</name>
                   <taxonomy>
                     <id>8508</id>
@@ -3562,6 +3549,19 @@
                   <sequence>
                     <accession source="Ensembl">ENSSPUP00000005860</accession>
                     <location>QEPC01008874.1:8390587-8418047</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                </clade>
+                <clade branch_length="0">
+                  <name>ENSSPUG00000004523</name>
+                  <taxonomy>
+                    <id>8508</id>
+                    <scientific_name>Sphenodon punctatus</scientific_name>
+                    <common_name>Tuatara</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSSPUP00000005844</accession>
+                    <location>QEPC01008874.1:8373601-8381918</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
                 </clade>

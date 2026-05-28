@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33154</id>
@@ -676,20 +676,6 @@
                                                             <common_name>Gray wolf</common_name>
                                                           </taxonomy>
                                                           <clade branch_length="0">
-                                                            <name>ENSCAFG00020018376</name>
-                                                            <taxonomy>
-                                                              <id>286419</id>
-                                                              <scientific_name>Canis lupus dingo</scientific_name>
-                                                              <common_name>Dingo</common_name>
-                                                            </taxonomy>
-                                                            <sequence>
-                                                              <accession source="Ensembl">ENSCAFP00020023505</accession>
-                                                              <name>PRPF31-201</name>
-                                                              <location>QKWQ01000848.1:103736329-103751418</location>
-                                                            </sequence>
-                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                                          </clade>
-                                                          <clade branch_length="0">
                                                             <name>ENSCAFG00845003884</name>
                                                             <taxonomy>
                                                               <id>9615</id>
@@ -702,6 +688,20 @@
                                                               <location>1:103718775-103737059</location>
                                                             </sequence>
                                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                                          </clade>
+                                                          <clade branch_length="0">
+                                                            <name>ENSCAFG00020018376</name>
+                                                            <taxonomy>
+                                                              <id>286419</id>
+                                                              <scientific_name>Canis lupus dingo</scientific_name>
+                                                              <common_name>Dingo</common_name>
+                                                            </taxonomy>
+                                                            <sequence>
+                                                              <accession source="Ensembl">ENSCAFP00020023505</accession>
+                                                              <name>PRPF31-201</name>
+                                                              <location>QKWQ01000848.1:103736329-103751418</location>
+                                                            </sequence>
+                                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                                           </clade>
                                                         </clade>
                                                         <clade branch_length="0.009945">
@@ -3625,47 +3625,6 @@
                                       <scientific_name>Oncorhynchus</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <confidence type="bootstrap">1</confidence>
-                                      <confidence type="duplication_confidence_score">1</confidence>
-                                      <taxonomy>
-                                        <id>8022</id>
-                                        <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                        <common_name>Rainbow trout</common_name>
-                                      </taxonomy>
-                                      <events>
-                                        <type>speciation_or_duplication</type>
-                                        <duplications>1</duplications>
-                                      </events>
-                                      <clade branch_length="0.005245">
-                                        <name>ENSOMYG00000001859</name>
-                                        <taxonomy>
-                                          <id>8022</id>
-                                          <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                          <common_name>Rainbow trout</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSOMYP00000003760</accession>
-                                          <name>prpf31-201</name>
-                                          <location>3:10019334-10023305</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                      </clade>
-                                      <clade branch_length="0.008667">
-                                        <name>ENSOMYG00000002034</name>
-                                        <taxonomy>
-                                          <id>8022</id>
-                                          <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                          <common_name>Rainbow trout</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSOMYP00000004008</accession>
-                                          <name>prpf31-204</name>
-                                          <location>2:18559816-18563495</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <confidence type="bootstrap">26</confidence>
                                       <taxonomy>
                                         <id>8016</id>
@@ -3752,6 +3711,47 @@
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
                                         </clade>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <confidence type="bootstrap">1</confidence>
+                                      <confidence type="duplication_confidence_score">1</confidence>
+                                      <taxonomy>
+                                        <id>8022</id>
+                                        <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                        <common_name>Rainbow trout</common_name>
+                                      </taxonomy>
+                                      <events>
+                                        <type>speciation_or_duplication</type>
+                                        <duplications>1</duplications>
+                                      </events>
+                                      <clade branch_length="0.005245">
+                                        <name>ENSOMYG00000001859</name>
+                                        <taxonomy>
+                                          <id>8022</id>
+                                          <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                          <common_name>Rainbow trout</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSOMYP00000003760</accession>
+                                          <name>prpf31-201</name>
+                                          <location>3:10019334-10023305</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                      </clade>
+                                      <clade branch_length="0.008667">
+                                        <name>ENSOMYG00000002034</name>
+                                        <taxonomy>
+                                          <id>8022</id>
+                                          <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                          <common_name>Rainbow trout</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSOMYP00000004008</accession>
+                                          <name>prpf31-204</name>
+                                          <location>2:18559816-18563495</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
                                       </clade>
                                     </clade>
                                   </clade>

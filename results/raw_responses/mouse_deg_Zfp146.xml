@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>9347</id>
@@ -397,6 +397,19 @@
                                     <common_name>Cattle</common_name>
                                   </taxonomy>
                                   <clade branch_length="0">
+                                    <name>ENSBIXG00005010353</name>
+                                    <taxonomy>
+                                      <id>30522</id>
+                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSBIXP00005004421</accession>
+                                      <location>18:19008111-19029788</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                  </clade>
+                                  <clade branch_length="0">
                                     <name>ENSBTAG00000069984</name>
                                     <taxonomy>
                                       <id>9913</id>
@@ -409,19 +422,6 @@
                                       <location>18:46833352-46880940</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <name>ENSBIXG00005010353</name>
-                                    <taxonomy>
-                                      <id>30522</id>
-                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSBIXP00005004421</accession>
-                                      <location>18:19008111-19029788</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0">
@@ -459,19 +459,6 @@
                                     <duplications>1</duplications>
                                   </events>
                                   <clade branch_length="0">
-                                    <name>ENSBIXG00005017634</name>
-                                    <taxonomy>
-                                      <id>30522</id>
-                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                      <common_name>Hybrid - Bos Indicus</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSBIXP00005013525</accession>
-                                      <location>X:90867292-90868170</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSBIXG00005028413</name>
                                     <taxonomy>
                                       <id>30522</id>
@@ -481,6 +468,19 @@
                                     <sequence>
                                       <accession source="Ensembl">ENSBIXP00005026023</accession>
                                       <location>PUFS02000934.1:46273-47151</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSBIXG00005017634</name>
+                                    <taxonomy>
+                                      <id>30522</id>
+                                      <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                      <common_name>Hybrid - Bos Indicus</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSBIXP00005013525</accession>
+                                      <location>X:90867292-90868170</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                   </clade>
@@ -737,20 +737,6 @@
                               <common_name>Chimpanzees</common_name>
                             </taxonomy>
                             <clade branch_length="0">
-                              <name>ENSPPAG00000008149</name>
-                              <taxonomy>
-                                <id>9597</id>
-                                <scientific_name>Pan paniscus</scientific_name>
-                                <common_name>Bonobo</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSPPAP00000001760</accession>
-                                <name>ZNF146-201</name>
-                                <location>19:41905946-41906824</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
-                            </clade>
-                            <clade branch_length="0">
                               <name>ENSPTRG00000046504</name>
                               <taxonomy>
                                 <id>9598</id>
@@ -763,6 +749,20 @@
                                 <location>19:38196595-38197473</location>
                               </sequence>
                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                            </clade>
+                            <clade branch_length="0">
+                              <name>ENSPPAG00000008149</name>
+                              <taxonomy>
+                                <id>9597</id>
+                                <scientific_name>Pan paniscus</scientific_name>
+                                <common_name>Bonobo</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSPPAP00000001760</accession>
+                                <name>ZNF146-201</name>
+                                <location>19:41905946-41906824</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_paniscus</property>
                             </clade>
                           </clade>
                           <clade branch_length="0">

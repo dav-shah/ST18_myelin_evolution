@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>40674</id>
@@ -520,20 +520,6 @@
                             <scientific_name>Rhinopithecus</scientific_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <name>ENSRBIG00000040124</name>
-                            <taxonomy>
-                              <id>61621</id>
-                              <scientific_name>Rhinopithecus bieti</scientific_name>
-                              <common_name>Black snub-nosed monkey</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSRBIP00000032675</accession>
-                              <name>RNASEH2C-201</name>
-                              <location>MCGX01015750.1:54975-55987</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSRROG00000044910</name>
                             <taxonomy>
                               <id>61622</id>
@@ -546,6 +532,20 @@
                               <location>KN296062.1:2574598-2581789</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSRBIG00000040124</name>
+                            <taxonomy>
+                              <id>61621</id>
+                              <scientific_name>Rhinopithecus bieti</scientific_name>
+                              <common_name>Black snub-nosed monkey</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSRBIP00000032675</accession>
+                              <name>RNASEH2C-201</name>
+                              <location>MCGX01015750.1:54975-55987</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                           </clade>
                         </clade>
                       </clade>
@@ -1212,6 +1212,44 @@
                                   <scientific_name>Bovinae</scientific_name>
                                 </taxonomy>
                                 <clade branch_length="0">
+                                  <confidence type="duplication_confidence_score">1</confidence>
+                                  <taxonomy>
+                                    <id>43346</id>
+                                    <scientific_name>Bison bison bison</scientific_name>
+                                    <common_name>American bison</common_name>
+                                  </taxonomy>
+                                  <events>
+                                    <type>speciation_or_duplication</type>
+                                    <duplications>1</duplications>
+                                  </events>
+                                  <clade branch_length="0.043613">
+                                    <name>ENSBBBG00000024257</name>
+                                    <taxonomy>
+                                      <id>43346</id>
+                                      <scientific_name>Bison bison bison</scientific_name>
+                                      <common_name>American bison</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSBBBP00000027854</accession>
+                                      <location>KN264795.1:5752868-5753901</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
+                                  </clade>
+                                  <clade branch_length="0.11006">
+                                    <name>ENSBBBG00000019545</name>
+                                    <taxonomy>
+                                      <id>43346</id>
+                                      <scientific_name>Bison bison bison</scientific_name>
+                                      <common_name>American bison</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSBBBP00000011650</accession>
+                                      <location>KN264823.1:2486008-2487638</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
+                                  </clade>
+                                </clade>
+                                <clade branch_length="0">
                                   <confidence type="bootstrap">37</confidence>
                                   <taxonomy>
                                     <id>9903</id>
@@ -1266,44 +1304,6 @@
                                       <location>JH880973.1:445028-446349</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                  </clade>
-                                </clade>
-                                <clade branch_length="0">
-                                  <confidence type="duplication_confidence_score">1</confidence>
-                                  <taxonomy>
-                                    <id>43346</id>
-                                    <scientific_name>Bison bison bison</scientific_name>
-                                    <common_name>American bison</common_name>
-                                  </taxonomy>
-                                  <events>
-                                    <type>speciation_or_duplication</type>
-                                    <duplications>1</duplications>
-                                  </events>
-                                  <clade branch_length="0.043613">
-                                    <name>ENSBBBG00000024257</name>
-                                    <taxonomy>
-                                      <id>43346</id>
-                                      <scientific_name>Bison bison bison</scientific_name>
-                                      <common_name>American bison</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSBBBP00000027854</accession>
-                                      <location>KN264795.1:5752868-5753901</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
-                                  </clade>
-                                  <clade branch_length="0.11006">
-                                    <name>ENSBBBG00000019545</name>
-                                    <taxonomy>
-                                      <id>43346</id>
-                                      <scientific_name>Bison bison bison</scientific_name>
-                                      <common_name>American bison</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSBBBP00000011650</accession>
-                                      <location>KN264823.1:2486008-2487638</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
                                   </clade>
                                 </clade>
                               </clade>

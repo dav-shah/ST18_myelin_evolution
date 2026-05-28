@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -1288,6 +1288,42 @@
                                           <scientific_name>Cricetidae</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
+                                          <confidence type="bootstrap">2</confidence>
+                                          <taxonomy>
+                                            <id>10026</id>
+                                            <scientific_name>Cricetinae</scientific_name>
+                                            <common_name>Hamsters</common_name>
+                                          </taxonomy>
+                                          <clade branch_length="0.002527">
+                                            <name>ENSMAUG00000012166</name>
+                                            <taxonomy>
+                                              <id>10036</id>
+                                              <scientific_name>Mesocricetus auratus</scientific_name>
+                                              <common_name>Golden Hamster</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSMAUP00000011634</accession>
+                                              <name>Cdv3-201</name>
+                                              <location>KB708158.1:4290155-4303484</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
+                                          </clade>
+                                          <clade branch_length="0.0174">
+                                            <name>ENSCGRG00015007189</name>
+                                            <taxonomy>
+                                              <id>10029</id>
+                                              <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
+                                              <common_name>Chinese hamster PICR</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSCGRP00015009412</accession>
+                                              <name>Cdv3-201</name>
+                                              <location>4:211593242-211604262</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
+                                          </clade>
+                                        </clade>
+                                        <clade branch_length="0">
                                           <confidence type="bootstrap">18</confidence>
                                           <taxonomy>
                                             <id>337677</id>
@@ -1346,42 +1382,6 @@
                                               <location>JH996463.1:51869-66939</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">microtus_ochrogaster</property>
-                                          </clade>
-                                        </clade>
-                                        <clade branch_length="0">
-                                          <confidence type="bootstrap">2</confidence>
-                                          <taxonomy>
-                                            <id>10026</id>
-                                            <scientific_name>Cricetinae</scientific_name>
-                                            <common_name>Hamsters</common_name>
-                                          </taxonomy>
-                                          <clade branch_length="0.002527">
-                                            <name>ENSMAUG00000012166</name>
-                                            <taxonomy>
-                                              <id>10036</id>
-                                              <scientific_name>Mesocricetus auratus</scientific_name>
-                                              <common_name>Golden Hamster</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSMAUP00000011634</accession>
-                                              <name>Cdv3-201</name>
-                                              <location>KB708158.1:4290155-4303484</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mesocricetus_auratus</property>
-                                          </clade>
-                                          <clade branch_length="0.0174">
-                                            <name>ENSCGRG00015007189</name>
-                                            <taxonomy>
-                                              <id>10029</id>
-                                              <scientific_name>Cricetulus griseus strain 17A/GY</scientific_name>
-                                              <common_name>Chinese hamster PICR</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSCGRP00015009412</accession>
-                                              <name>Cdv3-201</name>
-                                              <location>4:211593242-211604262</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cricetulus_griseus_picr</property>
                                           </clade>
                                         </clade>
                                       </clade>
@@ -2651,20 +2651,6 @@
                                               <common_name>Macaques</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSMMUG00000000058</name>
-                                              <taxonomy>
-                                                <id>9544</id>
-                                                <scientific_name>Macaca mulatta</scientific_name>
-                                                <common_name>Macaque</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMMUP00000042203</accession>
-                                                <name>CDV3-201</name>
-                                                <location>2:35800264-35815235</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMNEG00000039885</name>
                                               <taxonomy>
                                                 <id>9545</id>
@@ -2677,6 +2663,20 @@
                                                 <location>KQ007845.1:778634-794134</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMMUG00000000058</name>
+                                              <taxonomy>
+                                                <id>9544</id>
+                                                <scientific_name>Macaca mulatta</scientific_name>
+                                                <common_name>Macaque</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMMUP00000042203</accession>
+                                                <name>CDV3-201</name>
+                                                <location>2:35800264-35815235</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.005298">
@@ -4091,20 +4091,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <name>ENSLCAG00010007786</name>
-                                            <taxonomy>
-                                              <id>8187</id>
-                                              <scientific_name>Lates calcarifer</scientific_name>
-                                              <common_name>Barramundi perch</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSLCAP00010016351</accession>
-                                              <name>cdv3-201</name>
-                                              <location>CYIF01001025.1:21701-26191</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSLCAG00010014914</name>
                                             <taxonomy>
                                               <id>8187</id>
@@ -4115,6 +4101,20 @@
                                               <accession source="Ensembl">ENSLCAP00010031733</accession>
                                               <name>cdv3-201</name>
                                               <location>CYIF01000147.1:1488408-1493019</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSLCAG00010007786</name>
+                                            <taxonomy>
+                                              <id>8187</id>
+                                              <scientific_name>Lates calcarifer</scientific_name>
+                                              <common_name>Barramundi perch</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSLCAP00010016351</accession>
+                                              <name>cdv3-201</name>
+                                              <location>CYIF01001025.1:21701-26191</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">lates_calcarifer</property>
                                           </clade>
@@ -4165,20 +4165,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <name>ENSSLDG00000011940</name>
-                                              <taxonomy>
-                                                <id>1841481</id>
-                                                <scientific_name>Seriola lalandi dorsalis</scientific_name>
-                                                <common_name>Yellowtail amberjack</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSSLDP00000014978</accession>
-                                                <name>cdv3-201</name>
-                                                <location>PEQF01018538.1:33-1214</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSSLDG00000008795</name>
                                               <taxonomy>
                                                 <id>1841481</id>
@@ -4189,6 +4175,20 @@
                                                 <accession source="Ensembl">ENSSLDP00000011056</accession>
                                                 <name>cdv3-201</name>
                                                 <location>PEQF01049658.1:171-1220</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSSLDG00000011940</name>
+                                              <taxonomy>
+                                                <id>1841481</id>
+                                                <scientific_name>Seriola lalandi dorsalis</scientific_name>
+                                                <common_name>Yellowtail amberjack</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSSLDP00000014978</accession>
+                                                <name>cdv3-201</name>
+                                                <location>PEQF01018538.1:33-1214</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_lalandi_dorsalis</property>
                                             </clade>

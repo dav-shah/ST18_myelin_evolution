@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -1238,6 +1238,62 @@
                           </events>
                           <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
                           <clade branch_length="0">
+                            <taxonomy>
+                              <id>9989</id>
+                              <scientific_name>Rodentia</scientific_name>
+                              <common_name>Rodents</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.048103">
+                              <confidence type="bootstrap">11</confidence>
+                              <taxonomy>
+                                <id>337730</id>
+                                <scientific_name>Marmotini</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.007981">
+                                <name>ENSUPAG00010001085</name>
+                                <taxonomy>
+                                  <id>9999</id>
+                                  <scientific_name>Urocitellus parryii</scientific_name>
+                                  <common_name>Arctic ground squirrel</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSUPAP00010001288</accession>
+                                  <name>GDAP1L1-201</name>
+                                  <location>QVIC01000025.1:295827-316136</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
+                              </clade>
+                              <clade branch_length="0.030177">
+                                <name>ENSMMMG00000013671</name>
+                                <taxonomy>
+                                  <id>9994</id>
+                                  <scientific_name>Marmota marmota marmota</scientific_name>
+                                  <common_name>Alpine marmot</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSMMMP00000015330</accession>
+                                  <name>GDAP1L1-201</name>
+                                  <location>CZRN01000001.1:15108361-15130251</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.143641">
+                              <name>ENSRNOG00000008790</name>
+                              <taxonomy>
+                                <id>10116</id>
+                                <scientific_name>Rattus norvegicus reference strain</scientific_name>
+                                <common_name>Norway rat - BN/NHsdMcwi</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSRNOP00000011748</accession>
+                                <name>Gdap1l1-201</name>
+                                <location>3:172509564-172549125</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rattus_norvegicus</property>
+                            </clade>
+                          </clade>
+                          <clade branch_length="0">
                             <confidence type="duplication_confidence_score">0</confidence>
                             <taxonomy>
                               <id>1437010</id>
@@ -1851,62 +1907,6 @@
                               </clade>
                             </clade>
                           </clade>
-                          <clade branch_length="0">
-                            <taxonomy>
-                              <id>9989</id>
-                              <scientific_name>Rodentia</scientific_name>
-                              <common_name>Rodents</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.048103">
-                              <confidence type="bootstrap">11</confidence>
-                              <taxonomy>
-                                <id>337730</id>
-                                <scientific_name>Marmotini</scientific_name>
-                              </taxonomy>
-                              <clade branch_length="0.007981">
-                                <name>ENSUPAG00010001085</name>
-                                <taxonomy>
-                                  <id>9999</id>
-                                  <scientific_name>Urocitellus parryii</scientific_name>
-                                  <common_name>Arctic ground squirrel</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSUPAP00010001288</accession>
-                                  <name>GDAP1L1-201</name>
-                                  <location>QVIC01000025.1:295827-316136</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">urocitellus_parryii</property>
-                              </clade>
-                              <clade branch_length="0.030177">
-                                <name>ENSMMMG00000013671</name>
-                                <taxonomy>
-                                  <id>9994</id>
-                                  <scientific_name>Marmota marmota marmota</scientific_name>
-                                  <common_name>Alpine marmot</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSMMMP00000015330</accession>
-                                  <name>GDAP1L1-201</name>
-                                  <location>CZRN01000001.1:15108361-15130251</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">marmota_marmota_marmota</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.143641">
-                              <name>ENSRNOG00000008790</name>
-                              <taxonomy>
-                                <id>10116</id>
-                                <scientific_name>Rattus norvegicus reference strain</scientific_name>
-                                <common_name>Norway rat - BN/NHsdMcwi</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSRNOP00000011748</accession>
-                                <name>Gdap1l1-201</name>
-                                <location>3:172509564-172549125</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rattus_norvegicus</property>
-                            </clade>
-                          </clade>
                         </clade>
                       </clade>
                       <clade branch_length="0.102514">
@@ -2303,20 +2303,6 @@
                                         <common_name>Gray wolf</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSCAFG00845013568</name>
-                                        <taxonomy>
-                                          <id>9615</id>
-                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                          <common_name>Dog</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCAFP00845019008</accession>
-                                          <name>GDAP1L1-202</name>
-                                          <location>24:32478383-32505085</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSCAFG00020013675</name>
                                         <taxonomy>
                                           <id>286419</id>
@@ -2329,6 +2315,20 @@
                                           <location>QKWQ01002044.1:32038507-32065156</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSCAFG00845013568</name>
+                                        <taxonomy>
+                                          <id>9615</id>
+                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                          <common_name>Dog</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCAFP00845019008</accession>
+                                          <name>GDAP1L1-202</name>
+                                          <location>24:32478383-32505085</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                       </clade>
                                     </clade>
                                     <clade branch_length="0.003629">
@@ -2396,20 +2396,6 @@
                                     <scientific_name>Panthera</scientific_name>
                                   </taxonomy>
                                   <clade branch_length="0">
-                                    <name>ENSPPRG00000006359</name>
-                                    <taxonomy>
-                                      <id>9691</id>
-                                      <scientific_name>Panthera pardus</scientific_name>
-                                      <common_name>Leopard</common_name>
-                                    </taxonomy>
-                                    <sequence>
-                                      <accession source="Ensembl">ENSPPRP00000012963</accession>
-                                      <name>GDAP1L1-201</name>
-                                      <location>KV860304.1:11524127-11578337</location>
-                                    </sequence>
-                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                  </clade>
-                                  <clade branch_length="0">
                                     <name>ENSPLOG00000003993</name>
                                     <taxonomy>
                                       <id>9689</id>
@@ -2422,6 +2408,20 @@
                                       <location>B1:121576744-121602822</location>
                                     </sequence>
                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                  </clade>
+                                  <clade branch_length="0">
+                                    <name>ENSPPRG00000006359</name>
+                                    <taxonomy>
+                                      <id>9691</id>
+                                      <scientific_name>Panthera pardus</scientific_name>
+                                      <common_name>Leopard</common_name>
+                                    </taxonomy>
+                                    <sequence>
+                                      <accession source="Ensembl">ENSPPRP00000012963</accession>
+                                      <name>GDAP1L1-201</name>
+                                      <location>KV860304.1:11524127-11578337</location>
+                                    </sequence>
+                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                   </clade>
                                 </clade>
                                 <clade branch_length="0.002422">
@@ -3921,20 +3921,6 @@
                                         <duplications>1</duplications>
                                       </events>
                                       <clade branch_length="0">
-                                        <name>ENSTRUG00000026370</name>
-                                        <taxonomy>
-                                          <id>31033</id>
-                                          <scientific_name>Takifugu rubripes</scientific_name>
-                                          <common_name>Fugu</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSTRUP00000068517</accession>
-                                          <name>GDAP1L1-201</name>
-                                          <location>CAAJGN020000081.1:108294-113107</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">takifugu_rubripes</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSTRUG00000031661</name>
                                         <taxonomy>
                                           <id>31033</id>
@@ -3945,6 +3931,20 @@
                                           <accession source="Ensembl">ENSTRUP00000068545</accession>
                                           <name>GDAP1L1-201</name>
                                           <location>CAAJGN020000044.1:5563-11229</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">takifugu_rubripes</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSTRUG00000026370</name>
+                                        <taxonomy>
+                                          <id>31033</id>
+                                          <scientific_name>Takifugu rubripes</scientific_name>
+                                          <common_name>Fugu</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSTRUP00000068517</accession>
+                                          <name>GDAP1L1-201</name>
+                                          <location>CAAJGN020000081.1:108294-113107</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">takifugu_rubripes</property>
                                       </clade>

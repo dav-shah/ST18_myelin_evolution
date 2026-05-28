@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -575,20 +575,6 @@
                                       <common_name>Gray wolf</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSCAFG00020020420</name>
-                                      <taxonomy>
-                                        <id>286419</id>
-                                        <scientific_name>Canis lupus dingo</scientific_name>
-                                        <common_name>Dingo</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSCAFP00020025962</accession>
-                                        <name>AK4-201</name>
-                                        <location>QKWQ01002225.1:43956202-44019399</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSCAFG00845029543</name>
                                       <taxonomy>
                                         <id>9615</id>
@@ -601,6 +587,20 @@
                                         <location>5:45235891-45300627</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSCAFG00020020420</name>
+                                      <taxonomy>
+                                        <id>286419</id>
+                                        <scientific_name>Canis lupus dingo</scientific_name>
+                                        <common_name>Dingo</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSCAFP00020025962</accession>
+                                        <name>AK4-201</name>
+                                        <location>QKWQ01002225.1:43956202-44019399</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.008949">
@@ -1912,42 +1912,6 @@
                                               <duplications>1</duplications>
                                             </events>
                                             <clade branch_length="0">
-                                              <confidence type="bootstrap">29</confidence>
-                                              <taxonomy>
-                                                <id>207598</id>
-                                                <scientific_name>Homininae</scientific_name>
-                                                <common_name>Hominines</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.001686">
-                                                <name>ENSPTRG00000000827</name>
-                                                <taxonomy>
-                                                  <id>9598</id>
-                                                  <scientific_name>Pan troglodytes</scientific_name>
-                                                  <common_name>Chimpanzee</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPTRP00000001428</accession>
-                                                  <name>AK4-201</name>
-                                                  <location>1:65066781-65145196</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
-                                              </clade>
-                                              <clade branch_length="0.005069">
-                                                <name>ENSG00000233381</name>
-                                                <taxonomy>
-                                                  <id>9606</id>
-                                                  <scientific_name>Homo sapiens</scientific_name>
-                                                  <common_name>Human</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSP00000510584</accession>
-                                                  <name>AK4P3-201</name>
-                                                  <location>12:31615023-31652095</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <confidence type="bootstrap">6</confidence>
                                               <taxonomy>
                                                 <id>207598</id>
@@ -1979,6 +1943,42 @@
                                                   <accession source="Ensembl">ENSP00000322175</accession>
                                                   <name>AK4-201</name>
                                                   <location>1:65146902-65232145</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">29</confidence>
+                                              <taxonomy>
+                                                <id>207598</id>
+                                                <scientific_name>Homininae</scientific_name>
+                                                <common_name>Hominines</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.001686">
+                                                <name>ENSPTRG00000000827</name>
+                                                <taxonomy>
+                                                  <id>9598</id>
+                                                  <scientific_name>Pan troglodytes</scientific_name>
+                                                  <common_name>Chimpanzee</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPTRP00000001428</accession>
+                                                  <name>AK4-201</name>
+                                                  <location>1:65066781-65145196</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pan_troglodytes</property>
+                                              </clade>
+                                              <clade branch_length="0.005069">
+                                                <name>ENSG00000233381</name>
+                                                <taxonomy>
+                                                  <id>9606</id>
+                                                  <scientific_name>Homo sapiens</scientific_name>
+                                                  <common_name>Human</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSP00000510584</accession>
+                                                  <name>AK4P3-201</name>
+                                                  <location>12:31615023-31652095</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">homo_sapiens</property>
                                               </clade>

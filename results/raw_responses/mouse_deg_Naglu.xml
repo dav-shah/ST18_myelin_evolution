@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -62,6 +62,44 @@
             <scientific_name>Chordata</scientific_name>
             <common_name>Chordates</common_name>
           </taxonomy>
+          <clade branch_length="0">
+            <confidence type="duplication_confidence_score">1</confidence>
+            <taxonomy>
+              <id>7719</id>
+              <scientific_name>Ciona intestinalis</scientific_name>
+              <common_name>C.intestinalis</common_name>
+            </taxonomy>
+            <events>
+              <type>speciation_or_duplication</type>
+              <duplications>1</duplications>
+            </events>
+            <clade branch_length="0">
+              <name>ENSCING00000024553</name>
+              <taxonomy>
+                <id>7719</id>
+                <scientific_name>Ciona intestinalis</scientific_name>
+                <common_name>C.intestinalis</common_name>
+              </taxonomy>
+              <sequence>
+                <accession source="Ensembl">ENSCINP00000032585</accession>
+                <location>8:2042165-2043909</location>
+              </sequence>
+              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
+            </clade>
+            <clade branch_length="0">
+              <name>ENSCING00000022316</name>
+              <taxonomy>
+                <id>7719</id>
+                <scientific_name>Ciona intestinalis</scientific_name>
+                <common_name>C.intestinalis</common_name>
+              </taxonomy>
+              <sequence>
+                <accession source="Ensembl">ENSCINP00000024455</accession>
+                <location>8:2046419-2048640</location>
+              </sequence>
+              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
+            </clade>
+          </clade>
           <clade branch_length="0">
             <confidence type="duplication_confidence_score">0</confidence>
             <taxonomy>
@@ -1943,6 +1981,19 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
+                                  <name>ENSCJPG00005004914</name>
+                                  <taxonomy>
+                                    <id>93934</id>
+                                    <scientific_name>Coturnix japonica</scientific_name>
+                                    <common_name>Japanese quail</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSCJPP00005005080</accession>
+                                    <location>27:4570957-4573840</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
+                                </clade>
+                                <clade branch_length="0">
                                   <name>ENSCJPG00005004889</name>
                                   <taxonomy>
                                     <id>93934</id>
@@ -1953,19 +2004,6 @@
                                     <accession source="Ensembl">ENSCJPP00005005053</accession>
                                     <name>NAGLU-201</name>
                                     <location>27:4561898-4565808</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
-                                </clade>
-                                <clade branch_length="0">
-                                  <name>ENSCJPG00005004914</name>
-                                  <taxonomy>
-                                    <id>93934</id>
-                                    <scientific_name>Coturnix japonica</scientific_name>
-                                    <common_name>Japanese quail</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSCJPP00005005080</accession>
-                                    <location>27:4570957-4573840</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">coturnix_japonica</property>
                                 </clade>
@@ -3848,20 +3886,6 @@
                                         <common_name>Gray wolf</common_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSCAFG00845008828</name>
-                                        <taxonomy>
-                                          <id>9615</id>
-                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                          <common_name>Dog</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCAFP00845012054</accession>
-                                          <name>NAGLU-201</name>
-                                          <location>9:21126249-21133008</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSCAFG00020013472</name>
                                         <taxonomy>
                                           <id>286419</id>
@@ -3874,6 +3898,20 @@
                                           <location>QKWQ01000972.1:2251387-2257916</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSCAFG00845008828</name>
+                                        <taxonomy>
+                                          <id>9615</id>
+                                          <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                          <common_name>Dog</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCAFP00845012054</accession>
+                                          <name>NAGLU-201</name>
+                                          <location>9:21126249-21133008</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -4263,44 +4301,6 @@
                 <location>Un_random:73107685-73107840</location>
               </sequence>
               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">tetraodon_nigroviridis</property>
-            </clade>
-          </clade>
-          <clade branch_length="0">
-            <confidence type="duplication_confidence_score">1</confidence>
-            <taxonomy>
-              <id>7719</id>
-              <scientific_name>Ciona intestinalis</scientific_name>
-              <common_name>C.intestinalis</common_name>
-            </taxonomy>
-            <events>
-              <type>speciation_or_duplication</type>
-              <duplications>1</duplications>
-            </events>
-            <clade branch_length="0">
-              <name>ENSCING00000022316</name>
-              <taxonomy>
-                <id>7719</id>
-                <scientific_name>Ciona intestinalis</scientific_name>
-                <common_name>C.intestinalis</common_name>
-              </taxonomy>
-              <sequence>
-                <accession source="Ensembl">ENSCINP00000024455</accession>
-                <location>8:2046419-2048640</location>
-              </sequence>
-              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
-            </clade>
-            <clade branch_length="0">
-              <name>ENSCING00000024553</name>
-              <taxonomy>
-                <id>7719</id>
-                <scientific_name>Ciona intestinalis</scientific_name>
-                <common_name>C.intestinalis</common_name>
-              </taxonomy>
-              <sequence>
-                <accession source="Ensembl">ENSCINP00000032585</accession>
-                <location>8:2042165-2043909</location>
-              </sequence>
-              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ciona_intestinalis</property>
             </clade>
           </clade>
         </clade>

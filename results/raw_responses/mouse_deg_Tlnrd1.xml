@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -830,6 +830,45 @@
                                       <common_name>New World monkeys</common_name>
                                     </taxonomy>
                                     <clade branch_length="0">
+                                      <confidence type="bootstrap">55</confidence>
+                                      <confidence type="duplication_confidence_score">1</confidence>
+                                      <taxonomy>
+                                        <id>37293</id>
+                                        <scientific_name>Aotus nancymaae</scientific_name>
+                                        <common_name>Ma's night monkey</common_name>
+                                      </taxonomy>
+                                      <events>
+                                        <type>speciation_or_duplication</type>
+                                        <duplications>1</duplications>
+                                      </events>
+                                      <clade branch_length="0.00245">
+                                        <name>ENSANAG00000008533</name>
+                                        <taxonomy>
+                                          <id>37293</id>
+                                          <scientific_name>Aotus nancymaae</scientific_name>
+                                          <common_name>Ma's night monkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSANAP00000000981</accession>
+                                          <location>KZ202023.1:330978-332054</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                      </clade>
+                                      <clade branch_length="0.023372">
+                                        <name>ENSANAG00000023678</name>
+                                        <taxonomy>
+                                          <id>37293</id>
+                                          <scientific_name>Aotus nancymaae</scientific_name>
+                                          <common_name>Ma's night monkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSANAP00000011459</accession>
+                                          <location>KZ205795.1:1637751-1638731</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0">
                                       <taxonomy>
                                         <id>9498</id>
                                         <scientific_name>Cebidae</scientific_name>
@@ -882,45 +921,6 @@
                                           <location>JH378108.1:52962132-52963208</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0">
-                                      <confidence type="bootstrap">55</confidence>
-                                      <confidence type="duplication_confidence_score">1</confidence>
-                                      <taxonomy>
-                                        <id>37293</id>
-                                        <scientific_name>Aotus nancymaae</scientific_name>
-                                        <common_name>Ma's night monkey</common_name>
-                                      </taxonomy>
-                                      <events>
-                                        <type>speciation_or_duplication</type>
-                                        <duplications>1</duplications>
-                                      </events>
-                                      <clade branch_length="0.00245">
-                                        <name>ENSANAG00000008533</name>
-                                        <taxonomy>
-                                          <id>37293</id>
-                                          <scientific_name>Aotus nancymaae</scientific_name>
-                                          <common_name>Ma's night monkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSANAP00000000981</accession>
-                                          <location>KZ202023.1:330978-332054</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
-                                      </clade>
-                                      <clade branch_length="0.023372">
-                                        <name>ENSANAG00000023678</name>
-                                        <taxonomy>
-                                          <id>37293</id>
-                                          <scientific_name>Aotus nancymaae</scientific_name>
-                                          <common_name>Ma's night monkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSANAP00000011459</accession>
-                                          <location>KZ205795.1:1637751-1638731</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aotus_nancymaae</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -1893,20 +1893,6 @@
                                       <scientific_name>Panthera</scientific_name>
                                     </taxonomy>
                                     <clade branch_length="0">
-                                      <name>ENSPLOG00000012286</name>
-                                      <taxonomy>
-                                        <id>9689</id>
-                                        <scientific_name>Panthera leo</scientific_name>
-                                        <common_name>Lion</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSPLOP00000016738</accession>
-                                        <name>TLNRD1-201</name>
-                                        <location>B4:1445604-1446695</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                    </clade>
-                                    <clade branch_length="0">
                                       <name>ENSPPRG00000017549</name>
                                       <taxonomy>
                                         <id>9691</id>
@@ -1919,6 +1905,20 @@
                                         <location>KV860307.1:21798892-21799941</location>
                                       </sequence>
                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                    </clade>
+                                    <clade branch_length="0">
+                                      <name>ENSPLOG00000012286</name>
+                                      <taxonomy>
+                                        <id>9689</id>
+                                        <scientific_name>Panthera leo</scientific_name>
+                                        <common_name>Lion</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSPLOP00000016738</accession>
+                                        <name>TLNRD1-201</name>
+                                        <location>B4:1445604-1446695</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                     </clade>
                                   </clade>
                                   <clade branch_length="0.00122">
@@ -2949,20 +2949,6 @@
                                             <scientific_name>Haplochromini</scientific_name>
                                           </taxonomy>
                                           <clade branch_length="0">
-                                            <name>ENSACLG00000028909</name>
-                                            <taxonomy>
-                                              <id>8154</id>
-                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                              <common_name>Eastern happy</common_name>
-                                            </taxonomy>
-                                            <sequence>
-                                              <accession source="Ensembl">ENSACLP00000059278</accession>
-                                              <name>TLNRD1-201</name>
-                                              <location>1:304242-307902</location>
-                                            </sequence>
-                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <name>ENSMZEG00005028524</name>
                                             <taxonomy>
                                               <id>106582</id>
@@ -2975,6 +2961,20 @@
                                               <location>AGTA05000458.1:27605-28669</location>
                                             </sequence>
                                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <name>ENSACLG00000028909</name>
+                                            <taxonomy>
+                                              <id>8154</id>
+                                              <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                              <common_name>Eastern happy</common_name>
+                                            </taxonomy>
+                                            <sequence>
+                                              <accession source="Ensembl">ENSACLP00000059278</accession>
+                                              <name>TLNRD1-201</name>
+                                              <location>1:304242-307902</location>
+                                            </sequence>
+                                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                           </clade>
                                         </clade>
                                         <clade branch_length="0.001126">
@@ -3026,20 +3026,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSNBRG00000000863</name>
-                                          <taxonomy>
-                                            <id>32507</id>
-                                            <scientific_name>Neolamprologus brichardi</scientific_name>
-                                            <common_name>Lyretail cichlid</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSNBRP00000000992</accession>
-                                            <name>tlnrd1-201</name>
-                                            <location>JH422390.1:798248-799312</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSNBRG00000000871</name>
                                           <taxonomy>
                                             <id>32507</id>
@@ -3050,6 +3036,20 @@
                                             <accession source="Ensembl">ENSNBRP00000000996</accession>
                                             <name>tlnrd1-201</name>
                                             <location>JH422390.1:804393-805457</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSNBRG00000000863</name>
+                                          <taxonomy>
+                                            <id>32507</id>
+                                            <scientific_name>Neolamprologus brichardi</scientific_name>
+                                            <common_name>Lyretail cichlid</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSNBRP00000000992</accession>
+                                            <name>tlnrd1-201</name>
+                                            <location>JH422390.1:798248-799312</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">neolamprologus_brichardi</property>
                                         </clade>

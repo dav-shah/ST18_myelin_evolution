@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0518</confidence>
       <taxonomy>
@@ -172,38 +172,6 @@
                 <common_name>Lizards &amp; snakes</common_name>
               </taxonomy>
               <clade branch_length="0">
-                <taxonomy>
-                  <id>8602</id>
-                  <scientific_name>Elapidae</scientific_name>
-                </taxonomy>
-                <clade branch_length="0.226059">
-                  <name>ENSLLTG00000005471</name>
-                  <taxonomy>
-                    <id>8630</id>
-                    <scientific_name>Laticauda laticaudata</scientific_name>
-                    <common_name>Blue-ringed sea krait</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSLLTP00000007176</accession>
-                    <location>BHFT01042087.1:57478-63201</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
-                </clade>
-                <clade branch_length="0.550161">
-                  <name>ENSNNAG00000004282</name>
-                  <taxonomy>
-                    <id>35670</id>
-                    <scientific_name>Naja naja</scientific_name>
-                    <common_name>Indian cobra</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSNNAP00000006399</accession>
-                    <location>MIC_1:2618246-2642997</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
-                </clade>
-              </clade>
-              <clade branch_length="0">
                 <confidence type="duplication_confidence_score">1</confidence>
                 <taxonomy>
                   <id>8508</id>
@@ -239,6 +207,38 @@
                     <location>QEPC01001877.1:1027871-1038419</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">sphenodon_punctatus</property>
+                </clade>
+              </clade>
+              <clade branch_length="0">
+                <taxonomy>
+                  <id>8602</id>
+                  <scientific_name>Elapidae</scientific_name>
+                </taxonomy>
+                <clade branch_length="0.226059">
+                  <name>ENSLLTG00000005471</name>
+                  <taxonomy>
+                    <id>8630</id>
+                    <scientific_name>Laticauda laticaudata</scientific_name>
+                    <common_name>Blue-ringed sea krait</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSLLTP00000007176</accession>
+                    <location>BHFT01042087.1:57478-63201</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">laticauda_laticaudata</property>
+                </clade>
+                <clade branch_length="0.550161">
+                  <name>ENSNNAG00000004282</name>
+                  <taxonomy>
+                    <id>35670</id>
+                    <scientific_name>Naja naja</scientific_name>
+                    <common_name>Indian cobra</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSNNAP00000006399</accession>
+                    <location>MIC_1:2618246-2642997</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">naja_naja</property>
                 </clade>
               </clade>
             </clade>
@@ -2253,19 +2253,6 @@
                                                   <duplications>1</duplications>
                                                 </events>
                                                 <clade branch_length="0">
-                                                  <name>ENSPSNG00000012479</name>
-                                                  <taxonomy>
-                                                    <id>42100</id>
-                                                    <scientific_name>Phocoena sinus</scientific_name>
-                                                    <common_name>Vaquita</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPSNP00000016947</accession>
-                                                    <location>16:51629814-51697133</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPSNG00000012246</name>
                                                   <taxonomy>
                                                     <id>42100</id>
@@ -2275,6 +2262,19 @@
                                                   <sequence>
                                                     <accession source="Ensembl">ENSPSNP00000016883</accession>
                                                     <location>16:51539321-51580834</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPSNG00000012479</name>
+                                                  <taxonomy>
+                                                    <id>42100</id>
+                                                    <scientific_name>Phocoena sinus</scientific_name>
+                                                    <common_name>Vaquita</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPSNP00000016947</accession>
+                                                    <location>16:51629814-51697133</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">phocoena_sinus</property>
                                                 </clade>
@@ -2458,19 +2458,6 @@
                                                           <duplications>1</duplications>
                                                         </events>
                                                         <clade branch_length="0">
-                                                          <name>ENSBMUG00000023729</name>
-                                                          <taxonomy>
-                                                            <id>72004</id>
-                                                            <scientific_name>Bos mutus</scientific_name>
-                                                            <common_name>Wild yak</common_name>
-                                                          </taxonomy>
-                                                          <sequence>
-                                                            <accession source="Ensembl">ENSBMUP00000031814</accession>
-                                                            <location>JH880629.1:866563-905052</location>
-                                                          </sequence>
-                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                                        </clade>
-                                                        <clade branch_length="0">
                                                           <name>ENSBMUG00000023778</name>
                                                           <taxonomy>
                                                             <id>72004</id>
@@ -2480,6 +2467,19 @@
                                                           <sequence>
                                                             <accession source="Ensembl">ENSBMUP00000031895</accession>
                                                             <location>JH880629.1:955565-1042126</location>
+                                                          </sequence>
+                                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                                        </clade>
+                                                        <clade branch_length="0">
+                                                          <name>ENSBMUG00000023729</name>
+                                                          <taxonomy>
+                                                            <id>72004</id>
+                                                            <scientific_name>Bos mutus</scientific_name>
+                                                            <common_name>Wild yak</common_name>
+                                                          </taxonomy>
+                                                          <sequence>
+                                                            <accession source="Ensembl">ENSBMUP00000031814</accession>
+                                                            <location>JH880629.1:866563-905052</location>
                                                           </sequence>
                                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
                                                         </clade>
@@ -3764,6 +3764,19 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
+                                                    <name>ENSFHEG00000007194</name>
+                                                    <taxonomy>
+                                                      <id>8078</id>
+                                                      <scientific_name>Fundulus heteroclitus</scientific_name>
+                                                      <common_name>Mummichog</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSFHEP00000025147</accession>
+                                                      <location>KN811458.1:5547-7400</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
                                                     <name>ENSFHEG00000007161</name>
                                                     <taxonomy>
                                                       <id>8078</id>
@@ -3774,19 +3787,6 @@
                                                       <accession source="Ensembl">ENSFHEP00000025079</accession>
                                                       <name>myof-201</name>
                                                       <location>KN811458.1:9589-48656</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
-                                                    <name>ENSFHEG00000007194</name>
-                                                    <taxonomy>
-                                                      <id>8078</id>
-                                                      <scientific_name>Fundulus heteroclitus</scientific_name>
-                                                      <common_name>Mummichog</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSFHEP00000025147</accession>
-                                                      <location>KN811458.1:5547-7400</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">fundulus_heteroclitus</property>
                                                   </clade>
@@ -3815,6 +3815,19 @@
                                                       <duplications>1</duplications>
                                                     </events>
                                                     <clade branch_length="0">
+                                                      <name>ENSCVAG00000020863</name>
+                                                      <taxonomy>
+                                                        <id>28743</id>
+                                                        <scientific_name>Cyprinodon variegatus</scientific_name>
+                                                        <common_name>Sheepshead minnow</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSCVAP00000017707</accession>
+                                                        <location>KL653546.1:286-8156</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinodon_variegatus</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
                                                       <name>ENSCVAG00000020821</name>
                                                       <taxonomy>
                                                         <id>28743</id>
@@ -3825,19 +3838,6 @@
                                                         <accession source="Ensembl">ENSCVAP00000031512</accession>
                                                         <name>myof-201</name>
                                                         <location>KL653546.1:12539-46153</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinodon_variegatus</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
-                                                      <name>ENSCVAG00000020863</name>
-                                                      <taxonomy>
-                                                        <id>28743</id>
-                                                        <scientific_name>Cyprinodon variegatus</scientific_name>
-                                                        <common_name>Sheepshead minnow</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSCVAP00000017707</accession>
-                                                        <location>KL653546.1:286-8156</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyprinodon_variegatus</property>
                                                     </clade>
@@ -4389,6 +4389,19 @@
                                                 <duplications>1</duplications>
                                               </events>
                                               <clade branch_length="0">
+                                                <name>ENSSDUG00000003954</name>
+                                                <taxonomy>
+                                                  <id>41447</id>
+                                                  <scientific_name>Seriola dumerili</scientific_name>
+                                                  <common_name>Greater amberjack</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSSDUP00000005359</accession>
+                                                  <location>BDQW01000068.1:13644561-13645765</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <name>ENSSDUG00000003974</name>
                                                 <taxonomy>
                                                   <id>41447</id>
@@ -4399,19 +4412,6 @@
                                                   <accession source="Ensembl">ENSSDUP00000005458</accession>
                                                   <name>myof-201</name>
                                                   <location>BDQW01000068.1:13646569-13665812</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSSDUG00000003954</name>
-                                                <taxonomy>
-                                                  <id>41447</id>
-                                                  <scientific_name>Seriola dumerili</scientific_name>
-                                                  <common_name>Greater amberjack</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSSDUP00000005359</accession>
-                                                  <location>BDQW01000068.1:13644561-13645765</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">seriola_dumerili</property>
                                               </clade>
@@ -4700,20 +4700,6 @@
                                           <duplications>1</duplications>
                                         </events>
                                         <clade branch_length="0">
-                                          <name>ENSOMYG00000031388</name>
-                                          <taxonomy>
-                                            <id>8022</id>
-                                            <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                            <common_name>Rainbow trout</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSOMYP00000082843</accession>
-                                            <name>MYOF-201</name>
-                                            <location>16:14178406-14205226</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSOMYG00000077227</name>
                                           <taxonomy>
                                             <id>8022</id>
@@ -4722,6 +4708,20 @@
                                           </taxonomy>
                                           <sequence>
                                             <accession source="Ensembl">ENSOMYP00000118901</accession>
+                                            <name>MYOF-201</name>
+                                            <location>16:14178406-14205226</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSOMYG00000031388</name>
+                                          <taxonomy>
+                                            <id>8022</id>
+                                            <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                            <common_name>Rainbow trout</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSOMYP00000082843</accession>
                                             <name>MYOF-201</name>
                                             <location>16:14178406-14205226</location>
                                           </sequence>

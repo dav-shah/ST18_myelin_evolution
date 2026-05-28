@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -81,6 +81,64 @@
                             <duplications>1</duplications>
                           </events>
                           <property datatype="xsd:int" ref="Compara:dubious_duplication" applies_to="clade">dubious_duplication</property>
+                          <clade branch_length="0">
+                            <confidence type="bootstrap">18</confidence>
+                            <taxonomy>
+                              <id>8825</id>
+                              <scientific_name>Neognathae</scientific_name>
+                              <common_name>Birds</common_name>
+                            </taxonomy>
+                            <clade branch_length="0.008862">
+                              <confidence type="bootstrap">81</confidence>
+                              <taxonomy>
+                                <id>3073808</id>
+                                <scientific_name>Telluraves</scientific_name>
+                                <common_name>Core landbirds</common_name>
+                              </taxonomy>
+                              <clade branch_length="0.013498">
+                                <name>ENSACCG00020011856</name>
+                                <taxonomy>
+                                  <id>223781</id>
+                                  <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
+                                  <common_name>Golden eagle</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSACCP00020017275</accession>
+                                  <name>PRELP-201</name>
+                                  <location>24:3736560-3748358</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
+                              </clade>
+                              <clade branch_length="0.030923">
+                                <name>ENSSHBG00005013348</name>
+                                <taxonomy>
+                                  <id>2489341</id>
+                                  <scientific_name>Strigops habroptila</scientific_name>
+                                  <common_name>Kakapo</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSSHBP00005015259</accession>
+                                  <name>PRELP-201</name>
+                                  <location>RXXE01000009.1:2455212-2465411</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0.033108">
+                              <name>ENSABRG00000000917</name>
+                              <taxonomy>
+                                <id>132585</id>
+                                <scientific_name>Anser brachyrhynchus</scientific_name>
+                                <common_name>Pink-footed goose</common_name>
+                              </taxonomy>
+                              <sequence>
+                                <accession source="Ensembl">ENSABRP00000000850</accession>
+                                <name>PRELP-201</name>
+                                <location>NXHY01000154.1:1876724-1879771</location>
+                              </sequence>
+                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
+                            </clade>
+                          </clade>
                           <clade branch_length="0">
                             <confidence type="duplication_confidence_score">0</confidence>
                             <taxonomy>
@@ -271,64 +329,6 @@
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anas_platyrhynchos_platyrhynchos</property>
                               </clade>
-                            </clade>
-                          </clade>
-                          <clade branch_length="0">
-                            <confidence type="bootstrap">18</confidence>
-                            <taxonomy>
-                              <id>8825</id>
-                              <scientific_name>Neognathae</scientific_name>
-                              <common_name>Birds</common_name>
-                            </taxonomy>
-                            <clade branch_length="0.008862">
-                              <confidence type="bootstrap">81</confidence>
-                              <taxonomy>
-                                <id>3073808</id>
-                                <scientific_name>Telluraves</scientific_name>
-                                <common_name>Core landbirds</common_name>
-                              </taxonomy>
-                              <clade branch_length="0.013498">
-                                <name>ENSACCG00020011856</name>
-                                <taxonomy>
-                                  <id>223781</id>
-                                  <scientific_name>Aquila chrysaetos chrysaetos</scientific_name>
-                                  <common_name>Golden eagle</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSACCP00020017275</accession>
-                                  <name>PRELP-201</name>
-                                  <location>24:3736560-3748358</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">aquila_chrysaetos_chrysaetos</property>
-                              </clade>
-                              <clade branch_length="0.030923">
-                                <name>ENSSHBG00005013348</name>
-                                <taxonomy>
-                                  <id>2489341</id>
-                                  <scientific_name>Strigops habroptila</scientific_name>
-                                  <common_name>Kakapo</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSSHBP00005015259</accession>
-                                  <name>PRELP-201</name>
-                                  <location>RXXE01000009.1:2455212-2465411</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">strigops_habroptila</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0.033108">
-                              <name>ENSABRG00000000917</name>
-                              <taxonomy>
-                                <id>132585</id>
-                                <scientific_name>Anser brachyrhynchus</scientific_name>
-                                <common_name>Pink-footed goose</common_name>
-                              </taxonomy>
-                              <sequence>
-                                <accession source="Ensembl">ENSABRP00000000850</accession>
-                                <name>PRELP-201</name>
-                                <location>NXHY01000154.1:1876724-1879771</location>
-                              </sequence>
-                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">anser_brachyrhynchus</property>
                             </clade>
                           </clade>
                         </clade>
@@ -1928,20 +1928,6 @@
                                           <common_name>Gray wolf</common_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSCAFG00020012419</name>
-                                          <taxonomy>
-                                            <id>286419</id>
-                                            <scientific_name>Canis lupus dingo</scientific_name>
-                                            <common_name>Dingo</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSCAFP00020015456</accession>
-                                            <name>PRELP-201</name>
-                                            <location>QKWQ01001603.1:23832351-23845986</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSCAFG00845019335</name>
                                           <taxonomy>
                                             <id>9615</id>
@@ -1954,6 +1940,20 @@
                                             <location>38:195237-208922</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSCAFG00020012419</name>
+                                          <taxonomy>
+                                            <id>286419</id>
+                                            <scientific_name>Canis lupus dingo</scientific_name>
+                                            <common_name>Dingo</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSCAFP00020015456</accession>
+                                            <name>PRELP-201</name>
+                                            <location>QKWQ01001603.1:23832351-23845986</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.003864">
@@ -2284,20 +2284,6 @@
                                                 <common_name>Cattle</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
-                                                <name>ENSBMUG00000006885</name>
-                                                <taxonomy>
-                                                  <id>72004</id>
-                                                  <scientific_name>Bos mutus</scientific_name>
-                                                  <common_name>Wild yak</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSBMUP00000008848</accession>
-                                                  <name>PRELP-201</name>
-                                                  <location>JH880751.1:411639-425668</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
-                                              </clade>
-                                              <clade branch_length="0">
                                                 <name>ENSBGRG00000007735</name>
                                                 <taxonomy>
                                                   <id>30521</id>
@@ -2311,6 +2297,20 @@
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                               </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSBMUG00000006885</name>
+                                                <taxonomy>
+                                                  <id>72004</id>
+                                                  <scientific_name>Bos mutus</scientific_name>
+                                                  <common_name>Wild yak</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSBMUP00000008848</accession>
+                                                  <name>PRELP-201</name>
+                                                  <location>JH880751.1:411639-425668</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_mutus</property>
+                                              </clade>
                                             </clade>
                                             <clade branch_length="0.0029">
                                               <confidence type="bootstrap">99</confidence>
@@ -2319,20 +2319,6 @@
                                                 <scientific_name>Bos</scientific_name>
                                                 <common_name>Cattle</common_name>
                                               </taxonomy>
-                                              <clade branch_length="0">
-                                                <name>ENSBIXG00005013691</name>
-                                                <taxonomy>
-                                                  <id>30522</id>
-                                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
-                                                  <common_name>Hybrid - Bos Indicus</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSBIXP00005008652</accession>
-                                                  <name>PRELP-201</name>
-                                                  <location>16:1038514-1052570</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
-                                              </clade>
                                               <clade branch_length="0">
                                                 <name>ENSBTAG00000017834</name>
                                                 <taxonomy>
@@ -2346,6 +2332,20 @@
                                                   <location>16:1238744-1250963</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
+                                              </clade>
+                                              <clade branch_length="0">
+                                                <name>ENSBIXG00005013691</name>
+                                                <taxonomy>
+                                                  <id>30522</id>
+                                                  <scientific_name>Bos indicus x Bos taurus</scientific_name>
+                                                  <common_name>Hybrid - Bos Indicus</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSBIXP00005008652</accession>
+                                                  <name>PRELP-201</name>
+                                                  <location>16:1038514-1052570</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_indicus_hybrid</property>
                                               </clade>
                                             </clade>
                                           </clade>

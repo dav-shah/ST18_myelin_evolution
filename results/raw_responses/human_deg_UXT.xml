@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7711</id>
@@ -2132,20 +2132,6 @@
                                           <scientific_name>Panthera</scientific_name>
                                         </taxonomy>
                                         <clade branch_length="0">
-                                          <name>ENSPLOG00000022713</name>
-                                          <taxonomy>
-                                            <id>9689</id>
-                                            <scientific_name>Panthera leo</scientific_name>
-                                            <common_name>Lion</common_name>
-                                          </taxonomy>
-                                          <sequence>
-                                            <accession source="Ensembl">ENSPLOP00000031132</accession>
-                                            <name>UXT-201</name>
-                                            <location>VOCV01000391.1:95297429-95307406</location>
-                                          </sequence>
-                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
-                                        </clade>
-                                        <clade branch_length="0">
                                           <name>ENSPPRG00000003608</name>
                                           <taxonomy>
                                             <id>9691</id>
@@ -2158,6 +2144,20 @@
                                             <location>KV860341.1:9330000-9340281</location>
                                           </sequence>
                                           <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
+                                        </clade>
+                                        <clade branch_length="0">
+                                          <name>ENSPLOG00000022713</name>
+                                          <taxonomy>
+                                            <id>9689</id>
+                                            <scientific_name>Panthera leo</scientific_name>
+                                            <common_name>Lion</common_name>
+                                          </taxonomy>
+                                          <sequence>
+                                            <accession source="Ensembl">ENSPLOP00000031132</accession>
+                                            <name>UXT-201</name>
+                                            <location>VOCV01000391.1:95297429-95307406</location>
+                                          </sequence>
+                                          <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
                                         </clade>
                                       </clade>
                                       <clade branch_length="0.002182">
@@ -2246,6 +2246,62 @@
                                     <type>speciation_or_duplication</type>
                                     <duplications>1</duplications>
                                   </events>
+                                  <clade branch_length="0">
+                                    <confidence type="bootstrap">22</confidence>
+                                    <taxonomy>
+                                      <id>91561</id>
+                                      <scientific_name>Artiodactyla</scientific_name>
+                                      <common_name>Cetaceans and Even-toed ungulates</common_name>
+                                    </taxonomy>
+                                    <clade branch_length="0.039097">
+                                      <confidence type="bootstrap">74</confidence>
+                                      <taxonomy>
+                                        <id>35500</id>
+                                        <scientific_name>Pecora</scientific_name>
+                                      </taxonomy>
+                                      <clade branch_length="0.020824">
+                                        <name>ENSBBBG00000006515</name>
+                                        <taxonomy>
+                                          <id>43346</id>
+                                          <scientific_name>Bison bison bison</scientific_name>
+                                          <common_name>American bison</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSBBBP00000028184</accession>
+                                          <name>UXT-201</name>
+                                          <location>KN261061.1:5320-11853</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
+                                      </clade>
+                                      <clade branch_length="0.13964">
+                                        <name>ENSCHYG00000005831</name>
+                                        <taxonomy>
+                                          <id>84702</id>
+                                          <scientific_name>Cervus hanglu yarkandensis</scientific_name>
+                                          <common_name>Yarkand deer</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSCHYP00000009128</accession>
+                                          <location>15:24985075-24986164</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
+                                      </clade>
+                                    </clade>
+                                    <clade branch_length="0.023639">
+                                      <name>ENSVPAG00000009710</name>
+                                      <taxonomy>
+                                        <id>30538</id>
+                                        <scientific_name>Vicugna pacos</scientific_name>
+                                        <common_name>Alpaca</common_name>
+                                      </taxonomy>
+                                      <sequence>
+                                        <accession source="Ensembl">ENSVPAP00000009039</accession>
+                                        <name>UXT-201</name>
+                                        <location>scaffold_76165:75-1851</location>
+                                      </sequence>
+                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vicugna_pacos</property>
+                                    </clade>
+                                  </clade>
                                   <clade branch_length="0">
                                     <confidence type="bootstrap">19</confidence>
                                     <taxonomy>
@@ -2582,62 +2638,6 @@
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
                                       </clade>
-                                    </clade>
-                                  </clade>
-                                  <clade branch_length="0">
-                                    <confidence type="bootstrap">22</confidence>
-                                    <taxonomy>
-                                      <id>91561</id>
-                                      <scientific_name>Artiodactyla</scientific_name>
-                                      <common_name>Cetaceans and Even-toed ungulates</common_name>
-                                    </taxonomy>
-                                    <clade branch_length="0.039097">
-                                      <confidence type="bootstrap">74</confidence>
-                                      <taxonomy>
-                                        <id>35500</id>
-                                        <scientific_name>Pecora</scientific_name>
-                                      </taxonomy>
-                                      <clade branch_length="0.020824">
-                                        <name>ENSBBBG00000006515</name>
-                                        <taxonomy>
-                                          <id>43346</id>
-                                          <scientific_name>Bison bison bison</scientific_name>
-                                          <common_name>American bison</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSBBBP00000028184</accession>
-                                          <name>UXT-201</name>
-                                          <location>KN261061.1:5320-11853</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bison_bison_bison</property>
-                                      </clade>
-                                      <clade branch_length="0.13964">
-                                        <name>ENSCHYG00000005831</name>
-                                        <taxonomy>
-                                          <id>84702</id>
-                                          <scientific_name>Cervus hanglu yarkandensis</scientific_name>
-                                          <common_name>Yarkand deer</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSCHYP00000009128</accession>
-                                          <location>15:24985075-24986164</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cervus_hanglu_yarkandensis</property>
-                                      </clade>
-                                    </clade>
-                                    <clade branch_length="0.023639">
-                                      <name>ENSVPAG00000009710</name>
-                                      <taxonomy>
-                                        <id>30538</id>
-                                        <scientific_name>Vicugna pacos</scientific_name>
-                                        <common_name>Alpaca</common_name>
-                                      </taxonomy>
-                                      <sequence>
-                                        <accession source="Ensembl">ENSVPAP00000009039</accession>
-                                        <name>UXT-201</name>
-                                        <location>scaffold_76165:75-1851</location>
-                                      </sequence>
-                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vicugna_pacos</property>
                                     </clade>
                                   </clade>
                                 </clade>
@@ -3471,20 +3471,6 @@
                                                       <common_name>Macaques</common_name>
                                                     </taxonomy>
                                                     <clade branch_length="0">
-                                                      <name>ENSMMUG00000018535</name>
-                                                      <taxonomy>
-                                                        <id>9544</id>
-                                                        <scientific_name>Macaca mulatta</scientific_name>
-                                                        <common_name>Macaque</common_name>
-                                                      </taxonomy>
-                                                      <sequence>
-                                                        <accession source="Ensembl">ENSMMUP00000024386</accession>
-                                                        <name>UXT-202</name>
-                                                        <location>X:47601033-47608579</location>
-                                                      </sequence>
-                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
-                                                    </clade>
-                                                    <clade branch_length="0">
                                                       <name>ENSMNEG00000043201</name>
                                                       <taxonomy>
                                                         <id>9545</id>
@@ -3497,6 +3483,20 @@
                                                         <location>KQ004642.1:9669459-9676885</location>
                                                       </sequence>
                                                       <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                                    </clade>
+                                                    <clade branch_length="0">
+                                                      <name>ENSMMUG00000018535</name>
+                                                      <taxonomy>
+                                                        <id>9544</id>
+                                                        <scientific_name>Macaca mulatta</scientific_name>
+                                                        <common_name>Macaque</common_name>
+                                                      </taxonomy>
+                                                      <sequence>
+                                                        <accession source="Ensembl">ENSMMUP00000024386</accession>
+                                                        <name>UXT-202</name>
+                                                        <location>X:47601033-47608579</location>
+                                                      </sequence>
+                                                      <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_mulatta</property>
                                                     </clade>
                                                   </clade>
                                                   <clade branch_length="0.002181">
@@ -3564,19 +3564,6 @@
                                               <scientific_name>Rhinopithecus</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSRROG00000039602</name>
-                                              <taxonomy>
-                                                <id>61622</id>
-                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
-                                                <common_name>Golden snub-nosed monkey</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSRROP00000031856</accession>
-                                                <location>KN296019.1:568107-575447</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSRBIG00000043912</name>
                                               <taxonomy>
                                                 <id>61621</id>
@@ -3589,6 +3576,19 @@
                                                 <location>MCGX01000489.1:123086-130442</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSRROG00000039602</name>
+                                              <taxonomy>
+                                                <id>61622</id>
+                                                <scientific_name>Rhinopithecus roxellana</scientific_name>
+                                                <common_name>Golden snub-nosed monkey</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSRROP00000031856</accession>
+                                                <location>KN296019.1:568107-575447</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
                                             </clade>
                                           </clade>
                                         </clade>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7776</id>
@@ -1368,6 +1368,41 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
+                                              <taxonomy>
+                                                <id>9539</id>
+                                                <scientific_name>Macaca</scientific_name>
+                                                <common_name>Macaques</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.003352">
+                                                <name>ENSMNEG00000020532</name>
+                                                <taxonomy>
+                                                  <id>9545</id>
+                                                  <scientific_name>Macaca nemestrina</scientific_name>
+                                                  <common_name>Pig-tailed macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMNEP00000004425</accession>
+                                                  <name>ZNF319-201</name>
+                                                  <location>KQ005373.1:26097211-26098959</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                              </clade>
+                                              <clade branch_length="0.066605">
+                                                <name>ENSMFAG00000052672</name>
+                                                <taxonomy>
+                                                  <id>9541</id>
+                                                  <scientific_name>Macaca fascicularis</scientific_name>
+                                                  <common_name>Crab-eating macaque</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMFAP00000057787</accession>
+                                                  <name>ZNF319-201</name>
+                                                  <location>20:44072036-44077266</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <confidence type="bootstrap">13</confidence>
                                               <taxonomy>
                                                 <id>9528</id>
@@ -1401,41 +1436,6 @@
                                                   <location>18:31799579-31801327</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <taxonomy>
-                                                <id>9539</id>
-                                                <scientific_name>Macaca</scientific_name>
-                                                <common_name>Macaques</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.003352">
-                                                <name>ENSMNEG00000020532</name>
-                                                <taxonomy>
-                                                  <id>9545</id>
-                                                  <scientific_name>Macaca nemestrina</scientific_name>
-                                                  <common_name>Pig-tailed macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMNEP00000004425</accession>
-                                                  <name>ZNF319-201</name>
-                                                  <location>KQ005373.1:26097211-26098959</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                              </clade>
-                                              <clade branch_length="0.066605">
-                                                <name>ENSMFAG00000052672</name>
-                                                <taxonomy>
-                                                  <id>9541</id>
-                                                  <scientific_name>Macaca fascicularis</scientific_name>
-                                                  <common_name>Crab-eating macaque</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMFAP00000057787</accession>
-                                                  <name>ZNF319-201</name>
-                                                  <location>20:44072036-44077266</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -2710,39 +2710,6 @@
                                 <id>8016</id>
                                 <scientific_name>Oncorhynchus</scientific_name>
                               </taxonomy>
-                              <clade branch_length="0.00921">
-                                <name>ENSOKIG00005030534</name>
-                                <taxonomy>
-                                  <id>8019</id>
-                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
-                                  <common_name>Coho salmon</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOKIP00005070754</accession>
-                                  <name>ZNF319-201</name>
-                                  <location>MPKV02003344.1:356265-358064</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
-                              </clade>
-                              <clade branch_length="0.012615">
-                                <name>ENSOMYG00000034464</name>
-                                <taxonomy>
-                                  <id>8022</id>
-                                  <scientific_name>Oncorhynchus mykiss</scientific_name>
-                                  <common_name>Rainbow trout</common_name>
-                                </taxonomy>
-                                <sequence>
-                                  <accession source="Ensembl">ENSOMYP00000074532</accession>
-                                  <location>26:7830694-7832493</location>
-                                </sequence>
-                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
-                              </clade>
-                            </clade>
-                            <clade branch_length="0">
-                              <taxonomy>
-                                <id>8016</id>
-                                <scientific_name>Oncorhynchus</scientific_name>
-                              </taxonomy>
                               <clade branch_length="0.010904">
                                 <name>ENSOKIG00005019845</name>
                                 <taxonomy>
@@ -2767,6 +2734,39 @@
                                 <sequence>
                                   <accession source="Ensembl">ENSOMYP00000066654</accession>
                                   <location>6:93530731-93532530</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
+                              </clade>
+                            </clade>
+                            <clade branch_length="0">
+                              <taxonomy>
+                                <id>8016</id>
+                                <scientific_name>Oncorhynchus</scientific_name>
+                              </taxonomy>
+                              <clade branch_length="0.00921">
+                                <name>ENSOKIG00005030534</name>
+                                <taxonomy>
+                                  <id>8019</id>
+                                  <scientific_name>Oncorhynchus kisutch</scientific_name>
+                                  <common_name>Coho salmon</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOKIP00005070754</accession>
+                                  <name>ZNF319-201</name>
+                                  <location>MPKV02003344.1:356265-358064</location>
+                                </sequence>
+                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_kisutch</property>
+                              </clade>
+                              <clade branch_length="0.012615">
+                                <name>ENSOMYG00000034464</name>
+                                <taxonomy>
+                                  <id>8022</id>
+                                  <scientific_name>Oncorhynchus mykiss</scientific_name>
+                                  <common_name>Rainbow trout</common_name>
+                                </taxonomy>
+                                <sequence>
+                                  <accession source="Ensembl">ENSOMYP00000074532</accession>
+                                  <location>26:7830694-7832493</location>
                                 </sequence>
                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">oncorhynchus_mykiss</property>
                               </clade>
@@ -4661,20 +4661,6 @@
                                                   <scientific_name>Haplochromini</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSACLG00000020579</name>
-                                                  <taxonomy>
-                                                    <id>8154</id>
-                                                    <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
-                                                    <common_name>Eastern happy</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSACLP00000030376</accession>
-                                                    <name>znf319b-202</name>
-                                                    <location>7:9361371-9369696</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSMZEG00005010004</name>
                                                   <taxonomy>
                                                     <id>106582</id>
@@ -4687,6 +4673,20 @@
                                                     <location>LG7:55961050-55967078</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">maylandia_zebra</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSACLG00000020579</name>
+                                                  <taxonomy>
+                                                    <id>8154</id>
+                                                    <scientific_name>Astatotilapia calliptera reference strain</scientific_name>
+                                                    <common_name>Eastern happy</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSACLP00000030376</accession>
+                                                    <name>znf319b-202</name>
+                                                    <location>7:9361371-9369696</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">astatotilapia_calliptera</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.001113">

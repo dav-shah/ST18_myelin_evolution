@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -1781,6 +1781,19 @@
                   <duplications>1</duplications>
                 </events>
                 <clade branch_length="0">
+                  <name>ENSCMIG00000006291</name>
+                  <taxonomy>
+                    <id>7868</id>
+                    <scientific_name>Callorhinchus milii</scientific_name>
+                    <common_name>Elephant shark</common_name>
+                  </taxonomy>
+                  <sequence>
+                    <accession source="Ensembl">ENSCMIP00000012337</accession>
+                    <location>KI635925.1:2479581-2480317</location>
+                  </sequence>
+                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
+                </clade>
+                <clade branch_length="0">
                   <name>ENSCMIG00000006289</name>
                   <taxonomy>
                     <id>7868</id>
@@ -1791,19 +1804,6 @@
                     <accession source="Ensembl">ENSCMIP00000012332</accession>
                     <name>gopc-201</name>
                     <location>KI635925.1:2464875-2479832</location>
-                  </sequence>
-                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
-                </clade>
-                <clade branch_length="0">
-                  <name>ENSCMIG00000006291</name>
-                  <taxonomy>
-                    <id>7868</id>
-                    <scientific_name>Callorhinchus milii</scientific_name>
-                    <common_name>Elephant shark</common_name>
-                  </taxonomy>
-                  <sequence>
-                    <accession source="Ensembl">ENSCMIP00000012337</accession>
-                    <location>KI635925.1:2479581-2480317</location>
                   </sequence>
                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">callorhinchus_milii</property>
                 </clade>
@@ -2205,20 +2205,6 @@
                                               <common_name>Macaques</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSMFAG00000032714</name>
-                                              <taxonomy>
-                                                <id>9541</id>
-                                                <scientific_name>Macaca fascicularis</scientific_name>
-                                                <common_name>Crab-eating macaque</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSMFAP00000019434</accession>
-                                                <name>GOPC-201</name>
-                                                <location>4:21302613-21344223</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSMNEG00000041231</name>
                                               <taxonomy>
                                                 <id>9545</id>
@@ -2231,6 +2217,20 @@
                                                 <location>KQ006731.1:2877773-2918935</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSMFAG00000032714</name>
+                                              <taxonomy>
+                                                <id>9541</id>
+                                                <scientific_name>Macaca fascicularis</scientific_name>
+                                                <common_name>Crab-eating macaque</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSMFAP00000019434</accession>
+                                                <name>GOPC-201</name>
+                                                <location>4:21302613-21344223</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_fascicularis</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.001625">
@@ -3334,20 +3334,6 @@
                                               <common_name>Gray wolf</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSCAFG00845006479</name>
-                                              <taxonomy>
-                                                <id>9615</id>
-                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
-                                                <common_name>Dog</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSCAFP00845009054</accession>
-                                                <name>GOPC-202</name>
-                                                <location>1:57970099-58011073</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSCAFG00020021415</name>
                                               <taxonomy>
                                                 <id>286419</id>
@@ -3360,6 +3346,20 @@
                                                 <location>QKWQ01000848.1:58130138-58165940</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_dingo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSCAFG00845006479</name>
+                                              <taxonomy>
+                                                <id>9615</id>
+                                                <scientific_name>Canis lupus familiaris reference breed</scientific_name>
+                                                <common_name>Dog</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSCAFP00845009054</accession>
+                                                <name>GOPC-202</name>
+                                                <location>1:57970099-58011073</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">canis_lupus_familiaris</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.002755">
@@ -3398,20 +3398,6 @@
                                               <scientific_name>Panthera</scientific_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <name>ENSPPRG00000001061</name>
-                                              <taxonomy>
-                                                <id>9691</id>
-                                                <scientific_name>Panthera pardus</scientific_name>
-                                                <common_name>Leopard</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSPPRP00000005204</accession>
-                                                <name>GOPC-202</name>
-                                                <location>KV860345.1:868521-908797</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <name>ENSPLOG00000011210</name>
                                               <taxonomy>
                                                 <id>9689</id>
@@ -3424,6 +3410,20 @@
                                                 <location>B3:73467405-73504071</location>
                                               </sequence>
                                               <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_leo</property>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <name>ENSPPRG00000001061</name>
+                                              <taxonomy>
+                                                <id>9691</id>
+                                                <scientific_name>Panthera pardus</scientific_name>
+                                                <common_name>Leopard</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSPPRP00000005204</accession>
+                                                <name>GOPC-202</name>
+                                                <location>KV860345.1:868521-908797</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                             </clade>
                                           </clade>
                                           <clade branch_length="0.001741">

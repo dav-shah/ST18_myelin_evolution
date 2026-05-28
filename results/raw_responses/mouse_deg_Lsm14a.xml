@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <confidence type="duplication_confidence_score">0.0103</confidence>
       <taxonomy>
@@ -1101,19 +1101,6 @@
                                                     <duplications>1</duplications>
                                                   </events>
                                                   <clade branch_length="0">
-                                                    <name>ENSCLMG00005000847</name>
-                                                    <taxonomy>
-                                                      <id>8103</id>
-                                                      <scientific_name>Cyclopterus lumpus</scientific_name>
-                                                      <common_name>Lumpfish</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCLMP00005001551</accession>
-                                                      <location>3:8418954-8420480</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
-                                                  </clade>
-                                                  <clade branch_length="0">
                                                     <name>ENSCLMG00005000848</name>
                                                     <taxonomy>
                                                       <id>8103</id>
@@ -1124,6 +1111,19 @@
                                                       <accession source="Ensembl">ENSCLMP00005001555</accession>
                                                       <name>LSM14A-201</name>
                                                       <location>3:8422019-8425850</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
+                                                  </clade>
+                                                  <clade branch_length="0">
+                                                    <name>ENSCLMG00005000847</name>
+                                                    <taxonomy>
+                                                      <id>8103</id>
+                                                      <scientific_name>Cyclopterus lumpus</scientific_name>
+                                                      <common_name>Lumpfish</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCLMP00005001551</accession>
+                                                      <location>3:8418954-8420480</location>
                                                     </sequence>
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cyclopterus_lumpus</property>
                                                   </clade>
@@ -3538,40 +3538,6 @@
                                             <duplications>1</duplications>
                                           </events>
                                           <clade branch_length="0">
-                                            <confidence type="bootstrap">5</confidence>
-                                            <taxonomy>
-                                              <id>33550</id>
-                                              <scientific_name>Hystricomorpha</scientific_name>
-                                              <common_name>Guinea pigs and others</common_name>
-                                            </taxonomy>
-                                            <clade branch_length="0.076023">
-                                              <name>ENSHGLG00000020258</name>
-                                              <taxonomy>
-                                                <id>10181</id>
-                                                <scientific_name>Heterocephalus glaber reference strain</scientific_name>
-                                                <common_name>Naked mole-rat female</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSHGLP00000050687</accession>
-                                                <location>11:69757321-69758921</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
-                                            </clade>
-                                            <clade branch_length="0.135165">
-                                              <name>ENSODEG00000008825</name>
-                                              <taxonomy>
-                                                <id>10160</id>
-                                                <scientific_name>Octodon degus</scientific_name>
-                                                <common_name>Degu</common_name>
-                                              </taxonomy>
-                                              <sequence>
-                                                <accession source="Ensembl">ENSODEP00000011885</accession>
-                                                <location>JH651591.1:2099256-2100640</location>
-                                              </sequence>
-                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
-                                            </clade>
-                                          </clade>
-                                          <clade branch_length="0">
                                             <confidence type="bootstrap">1</confidence>
                                             <taxonomy>
                                               <id>33550</id>
@@ -3730,6 +3696,40 @@
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
                                               </clade>
+                                            </clade>
+                                          </clade>
+                                          <clade branch_length="0">
+                                            <confidence type="bootstrap">5</confidence>
+                                            <taxonomy>
+                                              <id>33550</id>
+                                              <scientific_name>Hystricomorpha</scientific_name>
+                                              <common_name>Guinea pigs and others</common_name>
+                                            </taxonomy>
+                                            <clade branch_length="0.076023">
+                                              <name>ENSHGLG00000020258</name>
+                                              <taxonomy>
+                                                <id>10181</id>
+                                                <scientific_name>Heterocephalus glaber reference strain</scientific_name>
+                                                <common_name>Naked mole-rat female</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSHGLP00000050687</accession>
+                                                <location>11:69757321-69758921</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">heterocephalus_glaber_female</property>
+                                            </clade>
+                                            <clade branch_length="0.135165">
+                                              <name>ENSODEG00000008825</name>
+                                              <taxonomy>
+                                                <id>10160</id>
+                                                <scientific_name>Octodon degus</scientific_name>
+                                                <common_name>Degu</common_name>
+                                              </taxonomy>
+                                              <sequence>
+                                                <accession source="Ensembl">ENSODEP00000011885</accession>
+                                                <location>JH651591.1:2099256-2100640</location>
+                                              </sequence>
+                                              <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">octodon_degus</property>
                                             </clade>
                                           </clade>
                                         </clade>
@@ -4324,6 +4324,103 @@
                                               <type>speciation_or_duplication</type>
                                               <duplications>1</duplications>
                                             </events>
+                                            <clade branch_length="0">
+                                              <taxonomy>
+                                                <id>314293</id>
+                                                <scientific_name>Simiiformes</scientific_name>
+                                                <common_name>Simians</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.001911">
+                                                <confidence type="duplication_confidence_score">1</confidence>
+                                                <taxonomy>
+                                                  <id>9498</id>
+                                                  <scientific_name>Cebidae</scientific_name>
+                                                </taxonomy>
+                                                <events>
+                                                  <type>speciation_or_duplication</type>
+                                                  <duplications>1</duplications>
+                                                </events>
+                                                <clade branch_length="0">
+                                                  <confidence type="bootstrap">8</confidence>
+                                                  <taxonomy>
+                                                    <id>9498</id>
+                                                    <scientific_name>Cebidae</scientific_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0.044092">
+                                                    <name>ENSCCAG00000037290</name>
+                                                    <taxonomy>
+                                                      <id>2715852</id>
+                                                      <scientific_name>Cebus imitator</scientific_name>
+                                                      <common_name>Panamanian white-faced capuchin</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCCAP00000038906</accession>
+                                                      <location>KV389426.1:15637446-15640433</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
+                                                  </clade>
+                                                  <clade branch_length="0.086062">
+                                                    <name>ENSSBOG00000023312</name>
+                                                    <taxonomy>
+                                                      <id>39432</id>
+                                                      <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                                      <common_name>Bolivian squirrel monkey</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSSBOP00000013152</accession>
+                                                      <location>JH378170.1:924162-927471</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
+                                                  </clade>
+                                                </clade>
+                                                <clade branch_length="0.032814">
+                                                  <confidence type="bootstrap">97</confidence>
+                                                  <taxonomy>
+                                                    <id>9498</id>
+                                                    <scientific_name>Cebidae</scientific_name>
+                                                  </taxonomy>
+                                                  <clade branch_length="0.050697">
+                                                    <name>ENSSBOG00000022336</name>
+                                                    <taxonomy>
+                                                      <id>39432</id>
+                                                      <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
+                                                      <common_name>Bolivian squirrel monkey</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSSBOP00000011027</accession>
+                                                      <location>JH378117.1:9042530-9043880</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
+                                                  </clade>
+                                                  <clade branch_length="0.101289">
+                                                    <name>ENSCCAG00000027019</name>
+                                                    <taxonomy>
+                                                      <id>2715852</id>
+                                                      <scientific_name>Cebus imitator</scientific_name>
+                                                      <common_name>Panamanian white-faced capuchin</common_name>
+                                                    </taxonomy>
+                                                    <sequence>
+                                                      <accession source="Ensembl">ENSCCAP00000018422</accession>
+                                                      <location>KV389713.1:1198466-1199842</location>
+                                                    </sequence>
+                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
+                                                  </clade>
+                                                </clade>
+                                              </clade>
+                                              <clade branch_length="0.065123">
+                                                <name>ENSRBIG00000044057</name>
+                                                <taxonomy>
+                                                  <id>61621</id>
+                                                  <scientific_name>Rhinopithecus bieti</scientific_name>
+                                                  <common_name>Black snub-nosed monkey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSRBIP00000041451</accession>
+                                                  <location>MCGX01007254.1:202180-203598</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
+                                              </clade>
+                                            </clade>
                                             <clade branch_length="0">
                                               <confidence type="duplication_confidence_score">0.2632</confidence>
                                               <taxonomy>
@@ -5027,103 +5124,6 @@
                                                     <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
                                                   </clade>
                                                 </clade>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <taxonomy>
-                                                <id>314293</id>
-                                                <scientific_name>Simiiformes</scientific_name>
-                                                <common_name>Simians</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.001911">
-                                                <confidence type="duplication_confidence_score">1</confidence>
-                                                <taxonomy>
-                                                  <id>9498</id>
-                                                  <scientific_name>Cebidae</scientific_name>
-                                                </taxonomy>
-                                                <events>
-                                                  <type>speciation_or_duplication</type>
-                                                  <duplications>1</duplications>
-                                                </events>
-                                                <clade branch_length="0">
-                                                  <confidence type="bootstrap">8</confidence>
-                                                  <taxonomy>
-                                                    <id>9498</id>
-                                                    <scientific_name>Cebidae</scientific_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0.044092">
-                                                    <name>ENSCCAG00000037290</name>
-                                                    <taxonomy>
-                                                      <id>2715852</id>
-                                                      <scientific_name>Cebus imitator</scientific_name>
-                                                      <common_name>Panamanian white-faced capuchin</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCCAP00000038906</accession>
-                                                      <location>KV389426.1:15637446-15640433</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
-                                                  </clade>
-                                                  <clade branch_length="0.086062">
-                                                    <name>ENSSBOG00000023312</name>
-                                                    <taxonomy>
-                                                      <id>39432</id>
-                                                      <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                                      <common_name>Bolivian squirrel monkey</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSSBOP00000013152</accession>
-                                                      <location>JH378170.1:924162-927471</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                                                  </clade>
-                                                </clade>
-                                                <clade branch_length="0.032814">
-                                                  <confidence type="bootstrap">97</confidence>
-                                                  <taxonomy>
-                                                    <id>9498</id>
-                                                    <scientific_name>Cebidae</scientific_name>
-                                                  </taxonomy>
-                                                  <clade branch_length="0.050697">
-                                                    <name>ENSSBOG00000022336</name>
-                                                    <taxonomy>
-                                                      <id>39432</id>
-                                                      <scientific_name>Saimiri boliviensis boliviensis</scientific_name>
-                                                      <common_name>Bolivian squirrel monkey</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSSBOP00000011027</accession>
-                                                      <location>JH378117.1:9042530-9043880</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">saimiri_boliviensis_boliviensis</property>
-                                                  </clade>
-                                                  <clade branch_length="0.101289">
-                                                    <name>ENSCCAG00000027019</name>
-                                                    <taxonomy>
-                                                      <id>2715852</id>
-                                                      <scientific_name>Cebus imitator</scientific_name>
-                                                      <common_name>Panamanian white-faced capuchin</common_name>
-                                                    </taxonomy>
-                                                    <sequence>
-                                                      <accession source="Ensembl">ENSCCAP00000018422</accession>
-                                                      <location>KV389713.1:1198466-1199842</location>
-                                                    </sequence>
-                                                    <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cebus_imitator</property>
-                                                  </clade>
-                                                </clade>
-                                              </clade>
-                                              <clade branch_length="0.065123">
-                                                <name>ENSRBIG00000044057</name>
-                                                <taxonomy>
-                                                  <id>61621</id>
-                                                  <scientific_name>Rhinopithecus bieti</scientific_name>
-                                                  <common_name>Black snub-nosed monkey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSRBIP00000041451</accession>
-                                                  <location>MCGX01007254.1:202180-203598</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -6210,20 +6210,6 @@
                                                   <scientific_name>Panthera</scientific_name>
                                                 </taxonomy>
                                                 <clade branch_length="0">
-                                                  <name>ENSPPRG00000007358</name>
-                                                  <taxonomy>
-                                                    <id>9691</id>
-                                                    <scientific_name>Panthera pardus</scientific_name>
-                                                    <common_name>Leopard</common_name>
-                                                  </taxonomy>
-                                                  <sequence>
-                                                    <accession source="Ensembl">ENSPPRP00000014464</accession>
-                                                    <name>LSM14A-201</name>
-                                                    <location>KV860365.1:5595348-5644407</location>
-                                                  </sequence>
-                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
-                                                </clade>
-                                                <clade branch_length="0">
                                                   <name>ENSPTIG00000005383</name>
                                                   <taxonomy>
                                                     <id>74533</id>
@@ -6236,6 +6222,20 @@
                                                     <location>KE722261.1:12834463-12883278</location>
                                                   </sequence>
                                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_tigris_altaica</property>
+                                                </clade>
+                                                <clade branch_length="0">
+                                                  <name>ENSPPRG00000007358</name>
+                                                  <taxonomy>
+                                                    <id>9691</id>
+                                                    <scientific_name>Panthera pardus</scientific_name>
+                                                    <common_name>Leopard</common_name>
+                                                  </taxonomy>
+                                                  <sequence>
+                                                    <accession source="Ensembl">ENSPPRP00000014464</accession>
+                                                    <name>LSM14A-201</name>
+                                                    <location>KV860365.1:5595348-5644407</location>
+                                                  </sequence>
+                                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">panthera_pardus</property>
                                                 </clade>
                                               </clade>
                                               <clade branch_length="0.00089">

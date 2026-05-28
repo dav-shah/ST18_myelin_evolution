@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny type="gene tree" rooted="true">
+  <phylogeny rooted="true" type="gene tree">
     <clade branch_length="0">
       <taxonomy>
         <id>7742</id>
@@ -1661,19 +1661,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSMGAG00000013071</name>
-                                  <taxonomy>
-                                    <id>9103</id>
-                                    <scientific_name>Meleagris gallopavo reference strain</scientific_name>
-                                    <common_name>Turkey</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSMGAP00000013790</accession>
-                                    <location>1:55138462-55159369</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSMGAG00000019796</name>
                                   <taxonomy>
                                     <id>9103</id>
@@ -1683,6 +1670,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSMGAP00000027748</accession>
                                     <location>1:55110378-55111631</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSMGAG00000013071</name>
+                                  <taxonomy>
+                                    <id>9103</id>
+                                    <scientific_name>Meleagris gallopavo reference strain</scientific_name>
+                                    <common_name>Turkey</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSMGAP00000013790</accession>
+                                    <location>1:55138462-55159369</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">meleagris_gallopavo</property>
                                 </clade>
@@ -2346,42 +2346,6 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
-                                              <confidence type="bootstrap">3</confidence>
-                                              <taxonomy>
-                                                <id>9528</id>
-                                                <scientific_name>Cercopithecinae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.002865">
-                                                <name>ENSPANG00000000345</name>
-                                                <taxonomy>
-                                                  <id>9555</id>
-                                                  <scientific_name>Papio anubis</scientific_name>
-                                                  <common_name>Olive baboon</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSPANP00000047157</accession>
-                                                  <name>PARPBP-201</name>
-                                                  <location>9:96442455-96504860</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
-                                              </clade>
-                                              <clade branch_length="0.004009">
-                                                <name>ENSMLEG00000000561</name>
-                                                <taxonomy>
-                                                  <id>9568</id>
-                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                  <common_name>Drill</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMLEP00000000270</accession>
-                                                  <name>PARPBP-203</name>
-                                                  <location>KN973378.1:478549-544930</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
                                               <confidence type="bootstrap">32</confidence>
                                               <taxonomy>
                                                 <id>9528</id>
@@ -2459,6 +2423,42 @@
                                                   <location>11:97370965-97437967</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">chlorocebus_sabaeus</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
+                                              <confidence type="bootstrap">3</confidence>
+                                              <taxonomy>
+                                                <id>9528</id>
+                                                <scientific_name>Cercopithecinae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.002865">
+                                                <name>ENSPANG00000000345</name>
+                                                <taxonomy>
+                                                  <id>9555</id>
+                                                  <scientific_name>Papio anubis</scientific_name>
+                                                  <common_name>Olive baboon</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSPANP00000047157</accession>
+                                                  <name>PARPBP-201</name>
+                                                  <location>9:96442455-96504860</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">papio_anubis</property>
+                                              </clade>
+                                              <clade branch_length="0.004009">
+                                                <name>ENSMLEG00000000561</name>
+                                                <taxonomy>
+                                                  <id>9568</id>
+                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                  <common_name>Drill</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMLEP00000000270</accession>
+                                                  <name>PARPBP-203</name>
+                                                  <location>KN973378.1:478549-544930</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
                                               </clade>
                                             </clade>
                                           </clade>

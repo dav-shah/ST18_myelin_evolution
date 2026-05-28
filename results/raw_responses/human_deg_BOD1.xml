@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>117571</id>
@@ -462,6 +462,19 @@
                                                 <common_name>Cattle</common_name>
                                               </taxonomy>
                                               <clade branch_length="0">
+                                                <name>ENSBGRG00000013644</name>
+                                                <taxonomy>
+                                                  <id>30521</id>
+                                                  <scientific_name>Bos grunniens</scientific_name>
+                                                  <common_name>Domestic yak</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSBGRP00000021723</accession>
+                                                  <location>23:1665932-1681790</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
+                                              </clade>
+                                              <clade branch_length="0">
                                                 <name>ENSBTAG00000034598</name>
                                                 <taxonomy>
                                                   <id>9913</id>
@@ -474,19 +487,6 @@
                                                   <location>20:5319518-5331960</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_taurus</property>
-                                              </clade>
-                                              <clade branch_length="0">
-                                                <name>ENSBGRG00000013644</name>
-                                                <taxonomy>
-                                                  <id>30521</id>
-                                                  <scientific_name>Bos grunniens</scientific_name>
-                                                  <common_name>Domestic yak</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSBGRP00000021723</accession>
-                                                  <location>23:1665932-1681790</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">bos_grunniens</property>
                                               </clade>
                                             </clade>
                                             <clade branch_length="0.002475">
@@ -2547,20 +2547,6 @@
                                         <scientific_name>Rhinopithecus</scientific_name>
                                       </taxonomy>
                                       <clade branch_length="0">
-                                        <name>ENSRBIG00000037710</name>
-                                        <taxonomy>
-                                          <id>61621</id>
-                                          <scientific_name>Rhinopithecus bieti</scientific_name>
-                                          <common_name>Black snub-nosed monkey</common_name>
-                                        </taxonomy>
-                                        <sequence>
-                                          <accession source="Ensembl">ENSRBIP00000027671</accession>
-                                          <name>BOD1L2-201</name>
-                                          <location>MCGX01007007.1:5075388-5079103</location>
-                                        </sequence>
-                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
-                                      </clade>
-                                      <clade branch_length="0">
                                         <name>ENSRROG00000037443</name>
                                         <taxonomy>
                                           <id>61622</id>
@@ -2573,6 +2559,20 @@
                                           <location>KN294488.1:424611-425147</location>
                                         </sequence>
                                         <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_roxellana</property>
+                                      </clade>
+                                      <clade branch_length="0">
+                                        <name>ENSRBIG00000037710</name>
+                                        <taxonomy>
+                                          <id>61621</id>
+                                          <scientific_name>Rhinopithecus bieti</scientific_name>
+                                          <common_name>Black snub-nosed monkey</common_name>
+                                        </taxonomy>
+                                        <sequence>
+                                          <accession source="Ensembl">ENSRBIP00000027671</accession>
+                                          <name>BOD1L2-201</name>
+                                          <location>MCGX01007007.1:5075388-5079103</location>
+                                        </sequence>
+                                        <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">rhinopithecus_bieti</property>
                                       </clade>
                                     </clade>
                                   </clade>
@@ -2883,20 +2883,6 @@
                             <scientific_name>Acanthophiinae</scientific_name>
                           </taxonomy>
                           <clade branch_length="0">
-                            <name>ENSPTXG00000001067</name>
-                            <taxonomy>
-                              <id>8673</id>
-                              <scientific_name>Pseudonaja textilis</scientific_name>
-                              <common_name>Eastern brown snake</common_name>
-                            </taxonomy>
-                            <sequence>
-                              <accession source="Ensembl">ENSPTXP00000001296</accession>
-                              <name>BOD1-201</name>
-                              <location>ULFR01000007.1:14762962-14777573</location>
-                            </sequence>
-                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
-                          </clade>
-                          <clade branch_length="0">
                             <name>ENSNSUG00000010502</name>
                             <taxonomy>
                               <id>8663</id>
@@ -2909,6 +2895,20 @@
                               <location>ULFQ01000005.1:17186727-17201376</location>
                             </sequence>
                             <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">notechis_scutatus</property>
+                          </clade>
+                          <clade branch_length="0">
+                            <name>ENSPTXG00000001067</name>
+                            <taxonomy>
+                              <id>8673</id>
+                              <scientific_name>Pseudonaja textilis</scientific_name>
+                              <common_name>Eastern brown snake</common_name>
+                            </taxonomy>
+                            <sequence>
+                              <accession source="Ensembl">ENSPTXP00000001296</accession>
+                              <name>BOD1-201</name>
+                              <location>ULFR01000007.1:14762962-14777573</location>
+                            </sequence>
+                            <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">pseudonaja_textilis</property>
                           </clade>
                         </clade>
                         <clade branch_length="0.011479">

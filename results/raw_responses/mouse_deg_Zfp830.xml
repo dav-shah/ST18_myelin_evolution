@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <phyloxml xsi:schemaLocation="http://www.phyloxml.org http://www.phyloxml.org/1.10/phyloxml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.phyloxml.org">
-  <phylogeny rooted="true" type="gene tree">
+  <phylogeny type="gene tree" rooted="true">
     <clade branch_length="0">
       <taxonomy>
         <id>33213</id>
@@ -904,6 +904,42 @@
                                               <common_name>Old World monkeys</common_name>
                                             </taxonomy>
                                             <clade branch_length="0">
+                                              <confidence type="bootstrap">14</confidence>
+                                              <taxonomy>
+                                                <id>9528</id>
+                                                <scientific_name>Cercopithecinae</scientific_name>
+                                                <common_name>Old World monkeys</common_name>
+                                              </taxonomy>
+                                              <clade branch_length="0.002832">
+                                                <name>ENSMLEG00000028153</name>
+                                                <taxonomy>
+                                                  <id>9568</id>
+                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
+                                                  <common_name>Drill</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSMLEP00000008009</accession>
+                                                  <name>ZNF830-201</name>
+                                                  <location>KN979217.1:390859-392025</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
+                                              </clade>
+                                              <clade branch_length="0.002835">
+                                                <name>ENSCATG00000002410</name>
+                                                <taxonomy>
+                                                  <id>9531</id>
+                                                  <scientific_name>Cercocebus atys</scientific_name>
+                                                  <common_name>Sooty mangabey</common_name>
+                                                </taxonomy>
+                                                <sequence>
+                                                  <accession source="Ensembl">ENSCATP00000000487</accession>
+                                                  <name>ZNF830-201</name>
+                                                  <location>KQ009875.1:1239312-1240478</location>
+                                                </sequence>
+                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
+                                              </clade>
+                                            </clade>
+                                            <clade branch_length="0">
                                               <taxonomy>
                                                 <id>9539</id>
                                                 <scientific_name>Macaca</scientific_name>
@@ -958,42 +994,6 @@
                                                   <location>KQ004853.1:1337405-1338571</location>
                                                 </sequence>
                                                 <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">macaca_nemestrina</property>
-                                              </clade>
-                                            </clade>
-                                            <clade branch_length="0">
-                                              <confidence type="bootstrap">14</confidence>
-                                              <taxonomy>
-                                                <id>9528</id>
-                                                <scientific_name>Cercopithecinae</scientific_name>
-                                                <common_name>Old World monkeys</common_name>
-                                              </taxonomy>
-                                              <clade branch_length="0.002832">
-                                                <name>ENSMLEG00000028153</name>
-                                                <taxonomy>
-                                                  <id>9568</id>
-                                                  <scientific_name>Mandrillus leucophaeus</scientific_name>
-                                                  <common_name>Drill</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSMLEP00000008009</accession>
-                                                  <name>ZNF830-201</name>
-                                                  <location>KN979217.1:390859-392025</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">mandrillus_leucophaeus</property>
-                                              </clade>
-                                              <clade branch_length="0.002835">
-                                                <name>ENSCATG00000002410</name>
-                                                <taxonomy>
-                                                  <id>9531</id>
-                                                  <scientific_name>Cercocebus atys</scientific_name>
-                                                  <common_name>Sooty mangabey</common_name>
-                                                </taxonomy>
-                                                <sequence>
-                                                  <accession source="Ensembl">ENSCATP00000000487</accession>
-                                                  <name>ZNF830-201</name>
-                                                  <location>KQ009875.1:1239312-1240478</location>
-                                                </sequence>
-                                                <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">cercocebus_atys</property>
                                               </clade>
                                             </clade>
                                           </clade>
@@ -2387,19 +2387,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSVURG00010015482</name>
-                                  <taxonomy>
-                                    <id>29139</id>
-                                    <scientific_name>Vombatus ursinus</scientific_name>
-                                    <common_name>Common wombat</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSVURP00010020212</accession>
-                                    <location>UNPS02014768.1:2480810-2481874</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSVURG00010012324</name>
                                   <taxonomy>
                                     <id>29139</id>
@@ -2409,6 +2396,19 @@
                                   <sequence>
                                     <accession source="Ensembl">ENSVURP00010016084</accession>
                                     <location>UNPS02014768.1:32506967-32508031</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSVURG00010015482</name>
+                                  <taxonomy>
+                                    <id>29139</id>
+                                    <scientific_name>Vombatus ursinus</scientific_name>
+                                    <common_name>Common wombat</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSVURP00010020212</accession>
+                                    <location>UNPS02014768.1:2480810-2481874</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">vombatus_ursinus</property>
                                 </clade>
@@ -2668,20 +2668,6 @@
                                   <duplications>1</duplications>
                                 </events>
                                 <clade branch_length="0">
-                                  <name>ENSIPUG00015006429</name>
-                                  <taxonomy>
-                                    <id>7998</id>
-                                    <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
-                                    <common_name>Channel catfish</common_name>
-                                  </taxonomy>
-                                  <sequence>
-                                    <accession source="Ensembl">ENSIPUP00015011031</accession>
-                                    <name>ZNF830-201</name>
-                                    <location>PKUT01000251.1:230169-231164</location>
-                                  </sequence>
-                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
-                                </clade>
-                                <clade branch_length="0">
                                   <name>ENSIPUG00015010272</name>
                                   <taxonomy>
                                     <id>7998</id>
@@ -2692,6 +2678,20 @@
                                     <accession source="Ensembl">ENSIPUP00015016300</accession>
                                     <name>ZNF830-201</name>
                                     <location>PKUT01000933.1:37040-38834</location>
+                                  </sequence>
+                                  <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
+                                </clade>
+                                <clade branch_length="0">
+                                  <name>ENSIPUG00015006429</name>
+                                  <taxonomy>
+                                    <id>7998</id>
+                                    <scientific_name>Ictalurus punctatus strain USDA103-YYmale1</scientific_name>
+                                    <common_name>Channel catfish</common_name>
+                                  </taxonomy>
+                                  <sequence>
+                                    <accession source="Ensembl">ENSIPUP00015011031</accession>
+                                    <name>ZNF830-201</name>
+                                    <location>PKUT01000251.1:230169-231164</location>
                                   </sequence>
                                   <property datatype="xsd:string" ref="Compara:genome_db_name" applies_to="clade">ictalurus_punctatus</property>
                                 </clade>
